@@ -4,9 +4,9 @@ from pathlib import Path
 
 import pytest
 
-from curl_cffi.requests import cache
-from curl_cffi.requests import AsyncSession, FileCacheBackend, Session
-from curl_cffi.requests.models import Response
+from cycurl.requests import cache
+from cycurl.requests import AsyncSession, FileCacheBackend, Session
+from cycurl.requests.models import Response
 
 
 class CachedResponse(Response):

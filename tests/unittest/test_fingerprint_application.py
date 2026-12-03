@@ -1,10 +1,10 @@
 import pytest
 
-from curl_cffi.const import CurlOpt
-from curl_cffi.fingerprints import Fingerprint
-from curl_cffi.requests.impersonate import ExtraFingerprints
-from curl_cffi.requests.utils import _apply_fingerprint
-from curl_cffi.requests.utils import set_extra_fp
+from cycurl import _curl as m
+from cycurl.fingerprints import Fingerprint
+from cycurl.requests.impersonate import ExtraFingerprints
+from cycurl.requests.utils import _apply_fingerprint
+from cycurl.requests.utils import set_extra_fp
 
 
 class FakeCurl:
@@ -27,9 +27,9 @@ def test_apply_fingerprint_quic_initial_packet_number(packet_number):
     )
 
     if packet_number is None:
-        assert CurlOpt.QUIC_INITIAL_PACKET_NUMBER not in curl.options
+        assert m.CURLOPT_QUIC_INITIAL_PACKET_NUMBER not in curl.options
     else:
-        assert curl.options[CurlOpt.QUIC_INITIAL_PACKET_NUMBER] == packet_number
+        assert curl.options[m.CURLOPT_QUIC_INITIAL_PACKET_NUMBER] == packet_number
 
 
 def test_apply_fingerprint_does_not_select_http_version():
@@ -43,7 +43,7 @@ def test_apply_fingerprint_does_not_select_http_version():
         default_headers=False,
     )
 
-    assert CurlOpt.HTTP_VERSION not in curl.options
+    assert m.CURLOPT_HTTP_VERSION not in curl.options
 
 
 def test_apply_fingerprint_enables_alpn_by_default():
@@ -56,7 +56,7 @@ def test_apply_fingerprint_enables_alpn_by_default():
         default_headers=False,
     )
 
-    assert curl.options[CurlOpt.SSL_ENABLE_ALPN] == 1
+    assert curl.options[m.CURLOPT_SSL_ENABLE_ALPN] == 1
 
 
 def test_apply_fingerprint_can_disable_alpn():
@@ -69,7 +69,7 @@ def test_apply_fingerprint_can_disable_alpn():
         default_headers=False,
     )
 
-    assert curl.options[CurlOpt.SSL_ENABLE_ALPN] == 0
+    assert curl.options[m.CURLOPT_SSL_ENABLE_ALPN] == 0
 
 
 def test_apply_fingerprint_strips_padding_extension_from_tls_extension_order():
@@ -83,7 +83,7 @@ def test_apply_fingerprint_strips_padding_extension_from_tls_extension_order():
         default_headers=False,
     )
 
-    assert curl.options[CurlOpt.TLS_EXTENSION_ORDER] == "0-11"
+    assert curl.options[m.CURLOPT_TLS_EXTENSION_ORDER] == "0-11"
 
 
 def test_apply_fingerprint_skips_extension_order_when_permuting():
@@ -99,8 +99,8 @@ def test_apply_fingerprint_skips_extension_order_when_permuting():
         default_headers=False,
     )
 
-    assert CurlOpt.TLS_EXTENSION_ORDER not in curl.options
-    assert curl.options[CurlOpt.SSL_PERMUTE_EXTENSIONS] == 1
+    assert m.CURLOPT_TLS_EXTENSION_ORDER not in curl.options
+    assert curl.options[m.CURLOPT_SSL_PERMUTE_EXTENSIONS] == 1
 
 
 def test_apply_fingerprint_rewrites_kyber_supported_group_alias():
@@ -114,7 +114,7 @@ def test_apply_fingerprint_rewrites_kyber_supported_group_alias():
         default_headers=False,
     )
 
-    assert curl.options[CurlOpt.SSL_EC_CURVES] == "X25519Kyber768Draft00:P-256"
+    assert curl.options[m.CURLOPT_SSL_EC_CURVES] == "X25519Kyber768Draft00:P-256"
 
 
 def test_apply_fingerprint_with_tls_extension_order_respects_cert_compression():
@@ -131,7 +131,7 @@ def test_apply_fingerprint_with_tls_extension_order_respects_cert_compression():
         default_headers=False,
     )
 
-    assert curl.options[CurlOpt.SSL_CERT_COMPRESSION] == "zlib"
+    assert curl.options[m.CURLOPT_SSL_CERT_COMPRESSION] == "zlib"
 
 
 def test_apply_fingerprint_sets_tls_trust_anchors():
@@ -145,7 +145,7 @@ def test_apply_fingerprint_sets_tls_trust_anchors():
         default_headers=False,
     )
 
-    assert curl.options[CurlOpt.TLS_TRUST_ANCHORS] == "2.5.4.3,2.5.4.10"
+    assert curl.options[m.CURLOPT_TLS_TRUST_ANCHORS] == "2.5.4.3,2.5.4.10"
 
 
 def test_apply_fingerprint_does_not_set_unspecified_tls_trust_anchors():
@@ -158,7 +158,7 @@ def test_apply_fingerprint_does_not_set_unspecified_tls_trust_anchors():
         default_headers=False,
     )
 
-    assert CurlOpt.TLS_TRUST_ANCHORS not in curl.options
+    assert m.CURLOPT_TLS_TRUST_ANCHORS not in curl.options
 
 
 def test_apply_fingerprint_empty_host_uses_curl_generated_host():
@@ -179,11 +179,11 @@ def test_apply_fingerprint_empty_host_uses_curl_generated_host():
         default_headers=True,
     )
 
-    assert curl.options[CurlOpt.HTTPHEADER] == [
+    assert curl.options[m.CURLOPT_HTTPHEADER] == [
         b"User-Agent: test-agent",
         b"Connection: Keep-Alive",
     ]
-    assert curl.options[CurlOpt.HTTPHEADER_ORDER] == "User-Agent,Host,Connection"
+    assert curl.options[m.CURLOPT_HTTPHEADER_ORDER] == "User-Agent,Host,Connection"
 
 
 def test_apply_fingerprint_sets_http3_and_websocket_options():
@@ -206,22 +206,22 @@ def test_apply_fingerprint_sets_http3_and_websocket_options():
         default_headers=True,
     )
 
-    assert curl.options[CurlOpt.HTTP3_HTTPHEADER] == [
+    assert curl.options[m.CURLOPT_HTTP3_HTTPHEADER] == [
         b"User-Agent: h3-agent",
         b"Accept: text/html",
     ]
-    assert curl.options[CurlOpt.HTTP3_HTTPHEADER_ORDER] == "User-Agent,Accept"
-    assert curl.options[CurlOpt.HTTP3_TLS_EXTENSION_ORDER] == (
+    assert curl.options[m.CURLOPT_HTTP3_HTTPHEADER_ORDER] == "User-Agent,Accept"
+    assert curl.options[m.CURLOPT_HTTP3_TLS_EXTENSION_ORDER] == (
         "10-45-13-16-65037-51-17613-27-57-43-0"
     )
-    assert curl.options[CurlOpt.HTTP3_SSL_EC_CURVES] == "X25519Kyber768Draft00:P-256"
-    assert curl.options[CurlOpt.WS_HTTPHEADER] == [
+    assert curl.options[m.CURLOPT_HTTP3_SSL_EC_CURVES] == "X25519Kyber768Draft00:P-256"
+    assert curl.options[m.CURLOPT_WS_HTTPHEADER] == [
         b"User-Agent: ws-agent",
         b"Origin: https://example.com",
     ]
-    assert curl.options[CurlOpt.WS_HTTPHEADER_ORDER] == "User-Agent,Origin"
-    assert curl.options[CurlOpt.WS_SSL_DISABLE_TICKET] == 1
-    assert curl.options[CurlOpt.WS_SSL_CERT_COMPRESSION] == "zlib,brotli"
+    assert curl.options[m.CURLOPT_WS_HTTPHEADER_ORDER] == "User-Agent,Origin"
+    assert curl.options[m.CURLOPT_WS_SSL_DISABLE_TICKET] == 1
+    assert curl.options[m.CURLOPT_WS_SSL_CERT_COMPRESSION] == "zlib,brotli"
 
 
 def test_apply_fingerprint_can_disable_websocket_cert_compression():
@@ -235,7 +235,7 @@ def test_apply_fingerprint_can_disable_websocket_cert_compression():
         default_headers=False,
     )
 
-    assert curl.options[CurlOpt.WS_SSL_CERT_COMPRESSION] == ""
+    assert curl.options[m.CURLOPT_WS_SSL_CERT_COMPRESSION] == ""
 
 
 def test_set_extra_fp_sets_header_order():
@@ -244,4 +244,4 @@ def test_set_extra_fp_sets_header_order():
 
     set_extra_fp(curl, extra_fp)
 
-    assert curl.options[CurlOpt.HTTPHEADER_ORDER] == "User-Agent,Host,Connection"
+    assert curl.options[m.CURLOPT_HTTPHEADER_ORDER] == "User-Agent,Host,Connection"

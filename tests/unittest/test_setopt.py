@@ -2,10 +2,10 @@ from unittest.mock import Mock
 
 import pytest
 
-from curl_cffi.const import CurlHttpVersion, CurlOpt, CurlSslVersion
-from curl_cffi.fingerprints import Fingerprint
-from curl_cffi.requests.impersonate import ExtraFingerprints
-from curl_cffi.requests import utils
+from cycurl import _curl as m
+from cycurl.fingerprints import Fingerprint
+from cycurl.requests.impersonate import ExtraFingerprints
+from cycurl.requests import utils
 
 
 class FakeCurl:
@@ -63,7 +63,7 @@ def test_explicit_http_version_is_not_changed_by_cached_fingerprint(monkeypatch)
         http_version="v3only",
     )
 
-    assert curl.options[CurlOpt.HTTP_VERSION] == CurlHttpVersion.V3ONLY
+    assert curl.options[m.CURLOPT_HTTP_VERSION] == m.CURL_HTTP_VERSION_3ONLY
 
 
 def test_explicit_http3_uses_cached_extension_order(monkeypatch):
@@ -74,9 +74,7 @@ def test_explicit_http3_uses_cached_extension_order(monkeypatch):
         utils,
         "_load_named_fingerprint",
         lambda target: Fingerprint(
-            tls_extension_order=(
-                "0-10-11-13-16-23-35-43-45-51-65281-5-18"
-            ),
+            tls_extension_order=("0-10-11-13-16-23-35-43-45-51-65281-5-18"),
             tls_signed_cert_timestamps=True,
             http3_tls_extension_order=http3_extension_order,
         ),
@@ -95,9 +93,9 @@ def test_explicit_http3_uses_cached_extension_order(monkeypatch):
         http_version="v3only",
     )
 
-    assert curl.options[CurlOpt.HTTP3_TLS_EXTENSION_ORDER] == http3_extension_order
-    assert curl.options[CurlOpt.TLS_STATUS_REQUEST] == 1
-    assert curl.options[CurlOpt.TLS_SIGNED_CERT_TIMESTAMPS] == 1
+    assert curl.options[m.CURLOPT_HTTP3_TLS_EXTENSION_ORDER] == http3_extension_order
+    assert curl.options[m.CURLOPT_TLS_STATUS_REQUEST] == 1
+    assert curl.options[m.CURLOPT_TLS_SIGNED_CERT_TIMESTAMPS] == 1
 
 
 def test_set_ja3_options_sets_tls_options():
@@ -106,14 +104,14 @@ def test_set_ja3_options_sets_tls_options():
 
     utils.set_ja3_options(curl, ja3)
 
-    assert curl.options[CurlOpt.SSLVERSION] == (
-        CurlSslVersion.TLSv1_2 | CurlSslVersion.MAX_DEFAULT
+    assert curl.options[m.CURLOPT_SSLVERSION] == (
+        m.CURL_SSLVERSION_TLSv1_2 | m.CURL_SSLVERSION_MAX_DEFAULT
     )
-    assert curl.options[CurlOpt.SSL_CIPHER_LIST] == (
+    assert curl.options[m.CURLOPT_SSL_CIPHER_LIST] == (
         "TLS_AES_128_GCM_SHA256:TLS_AES_256_GCM_SHA384"
     )
-    assert curl.options[CurlOpt.TLS_EXTENSION_ORDER] == "0-11-10"
-    assert curl.options[CurlOpt.SSL_EC_CURVES] == "X25519:P-256"
+    assert curl.options[m.CURLOPT_TLS_EXTENSION_ORDER] == "0-11-10"
+    assert curl.options[m.CURLOPT_SSL_EC_CURVES] == "X25519:P-256"
 
 
 def test_set_ja3_options_with_permutation_skips_extension_order():
@@ -125,7 +123,7 @@ def test_set_ja3_options_with_permutation_skips_extension_order():
         permute=True,
     )
 
-    assert CurlOpt.TLS_EXTENSION_ORDER not in curl.options
+    assert m.CURLOPT_TLS_EXTENSION_ORDER not in curl.options
 
 
 def test_set_akamai_options_sets_http2_options():
@@ -133,11 +131,11 @@ def test_set_akamai_options_sets_http2_options():
 
     utils.set_akamai_options(curl, "1:65536,2:0|15663105|0|m,a,s,p")
 
-    assert curl.options[CurlOpt.HTTP_VERSION] == CurlHttpVersion.V2_0
-    assert curl.options[CurlOpt.HTTP2_SETTINGS] == "1:65536;2:0"
-    assert curl.options[CurlOpt.HTTP2_WINDOW_UPDATE] == 15663105
-    assert CurlOpt.HTTP2_STREAMS not in curl.options
-    assert curl.options[CurlOpt.HTTP2_PSEUDO_HEADERS_ORDER] == "masp"
+    assert curl.options[m.CURLOPT_HTTP_VERSION] == m.CURL_HTTP_VERSION_2_0
+    assert curl.options[m.CURLOPT_HTTP2_SETTINGS] == "1:65536;2:0"
+    assert curl.options[m.CURLOPT_HTTP2_WINDOW_UPDATE] == 15663105
+    assert m.CURLOPT_HTTP2_STREAMS not in curl.options
+    assert curl.options[m.CURLOPT_HTTP2_PSEUDO_HEADERS_ORDER] == "masp"
 
 
 def test_set_akamai_options_sets_nonzero_streams():
@@ -145,7 +143,7 @@ def test_set_akamai_options_sets_nonzero_streams():
 
     utils.set_akamai_options(curl, "1:65536|15663105|1:0:0:201|m,a,s,p")
 
-    assert curl.options[CurlOpt.HTTP2_STREAMS] == "1:0:0:201"
+    assert curl.options[m.CURLOPT_HTTP2_STREAMS] == "1:0:0:201"
 
 
 def test_set_perk_options_sets_http3_options():
@@ -153,16 +151,16 @@ def test_set_perk_options_sets_http3_options():
 
     utils.set_perk_options(curl, "1:2|m,a,s,p|3:4")
 
-    assert curl.options[CurlOpt.HTTP3_SETTINGS] == "1:2"
-    assert curl.options[CurlOpt.HTTP3_PSEUDO_HEADERS_ORDER] == "masp"
-    assert curl.options[CurlOpt.QUIC_TRANSPORT_PARAMETERS] == "3:4"
+    assert curl.options[m.CURLOPT_HTTP3_SETTINGS] == "1:2"
+    assert curl.options[m.CURLOPT_HTTP3_PSEUDO_HEADERS_ORDER] == "masp"
+    assert curl.options[m.CURLOPT_QUIC_TRANSPORT_PARAMETERS] == "3:4"
 
 
 def test_set_extra_fp_sets_extra_fingerprint_options():
     curl = FakeCurl()
     extra_fp = ExtraFingerprints(
         tls_signature_algorithms=["rsa_pss_rsae_sha256", "ecdsa_secp256r1_sha256"],
-        tls_min_version=CurlSslVersion.TLSv1_3,
+        tls_min_version=m.CURL_SSLVERSION_TLSv1_3,
         tls_grease=True,
         tls_permute_extensions=True,
         tls_cert_compression="zlib",
@@ -180,25 +178,25 @@ def test_set_extra_fp_sets_extra_fingerprint_options():
 
     utils.set_extra_fp(curl, extra_fp)
 
-    assert curl.options[CurlOpt.SSL_SIG_HASH_ALGS] == (
+    assert curl.options[m.CURLOPT_SSL_SIG_HASH_ALGS] == (
         "rsa_pss_rsae_sha256,ecdsa_secp256r1_sha256"
     )
-    assert curl.options[CurlOpt.SSLVERSION] == (
-        CurlSslVersion.TLSv1_3 | CurlSslVersion.MAX_DEFAULT
+    assert curl.options[m.CURLOPT_SSLVERSION] == (
+        m.CURL_SSLVERSION_TLSv1_3 | m.CURL_SSLVERSION_MAX_DEFAULT
     )
-    assert curl.options[CurlOpt.TLS_GREASE] == 1
-    assert curl.options[CurlOpt.SSL_PERMUTE_EXTENSIONS] == 1
-    assert curl.options[CurlOpt.SSL_CERT_COMPRESSION] == "zlib"
-    assert curl.options[CurlOpt.TLS_DELEGATED_CREDENTIALS] == ("ecdsa_secp256r1_sha256")
-    assert curl.options[CurlOpt.TLS_RECORD_SIZE_LIMIT] == 4001
-    assert curl.options[CurlOpt.STREAM_WEIGHT] == 128
-    assert curl.options[CurlOpt.STREAM_EXCLUSIVE] == 0
-    assert curl.options[CurlOpt.HTTP2_NO_PRIORITY] is True
-    assert curl.options[CurlOpt.HTTPHEADER_ORDER] == "user-agent,accept"
-    assert curl.options[CurlOpt.SPLIT_COOKIES] is True
-    assert curl.options[CurlOpt.FORM_BOUNDARY] is True
-    assert curl.options[CurlOpt.HTTP3_SIG_HASH_ALGS] == "rsa_pss_rsae_sha256"
-    assert curl.options[CurlOpt.HTTP3_TLS_EXTENSION_ORDER] == "0-10-13"
+    assert curl.options[m.CURLOPT_TLS_GREASE] == 1
+    assert curl.options[m.CURLOPT_SSL_PERMUTE_EXTENSIONS] == 1
+    assert curl.options[m.CURLOPT_SSL_CERT_COMPRESSION] == "zlib"
+    assert curl.options[m.CURLOPT_TLS_DELEGATED_CREDENTIALS] == ("ecdsa_secp256r1_sha256")
+    assert curl.options[m.CURLOPT_TLS_RECORD_SIZE_LIMIT] == 4001
+    assert curl.options[m.CURLOPT_STREAM_WEIGHT] == 128
+    assert curl.options[m.CURLOPT_STREAM_EXCLUSIVE] == 0
+    assert curl.options[m.CURLOPT_HTTP2_NO_PRIORITY] is True
+    assert curl.options[m.CURLOPT_HTTPHEADER_ORDER] == "user-agent,accept"
+    assert curl.options[m.CURLOPT_SPLIT_COOKIES] is True
+    assert curl.options[m.CURLOPT_FORM_BOUNDARY] is True
+    assert curl.options[m.CURLOPT_HTTP3_SIG_HASH_ALGS] == "rsa_pss_rsae_sha256"
+    assert curl.options[m.CURLOPT_HTTP3_TLS_EXTENSION_ORDER] == "0-10-13"
 
 
 def test_set_extra_fp_skips_unset_profile_defaults():
@@ -207,7 +205,7 @@ def test_set_extra_fp_skips_unset_profile_defaults():
 
     utils.set_extra_fp(curl, extra_fp)
 
-    assert curl.options == {CurlOpt.SSL_PERMUTE_EXTENSIONS: 1}
+    assert curl.options == {m.CURLOPT_SSL_PERMUTE_EXTENSIONS: 1}
 
 
 def test_set_extra_fp_honors_explicit_false_and_zero_values():
@@ -220,9 +218,9 @@ def test_set_extra_fp_honors_explicit_false_and_zero_values():
 
     utils.set_extra_fp(curl, extra_fp)
 
-    assert curl.options[CurlOpt.TLS_GREASE] == 0
-    assert curl.options[CurlOpt.SSL_PERMUTE_EXTENSIONS] == 0
-    assert curl.options[CurlOpt.STREAM_EXCLUSIVE] == 0
+    assert curl.options[m.CURLOPT_TLS_GREASE] == 0
+    assert curl.options[m.CURLOPT_SSL_PERMUTE_EXTENSIONS] == 0
+    assert curl.options[m.CURLOPT_STREAM_EXCLUSIVE] == 0
 
 
 def _set_interface(interface):
@@ -251,14 +249,14 @@ def _set_interface(interface):
 def test_interface_bare_ip_gets_host_prefix(interface, expected):
     curl = _set_interface(interface)
 
-    assert curl.options[CurlOpt.INTERFACE] == expected
+    assert curl.options[m.CURLOPT_INTERFACE] == expected
 
 
 @pytest.mark.parametrize("interface", ["eth0", "host!192.0.2.10"])
 def test_interface_name_and_prefixed_values_pass_through(interface):
     curl = _set_interface(interface)
 
-    assert curl.options[CurlOpt.INTERFACE] == interface.encode()
+    assert curl.options[m.CURLOPT_INTERFACE] == interface.encode()
 
 
 @pytest.mark.parametrize(
@@ -281,4 +279,4 @@ def test_dns_option(dns, expected):
         verify_list=[True, None],
         dns=dns,
     )
-    assert curl.options[CurlOpt.DNS_SERVERS] == expected
+    assert curl.options[m.CURLOPT_DNS_SERVERS] == expected

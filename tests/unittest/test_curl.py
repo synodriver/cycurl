@@ -6,7 +6,7 @@ import weakref
 from importlib import import_module
 from io import BytesIO
 from typing import cast
-from unittest.mock import patch
+from unittest import mock
 
 import pytest
 
@@ -124,7 +124,7 @@ def test_proxy_headers(server):
 
 def test_http3_proxy_type():
     c = Curl()
-    c.setopt(CurlOpt.PROXYTYPE, CurlProxyType.HTTPS3)
+    c.setopt(CURLOPT_PROXYTYPE, CURLPROXY_HTTPS3)
 
 
 def test_write_function_memory_leak(server):
@@ -136,7 +136,9 @@ def test_write_function_memory_leak(server):
         buffer = BytesIO()
         c.setopt(CURLOPT_WRITEDATA, buffer)
         c.perform()
-    assert c._write_handle is None
+    ref = weakref.ref(buffer)
+    del buffer
+    assert ref() is None
 
 
 def test_write_function(server):
@@ -159,7 +161,7 @@ def test_write_function(server):
 
 def test_write_function_keyboard_interrupt(server):
     c = Curl()
-    c.setopt(CurlOpt.URL, str(server.url).encode())
+    c.setopt(CURLOPT_URL, str(server.url).encode())
 
     def write(data: bytes):
         raise KeyboardInterrupt
@@ -201,6 +203,24 @@ def test_read_function(server):
     c.setopt(CURLOPT_WRITEDATA, buffer)
     c.perform()
     assert buffer.getvalue() == data
+
+
+@pytest.mark.parametrize("option", [CURLOPT_READDATA, CURLOPT_READFUNCTION])
+def test_read_callback_rejects_unwritten_byte_count(server, option):
+    class Reader:
+        def read(self, size):
+            return 1
+
+    reader = Reader()
+    c = Curl()
+    try:
+        c.setopt(CURLOPT_URL, str(server.url.copy_with(path="/echo_body")).encode())
+        c.setopt(CURLOPT_UPLOAD, 1)
+        c.setopt(option, reader if option == CURLOPT_READDATA else reader.read)
+        with pytest.raises(ValueError, match="Invalid read callback return code"):
+            c.perform()
+    finally:
+        c.close()
 
 
 def test_cookies(server):
@@ -360,17 +380,17 @@ def test_status_code(server):
 
 def test_active_socket(server):
     c = Curl()
-    c.setopt(CurlOpt.URL, str(server.url).encode())
-    c.setopt(CurlOpt.CONNECT_ONLY, 1)
+    c.setopt(CURLOPT_URL, str(server.url).encode())
+    c.setopt(CURLOPT_CONNECT_ONLY, 1)
     c.perform()
-    socket = c.getinfo(CurlInfo.ACTIVESOCKET)
+    socket = c.getinfo(CURLINFO_ACTIVESOCKET)
     assert isinstance(socket, int)
     assert socket >= 0
 
 
 def test_active_socket_without_connection():
     c = Curl()
-    assert c.getinfo(CurlInfo.ACTIVESOCKET) == -1
+    assert c.getinfo(CURLINFO_ACTIVESOCKET) == -1
 
 
 def test_response_headers(server):
@@ -469,7 +489,7 @@ def test_duphandle(server):
 def test_default_cacert_ssl_cert_file(tmp_path):
     ca_file = tmp_path / "ca.pem"
     ca_file.write_text("dummy")
-    with patch.dict(os.environ, {"SSL_CERT_FILE": str(ca_file)}, clear=False):
+    with mock.patch.dict(os.environ, {"SSL_CERT_FILE": str(ca_file)}, clear=False):
         assert _default_cacert() == str(ca_file)
 
 
@@ -477,7 +497,7 @@ def test_default_cacert_curl_ca_bundle(tmp_path):
     ca_file = tmp_path / "ca.pem"
     ca_file.write_text("dummy")
     env = {"CURL_CA_BUNDLE": str(ca_file)}
-    with patch.dict(os.environ, env, clear=False):
+    with mock.patch.dict(os.environ, env, clear=False):
         # Remove SSL_CERT_FILE to avoid it taking priority
         os.environ.pop("SSL_CERT_FILE", None)
         assert _default_cacert() == str(ca_file)
@@ -489,13 +509,13 @@ def test_default_cacert_env_priority(tmp_path):
     curl_file = tmp_path / "curl.pem"
     curl_file.write_text("dummy")
     env = {"SSL_CERT_FILE": str(ssl_file), "CURL_CA_BUNDLE": str(curl_file)}
-    with patch.dict(os.environ, env, clear=False):
+    with mock.patch.dict(os.environ, env, clear=False):
         assert _default_cacert() == str(ssl_file)
 
 
 def test_default_cacert_env_nonexistent_path_skipped(tmp_path):
     env = {"SSL_CERT_FILE": "/nonexistent/ca.pem"}
-    with patch.dict(os.environ, env, clear=False):
+    with mock.patch.dict(os.environ, env, clear=False):
         # Should not return the nonexistent path
         result = _default_cacert()
         assert result != "/nonexistent/ca.pem"
@@ -503,7 +523,7 @@ def test_default_cacert_env_nonexistent_path_skipped(tmp_path):
 
 def test_default_cacert_falls_back_without_env():
     env_clear = {"SSL_CERT_FILE": "", "CURL_CA_BUNDLE": "", "REQUESTS_CA_BUNDLE": ""}
-    with patch.dict(os.environ, env_clear, clear=False):
+    with mock.patch.dict(os.environ, env_clear, clear=False):
         result = _default_cacert()
         # Should return either the system CA or certifi
         assert os.path.exists(result)
@@ -511,22 +531,18 @@ def test_default_cacert_falls_back_without_env():
 
 def test_error_falls_back_to_the_code_text_when_the_buffer_is_empty():
     c = Curl()
-
-    error = c._get_error(CurlECode.HTTP2, "perform")
-
-    assert error.code == CurlECode.HTTP2
-    assert str(error).startswith(
-        "Failed to perform, curl: (16) Error in the HTTP2 framing layer. "
-    )
+    with pytest.raises(CurlError) as exc:
+        c.setopt(9999, 1)
+    assert exc.value.code == CURLE_UNKNOWN_OPTION
+    assert "curl: (48) An unknown option was passed in to libcurl." in str(exc.value)
 
 
 def test_error_keeps_the_buffer_text_when_libcurl_sets_it():
     c = Curl()
-    _wrapper.ffi.memmove(c._error_buffer, b"custom detail", 13)
-
-    error = c._get_error(CurlECode.HTTP2, "perform")
-
-    assert "curl: (16) custom detail. " in str(error)
+    with pytest.raises(CurlError) as exc:
+        c.perform()
+    assert exc.value.code == CURLE_URL_MALFORMAT
+    assert "No URL set" in str(exc.value)
 
 
 def test_error_is_freed_without_gc():
@@ -534,7 +550,7 @@ def test_error_is_freed_without_gc():
     gc.disable()
     try:
         try:
-            c._check_error(CurlECode.AGAIN, "WS_RECV")
+            c.setopt(9999, 1)
         except CurlError as e:
             ref = weakref.ref(e)
         assert ref() is None

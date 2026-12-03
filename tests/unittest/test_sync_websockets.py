@@ -36,22 +36,20 @@ import pytest
 import websockets
 from websockets.exceptions import ConnectionClosedError, ConnectionClosedOK
 
-from curl_cffi import (
+from cycurl import _curl as m
+from cycurl import (
     Curl,
-    CurlECode,
     CurlError,
-    CurlOpt,
-    CurlWsFlag,
     ProxySpec,
     Response,
     Session,
     WebSocket,
     WebSocketClosed,
     WebSocketError,
-    WebSocketRetryStrategy,
     WebSocketTimeout,
     WsCloseCode,
 )
+from cycurl.requests import WebSocketRetryStrategy
 
 
 class _StopBeforeIO(Exception):
@@ -158,9 +156,7 @@ async def large_response_handler(
         pass
 
 
-_MAX_FRAME: Final[int] = (
-    WebSocket._MAX_CURL_FRAME_SIZE
-)  # pyright: ignore[reportPrivateUsage]
+_MAX_FRAME: Final[int] = WebSocket._MAX_CURL_FRAME_SIZE  # pyright: ignore[reportPrivateUsage]
 DEFAULT_SERVER_MAX_SIZE: Final[int] = 32 * 1024 * 1024
 
 
@@ -328,7 +324,7 @@ class TestWebSocketBasicConnectivity:
         _ = ws_connection.send(b"hello", timeout=5.0)
         data, flags = ws_connection.recv(timeout=5.0)
         assert data == b"hello"
-        assert flags & CurlWsFlag.BINARY
+        assert flags & m.CURLWS_BINARY
 
     def test_echo_multiple_messages(self, ws_connection: WebSocket) -> None:
         for i in range(10):
@@ -344,7 +340,7 @@ class TestWebSocketBasicConnectivity:
         ws: WebSocket = WebSocket(curl=mock_curl)
         with pytest.raises(WebSocketError) as exc:
             _ = ws._get_sock_fd()
-        assert exc.value.code == CurlECode.NO_CONNECTION_AVAILABLE
+        assert exc.value.code == m.CURLE_NO_CONNECTION_AVAILABLE
 
 
 class TestWebSocketMessageTypes:
@@ -353,7 +349,7 @@ class TestWebSocketMessageTypes:
         _ = ws_connection.send_binary(payload, timeout=5.0)
         data, flags = ws_connection.recv(timeout=5.0)
         assert data == payload
-        assert flags & CurlWsFlag.BINARY
+        assert flags & m.CURLWS_BINARY
 
     def test_send_recv_text(self, ws_connection: WebSocket) -> None:
         payload = "Hello, WebSocket! 你好 🎉"
@@ -404,11 +400,11 @@ class TestWebSocketMessageTypes:
         with session.ws_connect(configurable_ws_server.url) as ws:
             data1, flags1 = ws.recv(timeout=2.0)
             assert data1 == b"data_1"
-            assert not (flags1 & CurlWsFlag.PING)
+            assert not (flags1 & m.CURLWS_PING)
 
             data2, flags2 = ws.recv(timeout=2.0)
             assert data2 == b"data_2"
-            assert not (flags2 & CurlWsFlag.PING)
+            assert not (flags2 & m.CURLWS_PING)
 
             with pytest.raises(WebSocketTimeout):
                 _ = ws.recv(timeout=0.2)
@@ -470,7 +466,7 @@ class TestWebSocketTimeouts:
         ws._write_selector = mock_selector
 
         # Raise EAGAIN every time
-        mock_curl.ws_send.side_effect = CurlError("EAGAIN", CurlECode.AGAIN)
+        mock_curl.ws_send.side_effect = CurlError("EAGAIN", m.CURLE_AGAIN)
 
         # Let select mock simulate time passing beyond the timeout
         def mock_select(timeout) -> Literal[False]:
@@ -581,7 +577,7 @@ class TestWebSocketLargeMessages:
         assert data == payload
 
 
-@pytest.mark.filterwarnings("error::curl_cffi.utils.CurlCffiWarning")
+@pytest.mark.filterwarnings("error::cycurl._curl.CurlWarning")
 class TestWebSocketRunForever:
     def test_run_forever_echo(
         self,
@@ -689,7 +685,7 @@ class TestWebSocketRunForever:
 
         class MockFrameMeta:
             def __init__(self) -> None:
-                self.flags = CurlWsFlag.TEXT
+                self.flags = m.CURLWS_TEXT
                 self.bytesleft = 0
 
         # Simulate receiving invalid utf8
@@ -720,7 +716,7 @@ class TestWebSocketRunForever:
         ws._sock_fd = 999
         ws._read_selector = Mock()
 
-        mock_curl.ws_recv.side_effect = CurlError("SSL Error", CurlECode.RECV_ERROR)
+        mock_curl.ws_recv.side_effect = CurlError("SSL Error", m.CURLE_RECV_ERROR)
 
         errors: list[Exception] = []
 
@@ -734,7 +730,7 @@ class TestWebSocketRunForever:
 
         assert len(errors) == 1
         assert isinstance(errors[0], CurlError)
-        assert errors[0].code == CurlECode.RECV_ERROR
+        assert errors[0].code == m.CURLE_RECV_ERROR
 
 
 class TestWebSocketCloseAndState:
@@ -783,7 +779,7 @@ class TestWebSocketCloseAndState:
             _ = ws.send(b"trigger", timeout=2.0)
             _ = ws.recv(timeout=5.0)  # Receive Echo
             _, flags = ws.recv(timeout=5.0)  # Receive Close
-            assert flags & CurlWsFlag.CLOSE
+            assert flags & m.CURLWS_CLOSE
             assert ws.close_code == 1001
             assert ws.close_reason == "going away"
         finally:
@@ -999,7 +995,7 @@ class TestWebSocketParameterBoundaries:
             with pytest.raises(WebSocketError) as exc_info:
                 _ = ws.recv(timeout=5.0)
 
-            assert exc_info.value.code == CurlECode.TOO_LARGE
+            assert exc_info.value.code == m.CURLE_TOO_LARGE
 
 
 class TestWebSocketFragmentationFix:
@@ -1028,7 +1024,7 @@ class TestWebSocketFragmentationFix:
             call_count += 1
             if call_count == 1:
                 return 10000  # Partial write
-            raise CurlError("EAGAIN", CurlECode.AGAIN)
+            raise CurlError("EAGAIN", m.CURLE_AGAIN)
 
         mock_curl.ws_send.side_effect = mock_ws_send
 
@@ -1040,7 +1036,7 @@ class TestWebSocketFragmentationFix:
             _ = ws.send(b"X" * 100000, timeout=0.05)
 
         # Ensure the original timeout exception bubbles up without masking
-        assert exc_info.value.code == CurlECode.OPERATION_TIMEDOUT
+        assert exc_info.value.code == m.CURLE_OPERATION_TIMEDOUT
 
         # The connection must have been forcefully terminated to prevent frame desync
         assert ws.closed is True
@@ -1065,7 +1061,7 @@ class TestWebSocketFragmentationFix:
         ws._write_selector = mock_selector
 
         # Simulate socket blocking immediately (no bytes written)
-        mock_curl.ws_send.side_effect = CurlError("EAGAIN", CurlECode.AGAIN)
+        mock_curl.ws_send.side_effect = CurlError("EAGAIN", m.CURLE_AGAIN)
 
         # Simulate write selector timing out (returns empty list)
         mock_selector.select.return_value = []
@@ -1109,9 +1105,9 @@ class TestWebSocketFragmentationFix:
             return n_sent
 
         payload: bytes = _pattern(100000)
-        with unittest.mock.patch.object(
-            ws_connection.curl, "ws_send", side_effect=mock_ws_send
-        ):
+        curl = Mock(wraps=ws_connection.curl)
+        curl.ws_send.side_effect = mock_ws_send
+        with unittest.mock.patch.object(ws_connection, "_curl", curl):
             _ = ws_connection.send(payload, timeout=5.0)
             data, _ = ws_connection.recv(timeout=10.0)
 
@@ -1124,15 +1120,15 @@ class TestWebSocketFragmentationFix:
             expected: int = min(
                 _MAX_FRAME - (offset % _MAX_FRAME), len(payload) - offset
             )
-            assert (
-                offered_len == expected
-            ), f"at offset {offset}: offered {offered_len}, expected {expected}"
+            assert offered_len == expected, (
+                f"at offset {offset}: offered {offered_len}, expected {expected}"
+            )
             offset += accepted_len
 
         assert offset == len(payload)
-        assert any(
-            a < o for o, a in zip(offered, accepted, strict=True)
-        ), "no partial write occurred, the resumption path was not exercised"
+        assert any(a < o for o, a in zip(offered, accepted, strict=True)), (
+            "no partial write occurred, the resumption path was not exercised"
+        )
 
     def test_send_eagain_retry_preserves_state(self, ws_connection: WebSocket) -> None:
         """EAGAIN must not corrupt frame boundary state.
@@ -1146,21 +1142,21 @@ class TestWebSocketFragmentationFix:
         def mock_ws_send(chunk: memoryview, flags: int) -> int:
             offers.append((len(chunk), flags))
             if len(offers) == 1:
-                raise CurlError("Simulated EAGAIN", CurlECode.AGAIN)
+                raise CurlError("Simulated EAGAIN", m.CURLE_AGAIN)
             return original_ws_send(chunk, flags)
 
         payload: bytes = _pattern(100000)
-        with unittest.mock.patch.object(
-            ws_connection.curl, "ws_send", side_effect=mock_ws_send
-        ):
+        curl = Mock(wraps=ws_connection.curl)
+        curl.ws_send.side_effect = mock_ws_send
+        with unittest.mock.patch.object(ws_connection, "_curl", curl):
             _ = ws_connection.send(payload, timeout=5.0)
             data, _ = ws_connection.recv(timeout=10.0)
 
         assert data == payload
         assert len(offers) >= 3
-        assert (
-            offers[1] == offers[0]
-        ), "the retry after EAGAIN changed the frame boundary or the flags"
+        assert offers[1] == offers[0], (
+            "the retry after EAGAIN changed the frame boundary or the flags"
+        )
 
 
 class TestWebSocketRobustness:
@@ -1188,10 +1184,10 @@ class TestWebSocketRobustness:
                 self.bytesleft: int = bytesleft
 
         mock_sequence: list[tuple[bytes, MockFrameMeta]] = [
-            (b"Chunk 1 ", MockFrameMeta(CurlWsFlag.TEXT | CurlWsFlag.CONT)),
-            (b"ping_payload", MockFrameMeta(CurlWsFlag.PING)),
-            (b"pong_payload", MockFrameMeta(CurlWsFlag.PONG)),
-            (b"Chunk 2", MockFrameMeta(CurlWsFlag.TEXT)),
+            (b"Chunk 1 ", MockFrameMeta(m.CURLWS_TEXT | m.CURLWS_CONT)),
+            (b"ping_payload", MockFrameMeta(m.CURLWS_PING)),
+            (b"pong_payload", MockFrameMeta(m.CURLWS_PONG)),
+            (b"Chunk 2", MockFrameMeta(m.CURLWS_TEXT)),
         ]
 
         iterator: Iterator[tuple[bytes, MockFrameMeta]] = iter(mock_sequence)
@@ -1202,7 +1198,7 @@ class TestWebSocketRobustness:
 
         # The loop MUST have bypassed the PING and PONG and cleanly glued the text.
         assert data == b"Chunk 1 Chunk 2"
-        assert flags == CurlWsFlag.TEXT
+        assert flags == m.CURLWS_TEXT
 
     def test_abrupt_server_eof(self) -> None:
         """Verifies that an abrupt TCP drop resolves as an ABNORMAL_CLOSURE."""
@@ -1211,7 +1207,7 @@ class TestWebSocketRobustness:
         ws.closed = False
         ws._sock_fd = 999
         ws._read_selector = Mock()
-        mock_curl.ws_recv.side_effect = CurlError("EOF", CurlECode.GOT_NOTHING)
+        mock_curl.ws_recv.side_effect = CurlError("EOF", m.CURLE_GOT_NOTHING)
 
         with pytest.raises(WebSocketClosed) as exc:
             _ = ws.recv(timeout=1.0)
@@ -1231,7 +1227,7 @@ class TestWebSocketRobustness:
             _ = ws.send(b"data", timeout=1.0)
 
         assert "Writer stalled" in str(exc.value)
-        assert exc.value.code == CurlECode.WRITE_ERROR
+        assert exc.value.code == m.CURLE_WRITE_ERROR
 
     def test_fragmented_reassembly_resumption_after_timeout(self) -> None:
         """
@@ -1249,11 +1245,11 @@ class TestWebSocketRobustness:
         # Fragment 1 (TEXT + CONT), then Fragment 2 (TEXT final)
         # We use MagicMock to simulate the read-only C struct returned by libcurl
         frame1: MagicMock = MagicMock()
-        frame1.flags = CurlWsFlag.TEXT | CurlWsFlag.CONT
+        frame1.flags = m.CURLWS_TEXT | m.CURLWS_CONT
         frame1.bytesleft = 0
 
         frame2: MagicMock = MagicMock()
-        frame2.flags = CurlWsFlag.TEXT
+        frame2.flags = m.CURLWS_TEXT
         frame2.bytesleft = 0
 
         # ws_recv will return Fragment 1 first. On the second iteration, it raises
@@ -1269,7 +1265,7 @@ class TestWebSocketRobustness:
             if call_count == 1:
                 return b"hello_", frame1
             elif call_count == 2:
-                raise CurlError("Transient EAGAIN", CurlECode.AGAIN)
+                raise CurlError("Transient EAGAIN", m.CURLE_AGAIN)
             elif call_count == 3:
                 return b"world", frame2
             raise AssertionError("Unexpected call to ws_recv")
@@ -1294,7 +1290,7 @@ class TestWebSocketRobustness:
         msg, flags = ws.recv()
 
         assert msg == b"hello_world"
-        assert flags == CurlWsFlag.TEXT
+        assert flags == m.CURLWS_TEXT
 
         # VERIFY STATE CLEANUP: The instance states must be completely cleared
         # on success
@@ -1314,7 +1310,7 @@ class TestWebSocketRobustness:
         ws._read_selector = MagicMock()
 
         frame1: MagicMock = MagicMock()
-        frame1.flags = CurlWsFlag.TEXT | CurlWsFlag.CONT
+        frame1.flags = m.CURLWS_TEXT | m.CURLWS_CONT
         frame1.bytesleft = 0
 
         call_count = 0
@@ -1325,7 +1321,7 @@ class TestWebSocketRobustness:
             if call_count == 1:
                 return b"partial_data", frame1
             elif call_count == 2:
-                raise CurlError("Server EOF", CurlECode.GOT_NOTHING)
+                raise CurlError("Server EOF", m.CURLE_GOT_NOTHING)
             raise AssertionError("Unexpected call to ws_recv")
 
         mock_curl.ws_recv.side_effect = mock_ws_recv
@@ -1370,10 +1366,10 @@ class TestWebSocketSIMDEdgeCases:
     ) -> None:
         chunks: list[bytes] = [b"ABC", b"DEF", b"GHI", b"JKL"]
 
-        _ = ws_connection.send(chunks[0], flags=CurlWsFlag.BINARY | CurlWsFlag.CONT)
-        _ = ws_connection.send(chunks[1], flags=CurlWsFlag.BINARY | CurlWsFlag.CONT)
-        _ = ws_connection.send(chunks[2], flags=CurlWsFlag.BINARY | CurlWsFlag.CONT)
-        _ = ws_connection.send(chunks[3], flags=CurlWsFlag.BINARY)
+        _ = ws_connection.send(chunks[0], flags=m.CURLWS_BINARY | m.CURLWS_CONT)
+        _ = ws_connection.send(chunks[1], flags=m.CURLWS_BINARY | m.CURLWS_CONT)
+        _ = ws_connection.send(chunks[2], flags=m.CURLWS_BINARY | m.CURLWS_CONT)
+        _ = ws_connection.send(chunks[3], flags=m.CURLWS_BINARY)
 
         data, _ = ws_connection.recv(timeout=5.0)
         assert data == b"ABCDEFGHIJKL"
@@ -1389,9 +1385,9 @@ class TestWebSocketSIMDEdgeCases:
     def test_manual_fragmentation_with_empty_chunks(
         self, ws_connection: WebSocket
     ) -> None:
-        _ = ws_connection.send(b"Start", flags=CurlWsFlag.TEXT | CurlWsFlag.CONT)
-        _ = ws_connection.send(b"", flags=CurlWsFlag.TEXT | CurlWsFlag.CONT)
-        _ = ws_connection.send(b"End", flags=CurlWsFlag.TEXT)
+        _ = ws_connection.send(b"Start", flags=m.CURLWS_TEXT | m.CURLWS_CONT)
+        _ = ws_connection.send(b"", flags=m.CURLWS_TEXT | m.CURLWS_CONT)
+        _ = ws_connection.send(b"End", flags=m.CURLWS_TEXT)
 
         response: str = ws_connection.recv_str(timeout=5.0)
         assert response == "StartEnd"
@@ -1442,7 +1438,7 @@ class TestWebSocketRetryStrategy:
     def test_recv_retry_strategy_success(self) -> None:
         """
         Verifies that the WebSocketRetryStrategy successfully recovers from
-        transient CurlECode.RECV_ERROR anomalies, retrying up to the limit
+        transient m.CURLE_RECV_ERROR anomalies, retrying up to the limit
         and then returning the final successful frame.
         """
         mock_curl: Mock = Mock(spec=Curl)
@@ -1461,7 +1457,7 @@ class TestWebSocketRetryStrategy:
 
         class MockFrameMeta:
             def __init__(self) -> None:
-                self.flags: int = CurlWsFlag.TEXT
+                self.flags: int = m.CURLWS_TEXT
                 self.bytesleft: int = 0
 
         call_count = 0
@@ -1471,7 +1467,7 @@ class TestWebSocketRetryStrategy:
             call_count += 1
             if call_count < 3:
                 # Fail the first 2 times with a retryable code
-                raise CurlError("Transient connection error", CurlECode.RECV_ERROR)
+                raise CurlError("Transient connection error", m.CURLE_RECV_ERROR)
             return b"recovered_message", MockFrameMeta()
 
         mock_curl.ws_recv.side_effect = mock_ws_recv
@@ -1479,7 +1475,7 @@ class TestWebSocketRetryStrategy:
         # Should recover on the third attempt and return the data
         data, flags = ws.recv(timeout=5.0)
         assert data == b"recovered_message"
-        assert flags == CurlWsFlag.TEXT
+        assert flags == m.CURLWS_TEXT
         assert call_count == 3
 
     def test_recv_retry_expired_deadline_raises_timeout(self) -> None:
@@ -1495,7 +1491,7 @@ class TestWebSocketRetryStrategy:
         ws._write_selector = Mock()
 
         mock_curl.ws_recv.side_effect = CurlError(
-            "Transient connection error", CurlECode.RECV_ERROR
+            "Transient connection error", m.CURLE_RECV_ERROR
         )
 
         with pytest.raises(WebSocketTimeout):
@@ -1514,7 +1510,7 @@ class TestWebSocketRetryStrategy:
         ws._write_selector = Mock()
 
         mock_curl.ws_recv.side_effect = CurlError(
-            "Transient connection error", CurlECode.RECV_ERROR
+            "Transient connection error", m.CURLE_RECV_ERROR
         )
 
         with (
@@ -1539,6 +1535,19 @@ class TestWebSocketPerformance:
             assert data == b"K"
 
 
+def _capture_connect_options(connect: Callable[[], object]):
+    handle = Mock(wraps=Curl())
+    handle.duphandle.return_value = handle
+    handle.perform.side_effect = _StopBeforeIO
+    with (
+        unittest.mock.patch.object(Session, "curl", handle),
+        unittest.mock.patch.object(WebSocket, "curl", handle),
+        pytest.raises(_StopBeforeIO),
+    ):
+        connect()
+    return dict(call.args for call in handle.setopt.call_args_list), handle._skip_cacert
+
+
 class TestWebSocketVerifyArguments:
     """``Session.ws_connect`` applies TLS verification exactly like ``request``."""
 
@@ -1546,48 +1555,28 @@ class TestWebSocketVerifyArguments:
     REQUEST_CA: Final[str] = "/tmp/request-ca.pem"
     HTTP_URL: Final[str] = "https://127.0.0.1:9/"
     WS_URL: Final[str] = "wss://127.0.0.1:9/"
-    TLS_OPTIONS: Final[frozenset[CurlOpt]] = frozenset[CurlOpt](
+    TLS_OPTIONS: Final[frozenset[int]] = frozenset(
         {
-            CurlOpt.SSL_VERIFYPEER,
-            CurlOpt.SSL_VERIFYHOST,
-            CurlOpt.CAINFO,
-            CurlOpt.PROXY_CAINFO,
+            m.CURLOPT_SSL_VERIFYPEER,
+            m.CURLOPT_SSL_VERIFYHOST,
+            m.CURLOPT_CAINFO,
+            m.CURLOPT_PROXY_CAINFO,
         }
     )
 
-    def _tls_state(self, connect: Callable[[], object]) -> dict[str, object]:
-        """Run ``connect`` up to ``perform()`` and return the TLS state it set."""
-        state: dict[str, object] = {}
-        real_setopt: Callable[..., int] = Curl.setopt
-
-        def setopt(curl: Curl, option: CurlOpt, value: object) -> int:
-            if option in self.TLS_OPTIONS:
-                state[option.name] = value
-            return real_setopt(curl, option, value)
-
-        def perform(curl: Curl, *_: object, **__: object) -> None:
-            state["skip_cacert"] = (
-                curl._skip_cacert  # pyright: ignore[reportPrivateUsage]
-            )
-            raise _StopBeforeIO
-
-        with (
-            unittest.mock.patch.object(Curl, "setopt", setopt),
-            unittest.mock.patch.object(Curl, "perform", perform),
-            pytest.raises(_StopBeforeIO),
-        ):
-            _ = connect()
-        return state
+    def _tls_state(self, connect: Callable[[], object]):
+        options, skip_cacert = _capture_connect_options(connect)
+        return {key: options[key] for key in self.TLS_OPTIONS if key in options}, skip_cacert
 
     def test_session_ca_bundle_kept_with_verify_true(self) -> None:
         """``verify=True`` on the call must not discard the session CA bundle."""
         with Session[Response](
             verify=self.SESSION_CA  # pyright: ignore[reportArgumentType]
         ) as session:
-            state: dict[str, object] = self._tls_state(
+            options, _ = self._tls_state(
                 lambda: session.ws_connect(self.WS_URL, verify=True)
             )
-        assert state.get("CAINFO") == self.SESSION_CA
+        assert options.get(m.CURLOPT_CAINFO) == self.SESSION_CA
 
     @pytest.mark.parametrize("session_verify", [True, False, SESSION_CA])
     @pytest.mark.parametrize("request_verify", [None, True, False, REQUEST_CA])
@@ -1598,24 +1587,24 @@ class TestWebSocketVerifyArguments:
         with Session[Response](
             verify=session_verify  # pyright: ignore[reportArgumentType]
         ) as session:
-            expected: dict[str, object] = self._tls_state(
+            expected = self._tls_state(
                 lambda: session.get(
                     self.HTTP_URL,
                     verify=request_verify,  # pyright: ignore[reportArgumentType]
                 )
             )
-            actual: dict[str, object] = self._tls_state(
+            actual = self._tls_state(
                 lambda: session.ws_connect(self.WS_URL, verify=request_verify)
             )
         assert actual == expected
 
     def test_standalone_connect_verifies_by_default(self) -> None:
         """A ``WebSocket`` connected without a session still verifies certificates."""
-        state: dict[str, object] = self._tls_state(
+        options, skip_cacert = self._tls_state(
             lambda: WebSocket().connect(self.WS_URL)
         )
-        assert state.get("SSL_VERIFYPEER") != 0
-        assert state["skip_cacert"] is False
+        assert options.get(m.CURLOPT_SSL_VERIFYPEER) != 0
+        assert skip_cacert is False
 
 
 class TestWebSocketProxyArguments:
@@ -1628,28 +1617,13 @@ class TestWebSocketProxyArguments:
     WS_URL: Final[str] = "wss://127.0.0.1:9/"
 
     def _proxy_set(self, connect: Callable[[], object]) -> object:
-        """Run ``connect`` up to ``perform()`` and return the proxy it set."""
-        seen: dict[str, object] = {}
-        real_setopt: Callable[..., int] = Curl.setopt
-
-        def setopt(curl: Curl, option: CurlOpt, value: object) -> int:
-            if option == CurlOpt.PROXY:
-                seen["proxy"] = value
-            return real_setopt(curl, option, value)
-
-        with (
-            unittest.mock.patch.object(Curl, "setopt", setopt),
-            unittest.mock.patch.object(Curl, "perform", side_effect=_StopBeforeIO),
-            pytest.raises(_StopBeforeIO),
-        ):
-            _ = connect()
-        return seen.get("proxy")
+        options, _ = _capture_connect_options(connect)
+        return options.get(m.CURLOPT_PROXY)
 
     def test_proxy_and_proxies_are_rejected(self) -> None:
         """Passing both is refused, as it is by ``request`` and the async client."""
         with (
             Session[Response]() as session,
-            unittest.mock.patch.object(Curl, "perform", side_effect=_StopBeforeIO),
             pytest.raises(TypeError, match="Cannot specify both"),
         ):
             _ = session.ws_connect(self.WS_URL, proxy=self.PROXY, proxies=self.PROXIES)

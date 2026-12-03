@@ -1,7 +1,7 @@
 from argparse import Namespace
 
-from curl_cffi.cli.pro import handle_pro_command
-from curl_cffi.fingerprints import FingerprintManager, FingerprintUpdateError
+from cycurl.cli.pro import handle_pro_command
+from cycurl.fingerprints import FingerprintManager, FingerprintUpdateError
 
 
 def test_handle_update_prints_cache_total(monkeypatch, capsys):

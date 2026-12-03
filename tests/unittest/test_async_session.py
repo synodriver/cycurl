@@ -3,15 +3,22 @@ import base64
 import json
 import pickle
 from contextlib import closing, suppress
+from hashlib import sha256
 from uuid import uuid4
 
 import pytest
 
-from cycurl import _curl as m
 from cycurl import AsyncCurl, Headers
+from cycurl import _curl as m
 from cycurl.requests import AsyncSession, RequestsError
 from cycurl.requests.errors import SessionClosed
-from cycurl.requests.exceptions import CertificateVerifyError, HTTPError, TooManyRedirects, UnrewindableBodyError
+from cycurl.requests.exceptions import (
+    CertificateVerifyError,
+    ConnectionError,
+    HTTPError,
+    TooManyRedirects,
+    UnrewindableBodyError,
+)
 from cycurl.requests.models import Response
 
 
@@ -21,17 +28,13 @@ async def test_get(server):
         assert r.status_code == 200
 
 
-async def test_custom_async_curl_cacert_is_used_by_pooled_curl():
-    acurl = AsyncCurl(cacert="custom-ca.pem")
-    try:
-        async with AsyncSession(async_curl=acurl) as s:
-            curl = await s.pop_curl()
-            try:
-                assert curl._cacert == "custom-ca.pem"
-            finally:
-                s.push_curl(curl)
-    finally:
-        await acurl.close()
+async def test_custom_async_curl_cacert_is_used_by_pooled_curl(
+    https_server, ca_cert_pem_file
+):
+    acurl = AsyncCurl(cacert=ca_cert_pem_file)
+    async with AsyncSession(async_curl=acurl) as session:
+        response = await session.get(str(https_server.url.copy_with(host="localhost")))
+        assert response.status_code == 200
 
 
 def test_create_session_out_of_async(server):
@@ -579,6 +582,92 @@ async def test_stream_empty_body(server):
             assert r.status_code == 200
 
 
+@pytest.mark.parametrize("status", [404, 503])
+@pytest.mark.parametrize("retry", [0, 1])
+async def test_stream_http_error_releases_pool_slot(server, status, retry):
+    url = str(server.url.copy_with(path="/hang_after_chunk"))
+    async with AsyncSession(max_clients=1, raise_for_status=True, retry=retry) as s:
+        with pytest.raises(HTTPError) as exc:
+            await asyncio.wait_for(
+                s.get(url, params={"status": status}, stream=True), timeout=2
+            )
+        response = exc.value.response
+        try:
+            assert response.status_code == status
+            assert response._stream_closed
+            assert s.pool.qsize() == 1
+            # Retaining the error response must not prevent another request.
+            r = await asyncio.wait_for(s.get(str(server.url)), timeout=2)
+            assert r.status_code == 200
+        finally:
+            await response.aclose()
+
+
+@pytest.mark.parametrize("buffer_chunks", [1, 16, 64])
+async def test_stream_reads_body_on_demand(server, buffer_chunks):
+    # The transfer must stay in progress, without downloading ahead of the reader.
+    async with AsyncSession() as s:
+        url = str(server.url.copy_with(path="/large"))
+        async with s.stream("GET", url, stream_buffer_chunks=buffer_chunks) as r:
+            await anext(r.aiter_content())
+            await asyncio.sleep(0.5)
+            assert 0 < r.curl.getinfo(m.CURLINFO_SIZE_DOWNLOAD_T) < 2 * 1024 * 1024
+
+
+@pytest.mark.parametrize("buffer_chunks", [1, 16, 128])
+async def test_stream_buffer_preserves_body(server, buffer_chunks):
+    expected = bytes(range(256)) * 4096 + b"\x00\x01\x02"
+    url = str(server.url.copy_with(path="/download"))
+    digest = sha256()
+    size = 0
+    async with AsyncSession(max_clients=1) as s:
+        async with s.stream(
+            "GET",
+            url,
+            params={"size": len(expected)},
+            stream_buffer_chunks=buffer_chunks,
+        ) as r:
+            async for chunk in r.aiter_content():
+                assert len(r._stream._chunks) <= buffer_chunks
+                digest.update(chunk)
+                size += len(chunk)
+        assert s.pool.qsize() == 1
+    assert size == len(expected)
+    assert digest.digest() == sha256(expected).digest()
+
+
+@pytest.mark.parametrize("buffer_chunks", [0, -1, 1.5, True, None])
+async def test_stream_buffer_rejects_invalid_limit(server, buffer_chunks):
+    async with AsyncSession(max_clients=1) as s:
+        with pytest.raises(ValueError, match="stream_buffer_chunks"):
+            await s.get(
+                str(server.url), stream=True, stream_buffer_chunks=buffer_chunks
+            )
+        assert s.pool.qsize() == 1
+        r = await asyncio.wait_for(s.get(str(server.url)), timeout=2)
+        assert r.status_code == 200
+
+
+async def test_stream_close_while_waiting_for_data(server):
+    async with AsyncSession() as s:
+        url = str(server.url.copy_with(path="/hang_after_chunk"))
+        r = await s.get(url, stream=True)
+        assert await anext(r.aiter_content()) == b"first"
+        await asyncio.wait_for(r.aclose(), timeout=1)
+        r = await s.get(str(server.url))
+        assert r.status_code == 200
+
+
+async def test_stream_outliving_its_session(server):
+    url = str(server.url.copy_with(path="/large"))
+    async with AsyncSession() as s:
+        r = await s.get(url, stream=True)
+    await asyncio.sleep(0)
+    async for _ in r.aiter_content():
+        pass
+    await r.aclose()
+
+
 async def test_stream_incomplete_read(server):
     async with AsyncSession() as s:
         url = str(server.url.copy_with(path="/incomplete_read"))
@@ -720,6 +809,32 @@ async def test_dropped_http2_connection_error_names_the_failure():
                 await s.get(
                     f"http://127.0.0.1:{port}/",
                     http_version="v2_prior_knowledge",
+                    timeout=5,
+                )
+    finally:
+        server.close()
+        await server.wait_closed()
+
+
+@pytest.mark.parametrize("prefix", [b"TTP/1.1", b"TP/1.1", b"INVALID"])
+async def test_malformed_proxy_status_line_raises_curl_error(prefix):
+    # Some proxies answer CONNECT with a broken status line, e.g. missing the
+    # leading `H`. curl rejects it, and that error must not be hidden by a
+    # `ValueError` while parsing the headers.
+    async def bad_proxy(reader: asyncio.StreamReader, writer: asyncio.StreamWriter):
+        await reader.readuntil(b"\r\n\r\n")
+        writer.write(prefix + b" 200 Connection established\r\n\r\n")
+        await writer.drain()
+        writer.close()
+
+    server = await asyncio.start_server(bad_proxy, "127.0.0.1", 0)
+    port = server.sockets[0].getsockname()[1]
+    try:
+        async with AsyncSession() as s:
+            with pytest.raises(ConnectionError, match=r"curl: \(8\) "):
+                await s.get(
+                    "https://example.com/",
+                    proxy=f"http://127.0.0.1:{port}",
                     timeout=5,
                 )
     finally:

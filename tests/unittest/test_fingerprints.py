@@ -3,8 +3,8 @@ import os
 
 import pytest
 
-import curl_cffi
-from curl_cffi.fingerprints import (
+import cycurl
+from cycurl.fingerprints import (
     Fingerprint,
     FingerprintManager,
     _get_default_config_dir,
@@ -92,7 +92,7 @@ def test_get_fingerprint_returns_editable_copy(monkeypatch, tmp_path):
         )
     )
 
-    fingerprint = curl_cffi.get_fingerprint("edge_146_macos_26")
+    fingerprint = cycurl.get_fingerprint("edge_146_macos_26")
 
     assert fingerprint.headers["User-Agent"] == "fingerprint-ua"
     fingerprint.headers["User-Agent"] = "custom-ua"
@@ -106,13 +106,13 @@ def test_get_fingerprint_unknown_target_raises_key_error(monkeypatch, tmp_path):
     monkeypatch.setenv("IMPERSONATE_CONFIG_DIR", str(tmp_path))
 
     with pytest.raises(KeyError, match="Fingerprint target not found"):
-        curl_cffi.get_fingerprint("missing-target")
+        cycurl.get_fingerprint("missing-target")
 
 
 def test_get_fingerprint_returns_native_target_copy(monkeypatch, tmp_path):
     monkeypatch.setenv("IMPERSONATE_CONFIG_DIR", str(tmp_path))
 
-    fingerprint = curl_cffi.get_fingerprint("chrome120")
+    fingerprint = cycurl.get_fingerprint("chrome120")
 
     assert fingerprint.client == "chrome"
     assert fingerprint.headers == {}

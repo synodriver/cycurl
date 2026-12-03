@@ -3,8 +3,8 @@ import sys
 
 import pytest
 
-from curl_cffi.requests import Response
-from curl_cffi.requests import models
+from cycurl.requests import Response
+from cycurl.requests import models
 
 
 @pytest.fixture
@@ -57,7 +57,7 @@ def test_json_path_invalid_json(response):
 def test_json_path_optional_dependency(response, monkeypatch):
     monkeypatch.setitem(sys.modules, "jsonpath_ng.ext", None)
     assert response.json(default="unused")["data"]["users"][0]["name"] == "Alice"
-    with pytest.raises(ImportError, match=r"curl_cffi\[extra\]"):
+    with pytest.raises(ImportError, match=r"cycurl\[extra\]"):
         response.json(path=".data", default=[])
 
 

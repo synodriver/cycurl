@@ -1,7 +1,7 @@
 import pytest
 
-import cycurl as m
 from cycurl import AsyncCurl, Curl
+from cycurl import _curl as m
 
 
 async def test_init(server):
@@ -34,8 +34,8 @@ async def test_add_handle_callback_exception(server):
 async def test_close_with_curl_closed_after_cancel(server):
     ac = AsyncCurl()
     c = Curl()
-    c.setopt(CurlOpt.URL, str(server.url).encode())
-    c.setopt(CurlOpt.WRITEFUNCTION, lambda x: len(x))
+    c.setopt(m.CURLOPT_URL, str(server.url).encode())
+    c.setopt(m.CURLOPT_WRITEFUNCTION, lambda x: len(x))
     fut = ac.add_handle(c)
     fut.cancel()
     c.close()
@@ -45,13 +45,13 @@ async def test_close_with_curl_closed_after_cancel(server):
 async def test_remove_handle_with_closed_curl(server):
     ac = AsyncCurl()
     c = Curl()
-    c.setopt(CurlOpt.URL, str(server.url).encode())
-    c.setopt(CurlOpt.WRITEFUNCTION, lambda x: len(x))
+    c.setopt(m.CURLOPT_URL, str(server.url).encode())
+    c.setopt(m.CURLOPT_WRITEFUNCTION, lambda x: len(x))
     fut = ac.add_handle(c)
     c.close()
     ac.remove_handle(c)
     assert fut.cancelled()
-    assert c not in ac._curl2future
+    ac.remove_handle(c)  # Repeated removal is harmless.
     await ac.close()
 
 
@@ -89,3 +89,19 @@ async def test_multi_error_message_carries_the_libcurl_text():
 #         assert not ac._sockfds
 #     finally:
 #         await ac.close()
+
+
+async def test_setopt_passes_integer_options_by_value():
+    # https://github.com/lexiforest/curl_cffi/issues/901
+    # libcurl reads integer multi options with va_arg(param, long), so the
+    # pointer to the value must be dereferenced before the call.
+    ac = AsyncCurl()
+    try:
+        # libcurl rejects negative values with CURLM_BAD_FUNCTION_ARGUMENT (10)
+        assert ac.setopt(m.CURLMOPT_MAX_TOTAL_CONNECTIONS, -1) == 10
+        assert ac.setopt(m.CURLMOPT_MAX_HOST_CONNECTIONS, -1) == 10
+        # valid values are accepted
+        assert ac.setopt(m.CURLMOPT_MAX_TOTAL_CONNECTIONS, 5) == 0
+        assert ac.setopt(m.CURLMOPT_MAXCONNECTS, 10) == 0
+    finally:
+        await ac.close()

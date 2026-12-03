@@ -63,9 +63,9 @@ def test_macos_link_args(monkeypatch, tmp_path, link_type):
 
 @pytest.mark.skipif(sys.platform != "darwin", reason="macOS linker regression")
 def test_system_framework_symbols_are_linked():
-    from curl_cffi import _wrapper
+    from cycurl import _curl
 
-    symbols = subprocess.check_output(["nm", "-m", "-u", _wrapper.__file__], text=True)
+    symbols = subprocess.check_output(["nm", "-m", "-u", _curl.__file__], text=True)
     unresolved = [
         line
         for line in symbols.splitlines()

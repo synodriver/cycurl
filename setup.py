@@ -6,6 +6,7 @@ import re
 import shutil
 import sysconfig
 from collections import defaultdict
+from filecmp import cmp
 
 from Cython.Build import cythonize
 from Cython.Compiler.Version import version as cython_version
@@ -91,7 +92,9 @@ if uname.system == "Windows":
         i for i in extra_objects if "libcurl-impersonate.lib" not in i
     ]  # only libcurl_imp is enough
     for file in glob.glob(f"./dep/libcurl-impersonate-{LIB_VERSION}.x86_64-win32/lib/*.dll"):
-        shutil.copy(file, "./cycurl")
+        destination = os.path.join("cycurl", os.path.basename(file))
+        if not os.path.isfile(destination) or not cmp(file, destination, shallow=False):
+            shutil.copy(file, destination)
 elif uname.system == "Darwin":
     if platform.machine() == "x86_64":
         library_dirs = [f"./dep/libcurl-impersonate-{LIB_VERSION}.x86_64-macos"]

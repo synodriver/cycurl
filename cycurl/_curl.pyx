@@ -25,6 +25,7 @@ import sys
 from contextlib import suppress
 from http.cookies import SimpleCookie
 from weakref import WeakKeyDictionary, WeakSet
+from collections import deque
 
 import os
 
@@ -73,7 +74,8 @@ cdef int debug_function(curl.CURL *curl_, int type_, char *data, size_t size, vo
     cdef object callback = context.callback
     cdef bytes text = <bytes>data[:size]
     try:
-        return callback(type_, text)
+        callback(type_, text)
+        return 0
     except BaseException as e:
         context.exception = e
         return 0
@@ -152,48 +154,44 @@ cdef size_t write_callback(char *ptr, size_t size, size_t nmemb, void *userdata)
         warnings.warn("Wrote bytes != received bytes.", CurlWarning, stacklevel=2)
     return total
 
+cdef inline size_t copy_read_data(char *buffer, size_t total, object data) except? 268435456:
+    if data is None:
+        return 0
+    if isinstance(data, int):
+        if data in (0, curl.CURL_READFUNC_PAUSE, curl.CURL_READFUNC_ABORT):
+            return data
+        raise ValueError("Invalid read callback return code")
+    cdef bytes chunk
+    if isinstance(data, str):
+        chunk = data.encode()
+    elif isinstance(data, bytes):
+        chunk = data
+    else:
+        chunk = bytes(memoryview(data))
+    cdef size_t length = PyBytes_GET_SIZE(chunk)
+    if length > total:
+        raise CurlError(
+            f"Read callback returned {length} bytes, but only {total} bytes are allowed."
+        )
+    memcpy(buffer, PyBytes_AS_STRING(chunk), length)
+    return length
+
+
 cdef size_t read_buffer_callback(char *buffer, size_t size, size_t nitems, void *userdata) except? 268435456 with gil:
     cdef size_t total = size * nitems
     cdef _CallbackContext context = <_CallbackContext>userdata
-    cdef object stream = context.callback
-    cdef bytes ret
-    cdef size_t read_size
-    cdef const char * ret_ptr
     try:
-        ret = stream.read(total)
-        read_size = PyBytes_GET_SIZE(ret)
-        if read_size > total:
-            raise CurlError(
-                f"Read callback returned {read_size} bytes, but only {total} bytes are allowed.")  # noqa: E501
-        ret_ptr = <const char *> ret
-        memcpy(buffer, ret_ptr, read_size)
-        return read_size
+        return copy_read_data(buffer, total, context.callback.read(total))
     except BaseException as e:
         context.exception = e
         return curl.CURL_READFUNC_ABORT
 
 
 cdef size_t read_callback(char *buffer, size_t size, size_t nitems, void *userdata) except? 268435456 with gil:
-    cdef:
-        size_t total
-        size_t read_size
-        _CallbackContext context
-        object callback
-        bytes ret
-        const char* ret_ptr
-    context = <_CallbackContext>userdata
-    callback = context.callback
-    total = size * nitems # numbytes
+    cdef size_t total = size * nitems
+    cdef _CallbackContext context = <_CallbackContext>userdata
     try:
-        ret = callback(total)
-        read_size = PyBytes_GET_SIZE(ret)
-        if read_size > total: # stream end
-            raise CurlError(
-                f"Read callback returned {read_size} bytes, but only {total} bytes are allowed."  # noqa: E501
-            )
-        ret_ptr = <const char*>ret
-        memcpy(buffer, ret_ptr, read_size)
-        return read_size
+        return copy_read_data(buffer, total, context.callback(total))
     except BaseException as e:
         context.exception = e
         return curl.CURL_READFUNC_ABORT
@@ -380,6 +378,7 @@ cdef class Curl:
         self._error_buffer = <char*>PyMem_Malloc(curl.CURL_ERROR_SIZE)
         if self._error_buffer == NULL:
             raise MemoryError
+        self._error_buffer[0] = 0
         if not handle:
             self._curl = curl.curl_easy_init()
             if self._curl == NULL:
@@ -419,6 +418,9 @@ cdef class Curl:
         self._ws_recv_buffer = <char *> PyMem_Malloc(self._WS_RECV_BUFFER_SIZE)
         if self._ws_recv_buffer == NULL:
             raise MemoryError
+
+    def get_curl(self):
+        return PyCapsule_New(self._curl, NULL, NULL)
 
     cdef inline void _close(self) noexcept nogil:
         # self.clean_handles_and_buffers() # we could add it here just like the cffi version, but it would require gil.
@@ -798,7 +800,8 @@ cdef class Curl:
             ret = curl._curl_easy_setopt(self._curl, option, self._resolve)
         else:
             ret = curl._curl_easy_setopt(self._curl, option, c_value)
-        self._check_error(ret, f"setopt {option} {value}")
+        if ret != 0:
+            self._check_error(ret, f"setopt {option} {value!r}")
 
         if option == curl.CURLOPT_CAINFO:
             self._is_cert_set = True
@@ -1111,6 +1114,17 @@ else:
     def get_selector(loop: asyncio.AbstractEventLoop) -> asyncio.AbstractEventLoop:
         return loop
 
+def check_multi_error(int errcode, *args):
+    """Raise ``CurlError`` for a failed ``curl_multi_*`` call."""
+    if errcode == curl.CURLE_OK: # CurlECode.OK:
+        return
+    cdef str errmsg = (<bytes>(curl.curl_multi_strerror(errcode))).decode()
+    action = " ".join([str(a) for a in args])
+    raise CurlError(
+        f"Failed in {action}, multi: ({errcode}) {errmsg}. "
+        "See https://curl.se/libcurl/c/libcurl-errors.html first for more "
+        "details. Please open an issue on GitHub to help debug this error.",
+    )
 
 cdef int timer_function(curl.CURLM *curlm, long timeout_ms, void *clientp) with gil:
     """
@@ -1178,7 +1192,7 @@ cdef class AsyncCurl:
     cdef:
         curl.CURLM *_curlm
         public str _cacert # session.py L1126 wants to access this,
-        dict _curl2future  # Dict[Curl, asyncio.Future]
+        dict _curl2future  # id(Curl) -> (Curl, original easy pointer, Future)
         dict _curl2curl  #  c curl to Curl
         set _sockfds   # sockfds
         object loop
@@ -1190,7 +1204,7 @@ cdef class AsyncCurl:
         if self._curlm == NULL:
             raise MemoryError
         self._cacert = cacert or DEFAULT_CACERT
-        self._curl2future = {}  # curl to future map
+        self._curl2future = {}
         self._curl2curl = {}  # c curl to Curl Dict[int, Curl]
         self._sockfds = set()  # sockfds
         self.loop = get_selector(
@@ -1206,7 +1220,7 @@ cdef class AsyncCurl:
             self._curlm = NULL
 
     cdef _setup(self):
-        curl.curl_multi_setopt(self._curlm, curl.CURLMOPT_TIMERFUNCTION, <void *>timer_function)
+        curl.curl_multi_setopt(self._curlm, curl.CURLMOPT_TIMERFUNCTION, <void *>timer_function) # no need to wrap in PyCapsule again, we are cython
         curl.curl_multi_setopt(self._curlm, curl.CURLMOPT_SOCKETFUNCTION, <void *>socket_function)
         curl.curl_multi_setopt(self._curlm, curl.CURLMOPT_SOCKETDATA, <void*>self)
         curl.curl_multi_setopt(self._curlm, curl.CURLMOPT_TIMERDATA, <void*>self)
@@ -1219,11 +1233,13 @@ cdef class AsyncCurl:
         with suppress(asyncio.CancelledError):
             await self._timeout_checker
         # Close all pending futures
-        for curl_, future in self._curl2future.items():
+        for curl_, _, future in self._curl2future.values():
             if (<Curl>curl_)._curl:
                 curl.curl_multi_remove_handle(self._curlm, (<Curl>curl_)._curl)
             if not future.done() and not future.cancelled():
                 future.set_result(None)
+        self._curl2future.clear()
+        self._curl2curl.clear()
         # Cleanup curl_multi handle
         curl.curl_multi_cleanup(self._curlm)
         self._curlm = NULL
@@ -1254,8 +1270,9 @@ cdef class AsyncCurl:
             errcode = curl.curl_multi_add_handle(self._curlm, curl_._curl)
         self._check_error(errcode)
         future = self.loop.create_future()
-        self._curl2future[curl_] = future
-        self._curl2curl[<long long><void*>curl_._curl] = curl_
+        key = <uintptr_t>curl_._curl
+        self._curl2future[id(curl_)] = (curl_, key, future)
+        self._curl2curl[key] = curl_
         return future
 
     cpdef inline int socket_action(self, int sockfd, int ev_bitmask) except -1:
@@ -1290,7 +1307,7 @@ cdef class AsyncCurl:
                 if curl_msg == NULL:
                     break
                 if curl_msg.msg == curl.CURLMSG_DONE:
-                    curl_ = <Curl>self._curl2curl[<long long><void*>curl_msg.easy_handle]
+                    curl_ = <Curl>self._curl2curl[<uintptr_t>curl_msg.easy_handle]
                     retcode = curl_msg.data.result
                     callback_exception = curl_._get_callback_exception()
                     if callback_exception is not None:
@@ -1311,11 +1328,12 @@ cdef class AsyncCurl:
 
     cdef inline object _pop_future(self, Curl curl_):
         cdef int errcode
-        with nogil:
-            errcode = curl.curl_multi_remove_handle(self._curlm, curl_._curl)
-        self._check_error(errcode)
-        self._curl2curl.pop(<long long><void*>curl_._curl, None)
-        future = self._curl2future.pop(curl_, None)
+        transfer = self._curl2future.pop(id(curl_), None)
+        if transfer is None:
+            return None
+        _, key, future = transfer
+        if self._curl2curl.get(key) is curl_:
+            del self._curl2curl[key]
         try:
             if curl_._curl:
                 with nogil:
@@ -1346,15 +1364,24 @@ cdef class AsyncCurl:
             future.set_exception(exception)
 
     def _check_error(self, int errcode, *args):
-        if errcode == curl.CURLE_OK:
-            return
-        cdef const char *errmsg = curl.curl_multi_strerror(errcode)
-        cdef str action = " ".join([str(a) for a in args])
-        raise CurlError(
-            f"Failed in {action}, multi: ({errcode}) {PyUnicode_FromString(errmsg)}. "
-            "See https://curl.se/libcurl/c/libcurl-errors.html first for more "
-            "details. Please open an issue on GitHub to help debug this error.",
-        )
+        check_multi_error(errcode, *args)
+
+    def setopt(self, int option, object value):
+        """Wrapper around curl_multi_setopt."""
+        cdef:
+            void * c_value = NULL
+            int value_type = option / 10000 * 10000
+            long longval
+            int64_t intval
+        if value_type == 0:
+            longval = <long>value
+            c_value = <void*>&longval
+        elif value_type == 30000:
+            intval = <int64_t>value
+            c_value = <void*>&intval
+        elif PyCapsule_CheckExact(value):
+            c_value = PyCapsule_GetPointer(value, NULL)
+        return curl._curl_multi_setopt(self._curlm, option, c_value)
 
 
 cdef class CurlShare:
@@ -1575,3 +1602,181 @@ cdef class CurlMime:
 cpdef inline bytes version():
     """Get the underlying libcurl version."""
     return <bytes>curl.curl_version()
+
+# dirty works
+
+cdef class _StreamBody:
+    """Pull-based body of a sync streaming response.
+
+    The transfer runs on a private multi handle that is only driven from
+    ``read()``, and stays paused while the caller holds a chunk, so libcurl reads
+    from the socket only as fast as the body is consumed. Resuming from a pause
+    also restarts libcurl's stall detection, the low speed timeout used for
+    streams, which otherwise lags behind ``timeout`` by a few seconds.
+    """
+    cdef:
+        curl.CURLM* _multi
+        readonly Curl curl
+        object _run_blocking
+        readonly object _chunks  # deque[bytes]
+        object _max_chunks
+        bint _paused
+        bint _done
+        bint _closed
+        object _error
+        object _to_error  # Callable[[m.CurlError], BaseException] | None
+        object _lock
+        bint _polling
+
+    def __init__(
+        self,
+        Curl curl not None,
+        object run_blocking,
+        object max_chunks,
+    ) -> None:
+        self.curl = curl
+        self._run_blocking = run_blocking
+        self._multi = NULL
+        self._chunks = deque()
+        self._max_chunks = max_chunks
+        self._paused = False
+        self._done = False
+        self._closed = False
+        self._error = None
+        self._to_error = None
+        # Guards the handles, except during the blocking poll, so that close() can
+        # be called from another thread.
+        self._lock = threading.Lock()
+        self._polling = False
+
+    def write(self, chunk: bytes) -> int:
+        """Buffer chunks until the limit, then let libcurl retain pending data."""
+        if len(self._chunks) >= self._max_chunks:
+            self._paused = True
+            return curl.CURL_WRITEFUNC_PAUSE
+        self._chunks.append(chunk)
+        return len(chunk)
+
+    def start(self, object to_error):
+        """Start the transfer and wait for the first body chunk or its end.
+
+        Raises the transfer's error if it fails before any body is received.
+        """
+        self._to_error = to_error
+        with self._lock:
+            if self._closed or self._multi != NULL:
+                raise CurlError("Stream is closed or already started.")
+            self.curl._ensure_cacert()
+            self._multi = curl.curl_multi_init()
+            if self._multi == NULL:
+                raise MemoryError("Could not allocate curl multi handle.")
+            result = curl.curl_multi_add_handle(self._multi, self.curl._curl)
+            if result != 0:
+                curl.curl_multi_cleanup(self._multi)
+                self._multi = NULL
+                check_multi_error(result, "add_handle")
+        self._fill()
+        if not self._chunks and self._error is not None:
+            raise self._error
+
+    def read(self) -> bytes | None:
+        """Return the next chunk, or ``None`` at the end of the body or once
+        closed."""
+        with self._lock:
+            if self._closed:
+                return None
+            if self._chunks:
+                return self._chunks.popleft()
+            if not self._done and self._paused:
+                self._paused = False
+                # libcurl may hand over buffered data before this returns.
+                self.curl.pause(curl.CURLPAUSE_CONT)
+        self._fill()
+        with self._lock:
+            if self._closed:
+                return None
+            if self._chunks:
+                return self._chunks.popleft()
+        if self._error is not None:
+            raise self._error
+        return None
+
+    def _poll_interval_ms(self):
+        raise NotImplementedError
+
+    def _poll(self):
+        cdef int timeout_ms, numfds, result
+        with self._lock:
+            if self._closed:
+                return 0
+            self._polling = True
+        try:
+            timeout_ms = self._poll_interval_ms()
+            with nogil:
+                result = curl.curl_multi_poll(self._multi, NULL, 0, timeout_ms, &numfds)
+            return result
+        finally:
+            # The worker can outlive its caller after e.g. a gevent timeout.
+            with self._lock:
+                self._polling = False
+                if self._closed:
+                    self._free()
+
+    cdef int _fill(self) except -1:
+        cdef int running, result
+        while True:
+            with self._lock:
+                if self._closed or self._chunks or self._done:
+                    break
+                with nogil:
+                    result = curl.curl_multi_perform(self._multi, &running)
+                check_multi_error(result, "perform")
+                self._collect()
+                if self._chunks or self._done:
+                    break
+            check_multi_error(self._run_blocking(self._poll), "poll")
+        with self._lock:
+            if not (self._closed or self._done or self._paused):
+                self._paused = True
+                self.curl.pause(curl.CURLPAUSE_RECV)
+
+    cdef int _collect(self) except -1:
+        cdef int msgs
+        cdef curl.CURLMsg *msg
+        while True:
+            msg = curl.curl_multi_info_read(self._multi, &msgs)
+            if msg == NULL:
+                break
+            if msg.msg != curl.CURLMSG_DONE:
+                continue
+            self._done = True
+            error = self.curl._get_callback_exception()
+            if error is None and msg.data.result != 0:
+                assert self._to_error is not None
+                error = self._to_error(self.curl._get_error(msg.data.result, "perform"))
+            self._error = error
+
+    def close(self):
+        """Abort the transfer if it's still running, and free the handles.
+
+        Can be called from another thread, a blocked ``read()`` then returns
+        ``None``.
+        """
+        with self._lock:
+            if self._closed:
+                return
+            self._closed = True
+            self._chunks.clear()
+            if self._polling:
+                # The poller frees the handles once it returns.
+                curl.curl_multi_wakeup(self._multi)
+            else:
+                self._free()
+
+    cdef void _free(self) except *:
+        if self._multi != NULL:
+            if self.curl._curl != NULL:
+                curl.curl_multi_remove_handle(self._multi, self.curl._curl)
+            curl.curl_multi_cleanup(self._multi)
+            self._multi = NULL
+        self.curl.close()

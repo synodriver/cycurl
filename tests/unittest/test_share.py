@@ -1,28 +1,23 @@
 import gc
 import threading
 from io import BytesIO
-from unittest.mock import patch
 from weakref import ref
 
 import pytest
 
-from curl_cffi import (
+from cycurl import _curl as m
+from cycurl import (
     Curl,
     CurlError,
-    CurlInfo,
-    CurlLockData,
-    CurlOpt,
     CurlShare,
-    CurlShareCode,
     Session,
-    lib,
 )
 
 
 def test_curl_share_lifecycle():
     share = CurlShare()
-    share.share(CurlLockData.COOKIE)
-    share.unshare(CurlLockData.COOKIE)
+    share.share(m.CURL_LOCK_DATA_COOKIE)
+    share.unshare(m.CURL_LOCK_DATA_COOKIE)
     share.close()
     share.close()  # idempotent
 
@@ -34,14 +29,14 @@ def test_share_close_in_use_preserves_handle():
     try:
         with pytest.raises(CurlError) as exc:
             share.close()
-        assert exc.value.code == CurlShareCode.IN_USE
+        assert exc.value.code == m.CURLSHE_IN_USE
 
         # A failed close must leave the share usable by streaming/ws duplicates.
         duplicate = session.curl.duphandle()
         session.close()
         with pytest.raises(CurlError) as exc:
             share.close()
-        assert exc.value.code == CurlShareCode.IN_USE
+        assert exc.value.code == m.CURLSHE_IN_USE
 
         duplicate.close()
         share.close()
@@ -54,31 +49,20 @@ def test_share_close_in_use_preserves_handle():
 
 
 def test_share_cleanup_in_session_cycle():
+    share = CurlShare()
+    first = Session(curl_share=share, use_thread_local_curl=False)
+    second = Session(curl_share=share, use_thread_local_curl=False)
+    first.cycle = second
+    second.cycle = first
+    references = [ref(first), ref(second)]
+    with pytest.raises(CurlError) as exc:
+        share.close()
+    assert exc.value.code == m.CURLSHE_IN_USE
+    del first, second
     gc.collect()
-    cleanup_results = []
-
-    class TracedLib:
-        def __getattr__(self, name):
-            return getattr(lib, name)
-
-        def curl_share_cleanup(self, handle):
-            result = lib.curl_share_cleanup(handle)
-            cleanup_results.append(result)
-            return result
-
-    with patch("curl_cffi.curl.lib", TracedLib()):
-        share = CurlShare()
-        first = Session(curl_share=share, use_thread_local_curl=False)
-        second = Session(curl_share=share, use_thread_local_curl=False)
-        first.cycle = second
-        second.cycle = first
-        references = [ref(share), ref(first), ref(second)]
-        del share, first, second
-        gc.collect()
 
     assert all(reference() is None for reference in references)
-    assert cleanup_results[-1] == CurlShareCode.OK
-    assert cleanup_results.count(CurlShareCode.OK) == 1
+    share.close()  # Both native easy handles must have released their share.
 
 
 def test_share_enables_cross_handle_connection_reuse(server):
@@ -87,11 +71,11 @@ def test_share_enables_cross_handle_connection_reuse(server):
     share = CurlShare(connect=True)
 
     def fetch(curl: Curl) -> int:
-        curl.setopt(CurlOpt.URL, url.encode())
-        curl.setopt(CurlOpt.SHARE, share._curl_share)
-        curl.setopt(CurlOpt.WRITEDATA, BytesIO())
+        curl.setopt(m.CURLOPT_URL, url.encode())
+        curl.setopt(m.CURLOPT_SHARE, share.get_curl_share())
+        curl.setopt(m.CURLOPT_WRITEDATA, BytesIO())
         curl.perform()
-        num_connects = curl.getinfo(CurlInfo.NUM_CONNECTS)
+        num_connects = curl.getinfo(m.CURLINFO_NUM_CONNECTS)
         assert isinstance(num_connects, int)
         return num_connects
 
@@ -113,18 +97,18 @@ def test_share_survives_reset(server):
     share = CurlShare(connect=True)
 
     def fetch(curl: Curl) -> int:
-        curl.setopt(CurlOpt.URL, url.encode())
-        curl.setopt(CurlOpt.WRITEDATA, BytesIO())
+        curl.setopt(m.CURLOPT_URL, url.encode())
+        curl.setopt(m.CURLOPT_WRITEDATA, BytesIO())
         curl.perform()
-        num_connects = curl.getinfo(CurlInfo.NUM_CONNECTS)
+        num_connects = curl.getinfo(m.CURLINFO_NUM_CONNECTS)
         assert isinstance(num_connects, int)
         return num_connects
 
     first, second = Curl(), Curl()
     try:
-        first.setopt(CurlOpt.SHARE, share._curl_share)
+        first.setopt(m.CURLOPT_SHARE, share.get_curl_share())
         assert fetch(first) == 1  # opens a connection
-        second.setopt(CurlOpt.SHARE, share._curl_share)
+        second.setopt(m.CURLOPT_SHARE, share.get_curl_share())
         second.reset()  # clears options, but must keep the share attached
         assert fetch(second) == 0  # still reuses the shared connection
     finally:

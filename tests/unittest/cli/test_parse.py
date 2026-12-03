@@ -1,6 +1,6 @@
 import pytest
 
-from curl_cffi.cli import parse_request_items, process_url
+from cycurl.cli import parse_request_items, process_url
 
 
 @pytest.mark.parametrize(

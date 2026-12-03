@@ -2,12 +2,12 @@ import json
 import subprocess
 import sys
 
-from curl_cffi.cli import parse_http_file
+from cycurl.cli import parse_http_file
 
 
 def _run_cli(*args: str, **kwargs) -> subprocess.CompletedProcess:
     return subprocess.run(
-        [sys.executable, "-m", "curl_cffi"] + list(args),
+        [sys.executable, "-m", "cycurl"] + list(args),
         capture_output=True,
         text=True,
         timeout=30,

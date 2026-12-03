@@ -2,8 +2,8 @@ import argparse
 
 import pytest
 
-from curl_cffi.const import CurlHttpVersion
-from curl_cffi.cli.output import (
+from cycurl import _curl as m
+from cycurl.cli.output import (
     _http_ver_label,
     _sanitize_filename,
     determine_print_spec,
@@ -13,13 +13,13 @@ from curl_cffi.cli.output import (
 @pytest.mark.parametrize(
     "version, expected",
     [
-        (CurlHttpVersion.V1_0, "1.0"),
-        (CurlHttpVersion.V1_1, "1.1"),
-        (CurlHttpVersion.V2_0, "2"),
-        (CurlHttpVersion.V2TLS, "2"),
-        (CurlHttpVersion.V2_PRIOR_KNOWLEDGE, "2"),
-        (CurlHttpVersion.V3, "3"),
-        (CurlHttpVersion.V3ONLY, "3"),
+        (m.CURL_HTTP_VERSION_1_0, "1.0"),
+        (m.CURL_HTTP_VERSION_1_1, "1.1"),
+        (m.CURL_HTTP_VERSION_2_0, "2"),
+        (m.CURL_HTTP_VERSION_2TLS, "2"),
+        (m.CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE, "2"),
+        (m.CURL_HTTP_VERSION_3, "3"),
+        (m.CURL_HTTP_VERSION_3ONLY, "3"),
         (999, "1.1"),
     ],
 )

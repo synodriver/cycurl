@@ -6,12 +6,12 @@ from pathlib import Path
 
 import pytest
 
-import curl_cffi
+import cycurl
 
 
 def _run_cli(*args: str, **kwargs) -> subprocess.CompletedProcess:
     return subprocess.run(
-        [sys.executable, "-m", "curl_cffi"] + list(args),
+        [sys.executable, "-m", "cycurl"] + list(args),
         capture_output=True,
         text=True,
         timeout=30,
@@ -78,7 +78,7 @@ def test_cli_get_quiet(server):
 
 def test_cli_download_quiet(server, tmp_path):
     env = os.environ.copy()
-    env["PYTHONPATH"] = str(Path(curl_cffi.__file__).parent.parent)
+    env["PYTHONPATH"] = str(Path(cycurl.__file__).parent.parent)
     r = _run_cli(
         "get",
         "-q",
@@ -98,4 +98,4 @@ def test_cli_download_quiet(server, tmp_path):
 def test_cli_no_args_shows_help():
     r = _run_cli()
     assert r.returncode == 0
-    assert "curl-cffi" in r.stdout
+    assert "cycurl" in r.stdout

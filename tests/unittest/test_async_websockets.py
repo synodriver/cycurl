@@ -41,21 +41,19 @@ import pytest
 import websockets
 from websockets.exceptions import ConnectionClosedError, ConnectionClosedOK
 
-from curl_cffi import (
+from cycurl import _curl as m
+from cycurl import (
     AsyncSession,
     AsyncWebSocket,
     Curl,
-    CurlECode,
     CurlError,
-    CurlInfo,
-    CurlWsFlag,
     Response,
     WebSocketClosed,
     WebSocketError,
     WebSocketTimeout,
     WsCloseCode,
 )
-from curl_cffi.requests.exceptions import RequestException
+from cycurl.requests.exceptions import RequestException
 
 # =============================================================================
 # Test Server Infrastructure
@@ -220,9 +218,7 @@ HANDLERS: dict[ServerBehavior, Callable[..., Awaitable[None]]] = {
     ServerBehavior.SEND_PINGS: send_pings_handler,
 }
 
-_MAX_FRAME: Final[int] = (
-    AsyncWebSocket._MAX_CURL_FRAME_SIZE
-)  # pyright: ignore[reportPrivateUsage]
+_MAX_FRAME: Final[int] = AsyncWebSocket._MAX_CURL_FRAME_SIZE  # pyright: ignore[reportPrivateUsage]
 DEFAULT_SERVER_MAX_SIZE: Final[int] = 32 * 1024 * 1024
 
 
@@ -538,7 +534,7 @@ class TestAsyncWebSocketBasicConnectivity:
         await ws_connection.send(b"hello")
         data, flags = await ws_connection.recv()
         assert data == b"hello"
-        assert flags & CurlWsFlag.BINARY
+        assert flags & m.CURLWS_BINARY
 
     async def test_echo_multiple_messages(self, ws_connection: AsyncWebSocket) -> None:
         """Test multiple message exchanges."""
@@ -558,7 +554,7 @@ class TestAsyncWebSocketMessageTypes:
         await ws_connection.send_binary(payload)
         data, flags = await ws_connection.recv()
         assert data == payload
-        assert flags & CurlWsFlag.BINARY
+        assert flags & m.CURLWS_BINARY
 
     async def test_send_recv_text(self, ws_connection: AsyncWebSocket) -> None:
         """Test text message exchange."""
@@ -662,11 +658,11 @@ class TestAsyncWebSocketMessageTypes:
             # We expect to sequentially receive the data messages, skipping the PINGs
             data1, flags1 = await ws.recv(timeout=1.0)
             assert data1 == b"data_1"
-            assert not (flags1 & CurlWsFlag.PING)
+            assert not (flags1 & m.CURLWS_PING)
 
             data2, flags2 = await ws.recv(timeout=1.0)
             assert data2 == b"data_2"
-            assert not (flags2 & CurlWsFlag.PING)
+            assert not (flags2 & m.CURLWS_PING)
 
             # Verify no rogue PING frames are left in the queue
             with pytest.raises(WebSocketTimeout):
@@ -860,9 +856,9 @@ class TestAsyncWebSocketConcurrency:
             assert not failures, "every waiter must receive a message, got: " + repr(
                 failures
             )
-            assert (
-                received == messages
-            ), "messages must be delivered FIFO, got: " + repr(received)
+            assert received == messages, (
+                "messages must be delivered FIFO, got: " + repr(received)
+            )
 
     async def test_recv_callers_exceed_queue_with_slow_producer(
         self,
@@ -919,10 +915,9 @@ class TestAsyncWebSocketConcurrency:
             assert not errors, "every consumer must receive a message, got: " + repr(
                 errors
             )
-            assert receive_order == list[int](
-                range(num_consumers)
-            ), "waiters must wake in the order they started waiting, got: " + repr(
-                receive_order
+            assert receive_order == list[int](range(num_consumers)), (
+                "waiters must wake in the order they started waiting, got: "
+                + repr(receive_order)
             )
             assert received == [f"slow_msg_{i}" for i in range(num_consumers)]
 
@@ -974,7 +969,7 @@ class TestAsyncWebSocketConcurrency:
                 exc: BaseException | None = task.exception()
                 if exc is None:
                     _data, flags = task.result()
-                    if flags & CurlWsFlag.CLOSE:
+                    if flags & m.CURLWS_CLOSE:
                         close_frames += 1
                     else:
                         messages += 1
@@ -1097,7 +1092,7 @@ class TestAsyncWebSocketClose:
 
             # Next recv should get the close frame
             _close_data, close_flags = await ws.recv()
-            assert close_flags & CurlWsFlag.CLOSE
+            assert close_flags & m.CURLWS_CLOSE
 
 
 class TestAsyncWebSocketIterator:
@@ -1213,11 +1208,11 @@ class TestAsyncWebSocketQueueBehavior:
             try:
                 _data, flags = await ws.recv(timeout=5.0)
             except (WebSocketClosed, WebSocketError) as exc:
-                assert not isinstance(
-                    exc, WebSocketTimeout
-                ), "recv() must not time out after the server closed"
+                assert not isinstance(exc, WebSocketTimeout), (
+                    "recv() must not time out after the server closed"
+                )
             else:
-                assert flags & CurlWsFlag.CLOSE, (
+                assert flags & m.CURLWS_CLOSE, (
                     "the only data frame after an immediate close must be the "
                     + "close frame"
                 )
@@ -1416,7 +1411,7 @@ class TestAsyncWebSocketIntegration:
             await ws.send_binary(b"binary")
             assert await ws.recv() == (
                 b"binary",
-                pytest.approx(CurlWsFlag.BINARY, abs=0xFF),
+                pytest.approx(m.CURLWS_BINARY, abs=0xFF),
             )
 
             await ws.send_str("text")
@@ -1630,7 +1625,7 @@ class TestAsyncWebSocketParameterBoundaries:
                 _ = await ws.recv(timeout=5.0)
 
             assert "Message too large" in str(exc_info.value)
-            assert exc_info.value.code == CurlECode.TOO_LARGE
+            assert exc_info.value.code == m.CURLE_TOO_LARGE
 
     @pytest.mark.asyncio
     async def test_server_enforces_max_message_size(
@@ -1657,7 +1652,7 @@ class TestAsyncWebSocketParameterBoundaries:
 
             # We expect a Close frame (1009 Message Too Big)
             data, flags = await ws.recv(timeout=10.0)
-            assert flags & CurlWsFlag.CLOSE
+            assert flags & m.CURLWS_CLOSE
 
             # Payload starts with 2-byte integer code
             close_code: int = int(unpack("!H", data[:2])[0])
@@ -1754,15 +1749,15 @@ class TestAsyncWebSocketCoalesceFrames:
 
             # Assert they arrive in the exact order they were queued
             msg1, flags1 = await ws.recv(timeout=2.0)
-            assert flags1 & CurlWsFlag.TEXT
+            assert flags1 & m.CURLWS_TEXT
             assert msg1 == b"text_1"
 
             msg2, flags2 = await ws.recv(timeout=2.0)
-            assert flags2 & CurlWsFlag.BINARY
+            assert flags2 & m.CURLWS_BINARY
             assert msg2 == b"binary_1"
 
             msg3, flags3 = await ws.recv(timeout=2.0)
-            assert flags3 & CurlWsFlag.TEXT
+            assert flags3 & m.CURLWS_TEXT
             assert msg3 == b"text_2"
 
     async def test_coalesce_control_frame_interleaving(
@@ -1791,7 +1786,7 @@ class TestAsyncWebSocketCoalesceFrames:
             # Chunk 1: "AB"
             msg1, flags1 = await ws.recv(timeout=2.0)
             assert msg1 == b"AB"
-            assert flags1 & CurlWsFlag.TEXT
+            assert flags1 & m.CURLWS_TEXT
 
             # (The server handles the PING and sends a PONG automatically,
             # so the next data frame we see from the echo handler should be "CD")
@@ -1799,7 +1794,7 @@ class TestAsyncWebSocketCoalesceFrames:
             # Chunk 2: "CD"
             msg2, flags2 = await ws.recv(timeout=2.0)
             assert msg2 == b"CD"
-            assert flags2 & CurlWsFlag.TEXT
+            assert flags2 & m.CURLWS_TEXT
 
     async def test_coalesce_never_merges_control_frames(
         self,
@@ -1860,9 +1855,9 @@ class TestAsyncWebSocketFragmentationFix:
             return n_sent
 
         payload: bytes = _pattern(100000)
-        with unittest.mock.patch.object(
-            ws_connection.curl, "ws_send", side_effect=mock_ws_send
-        ):
+        curl = Mock(wraps=ws_connection.curl)
+        curl.ws_send.side_effect = mock_ws_send
+        with unittest.mock.patch.object(ws_connection, "_curl", curl):
             await ws_connection.send(payload)
             data, _ = await ws_connection.recv(timeout=10.0)
 
@@ -1877,15 +1872,15 @@ class TestAsyncWebSocketFragmentationFix:
             expected: int = min(
                 _MAX_FRAME - (offset % _MAX_FRAME), len(payload) - offset
             )
-            assert (
-                offered_len == expected
-            ), f"at offset {offset}: offered {offered_len}, expected {expected}"
+            assert offered_len == expected, (
+                f"at offset {offset}: offered {offered_len}, expected {expected}"
+            )
             offset += accepted_len
 
         assert offset == len(payload)
-        assert any(
-            a < o for o, a in zip(offered, accepted, strict=True)
-        ), "no partial write occurred, the resumption path was not exercised"
+        assert any(a < o for o, a in zip(offered, accepted, strict=True)), (
+            "no partial write occurred, the resumption path was not exercised"
+        )
 
     async def test_send_eagain_retry_preserves_state(
         self, ws_connection: AsyncWebSocket
@@ -1905,22 +1900,22 @@ class TestAsyncWebSocketFragmentationFix:
             # socket. Derived from len(offers) rather than a nonlocal counter,
             # for the type narrowing reason described above.
             if len(offers) == 1:
-                raise CurlError("Simulated EAGAIN", CurlECode.AGAIN)
+                raise CurlError("Simulated EAGAIN", m.CURLE_AGAIN)
             return original_ws_send(chunk, flags)
 
         payload: bytes = _pattern(100000)
-        with unittest.mock.patch.object(
-            ws_connection.curl, "ws_send", side_effect=mock_ws_send
-        ):
+        curl = Mock(wraps=ws_connection.curl)
+        curl.ws_send.side_effect = mock_ws_send
+        with unittest.mock.patch.object(ws_connection, "_curl", curl):
             await ws_connection.send(payload)
             data, _ = await ws_connection.recv(timeout=10.0)
 
         assert data == payload
         # 1 EAGAIN attempt + at least 2 fragments (65536 + 34464).
         assert len(offers) >= 3
-        assert (
-            offers[1] == offers[0]
-        ), "the retry after EAGAIN changed the frame boundary or the flags"
+        assert offers[1] == offers[0], (
+            "the retry after EAGAIN changed the frame boundary or the flags"
+        )
 
     async def test_manual_fragmentation_with_cont_flag(
         self, ws_connection: AsyncWebSocket
@@ -1930,11 +1925,11 @@ class TestAsyncWebSocketFragmentationFix:
         Validates the 'current_flags = flags' assignment in the rewrite.
         """
         # Send part 1: TEXT | CONT
-        await ws_connection.send(b"Part1-", flags=CurlWsFlag.TEXT | CurlWsFlag.CONT)
+        await ws_connection.send(b"Part1-", flags=m.CURLWS_TEXT | m.CURLWS_CONT)
         # Send part 2: TEXT | CONT
-        await ws_connection.send(b"Part2-", flags=CurlWsFlag.TEXT | CurlWsFlag.CONT)
+        await ws_connection.send(b"Part2-", flags=m.CURLWS_TEXT | m.CURLWS_CONT)
         # Send part 3: TEXT (Final fragment drops the CONT flag)
-        await ws_connection.send(b"Part3", flags=CurlWsFlag.TEXT)
+        await ws_connection.send(b"Part3", flags=m.CURLWS_TEXT)
 
         # The test server (websockets library) automatically reassembles
         # fragmented network messages before echoing them back.
@@ -2003,7 +1998,7 @@ class TestAsyncWebSocketAutoclose:
             assert data == b"trigger"
             # Receive close frame
             _, flags = await ws.recv(timeout=5.0)
-            assert flags & CurlWsFlag.CLOSE
+            assert flags & m.CURLWS_CLOSE
         finally:
             await ws.close()
 
@@ -2029,13 +2024,11 @@ class TestAsyncWebSocketAutoclose:
             _ = await ws.recv(timeout=5.0)
 
             _, flags = await ws.recv(timeout=5.0)
-            assert flags & CurlWsFlag.CLOSE
+            assert flags & m.CURLWS_CLOSE
 
             # The reader exits, but teardown is the caller's job now: the
             # writer must survive so RFC 6455 5.5.1's reply can be sent.
-            write_task: Task[None] | None = (
-                ws._write_task  # pyright: ignore[reportPrivateUsage]
-            )
+            write_task: Task[None] | None = ws._write_task  # pyright: ignore[reportPrivateUsage]
             assert not ws.closed
             assert not ws._terminated  # pyright: ignore[reportPrivateUsage]
             assert write_task is not None and not write_task.done()
@@ -2121,9 +2114,9 @@ class TestAsyncWebSocketBlockOnRecvQueueFull:
         # Whatever was delivered before the failure must be an unbroken prefix:
         # dropping from the middle is the data-integrity bug this mode exists
         # to prevent.
-        assert (
-            received == messages[: len(received)]
-        ), "messages delivered before the overflow must be a contiguous prefix"
+        assert received == messages[: len(received)], (
+            "messages delivered before the overflow must be a contiguous prefix"
+        )
 
 
 class TestAsyncWebSocketCloseCodeValidation:
@@ -2233,7 +2226,7 @@ class TestAsyncWebSocketCoverageGaps:
             await ws.send_binary(b"\x00\x01\x02\xff")
             data, flags = await ws.recv(timeout=5.0)
             assert data == b"\x00\x01\x02\xff"
-            assert flags & CurlWsFlag.BINARY
+            assert flags & m.CURLWS_BINARY
 
     async def test_multiple_flush_calls(
         self,
@@ -2280,7 +2273,7 @@ class TestAsyncWebSocketCoverageGaps:
             _ = await ws.recv(timeout=5.0)
             # Receive close frame
             _, flags = await ws.recv(timeout=5.0)
-            assert flags & CurlWsFlag.CLOSE
+            assert flags & m.CURLWS_CLOSE
             assert ws.close_code == 1001
             assert ws.close_reason == "going away"
         finally:
@@ -2364,7 +2357,7 @@ class TestAsyncWebSocketBugFixes:
                     await asyncio.sleep(10)
                 except asyncio.CancelledError:
                     # Resolve exactly on cancellation (simulating the race)
-                    return (b"saved_by_the_bell", CurlWsFlag.TEXT)
+                    return (b"saved_by_the_bell", m.CURLWS_TEXT)
                 return await original_get()
 
             with unittest.mock.patch.object(
@@ -2376,7 +2369,7 @@ class TestAsyncWebSocketBugFixes:
                 # return it
                 data, flags = await ws.recv(timeout=0.1)
                 assert data == b"saved_by_the_bell"
-                assert flags == CurlWsFlag.TEXT
+                assert flags == m.CURLWS_TEXT
 
     async def test_recv_json_enforces_text_frame(
         self,
@@ -2428,11 +2421,11 @@ class TestAsyncWebSocketRobustness:
         # 4. Fragment 2 (TEXT - Final chunk)
         # 5. CLOSE
         mock_sequence: list[tuple[bytes, MockFrameMeta]] = [
-            (b"Chunk 1 ", MockFrameMeta(CurlWsFlag.TEXT | CurlWsFlag.CONT)),
-            (b"ping_payload", MockFrameMeta(CurlWsFlag.PING)),
-            (b"pong_payload", MockFrameMeta(CurlWsFlag.PONG)),
-            (b"Chunk 2", MockFrameMeta(CurlWsFlag.TEXT)),
-            (b"bye", MockFrameMeta(CurlWsFlag.CLOSE)),
+            (b"Chunk 1 ", MockFrameMeta(m.CURLWS_TEXT | m.CURLWS_CONT)),
+            (b"ping_payload", MockFrameMeta(m.CURLWS_PING)),
+            (b"pong_payload", MockFrameMeta(m.CURLWS_PONG)),
+            (b"Chunk 2", MockFrameMeta(m.CURLWS_TEXT)),
+            (b"bye", MockFrameMeta(m.CURLWS_CLOSE)),
         ]
 
         iterator: Iterator[tuple[bytes, MockFrameMeta]] = iter(mock_sequence)
@@ -2448,9 +2441,9 @@ class TestAsyncWebSocketRobustness:
         msg2, flags2 = ws._receive_queue.get_nowait()
 
         assert msg1 == b"Chunk 1 Chunk 2"
-        assert flags1 == CurlWsFlag.TEXT
+        assert flags1 == m.CURLWS_TEXT
         assert msg2 == b"bye"
-        assert flags2 & CurlWsFlag.CLOSE
+        assert flags2 & m.CURLWS_CLOSE
 
         # Ensure nothing else leaked into the queue
         assert ws._receive_queue.empty()
@@ -2519,9 +2512,9 @@ class TestAsyncWebSocketRobustness:
             for _ in range(210):
                 data, flags = await ws.recv(timeout=5.0)
 
-                if flags & CurlWsFlag.TEXT:
+                if flags & m.CURLWS_TEXT:
                     received_text += 1
-                elif flags & CurlWsFlag.BINARY:
+                elif flags & m.CURLWS_BINARY:
                     if len(data) == 100_000:
                         received_large += 1
                         assert data == b"L" * 100_000
@@ -2564,7 +2557,7 @@ class TestAsyncWebSocketRobustness:
             # The server will echo it back. The C-layer must correctly
             # unmask it for the assertion to pass.
             data, flags = await ws.recv(timeout=10.0)
-            assert flags & CurlWsFlag.BINARY
+            assert flags & m.CURLWS_BINARY
             assert len(data) == payload_size
             assert data == payload
 
@@ -2728,7 +2721,7 @@ class TestAsyncWebSocketRobustness:
 
         # Inject a fatal transport exception directly into the background loop
         fatal_error: CurlError = CurlError(
-            "Fatal mock socket error", CurlECode.RECV_ERROR
+            "Fatal mock socket error", m.CURLE_RECV_ERROR
         )
         ws._finalize_connection(fatal_error)  # pyright: ignore[reportPrivateUsage]
 
@@ -2741,7 +2734,7 @@ class TestAsyncWebSocketRobustness:
         for task in done:
             with pytest.raises(CurlError) as exc_info:
                 _ = task.result()
-            assert exc_info.value.code == CurlECode.RECV_ERROR
+            assert exc_info.value.code == m.CURLE_RECV_ERROR
 
         await ws.close()
 
@@ -2764,9 +2757,9 @@ class TestAsyncWebSocketRobustness:
         start_time: float = asyncio.get_running_loop().time()
         await ws.close(timeout=close_timeout)
         duration: float = asyncio.get_running_loop().time() - start_time
-        assert (
-            duration < close_timeout + 5.0
-        ), f"close() took {duration:.2f}s against a {close_timeout}s timeout"
+        assert duration < close_timeout + 5.0, (
+            f"close() took {duration:.2f}s against a {close_timeout}s timeout"
+        )
         assert ws.closed
         assert not ws.is_alive()
         with pytest.raises((WebSocketClosed, WebSocketError)):
@@ -2856,9 +2849,9 @@ class TestAsyncWebSocketRobustness:
                 return_exceptions=True,
             )
             for r in results:
-                assert not isinstance(
-                    r, RequestException
-                ), f"request rejected by the pool guard: {r!r}"
+                assert not isinstance(r, RequestException), (
+                    f"request rejected by the pool guard: {r!r}"
+                )
 
             assert ws1.closed and not ws2.closed
             await ws2.close()
@@ -2938,17 +2931,11 @@ class TestAsyncWebSocketRobustness:
         """A non-WebSocketError from _start_io_tasks must not leak the permit."""
         ws_config(behavior=ServerBehavior.ECHO)
         async with AsyncSession[Response](max_clients=1, verify=False) as session:
-            real_getinfo: Callable[..., bytes | int | float | list[str | int]] = (
-                Curl.getinfo
-            )
-
-            def _boom(self: Curl, option: CurlInfo) -> object:
-                if option == CurlInfo.ACTIVESOCKET:
-                    raise CurlError("simulated getinfo failure", CurlECode.FAILED_INIT)
-                return real_getinfo(self, option)
-
             with (
-                unittest.mock.patch.object(Curl, "getinfo", _boom),
+                unittest.mock.patch.object(
+                    AsyncWebSocket, "_get_sock_fd",
+                    side_effect=CurlError("simulated getinfo failure", m.CURLE_FAILED_INIT),
+                ),
                 pytest.raises((CurlError, WebSocketError)),
             ):
                 _ = await session.ws_connect(configurable_ws_server.url, timeout=5.0)
@@ -3008,10 +2995,10 @@ class TestAsyncWebSocketSIMDEdgeCases:
         chunks: list[bytes] = [b"ABC", b"DEF", b"GHI", b"JKL"]
 
         # Manually fragment one logical message
-        await ws_connection.send(chunks[0], flags=CurlWsFlag.BINARY | CurlWsFlag.CONT)
-        await ws_connection.send(chunks[1], flags=CurlWsFlag.BINARY | CurlWsFlag.CONT)
-        await ws_connection.send(chunks[2], flags=CurlWsFlag.BINARY | CurlWsFlag.CONT)
-        await ws_connection.send(chunks[3], flags=CurlWsFlag.BINARY)  # Final
+        await ws_connection.send(chunks[0], flags=m.CURLWS_BINARY | m.CURLWS_CONT)
+        await ws_connection.send(chunks[1], flags=m.CURLWS_BINARY | m.CURLWS_CONT)
+        await ws_connection.send(chunks[2], flags=m.CURLWS_BINARY | m.CURLWS_CONT)
+        await ws_connection.send(chunks[3], flags=m.CURLWS_BINARY)  # Final
 
         data, _ = await ws_connection.recv(timeout=5.0)
         assert data == b"ABCDEFGHIJKL"
@@ -3055,7 +3042,7 @@ class TestAsyncWebSocketSIMDEdgeCases:
             data_huge, flags_huge = await ws.recv(timeout=15.0)
             assert len(data_huge) == len(huge_payload)
             assert data_huge == huge_payload
-            assert flags_huge & CurlWsFlag.BINARY
+            assert flags_huge & m.CURLWS_BINARY
 
             # Messages 2-21: The Interleaved strings
             for i in range(20):
@@ -3067,10 +3054,10 @@ class TestAsyncWebSocketSIMDEdgeCases:
         self, ws_connection: AsyncWebSocket
     ) -> None:
         """Tests logical messages containing empty fragments."""
-        await ws_connection.send(b"Start", flags=CurlWsFlag.TEXT | CurlWsFlag.CONT)
+        await ws_connection.send(b"Start", flags=m.CURLWS_TEXT | m.CURLWS_CONT)
         # Empty fragment in the middle
-        await ws_connection.send(b"", flags=CurlWsFlag.TEXT | CurlWsFlag.CONT)
-        await ws_connection.send(b"End", flags=CurlWsFlag.TEXT)
+        await ws_connection.send(b"", flags=m.CURLWS_TEXT | m.CURLWS_CONT)
+        await ws_connection.send(b"End", flags=m.CURLWS_TEXT)
 
         response = await ws_connection.recv_str()
         assert response == "StartEnd"

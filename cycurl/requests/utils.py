@@ -3,10 +3,8 @@ from __future__ import annotations
 __all__ = ["HttpVersionLiteral", "set_curl_options", "NOT_SET"]
 
 
-import asyncio
 import ipaddress
 import math
-import queue
 import warnings
 from collections import Counter
 from collections.abc import Callable, Iterable
@@ -238,20 +236,6 @@ def _header_line_key(header_line: str) -> str:
     return header_line[: min(indexes)].strip().lower()
 
 
-def peek_queue(q: queue.Queue, default=None):
-    try:
-        return q.queue[0]
-    except IndexError:
-        return default
-
-
-def peek_aio_queue(q: asyncio.Queue, default=None):
-    try:
-        return q._queue[0]  # type: ignore
-    except IndexError:
-        return default
-
-
 def set_ja3_options(curl: Curl, ja3: str, permute: bool = False):
     """
     Detailed explanation: https://engineering.salesforce.com/tls-fingerprinting-with-ja3-and-ja3s-247362855967/
@@ -450,7 +434,7 @@ def _apply_fingerprint(
     curl.setopt(m.CURLOPT_TLS_STATUS_REQUEST, 1)
     curl.setopt(
         m.CURLOPT_TLS_SIGNED_CERT_TIMESTAMPS, int(fingerprint.tls_signed_cert_timestamps)
-        )
+    )
     curl.setopt(m.CURLOPT_TLS_KEY_SHARES_LIMIT, fingerprint.tls_key_shares_limit)
 
     if fingerprint.tls_cert_compression:
@@ -487,9 +471,7 @@ def _apply_fingerprint(
         curl.setopt(m.CURLOPT_ECH, fingerprint.tls_ech)
 
     if fingerprint.tls_trust_anchors is not None:
-        curl.setopt(
-            m.CURLOPT_TLS_TRUST_ANCHORS, ",".join(fingerprint.tls_trust_anchors)
-        )
+        curl.setopt(m.CURLOPT_TLS_TRUST_ANCHORS, ",".join(fingerprint.tls_trust_anchors))
 
     # http2 settings
     if fingerprint.http2_settings:
@@ -631,11 +613,9 @@ def set_curl_options(
     doh_url: Optional[str] = None,
     cert: Optional[Union[str, tuple[str, str]]] = None,
     stream: Optional[bool] = None,
-    stream_response_callback: Optional[Callable[[], None]] = None,
     max_recv_speed: int = 0,
     multipart: Optional[m.CurlMime] = None,
-    queue_class: Any = None,
-    event_class: Any = None,
+    stream_writer: Optional[Callable[[bytes], int]] = None,
     curl_options: Optional[dict[int, Any]] = None,
 ):
     c = curl
@@ -1016,25 +996,8 @@ def set_curl_options(
         set_perk_options(c, perk)
 
     buffer = None
-    q = None
-    header_recved = None
-    quit_now = None
-    if stream:
-        q = queue_class()
-        header_recved = event_class()
-        quit_now = event_class()
-
-        def qput(chunk):
-            if not header_recved.is_set():
-                if stream_response_callback is not None:
-                    stream_response_callback()
-                header_recved.set()
-            if quit_now.is_set():
-                return m.CURL_WRITEFUNC_ERROR
-            q.put_nowait(chunk)
-            return len(chunk)
-
-        c.setopt(m.CURLOPT_WRITEFUNCTION, qput)
+    if stream_writer is not None:
+        c.setopt(m.CURLOPT_WRITEFUNCTION, stream_writer)
     elif content_callback is not None:
         c.setopt(m.CURLOPT_WRITEFUNCTION, content_callback)
     else:
@@ -1071,4 +1034,4 @@ def set_curl_options(
         for option, setting in curl_options.items():
             c.setopt(option, setting)
 
-    return req, buffer, header_buffer, q, header_recved, quit_now
+    return req, buffer, header_buffer

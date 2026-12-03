@@ -1,14 +1,17 @@
 from __future__ import annotations
 
 import asyncio
-import queue
-from collections.abc import AsyncIterable, Iterable, Iterator
+from collections import deque
+from collections.abc import AsyncIterable, Awaitable, Callable, Iterable, Iterator
 from contextlib import suppress
 from io import SEEK_END, SEEK_SET, BytesIO
-from typing import IO, Any, Union, cast, final
+from typing import IO, TYPE_CHECKING, Any, Union, cast, final
 
 from cycurl import _curl as m
 from cycurl.requests.exceptions import UnrewindableBodyError
+
+if TYPE_CHECKING:
+    from cycurl._curl import AsyncCurl, Curl
 
 
 RequestData = Union[
@@ -21,22 +24,177 @@ RequestData = Union[
 SyncRequestContent = Union[str, bytes, bytearray, IO[bytes], Iterable[bytes]]
 RequestContent = Union[SyncRequestContent, AsyncIterable[bytes]]
 
-STREAM_END = object()
 _BODY_NOT_REWINDABLE = object()
 
-
-def _peek_queue(q: queue.Queue, default=None):
-    try:
-        return q.queue[0]
-    except IndexError:
-        return default
+# Upper bound for one blocking wait, so signals like Ctrl-C are handled promptly.
+_POLL_INTERVAL_MS = 100
+DEFAULT_STREAM_BUFFER_CHUNKS = 64
 
 
-def _peek_aio_queue(q: asyncio.Queue, default=None):
-    try:
-        return q._queue[0]  # type: ignore
-    except IndexError:
-        return default
+@final
+class _StreamBody(m._StreamBody):
+    """Pull-based body of a sync streaming response.
+
+    The transfer runs on a private multi handle that is only driven from
+    ``read()``, and stays paused while the caller holds a chunk, so libcurl reads
+    from the socket only as fast as the body is consumed. Resuming from a pause
+    also restarts libcurl's stall detection, the low speed timeout used for
+    streams, which otherwise lags behind ``timeout`` by a few seconds.
+    """
+
+    def __init__(
+        self,
+        curl: Curl,
+        run_blocking: Callable[[Callable[[], int]], int],
+        max_chunks: int = DEFAULT_STREAM_BUFFER_CHUNKS,
+    ) -> None:
+        super().__init__(curl, run_blocking, max_chunks)
+
+    def _poll_interval_ms(self) -> int:
+        return _POLL_INTERVAL_MS
+
+
+@final
+class _AsyncStreamBody:
+    """Body of an async streaming response.
+
+    The transfer runs on the session's ``AsyncCurl`` and pauses when the chunk
+    buffer is full. Draining the buffer resumes the transfer in batches.
+    """
+
+    def __init__(
+        self,
+        curl: Curl,
+        acurl: AsyncCurl,
+        max_chunks: int = DEFAULT_STREAM_BUFFER_CHUNKS,
+    ) -> None:
+        self.curl = curl
+        self._acurl = acurl
+        self._chunks: deque[bytes] = deque()
+        self._max_chunks = max_chunks
+        self._paused = False
+        self._done = False
+        self._closed = False
+        self._error: BaseException | None = None
+        self._waiter: asyncio.Future[None] | None = None
+        self._future: asyncio.Future[None] | None = None
+        self._task: asyncio.Task[None] | None = None
+
+    def write(self, chunk: bytes) -> int:
+        """Buffer chunks until the limit, then let libcurl retain pending data."""
+        if len(self._chunks) >= self._max_chunks:
+            self._paused = True
+            return m.CURL_WRITEFUNC_PAUSE
+        self._chunks.append(chunk)
+        self._wake()
+        return len(chunk)
+
+    async def start(
+        self,
+        to_error: Callable[[m.CurlError], BaseException],
+        on_finish: Callable[[], Awaitable[None]],
+    ) -> None:
+        """Start the transfer and wait for the first body chunk or its end.
+
+        Raises the transfer's error if it fails before any body is received.
+        ``on_finish`` runs once the transfer is over, or aborted by ``close()``,
+        but not before this returns, so the caller can still read the handle's
+        infos.
+        """
+        try:
+            future = self._future = self._acurl.add_handle(self.curl)
+        except BaseException:
+            await on_finish()
+            raise
+        started = asyncio.get_running_loop().create_future()
+        self._task = asyncio.create_task(
+            self._run(future, started, to_error, on_finish)
+        )
+        try:
+            await self._wait()
+            if not self._chunks and self._error is not None:
+                raise self._error
+        finally:
+            started.set_result(None)
+
+    async def _run(
+        self,
+        future: asyncio.Future[None],
+        started: asyncio.Future[None],
+        to_error: Callable[[m.CurlError], BaseException],
+        on_finish: Callable[[], Awaitable[None]],
+    ) -> None:
+        try:
+            # Unlike awaiting it, this doesn't raise when close() cancels the future.
+            await asyncio.wait((future,))
+            if not future.cancelled():
+                error = future.exception()
+                if isinstance(error, m.CurlError):
+                    error = to_error(error)
+                self._error = error
+        finally:
+            self._done = True
+            self._wake()
+            await started
+            await on_finish()
+
+    def _wake(self) -> None:
+        waiter = self._waiter
+        if waiter is not None and not waiter.done():
+            waiter.set_result(None)
+
+    async def _wait(self) -> None:
+        while not self._chunks and not (self._done or self._closed):
+            self._waiter = asyncio.get_running_loop().create_future()
+            try:
+                await self._waiter
+            finally:
+                self._waiter = None
+
+    async def read(self) -> bytes | None:
+        """Return the next chunk, or ``None`` at the end of the body or once
+        closed."""
+        await self._wait()
+        if self._closed:
+            return None
+        if not self._chunks:
+            if self._error is not None:
+                raise self._error
+            return None
+        chunk = self._chunks.popleft()
+        # The handle can't be unpaused once it left the multi, e.g. when the
+        # session was closed.
+        if (
+            not self._chunks
+            and self._paused
+            and not cast(asyncio.Future, self._future).done()
+        ):
+            self._paused = False
+            # libcurl may hand over buffered data before this returns.
+            self.curl.pause(m.CURLPAUSE_CONT)
+        return chunk
+
+    def close(self) -> None:
+        """Abort the transfer if it's still running. Cleanup completes in the
+        background, await ``aclose()`` to wait for it."""
+        self._closed = True
+        self._chunks.clear()
+        self._wake()
+        future = self._future
+        # Nothing to abort once the transfer is over or the session closed it, and
+        # a response collected after its loop closed can't abort anymore.
+        if (
+            future is not None
+            and not future.done()
+            and not future.get_loop().is_closed()
+        ):
+            self._acurl.remove_handle(self.curl)
+
+    async def aclose(self) -> None:
+        """Abort the transfer if it's still running, and wait for the cleanup."""
+        self.close()
+        if self._task is not None:
+            await self._task
 
 
 def _capture_body_position(data: object | None, content: object | None):
