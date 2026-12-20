@@ -81,7 +81,7 @@ def get_curl_libraries():
     else:
         return []
 
-LIB_VERSION = "v2.3.2"
+LIB_VERSION = "v2.4.2"
 
 if uname.system == "Windows":
     library_dirs = [f"./dep/libcurl-impersonate-{LIB_VERSION}.x86_64-win32/lib"]

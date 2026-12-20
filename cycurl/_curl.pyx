@@ -31,23 +31,27 @@ import os
 
 import certifi
 
-cpdef str _default_cacert():
+cpdef str _default_cacert(bint trust_env = True):
     # 1. Explicit env var overrides
-    for env_var in ("SSL_CERT_FILE", "CURL_CA_BUNDLE", "REQUESTS_CA_BUNDLE"):
-        path = os.environ.get(env_var)
-        if path and os.path.exists(path):
-            return path
+    if trust_env:
+        for env_var in ("SSL_CERT_FILE", "CURL_CA_BUNDLE", "REQUESTS_CA_BUNDLE"):
+            path = os.environ.get(env_var)
+            if path and os.path.exists(path):
+                return path
 
-    # 2. Python's CA bundle
+    # 2. Python's CA bundle, `cafile` is overridden by SSL_CERT_FILE
     defaults = ssl.get_default_verify_paths()
-    if defaults.cafile and os.path.exists(defaults.cafile):
-        return defaults.cafile
+    cafile = defaults.cafile if trust_env else defaults.openssl_cafile
+    if cafile and os.path.exists(cafile):
+        return cafile
 
     # 3. Fallback to certifi
     return certifi.where()
 
 
 DEFAULT_CACERT = _default_cacert()
+# Used instead of DEFAULT_CACERT by sessions with trust_env=False
+DEFAULT_CACERT_NO_ENV = _default_cacert(trust_env=False)
 REASON_PHRASE_RE = re.compile(rb"HTTP/\d\.\d [0-9]{3} (.*)")
 STATUS_LINE_RE = re.compile(rb"HTTP/(\d\.\d) ([0-9]{3}) (.*)")
 
@@ -639,7 +643,8 @@ cdef class Curl:
     
         Args:
             option: option to set, using constants from CURLOPT_
-            value: value to set, strings will be handled automatically
+            value: value to set, strings will be handled automatically.
+                For blob options, ``None`` or ``NULL`` clears the value.
 
         Returns:
             0 if no error, see ``CURLE_``.
@@ -661,6 +666,7 @@ cdef class Curl:
             int value_type = option / 10000 * 10000  # "cdivision": True
             int64_t intval
             bytes bytesval
+            curl.curl_blob blobval
             int ret
         if value_type == 30000 or value_type == 0:
             # c_value = ffi.new("long*", value)
@@ -735,6 +741,18 @@ cdef class Curl:
             c_value = <void *> self._fnmatch_handle
             curl._curl_easy_setopt(self._curl, curl.CURLOPT_FNMATCH_FUNCTION, <void *> fnmatch_callback)
             option = curl.CURLOPT_FNMATCH_DATA
+        elif value_type == 40000:
+            if value is None:
+                c_value = NULL
+            else:
+                if isinstance(value, str):
+                    value = value.encode()
+                # CURL_BLOB_COPY makes libcurl copy the data during setopt, so the
+                # buffer only has to outlive this call.
+                blobval.data = <char*>value
+                blobval.len = len(value)
+                blobval.flags = curl.CURL_BLOB_COPY
+                c_value = <void*>&blobval
         elif value_type == 10000:
             if isinstance(value, str):
                 # Windows/libcurl expects ANSI code page for file paths (char*).

@@ -85,6 +85,12 @@ cdef extern from "curl/curl.h" nogil:
         pass
     ctypedef struct curl_mimepart:
         pass
+
+    struct curl_blob:
+      void *data
+      size_t len
+      unsigned int flags  # bit 0 is defined, the rest are reserved and should be left zeroes
+
     curl_mime *curl_mime_init(CURL *easy)  # -> form
     curl_mimepart *curl_mime_addpart(curl_mime *mime)  # -> part/field
     int curl_mime_name(curl_mimepart *part, const char *name)
@@ -454,6 +460,7 @@ cdef extern from "curl/curl.h" nogil:
     int CURLOPT_HTTP3_SSL_PERMUTE_EXTENSIONS
     int CURLOPT_TLS_TRUST_ANCHORS
     int CURLOPT_QUIC_INITIAL_PACKET_NUMBER
+    int CURLOPT_TLS_GREASE_SIGALGS
     int CURLOPT_ENCODING
     int CURLOPT_FILE
     int CURLOPT_INFILE
@@ -887,6 +894,9 @@ cdef extern from "curl/curl.h" nogil:
     int CURLPROXY_SOCKS4A
     int CURLPROXY_SOCKS5_HOSTNAME
     int CURLPROXY_HTTPS3
+    #CURL_BLOB_
+    int CURL_BLOB_COPY
+    int CURL_BLOB_NOCOPY
 
 
 

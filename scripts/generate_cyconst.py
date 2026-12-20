@@ -324,6 +324,12 @@ async def main():
                 if l.startswith(b"#define CURLPROXY_"):
                     name = l.split()[1].strip()
                     fconsts.write(name + b" = curl." + name + b"\n")
+        fconsts.write(b"#CURL_BLOB_\n")
+        with open("curl/easy.h", "rb") as f1:
+            for l in f1.readlines():
+                if l.startswith(b"#define CURL_BLOB_"):
+                    name = l.split()[1].strip()
+                    fconsts.write(name + b" = curl." + name + b"\n")
 
 if __name__ == "__main__":
     asyncio.run(main())
