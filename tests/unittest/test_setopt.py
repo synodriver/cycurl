@@ -162,6 +162,7 @@ def test_set_extra_fp_sets_extra_fingerprint_options():
         tls_signature_algorithms=["rsa_pss_rsae_sha256", "ecdsa_secp256r1_sha256"],
         tls_min_version=m.CURL_SSLVERSION_TLSv1_3,
         tls_grease=True,
+        tls_grease_sigalgs=True,
         tls_permute_extensions=True,
         tls_cert_compression="zlib",
         tls_delegated_credential="ecdsa_secp256r1_sha256",
@@ -185,6 +186,7 @@ def test_set_extra_fp_sets_extra_fingerprint_options():
         m.CURL_SSLVERSION_TLSv1_3 | m.CURL_SSLVERSION_MAX_DEFAULT
     )
     assert curl.options[m.CURLOPT_TLS_GREASE] == 1
+    assert curl.options[m.CURLOPT_TLS_GREASE_SIGALGS] == 1
     assert curl.options[m.CURLOPT_SSL_PERMUTE_EXTENSIONS] == 1
     assert curl.options[m.CURLOPT_SSL_CERT_COMPRESSION] == "zlib"
     assert curl.options[m.CURLOPT_TLS_DELEGATED_CREDENTIALS] == ("ecdsa_secp256r1_sha256")
@@ -212,6 +214,7 @@ def test_set_extra_fp_honors_explicit_false_and_zero_values():
     curl = FakeCurl()
     extra_fp = ExtraFingerprints(
         tls_grease=False,
+        tls_grease_sigalgs=False,
         tls_permute_extensions=False,
         http2_stream_exclusive=0,
     )
@@ -219,6 +222,7 @@ def test_set_extra_fp_honors_explicit_false_and_zero_values():
     utils.set_extra_fp(curl, extra_fp)
 
     assert curl.options[m.CURLOPT_TLS_GREASE] == 0
+    assert curl.options[m.CURLOPT_TLS_GREASE_SIGALGS] == 0
     assert curl.options[m.CURLOPT_SSL_PERMUTE_EXTENSIONS] == 0
     assert curl.options[m.CURLOPT_STREAM_EXCLUSIVE] == 0
 

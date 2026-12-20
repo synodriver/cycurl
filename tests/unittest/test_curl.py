@@ -9,6 +9,7 @@ from typing import cast
 from unittest import mock
 
 import pytest
+import trustme
 
 from cycurl import *
 from cycurl._curl import _default_cacert
@@ -344,6 +345,68 @@ def test_verify_false(https_server):
     c.perform()
 
 
+def test_cainfo_blob(https_server, cert_authority):
+    c = Curl()
+    url = https_server.url.copy_with(host="localhost")
+    c.setopt(CURLOPT_URL, str(url).encode())
+    c.setopt(CURLOPT_CAINFO_BLOB, cert_authority.cert_pem.bytes())
+    c.setopt(CURLOPT_WRITEDATA, BytesIO())
+    c.perform()
+    assert c.getinfo(CURLINFO_RESPONSE_CODE) == 200
+
+
+def test_cainfo_blob_untrusted(https_server):
+    c = Curl()
+    c.setopt(CURLOPT_URL, str(https_server.url).encode())
+    c.setopt(CURLOPT_CAINFO_BLOB, trustme.CA().cert_pem.bytes())
+    with pytest.raises(CurlError) as exc_info:
+        c.perform()
+    assert exc_info.value.code == CURLE_PEER_FAILED_VERIFICATION
+
+
+def test_cainfo_blob_clear(https_server, ca_cert_pem_file):
+    c = Curl()
+    try:
+        url = https_server.url.copy_with(host="localhost")
+        c.setopt(CURLOPT_URL, str(url).encode())
+        c.setopt(CURLOPT_CAINFO, ca_cert_pem_file)
+        c.setopt(CURLOPT_CAINFO_BLOB, trustme.CA().cert_pem.bytes())
+        with pytest.raises(CurlError) as exc_info:
+            c.perform()
+        assert exc_info.value.code == CURLE_PEER_FAILED_VERIFICATION
+
+        c.setopt(CURLOPT_CAINFO_BLOB, None)
+        c.setopt(CURLOPT_WRITEDATA, BytesIO())
+        c.perform()
+        assert c.getinfo(CURLINFO_RESPONSE_CODE) == 200
+    finally:
+        c.close()
+
+
+def test_sslcert_blob(mtls_server, cert_authority, client_cert):
+    c = Curl()
+    url = mtls_server.url.copy_with(host="localhost")
+    c.setopt(CURLOPT_URL, str(url).encode())
+    c.setopt(CURLOPT_CAINFO_BLOB, cert_authority.cert_pem.bytes())
+    # bytearray and str are accepted as well as bytes
+    c.setopt(CURLOPT_SSLCERT_BLOB, bytearray(client_cert.cert_chain_pems[0].bytes()))
+    c.setopt(CURLOPT_SSLCERTTYPE, "PEM")
+    c.setopt(CURLOPT_SSLKEY_BLOB, client_cert.private_key_pem.bytes().decode())
+    c.setopt(CURLOPT_SSLKEYTYPE, "PEM")
+    c.setopt(CURLOPT_WRITEDATA, BytesIO())
+    c.perform()
+    assert c.getinfo(CURLINFO_RESPONSE_CODE) == 200
+
+
+def test_sslcert_blob_missing(mtls_server, cert_authority):
+    c = Curl()
+    url = mtls_server.url.copy_with(host="localhost")
+    c.setopt(CURLOPT_URL, str(url).encode())
+    c.setopt(CURLOPT_CAINFO_BLOB, cert_authority.cert_pem.bytes())
+    with pytest.raises(CurlError):
+        c.perform()
+
+
 def test_referer(server):
     c = Curl()
     url = str(server.url.copy_with(path="/echo_headers"))
@@ -526,6 +589,20 @@ def test_default_cacert_falls_back_without_env():
     with mock.patch.dict(os.environ, env_clear, clear=False):
         result = _default_cacert()
         # Should return either the system CA or certifi
+        assert os.path.exists(result)
+
+
+def test_default_cacert_without_trust_env(tmp_path):
+    ca_file = tmp_path / "ca.pem"
+    ca_file.write_text("dummy")
+    env = {
+        "SSL_CERT_FILE": str(ca_file),
+        "CURL_CA_BUNDLE": str(ca_file),
+        "REQUESTS_CA_BUNDLE": str(ca_file),
+    }
+    with mock.patch.dict(os.environ, env, clear=False):
+        result = _default_cacert(trust_env=False)
+        assert result != str(ca_file)
         assert os.path.exists(result)
 
 

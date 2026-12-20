@@ -5,6 +5,7 @@ from dataclasses import dataclass
 import json
 import os
 import queue
+import ssl
 import threading
 import time
 import typing
@@ -669,6 +670,19 @@ def ca_cert_pem_file(cert_authority):
         yield tmp
 
 
+@pytest.fixture
+def env_cacert(ca_cert_pem_file, monkeypatch):
+    """Default CA bundle as if read from SSL_CERT_FILE on import."""
+    monkeypatch.setattr("cycurl._curl.DEFAULT_CACERT", ca_cert_pem_file)
+    return ca_cert_pem_file
+
+
+@pytest.fixture
+def https_localhost_url(https_server):
+    """URL matching the host of the test server certificate."""
+    return str(https_server.url.copy_with(host="localhost"))
+
+
 @pytest.fixture(scope="session")
 def localhost_cert(cert_authority):
     return cert_authority.issue_cert("localhost")
@@ -777,6 +791,28 @@ def https_server(cert_pem_file, cert_private_key_file):
         ssl_certfile=cert_pem_file,
         ssl_keyfile=cert_private_key_file,
         port=8001,
+        loop="asyncio",
+        ws="none",
+    )
+    server = TestServer(config=config)
+    yield from serve_in_thread(server)
+
+
+@pytest.fixture(scope="session")
+def client_cert(cert_authority):
+    return cert_authority.issue_cert("client@example.com")
+
+
+@pytest.fixture(scope="session")
+def mtls_server(cert_pem_file, cert_private_key_file, ca_cert_pem_file):
+    config = Config(
+        app=app,
+        lifespan="off",
+        ssl_certfile=cert_pem_file,
+        ssl_keyfile=cert_private_key_file,
+        ssl_ca_certs=ca_cert_pem_file,
+        ssl_cert_reqs=ssl.CERT_REQUIRED,
+        port=8003,
         loop="asyncio",
         ws="none",
     )

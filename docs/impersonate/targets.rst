@@ -37,6 +37,7 @@ to specify your own customized fingerprints. See below for details.
 - chrome151_macos :sup:`14` :sup:`16`
 - chrome152 :sup:`14` :sup:`16`
 - chrome152_macos :sup:`14` :sup:`16`
+- chrome154 :sup:`14` :sup:`17`
 - chrome99_android
 - chrome131_android :sup:`5`
 - edge99
@@ -61,6 +62,7 @@ to specify your own customized fingerprints. See below for details.
 - firefox153 :sup:`16`
 - firefox154 :sup:`16`
 - firefox155 :sup:`16`
+- firefox160 :sup:`18`
 - tor145 :sup:`8`
 
 Notes:
@@ -81,13 +83,15 @@ Notes:
 14. http3 support included.
 15. Added in version ``0.16.1``.
 16. Added in version ``0.17.0b1`` (curl-impersonate 2.3.0).
+17. Added in version ``0.17.1`` (curl-impersonate 2.4.0).
+18. Added in version ``0.17.1`` (curl-impersonate 2.4.2).
 
 
 Which target version to use?
 ----------------------------
 
 Generally speaking, you should use the latest Chrome or Safari versions. Currently, they're
-``chrome152``, ``safari270`` and ``safari270_ios``. To always impersonate the latest available
+``chrome154``, ``safari270`` and ``safari270_ios``. To always impersonate the latest available
 browser versions, you can simply use ``chrome``, ``firefox``, ``safari`` and ``chrome_android``, ``safari_ios``.
 
 .. code-block:: python
@@ -98,9 +102,11 @@ browser versions, you can simply use ``chrome``, ``firefox``, ``safari`` and ``c
 
 
 Chrome 151 and 152 have separate Windows targets (``chrome151``, ``chrome152``)
-and macOS targets (``chrome151_macos``, ``chrome152_macos``). The ``chrome`` alias
-selects the Windows profile. Firefox 153, 154 and 155 do not include dedicated
-HTTP/3 fingerprints.
+and macOS targets (``chrome151_macos``, ``chrome152_macos``). The ``chrome154``
+target uses the macOS 26.0 profile, and the ``chrome`` alias selects this target.
+The ``firefox160`` target uses the Windows 10 profile, and the ``firefox`` alias
+selects this target. Firefox 153, 154, 155 and 160 do not include dedicated HTTP/3
+fingerprints.
 
 Tips:
 

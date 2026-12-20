@@ -16,7 +16,7 @@ from urllib.parse import ParseResult, parse_qsl, quote, urlencode, urljoin, urlp
 import cycurl._curl as m
 from cycurl.fingerprints import Fingerprint, FingerprintManager, NATIVE_IMPERSONATE_TARGETS
 from cycurl.requests.cookies import Cookies
-from cycurl.requests.exceptions import ImpersonateError, InvalidURL
+from cycurl.requests.exceptions import ImpersonateError, InvalidHeader, InvalidURL
 from cycurl.requests.headers import Headers
 from cycurl.requests.impersonate import (
     TLS_CIPHER_NAME_MAP,
@@ -43,6 +43,40 @@ HttpMethod = Literal[
 HttpVersionLiteral = Literal["v1", "v2", "v2tls", "v2_prior_knowledge", "v3", "v3only"]
 
 SAFE_CHARS = set("!#$%&'()*+,/:;=?@[]~")
+
+
+# Same rules as requests: names may not start with whitespace, nor contain
+# ':' or line breaks; values may not start with whitespace, nor contain line
+# breaks. NUL is rejected too, since libcurl strings are NUL-terminated.
+# Written with plain string checks instead of regexes: this runs on every
+# header of every request.
+def _validate_header_line(name: str, value: str) -> None:
+    """Reject header names and values that would inject extra header lines."""
+    if (
+        not name
+        or name[0].isspace()
+        or ":" in name
+        or "\r" in name
+        or "\n" in name
+        or "\0" in name
+    ):
+        raise InvalidHeader(
+            "Invalid leading whitespace, reserved character(s), or return "
+            f"character(s) in header name: {name!r}"
+        )
+    if value and (
+        value[0].isspace() or "\r" in value or "\n" in value or "\0" in value
+    ):
+        raise InvalidHeader(
+            "Invalid leading whitespace, reserved character(s), or return "
+            f"character(s) in header value: {value!r}"
+        )
+
+
+def _validate_no_crlf(value: str, what: str) -> None:
+    """Reject values written verbatim onto the request line or header block."""
+    if "\r" in value or "\n" in value or "\0" in value:
+        raise InvalidHeader(f"Invalid return character(s) in {what}: {value!r}")
 
 
 @final
@@ -321,6 +355,8 @@ def set_extra_fp(curl: Curl, fp: ExtraFingerprints):
         curl.setopt(m.CURLOPT_SSLVERSION, fp.tls_min_version | m.CURL_SSLVERSION_MAX_DEFAULT)
     if fp.tls_grease is not None:
         curl.setopt(m.CURLOPT_TLS_GREASE, int(fp.tls_grease))
+    if fp.tls_grease_sigalgs is not None:
+        curl.setopt(m.CURLOPT_TLS_GREASE_SIGALGS, int(fp.tls_grease_sigalgs))
     if fp.tls_permute_extensions is not None:
         curl.setopt(m.CURLOPT_SSL_PERMUTE_EXTENSIONS, int(fp.tls_permute_extensions))
     if fp.tls_cert_compression is not None:
@@ -423,6 +459,8 @@ def _apply_fingerprint(
     curl.setopt(m.CURLOPT_SSL_ENABLE_ALPS, int(fingerprint.tls_alps))
     curl.setopt(m.CURLOPT_SSL_ENABLE_TICKET, int(fingerprint.tls_session_ticket))
     curl.setopt(m.CURLOPT_TLS_GREASE, int(fingerprint.tls_grease))
+    if fingerprint.tls_grease_sigalgs is not None:
+        curl.setopt(m.CURLOPT_TLS_GREASE_SIGALGS, int(fingerprint.tls_grease_sigalgs))
     if fingerprint.tls_use_new_alps_codepoint:
         curl.setopt(m.CURLOPT_SSL_ENABLE_ALPS, 1)
         curl.setopt(
@@ -597,6 +635,7 @@ def set_curl_options(
     proxy_auth: Optional[tuple[str, str]] = None,
     trust_env: bool = True,
     verify_list: list[Union[bool, str, None]] = [],  # noqa: B006
+    proxy_verify_list: list[Union[bool, str, None]] = [],  # noqa: B006
     referer: Optional[str] = None,
     accept_encoding: Optional[str] = "gzip, deflate, br, zstd",
     content_callback: Optional[Callable[..., object]] = None,
@@ -621,6 +660,7 @@ def set_curl_options(
     c = curl
 
     method = method.upper()  # type: ignore
+    _validate_no_crlf(method, "method")
 
     # content/data/body/json
     body_data = content if content is not None else data
@@ -707,6 +747,9 @@ def set_curl_options(
     encoding = headers.encoding if isinstance(headers, Headers) else None
     h = Headers(base_headers, encoding=encoding)
     h.update(headers)
+    for name, value in h.multi_items():
+        # None means "drop this header", which writes no value at all
+        _validate_header_line(name, value or "")
 
     # set the uploading size if it's known
     if stream_reader is not None:
@@ -897,15 +940,32 @@ def set_curl_options(
     # cert for this single request
     if isinstance(verify, str):
         c.setopt(m.CURLOPT_CAINFO, verify)
-        c.setopt(m.CURLOPT_PROXY_CAINFO, verify)
 
     # cert for the session
-    if verify in (None, True) and isinstance(base_verify, str):
+    elif verify in (None, True) and isinstance(base_verify, str):
         c.setopt(m.CURLOPT_CAINFO, base_verify)
-        c.setopt(m.CURLOPT_PROXY_CAINFO, base_verify)
+
+    # proxy verify, kept separate from the destination trust above: a CA that is
+    # trusted to authenticate the proxy must not be able to authenticate the
+    # destination, or a compromised HTTPS proxy could forge any destination.
+    base_proxy_verify, proxy_verify = proxy_verify_list or (None, None)
+    if proxy_verify is False or (proxy_verify is None and base_proxy_verify is False):
+        c.setopt(m.CURLOPT_PROXY_SSL_VERIFYPEER, 0)
+        c.setopt(m.CURLOPT_PROXY_SSL_VERIFYHOST, 0)
+    elif isinstance(proxy_verify, str):
+        c.setopt(m.CURLOPT_PROXY_CAINFO, proxy_verify)
+    elif proxy_verify in (None, True) and isinstance(base_proxy_verify, str):
+        c.setopt(m.CURLOPT_PROXY_CAINFO, base_proxy_verify)
+
+    # default cert of the curl handle may be read from environment variables,
+    # cert passed to the handle explicitly is kept
+    elif not trust_env and not disable_verify and c._cacert == m.DEFAULT_CACERT:  # type: ignore
+        c.setopt(m.CURLOPT_CAINFO, m.DEFAULT_CACERT_NO_ENV)
+        c.setopt(m.CURLOPT_PROXY_CAINFO, m.DEFAULT_CACERT_NO_ENV)
 
     # referer
     if referer:
+        _validate_no_crlf(referer, "referer")
         c.setopt(m.CURLOPT_REFERER, referer.encode())
 
     # accept_encoding

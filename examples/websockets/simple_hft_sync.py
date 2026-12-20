@@ -2,7 +2,7 @@
 import json
 from typing import Final, cast
 
-from curl_cffi import Response, Session
+from cycurl import Response, Session
 
 
 def main() -> None:

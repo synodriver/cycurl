@@ -346,7 +346,7 @@ cdef class Curl:
         curl.curl_slist * _ws_headers
         curl.curl_slist * _proxy_headers
         curl.curl_slist * _resolve
-        str _cacert
+        readonly str _cacert
         bint _is_cert_set
         public bint _skip_cacert
         object _write_handle
@@ -1209,7 +1209,7 @@ cdef int socket_function(curl.CURL *curl_, int sockfd, int what, void *clientp, 
 cdef class AsyncCurl:
     cdef:
         curl.CURLM *_curlm
-        public str _cacert # session.py L1126 wants to access this,
+        readonly str _cacert # session.py L1126 wants to access this,
         dict _curl2future  # id(Curl) -> (Curl, original easy pointer, Future)
         dict _curl2curl  #  c curl to Curl
         set _sockfds   # sockfds

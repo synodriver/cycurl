@@ -209,6 +209,14 @@ NATIVE_IMPERSONATE_TARGETS = [
     },
     {
         "browser": "Chrome",
+        "version": "154",
+        "os": "macOS",
+        "os_version": "26.0",
+        "target_name": "chrome154",
+        "h3_fingerprints": True,
+    },
+    {
+        "browser": "Chrome",
         "version": "99",
         "os": "Android",
         "os_version": "12",
@@ -400,6 +408,14 @@ NATIVE_IMPERSONATE_TARGETS = [
         "h3_fingerprints": False,
     },
     {
+        "browser": "Firefox",
+        "version": "160.0",
+        "os": "Windows",
+        "os_version": "10",
+        "target_name": "firefox160",
+        "h3_fingerprints": False,
+    },
+    {
         "browser": "Tor",
         "version": "14.5",
         "os": "macOS",
@@ -459,6 +475,7 @@ class Fingerprint:
     tls_delegated_credentials: list[str] = field(default_factory=list)
     tls_record_size_limit: int | None = None
     tls_grease: bool = False
+    tls_grease_sigalgs: bool | None = None
     tls_use_new_alps_codepoint: bool = False
     tls_signed_cert_timestamps: bool = False
     tls_ech: str | None = None
