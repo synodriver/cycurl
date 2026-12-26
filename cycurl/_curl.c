@@ -11,7 +11,7 @@
         ],
         "depends": [],
         "extra_objects": [
-            "./dep/libcurl-impersonate-v2.4.2.x86_64-win32/lib\\libcurl-impersonate_imp.lib"
+            "./dep/libcurl-impersonate-v2.5.0.x86_64-win32/lib\\libcurl-impersonate_imp.lib"
         ],
         "include_dirs": [
             "./dep/curl-8.23.0/include",
@@ -24,7 +24,7 @@
             "Normaliz"
         ],
         "library_dirs": [
-            "./dep/libcurl-impersonate-v2.4.2.x86_64-win32/lib"
+            "./dep/libcurl-impersonate-v2.5.0.x86_64-win32/lib"
         ],
         "name": "cycurl._curl",
         "sources": [
@@ -5222,7 +5222,7 @@ namespace {
     PyObject *__pyx_slice[2];
     PyObject *__pyx_tuple[15];
     PyObject *__pyx_codeobj_tab[95];
-    PyObject *__pyx_string_tab[1417];
+    PyObject *__pyx_string_tab[1418];
     PyObject *__pyx_number_tab[12];
 /* #### Code section: module_state_contents ### */
 /* PyFrozenDict.module_state_decls */
@@ -5865,914 +5865,915 @@ static __pyx_mstatetype * const __pyx_mstate_global = &__pyx_mstate_global_stati
 #define __pyx_n_u_CURLOPT_HTTPGET __pyx_string_tab[506]
 #define __pyx_n_u_CURLOPT_HTTPHEADER __pyx_string_tab[507]
 #define __pyx_n_u_CURLOPT_HTTPHEADER_ORDER __pyx_string_tab[508]
-#define __pyx_n_u_CURLOPT_HTTPPOST __pyx_string_tab[509]
-#define __pyx_n_u_CURLOPT_HTTPPROXYTUNNEL __pyx_string_tab[510]
-#define __pyx_n_u_CURLOPT_HTTPSIG_ALGORITHM __pyx_string_tab[511]
-#define __pyx_n_u_CURLOPT_HTTPSIG_HEADERS __pyx_string_tab[512]
-#define __pyx_n_u_CURLOPT_HTTPSIG_KEY __pyx_string_tab[513]
-#define __pyx_n_u_CURLOPT_HTTPSIG_KEYID __pyx_string_tab[514]
-#define __pyx_n_u_CURLOPT_HTTP_CONTENT_DECODING __pyx_string_tab[515]
-#define __pyx_n_u_CURLOPT_HTTP_TRANSFER_DECODING __pyx_string_tab[516]
-#define __pyx_n_u_CURLOPT_HTTP_VERSION __pyx_string_tab[517]
-#define __pyx_n_u_CURLOPT_IGNORE_CONTENT_LENGTH __pyx_string_tab[518]
-#define __pyx_n_u_CURLOPT_IMPERSONATE __pyx_string_tab[519]
-#define __pyx_n_u_CURLOPT_INFILE __pyx_string_tab[520]
-#define __pyx_n_u_CURLOPT_INFILESIZE __pyx_string_tab[521]
-#define __pyx_n_u_CURLOPT_INFILESIZE_LARGE __pyx_string_tab[522]
-#define __pyx_n_u_CURLOPT_INTERFACE __pyx_string_tab[523]
-#define __pyx_n_u_CURLOPT_INTERLEAVEDATA __pyx_string_tab[524]
-#define __pyx_n_u_CURLOPT_INTERLEAVEFUNCTION __pyx_string_tab[525]
-#define __pyx_n_u_CURLOPT_IOCTLDATA __pyx_string_tab[526]
-#define __pyx_n_u_CURLOPT_IOCTLFUNCTION __pyx_string_tab[527]
-#define __pyx_n_u_CURLOPT_IPRESOLVE __pyx_string_tab[528]
-#define __pyx_n_u_CURLOPT_ISSUERCERT __pyx_string_tab[529]
-#define __pyx_n_u_CURLOPT_ISSUERCERT_BLOB __pyx_string_tab[530]
-#define __pyx_n_u_CURLOPT_KEEP_SENDING_ON_ERROR __pyx_string_tab[531]
-#define __pyx_n_u_CURLOPT_KEYPASSWD __pyx_string_tab[532]
-#define __pyx_n_u_CURLOPT_KRB4LEVEL __pyx_string_tab[533]
-#define __pyx_n_u_CURLOPT_KRBLEVEL __pyx_string_tab[534]
-#define __pyx_n_u_CURLOPT_LOCALPORT __pyx_string_tab[535]
-#define __pyx_n_u_CURLOPT_LOCALPORTRANGE __pyx_string_tab[536]
-#define __pyx_n_u_CURLOPT_LOGIN_OPTIONS __pyx_string_tab[537]
-#define __pyx_n_u_CURLOPT_LOW_SPEED_LIMIT __pyx_string_tab[538]
-#define __pyx_n_u_CURLOPT_LOW_SPEED_TIME __pyx_string_tab[539]
-#define __pyx_n_u_CURLOPT_MAIL_AUTH __pyx_string_tab[540]
-#define __pyx_n_u_CURLOPT_MAIL_FROM __pyx_string_tab[541]
-#define __pyx_n_u_CURLOPT_MAIL_RCPT __pyx_string_tab[542]
-#define __pyx_n_u_CURLOPT_MAIL_RCPT_ALLLOWFAILS __pyx_string_tab[543]
-#define __pyx_n_u_CURLOPT_MAIL_RCPT_ALLOWFAILS __pyx_string_tab[544]
-#define __pyx_n_u_CURLOPT_MAXAGE_CONN __pyx_string_tab[545]
-#define __pyx_n_u_CURLOPT_MAXCONNECTS __pyx_string_tab[546]
-#define __pyx_n_u_CURLOPT_MAXFILESIZE __pyx_string_tab[547]
-#define __pyx_n_u_CURLOPT_MAXFILESIZE_LARGE __pyx_string_tab[548]
-#define __pyx_n_u_CURLOPT_MAXLIFETIME_CONN __pyx_string_tab[549]
-#define __pyx_n_u_CURLOPT_MAXREDIRS __pyx_string_tab[550]
-#define __pyx_n_u_CURLOPT_MAX_RECV_SPEED_LARGE __pyx_string_tab[551]
-#define __pyx_n_u_CURLOPT_MAX_SEND_SPEED_LARGE __pyx_string_tab[552]
-#define __pyx_n_u_CURLOPT_MIMEPOST __pyx_string_tab[553]
-#define __pyx_n_u_CURLOPT_MIME_OPTIONS __pyx_string_tab[554]
-#define __pyx_n_u_CURLOPT_NETRC __pyx_string_tab[555]
-#define __pyx_n_u_CURLOPT_NETRC_FILE __pyx_string_tab[556]
-#define __pyx_n_u_CURLOPT_NEW_DIRECTORY_PERMS __pyx_string_tab[557]
-#define __pyx_n_u_CURLOPT_NEW_FILE_PERMS __pyx_string_tab[558]
-#define __pyx_n_u_CURLOPT_NOBODY __pyx_string_tab[559]
-#define __pyx_n_u_CURLOPT_NOPROGRESS __pyx_string_tab[560]
-#define __pyx_n_u_CURLOPT_NOPROXY __pyx_string_tab[561]
-#define __pyx_n_u_CURLOPT_NOSIGNAL __pyx_string_tab[562]
-#define __pyx_n_u_CURLOPT_OBSOLETE40 __pyx_string_tab[563]
-#define __pyx_n_u_CURLOPT_OBSOLETE72 __pyx_string_tab[564]
-#define __pyx_n_u_CURLOPT_OPENSOCKETDATA __pyx_string_tab[565]
-#define __pyx_n_u_CURLOPT_OPENSOCKETFUNCTION __pyx_string_tab[566]
-#define __pyx_n_u_CURLOPT_PASSWORD __pyx_string_tab[567]
-#define __pyx_n_u_CURLOPT_PATH_AS_IS __pyx_string_tab[568]
-#define __pyx_n_u_CURLOPT_PINNEDPUBLICKEY __pyx_string_tab[569]
-#define __pyx_n_u_CURLOPT_PIPEWAIT __pyx_string_tab[570]
-#define __pyx_n_u_CURLOPT_PORT __pyx_string_tab[571]
-#define __pyx_n_u_CURLOPT_POST __pyx_string_tab[572]
-#define __pyx_n_u_CURLOPT_POST301 __pyx_string_tab[573]
-#define __pyx_n_u_CURLOPT_POSTFIELDS __pyx_string_tab[574]
-#define __pyx_n_u_CURLOPT_POSTFIELDSIZE __pyx_string_tab[575]
-#define __pyx_n_u_CURLOPT_POSTFIELDSIZE_LARGE __pyx_string_tab[576]
-#define __pyx_n_u_CURLOPT_POSTQUOTE __pyx_string_tab[577]
-#define __pyx_n_u_CURLOPT_POSTREDIR __pyx_string_tab[578]
-#define __pyx_n_u_CURLOPT_PREQUOTE __pyx_string_tab[579]
-#define __pyx_n_u_CURLOPT_PREREQDATA __pyx_string_tab[580]
-#define __pyx_n_u_CURLOPT_PREREQFUNCTION __pyx_string_tab[581]
-#define __pyx_n_u_CURLOPT_PRE_PROXY __pyx_string_tab[582]
-#define __pyx_n_u_CURLOPT_PRIVATE __pyx_string_tab[583]
-#define __pyx_n_u_CURLOPT_PROGRESSDATA __pyx_string_tab[584]
-#define __pyx_n_u_CURLOPT_PROGRESSFUNCTION __pyx_string_tab[585]
-#define __pyx_n_u_CURLOPT_PROTOCOLS __pyx_string_tab[586]
-#define __pyx_n_u_CURLOPT_PROTOCOLS_STR __pyx_string_tab[587]
-#define __pyx_n_u_CURLOPT_PROXY __pyx_string_tab[588]
-#define __pyx_n_u_CURLOPT_PROXYAUTH __pyx_string_tab[589]
-#define __pyx_n_u_CURLOPT_PROXYHEADER __pyx_string_tab[590]
-#define __pyx_n_u_CURLOPT_PROXYPASSWORD __pyx_string_tab[591]
-#define __pyx_n_u_CURLOPT_PROXYPORT __pyx_string_tab[592]
-#define __pyx_n_u_CURLOPT_PROXYTYPE __pyx_string_tab[593]
-#define __pyx_n_u_CURLOPT_PROXYUSERNAME __pyx_string_tab[594]
-#define __pyx_n_u_CURLOPT_PROXYUSERPWD __pyx_string_tab[595]
-#define __pyx_n_u_CURLOPT_PROXY_CAINFO __pyx_string_tab[596]
-#define __pyx_n_u_CURLOPT_PROXY_CAINFO_BLOB __pyx_string_tab[597]
-#define __pyx_n_u_CURLOPT_PROXY_CAPATH __pyx_string_tab[598]
-#define __pyx_n_u_CURLOPT_PROXY_CREDENTIAL_NO_REUS __pyx_string_tab[599]
-#define __pyx_n_u_CURLOPT_PROXY_CRLFILE __pyx_string_tab[600]
-#define __pyx_n_u_CURLOPT_PROXY_ISSUERCERT __pyx_string_tab[601]
-#define __pyx_n_u_CURLOPT_PROXY_ISSUERCERT_BLOB __pyx_string_tab[602]
-#define __pyx_n_u_CURLOPT_PROXY_KEYPASSWD __pyx_string_tab[603]
-#define __pyx_n_u_CURLOPT_PROXY_PINNEDPUBLICKEY __pyx_string_tab[604]
-#define __pyx_n_u_CURLOPT_PROXY_SERVICE_NAME __pyx_string_tab[605]
-#define __pyx_n_u_CURLOPT_PROXY_SSLCERT __pyx_string_tab[606]
-#define __pyx_n_u_CURLOPT_PROXY_SSLCERTTYPE __pyx_string_tab[607]
-#define __pyx_n_u_CURLOPT_PROXY_SSLCERT_BLOB __pyx_string_tab[608]
-#define __pyx_n_u_CURLOPT_PROXY_SSLKEY __pyx_string_tab[609]
-#define __pyx_n_u_CURLOPT_PROXY_SSLKEYTYPE __pyx_string_tab[610]
-#define __pyx_n_u_CURLOPT_PROXY_SSLKEY_BLOB __pyx_string_tab[611]
-#define __pyx_n_u_CURLOPT_PROXY_SSLVERSION __pyx_string_tab[612]
-#define __pyx_n_u_CURLOPT_PROXY_SSL_CIPHER_LIST __pyx_string_tab[613]
-#define __pyx_n_u_CURLOPT_PROXY_SSL_OPTIONS __pyx_string_tab[614]
-#define __pyx_n_u_CURLOPT_PROXY_SSL_VERIFYHOST __pyx_string_tab[615]
-#define __pyx_n_u_CURLOPT_PROXY_SSL_VERIFYPEER __pyx_string_tab[616]
-#define __pyx_n_u_CURLOPT_PROXY_TLS13_CIPHERS __pyx_string_tab[617]
-#define __pyx_n_u_CURLOPT_PROXY_TLSAUTH_PASSWORD __pyx_string_tab[618]
-#define __pyx_n_u_CURLOPT_PROXY_TLSAUTH_TYPE __pyx_string_tab[619]
-#define __pyx_n_u_CURLOPT_PROXY_TLSAUTH_USERNAME __pyx_string_tab[620]
-#define __pyx_n_u_CURLOPT_PROXY_TRANSFER_MODE __pyx_string_tab[621]
-#define __pyx_n_u_CURLOPT_PUT __pyx_string_tab[622]
-#define __pyx_n_u_CURLOPT_QUICK_EXIT __pyx_string_tab[623]
-#define __pyx_n_u_CURLOPT_QUIC_CID_LENGTH __pyx_string_tab[624]
-#define __pyx_n_u_CURLOPT_QUIC_INITIAL_PACKET_NUMB __pyx_string_tab[625]
-#define __pyx_n_u_CURLOPT_QUIC_TRANSPORT_PARAMETER __pyx_string_tab[626]
-#define __pyx_n_u_CURLOPT_QUOTE __pyx_string_tab[627]
-#define __pyx_n_u_CURLOPT_RANDOM_FILE __pyx_string_tab[628]
-#define __pyx_n_u_CURLOPT_RANGE __pyx_string_tab[629]
-#define __pyx_n_u_CURLOPT_READDATA __pyx_string_tab[630]
-#define __pyx_n_u_CURLOPT_READFUNCTION __pyx_string_tab[631]
-#define __pyx_n_u_CURLOPT_REDIR_PROTOCOLS __pyx_string_tab[632]
-#define __pyx_n_u_CURLOPT_REDIR_PROTOCOLS_STR __pyx_string_tab[633]
-#define __pyx_n_u_CURLOPT_REFERER __pyx_string_tab[634]
-#define __pyx_n_u_CURLOPT_REQUEST_TARGET __pyx_string_tab[635]
-#define __pyx_n_u_CURLOPT_RESOLVE __pyx_string_tab[636]
-#define __pyx_n_u_CURLOPT_RESOLVER_START_DATA __pyx_string_tab[637]
-#define __pyx_n_u_CURLOPT_RESOLVER_START_FUNCTION __pyx_string_tab[638]
-#define __pyx_n_u_CURLOPT_RESUME_FROM __pyx_string_tab[639]
-#define __pyx_n_u_CURLOPT_RESUME_FROM_LARGE __pyx_string_tab[640]
-#define __pyx_n_u_CURLOPT_RTSPHEADER __pyx_string_tab[641]
-#define __pyx_n_u_CURLOPT_RTSP_CLIENT_CSEQ __pyx_string_tab[642]
-#define __pyx_n_u_CURLOPT_RTSP_REQUEST __pyx_string_tab[643]
-#define __pyx_n_u_CURLOPT_RTSP_SERVER_CSEQ __pyx_string_tab[644]
-#define __pyx_n_u_CURLOPT_RTSP_SESSION_ID __pyx_string_tab[645]
-#define __pyx_n_u_CURLOPT_RTSP_STREAM_URI __pyx_string_tab[646]
-#define __pyx_n_u_CURLOPT_RTSP_TRANSPORT __pyx_string_tab[647]
-#define __pyx_n_u_CURLOPT_SASL_AUTHZID __pyx_string_tab[648]
-#define __pyx_n_u_CURLOPT_SASL_IR __pyx_string_tab[649]
-#define __pyx_n_u_CURLOPT_SEEKDATA __pyx_string_tab[650]
-#define __pyx_n_u_CURLOPT_SEEKFUNCTION __pyx_string_tab[651]
-#define __pyx_n_u_CURLOPT_SERVER_RESPONSE_TIMEOUT __pyx_string_tab[652]
-#define __pyx_n_u_CURLOPT_SERVER_RESPONSE_TIMEOUT_2 __pyx_string_tab[653]
-#define __pyx_n_u_CURLOPT_SERVICE_NAME __pyx_string_tab[654]
-#define __pyx_n_u_CURLOPT_SHARE __pyx_string_tab[655]
-#define __pyx_n_u_CURLOPT_SOCKOPTDATA __pyx_string_tab[656]
-#define __pyx_n_u_CURLOPT_SOCKOPTFUNCTION __pyx_string_tab[657]
-#define __pyx_n_u_CURLOPT_SOCKS5_AUTH __pyx_string_tab[658]
-#define __pyx_n_u_CURLOPT_SOCKS5_GSSAPI_NEC __pyx_string_tab[659]
-#define __pyx_n_u_CURLOPT_SOCKS5_GSSAPI_SERVICE __pyx_string_tab[660]
-#define __pyx_n_u_CURLOPT_SPLIT_COOKIES __pyx_string_tab[661]
-#define __pyx_n_u_CURLOPT_SSH_AUTH_TYPES __pyx_string_tab[662]
-#define __pyx_n_u_CURLOPT_SSH_COMPRESSION __pyx_string_tab[663]
-#define __pyx_n_u_CURLOPT_SSH_HOSTKEYDATA __pyx_string_tab[664]
-#define __pyx_n_u_CURLOPT_SSH_HOSTKEYFUNCTION __pyx_string_tab[665]
-#define __pyx_n_u_CURLOPT_SSH_HOST_PUBLIC_KEY_MD5 __pyx_string_tab[666]
-#define __pyx_n_u_CURLOPT_SSH_HOST_PUBLIC_KEY_SHA2 __pyx_string_tab[667]
-#define __pyx_n_u_CURLOPT_SSH_KEYDATA __pyx_string_tab[668]
-#define __pyx_n_u_CURLOPT_SSH_KEYFUNCTION __pyx_string_tab[669]
-#define __pyx_n_u_CURLOPT_SSH_KNOWNHOSTS __pyx_string_tab[670]
-#define __pyx_n_u_CURLOPT_SSH_PRIVATE_KEYFILE __pyx_string_tab[671]
-#define __pyx_n_u_CURLOPT_SSH_PUBLIC_KEYFILE __pyx_string_tab[672]
-#define __pyx_n_u_CURLOPT_SSLCERT __pyx_string_tab[673]
-#define __pyx_n_u_CURLOPT_SSLCERTPASSWD __pyx_string_tab[674]
-#define __pyx_n_u_CURLOPT_SSLCERTTYPE __pyx_string_tab[675]
-#define __pyx_n_u_CURLOPT_SSLCERT_BLOB __pyx_string_tab[676]
-#define __pyx_n_u_CURLOPT_SSLENGINE __pyx_string_tab[677]
-#define __pyx_n_u_CURLOPT_SSLENGINE_DEFAULT __pyx_string_tab[678]
-#define __pyx_n_u_CURLOPT_SSLKEY __pyx_string_tab[679]
-#define __pyx_n_u_CURLOPT_SSLKEYPASSWD __pyx_string_tab[680]
-#define __pyx_n_u_CURLOPT_SSLKEYTYPE __pyx_string_tab[681]
-#define __pyx_n_u_CURLOPT_SSLKEY_BLOB __pyx_string_tab[682]
-#define __pyx_n_u_CURLOPT_SSLVERSION __pyx_string_tab[683]
-#define __pyx_n_u_CURLOPT_SSL_CERT_COMPRESSION __pyx_string_tab[684]
-#define __pyx_n_u_CURLOPT_SSL_CIPHER_LIST __pyx_string_tab[685]
-#define __pyx_n_u_CURLOPT_SSL_CTX_DATA __pyx_string_tab[686]
-#define __pyx_n_u_CURLOPT_SSL_CTX_FUNCTION __pyx_string_tab[687]
-#define __pyx_n_u_CURLOPT_SSL_EC_CURVES __pyx_string_tab[688]
-#define __pyx_n_u_CURLOPT_SSL_ENABLE_ALPN __pyx_string_tab[689]
-#define __pyx_n_u_CURLOPT_SSL_ENABLE_ALPS __pyx_string_tab[690]
-#define __pyx_n_u_CURLOPT_SSL_ENABLE_NPN __pyx_string_tab[691]
-#define __pyx_n_u_CURLOPT_SSL_ENABLE_TICKET __pyx_string_tab[692]
-#define __pyx_n_u_CURLOPT_SSL_FALSESTART __pyx_string_tab[693]
-#define __pyx_n_u_CURLOPT_SSL_OPTIONS __pyx_string_tab[694]
-#define __pyx_n_u_CURLOPT_SSL_PERMUTE_EXTENSIONS __pyx_string_tab[695]
-#define __pyx_n_u_CURLOPT_SSL_SESSIONID_CACHE __pyx_string_tab[696]
-#define __pyx_n_u_CURLOPT_SSL_SIGNATURE_ALGORITHMS __pyx_string_tab[697]
-#define __pyx_n_u_CURLOPT_SSL_SIG_HASH_ALGS __pyx_string_tab[698]
-#define __pyx_n_u_CURLOPT_SSL_VERIFYHOST __pyx_string_tab[699]
-#define __pyx_n_u_CURLOPT_SSL_VERIFYPEER __pyx_string_tab[700]
-#define __pyx_n_u_CURLOPT_SSL_VERIFYSTATUS __pyx_string_tab[701]
-#define __pyx_n_u_CURLOPT_STDERR __pyx_string_tab[702]
-#define __pyx_n_u_CURLOPT_STREAM_DEPENDS __pyx_string_tab[703]
-#define __pyx_n_u_CURLOPT_STREAM_DEPENDS_E __pyx_string_tab[704]
-#define __pyx_n_u_CURLOPT_STREAM_EXCLUSIVE __pyx_string_tab[705]
-#define __pyx_n_u_CURLOPT_STREAM_WEIGHT __pyx_string_tab[706]
-#define __pyx_n_u_CURLOPT_SUPPRESS_CONNECT_HEADERS __pyx_string_tab[707]
-#define __pyx_n_u_CURLOPT_TCP_FASTOPEN __pyx_string_tab[708]
-#define __pyx_n_u_CURLOPT_TCP_KEEPALIVE __pyx_string_tab[709]
-#define __pyx_n_u_CURLOPT_TCP_KEEPCNT __pyx_string_tab[710]
-#define __pyx_n_u_CURLOPT_TCP_KEEPIDLE __pyx_string_tab[711]
-#define __pyx_n_u_CURLOPT_TCP_KEEPINTVL __pyx_string_tab[712]
-#define __pyx_n_u_CURLOPT_TCP_NODELAY __pyx_string_tab[713]
-#define __pyx_n_u_CURLOPT_TELNETOPTIONS __pyx_string_tab[714]
-#define __pyx_n_u_CURLOPT_TFTP_BLKSIZE __pyx_string_tab[715]
-#define __pyx_n_u_CURLOPT_TFTP_NO_OPTIONS __pyx_string_tab[716]
-#define __pyx_n_u_CURLOPT_TIMECONDITION __pyx_string_tab[717]
-#define __pyx_n_u_CURLOPT_TIMEOUT __pyx_string_tab[718]
-#define __pyx_n_u_CURLOPT_TIMEOUT_MS __pyx_string_tab[719]
-#define __pyx_n_u_CURLOPT_TIMEVALUE __pyx_string_tab[720]
-#define __pyx_n_u_CURLOPT_TIMEVALUE_LARGE __pyx_string_tab[721]
-#define __pyx_n_u_CURLOPT_TLS13_CIPHERS __pyx_string_tab[722]
-#define __pyx_n_u_CURLOPT_TLSAUTH_PASSWORD __pyx_string_tab[723]
-#define __pyx_n_u_CURLOPT_TLSAUTH_TYPE __pyx_string_tab[724]
-#define __pyx_n_u_CURLOPT_TLSAUTH_USERNAME __pyx_string_tab[725]
-#define __pyx_n_u_CURLOPT_TLS_DELEGATED_CREDENTIAL __pyx_string_tab[726]
-#define __pyx_n_u_CURLOPT_TLS_EXTENSION_ORDER __pyx_string_tab[727]
-#define __pyx_n_u_CURLOPT_TLS_GREASE __pyx_string_tab[728]
-#define __pyx_n_u_CURLOPT_TLS_GREASE_SIGALGS __pyx_string_tab[729]
-#define __pyx_n_u_CURLOPT_TLS_KEY_SHARES_LIMIT __pyx_string_tab[730]
-#define __pyx_n_u_CURLOPT_TLS_KEY_USAGE_NO_CHECK __pyx_string_tab[731]
-#define __pyx_n_u_CURLOPT_TLS_RECORD_SIZE_LIMIT __pyx_string_tab[732]
-#define __pyx_n_u_CURLOPT_TLS_SIGNED_CERT_TIMESTAM __pyx_string_tab[733]
-#define __pyx_n_u_CURLOPT_TLS_STATUS_REQUEST __pyx_string_tab[734]
-#define __pyx_n_u_CURLOPT_TLS_TRUST_ANCHORS __pyx_string_tab[735]
-#define __pyx_n_u_CURLOPT_TLS_USE_NEW_ALPS_CODEPOI __pyx_string_tab[736]
-#define __pyx_n_u_CURLOPT_TRAILERDATA __pyx_string_tab[737]
-#define __pyx_n_u_CURLOPT_TRAILERFUNCTION __pyx_string_tab[738]
-#define __pyx_n_u_CURLOPT_TRANSFERTEXT __pyx_string_tab[739]
-#define __pyx_n_u_CURLOPT_TRANSFER_ENCODING __pyx_string_tab[740]
-#define __pyx_n_u_CURLOPT_UNIX_SOCKET_PATH __pyx_string_tab[741]
-#define __pyx_n_u_CURLOPT_UNRESTRICTED_AUTH __pyx_string_tab[742]
-#define __pyx_n_u_CURLOPT_UPKEEP_INTERVAL_MS __pyx_string_tab[743]
-#define __pyx_n_u_CURLOPT_UPLOAD __pyx_string_tab[744]
-#define __pyx_n_u_CURLOPT_UPLOAD_BUFFERSIZE __pyx_string_tab[745]
-#define __pyx_n_u_CURLOPT_UPLOAD_FLAGS __pyx_string_tab[746]
-#define __pyx_n_u_CURLOPT_URL __pyx_string_tab[747]
-#define __pyx_n_u_CURLOPT_USERAGENT __pyx_string_tab[748]
-#define __pyx_n_u_CURLOPT_USERNAME __pyx_string_tab[749]
-#define __pyx_n_u_CURLOPT_USERPWD __pyx_string_tab[750]
-#define __pyx_n_u_CURLOPT_USE_SSL __pyx_string_tab[751]
-#define __pyx_n_u_CURLOPT_VERBOSE __pyx_string_tab[752]
-#define __pyx_n_u_CURLOPT_WILDCARDMATCH __pyx_string_tab[753]
-#define __pyx_n_u_CURLOPT_WRITEDATA __pyx_string_tab[754]
-#define __pyx_n_u_CURLOPT_WRITEFUNCTION __pyx_string_tab[755]
-#define __pyx_n_u_CURLOPT_WRITEHEADER __pyx_string_tab[756]
-#define __pyx_n_u_CURLOPT_WRITEINFO __pyx_string_tab[757]
-#define __pyx_n_u_CURLOPT_WS_HTTPHEADER __pyx_string_tab[758]
-#define __pyx_n_u_CURLOPT_WS_HTTPHEADER_ORDER __pyx_string_tab[759]
-#define __pyx_n_u_CURLOPT_WS_OPTIONS __pyx_string_tab[760]
-#define __pyx_n_u_CURLOPT_WS_SSL_CERT_COMPRESSION __pyx_string_tab[761]
-#define __pyx_n_u_CURLOPT_WS_SSL_DISABLE_TICKET __pyx_string_tab[762]
-#define __pyx_n_u_CURLOPT_XFERINFODATA __pyx_string_tab[763]
-#define __pyx_n_u_CURLOPT_XFERINFOFUNCTION __pyx_string_tab[764]
-#define __pyx_n_u_CURLOPT_XOAUTH2_BEARER __pyx_string_tab[765]
-#define __pyx_n_u_CURLPAUSE_ALL __pyx_string_tab[766]
-#define __pyx_n_u_CURLPAUSE_CONT __pyx_string_tab[767]
-#define __pyx_n_u_CURLPAUSE_RECV __pyx_string_tab[768]
-#define __pyx_n_u_CURLPAUSE_RECV_CONT __pyx_string_tab[769]
-#define __pyx_n_u_CURLPAUSE_SEND __pyx_string_tab[770]
-#define __pyx_n_u_CURLPAUSE_SEND_CONT __pyx_string_tab[771]
-#define __pyx_n_u_CURLPIPE_HTTP1 __pyx_string_tab[772]
-#define __pyx_n_u_CURLPIPE_MULTIPLEX __pyx_string_tab[773]
-#define __pyx_n_u_CURLPIPE_NOTHING __pyx_string_tab[774]
-#define __pyx_n_u_CURLPROXY_HTTP __pyx_string_tab[775]
-#define __pyx_n_u_CURLPROXY_HTTPS __pyx_string_tab[776]
-#define __pyx_n_u_CURLPROXY_HTTPS2 __pyx_string_tab[777]
-#define __pyx_n_u_CURLPROXY_HTTPS3 __pyx_string_tab[778]
-#define __pyx_n_u_CURLPROXY_HTTP_1_0 __pyx_string_tab[779]
-#define __pyx_n_u_CURLPROXY_LAST __pyx_string_tab[780]
-#define __pyx_n_u_CURLPROXY_SOCKS4 __pyx_string_tab[781]
-#define __pyx_n_u_CURLPROXY_SOCKS4A __pyx_string_tab[782]
-#define __pyx_n_u_CURLPROXY_SOCKS5 __pyx_string_tab[783]
-#define __pyx_n_u_CURLPROXY_SOCKS5_HOSTNAME __pyx_string_tab[784]
-#define __pyx_n_u_CURLSHE_BAD_OPTION __pyx_string_tab[785]
-#define __pyx_n_u_CURLSHE_INVALID __pyx_string_tab[786]
-#define __pyx_n_u_CURLSHE_IN_USE __pyx_string_tab[787]
-#define __pyx_n_u_CURLSHE_LAST __pyx_string_tab[788]
-#define __pyx_n_u_CURLSHE_NOMEM __pyx_string_tab[789]
-#define __pyx_n_u_CURLSHE_NOT_BUILT_IN __pyx_string_tab[790]
-#define __pyx_n_u_CURLSHE_OK __pyx_string_tab[791]
-#define __pyx_n_u_CURLSHOPT_LAST __pyx_string_tab[792]
-#define __pyx_n_u_CURLSHOPT_LOCKFUNC __pyx_string_tab[793]
-#define __pyx_n_u_CURLSHOPT_NONE __pyx_string_tab[794]
-#define __pyx_n_u_CURLSHOPT_SHARE __pyx_string_tab[795]
-#define __pyx_n_u_CURLSHOPT_UNLOCKFUNC __pyx_string_tab[796]
-#define __pyx_n_u_CURLSHOPT_UNSHARE __pyx_string_tab[797]
-#define __pyx_n_u_CURLSHOPT_USERDATA __pyx_string_tab[798]
-#define __pyx_n_u_CURLSSH_AUTH_AGENT __pyx_string_tab[799]
-#define __pyx_n_u_CURLSSH_AUTH_ANY __pyx_string_tab[800]
-#define __pyx_n_u_CURLSSH_AUTH_DEFAULT __pyx_string_tab[801]
-#define __pyx_n_u_CURLSSH_AUTH_GSSAPI __pyx_string_tab[802]
-#define __pyx_n_u_CURLSSH_AUTH_HOST __pyx_string_tab[803]
-#define __pyx_n_u_CURLSSH_AUTH_KEYBOARD __pyx_string_tab[804]
-#define __pyx_n_u_CURLSSH_AUTH_NONE __pyx_string_tab[805]
-#define __pyx_n_u_CURLSSH_AUTH_PASSWORD __pyx_string_tab[806]
-#define __pyx_n_u_CURLSSH_AUTH_PUBLICKEY __pyx_string_tab[807]
-#define __pyx_n_u_CURLWS_BINARY __pyx_string_tab[808]
-#define __pyx_n_u_CURLWS_CLOSE __pyx_string_tab[809]
-#define __pyx_n_u_CURLWS_CONT __pyx_string_tab[810]
-#define __pyx_n_u_CURLWS_NOAUTOPONG __pyx_string_tab[811]
-#define __pyx_n_u_CURLWS_OFFSET __pyx_string_tab[812]
-#define __pyx_n_u_CURLWS_PERMESSAGE_DEFLATE __pyx_string_tab[813]
-#define __pyx_n_u_CURLWS_PING __pyx_string_tab[814]
-#define __pyx_n_u_CURLWS_PONG __pyx_string_tab[815]
-#define __pyx_n_u_CURLWS_RAW_MODE __pyx_string_tab[816]
-#define __pyx_n_u_CURLWS_TEXT __pyx_string_tab[817]
-#define __pyx_n_u_CURL_BLOB_COPY __pyx_string_tab[818]
-#define __pyx_n_u_CURL_BLOB_NOCOPY __pyx_string_tab[819]
-#define __pyx_n_u_CURL_CA_BUNDLE __pyx_string_tab[820]
-#define __pyx_n_u_CURL_CSELECT_ERR __pyx_string_tab[821]
-#define __pyx_n_u_CURL_CSELECT_IN __pyx_string_tab[822]
-#define __pyx_n_u_CURL_CSELECT_OUT __pyx_string_tab[823]
-#define __pyx_n_u_CURL_ERROR_SIZE __pyx_string_tab[824]
-#define __pyx_n_u_CURL_FNMATCHFUNC_FAIL __pyx_string_tab[825]
-#define __pyx_n_u_CURL_FNMATCHFUNC_MATCH __pyx_string_tab[826]
-#define __pyx_n_u_CURL_FNMATCHFUNC_NOMATCH __pyx_string_tab[827]
-#define __pyx_n_u_CURL_HTTP_VERSION_1_0 __pyx_string_tab[828]
-#define __pyx_n_u_CURL_HTTP_VERSION_1_1 __pyx_string_tab[829]
-#define __pyx_n_u_CURL_HTTP_VERSION_2 __pyx_string_tab[830]
-#define __pyx_n_u_CURL_HTTP_VERSION_2TLS __pyx_string_tab[831]
-#define __pyx_n_u_CURL_HTTP_VERSION_2_0 __pyx_string_tab[832]
-#define __pyx_n_u_CURL_HTTP_VERSION_2_PRIOR_KNOWLE __pyx_string_tab[833]
-#define __pyx_n_u_CURL_HTTP_VERSION_3 __pyx_string_tab[834]
-#define __pyx_n_u_CURL_HTTP_VERSION_3ONLY __pyx_string_tab[835]
-#define __pyx_n_u_CURL_HTTP_VERSION_LAST __pyx_string_tab[836]
-#define __pyx_n_u_CURL_HTTP_VERSION_NONE __pyx_string_tab[837]
-#define __pyx_n_u_CURL_IPRESOLVE_V4 __pyx_string_tab[838]
-#define __pyx_n_u_CURL_IPRESOLVE_V6 __pyx_string_tab[839]
-#define __pyx_n_u_CURL_IPRESOLVE_WHATEVER __pyx_string_tab[840]
-#define __pyx_n_u_CURL_LOCK_ACCESS_LAST __pyx_string_tab[841]
-#define __pyx_n_u_CURL_LOCK_ACCESS_NONE __pyx_string_tab[842]
-#define __pyx_n_u_CURL_LOCK_ACCESS_SHARED __pyx_string_tab[843]
-#define __pyx_n_u_CURL_LOCK_ACCESS_SINGLE __pyx_string_tab[844]
-#define __pyx_n_u_CURL_LOCK_DATA_CONNECT __pyx_string_tab[845]
-#define __pyx_n_u_CURL_LOCK_DATA_COOKIE __pyx_string_tab[846]
-#define __pyx_n_u_CURL_LOCK_DATA_DNS __pyx_string_tab[847]
-#define __pyx_n_u_CURL_LOCK_DATA_HSTS __pyx_string_tab[848]
-#define __pyx_n_u_CURL_LOCK_DATA_LAST __pyx_string_tab[849]
-#define __pyx_n_u_CURL_LOCK_DATA_NONE __pyx_string_tab[850]
-#define __pyx_n_u_CURL_LOCK_DATA_PSL __pyx_string_tab[851]
-#define __pyx_n_u_CURL_LOCK_DATA_SHARE __pyx_string_tab[852]
-#define __pyx_n_u_CURL_LOCK_DATA_SSL_SESSION __pyx_string_tab[853]
-#define __pyx_n_u_CURL_POLL_IN __pyx_string_tab[854]
-#define __pyx_n_u_CURL_POLL_INOUT __pyx_string_tab[855]
-#define __pyx_n_u_CURL_POLL_NONE __pyx_string_tab[856]
-#define __pyx_n_u_CURL_POLL_OUT __pyx_string_tab[857]
-#define __pyx_n_u_CURL_POLL_REMOVE __pyx_string_tab[858]
-#define __pyx_n_u_CURL_PREREQFUNC_ABORT __pyx_string_tab[859]
-#define __pyx_n_u_CURL_PREREQFUNC_OK __pyx_string_tab[860]
-#define __pyx_n_u_CURL_READFUNC_ABORT __pyx_string_tab[861]
-#define __pyx_n_u_CURL_READFUNC_PAUSE __pyx_string_tab[862]
-#define __pyx_n_u_CURL_SEEKFUNC_CANTSEEK __pyx_string_tab[863]
-#define __pyx_n_u_CURL_SEEKFUNC_FAIL __pyx_string_tab[864]
-#define __pyx_n_u_CURL_SEEKFUNC_OK __pyx_string_tab[865]
-#define __pyx_n_u_CURL_SOCKET_BAD __pyx_string_tab[866]
-#define __pyx_n_u_CURL_SOCKET_TIMEOUT __pyx_string_tab[867]
-#define __pyx_n_u_CURL_SSLVERSION_DEFAULT __pyx_string_tab[868]
-#define __pyx_n_u_CURL_SSLVERSION_LAST __pyx_string_tab[869]
-#define __pyx_n_u_CURL_SSLVERSION_MAX_DEFAULT __pyx_string_tab[870]
-#define __pyx_n_u_CURL_SSLVERSION_MAX_LAST __pyx_string_tab[871]
-#define __pyx_n_u_CURL_SSLVERSION_MAX_NONE __pyx_string_tab[872]
-#define __pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_0 __pyx_string_tab[873]
-#define __pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_1 __pyx_string_tab[874]
-#define __pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_2 __pyx_string_tab[875]
-#define __pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_3 __pyx_string_tab[876]
-#define __pyx_n_u_CURL_SSLVERSION_SSLv2 __pyx_string_tab[877]
-#define __pyx_n_u_CURL_SSLVERSION_SSLv3 __pyx_string_tab[878]
-#define __pyx_n_u_CURL_SSLVERSION_TLSv1 __pyx_string_tab[879]
-#define __pyx_n_u_CURL_SSLVERSION_TLSv1_0 __pyx_string_tab[880]
-#define __pyx_n_u_CURL_SSLVERSION_TLSv1_1 __pyx_string_tab[881]
-#define __pyx_n_u_CURL_SSLVERSION_TLSv1_2 __pyx_string_tab[882]
-#define __pyx_n_u_CURL_SSLVERSION_TLSv1_3 __pyx_string_tab[883]
-#define __pyx_n_u_CURL_TRAILERFUNC_ABORT __pyx_string_tab[884]
-#define __pyx_n_u_CURL_TRAILERFUNC_OK __pyx_string_tab[885]
-#define __pyx_n_u_CURL_WRITEFUNC_ERROR __pyx_string_tab[886]
-#define __pyx_n_u_CURL_WRITEFUNC_PAUSE __pyx_string_tab[887]
-#define __pyx_n_u_Callable __pyx_string_tab[888]
-#define __pyx_n_u_CancelledError __pyx_string_tab[889]
-#define __pyx_n_u_Condition __pyx_string_tab[890]
-#define __pyx_n_u_Curl __pyx_string_tab[891]
-#define __pyx_n_u_Curl___reduce_cython __pyx_string_tab[892]
-#define __pyx_n_u_Curl___setstate_cython __pyx_string_tab[893]
-#define __pyx_n_u_Curl__get_callback_exception __pyx_string_tab[894]
-#define __pyx_n_u_Curl_clean_handles_and_buffers __pyx_string_tab[895]
-#define __pyx_n_u_Curl_close __pyx_string_tab[896]
-#define __pyx_n_u_Curl_debug __pyx_string_tab[897]
-#define __pyx_n_u_Curl_duphandle __pyx_string_tab[898]
-#define __pyx_n_u_Curl_get_curl __pyx_string_tab[899]
-#define __pyx_n_u_Curl_get_reason_phrase __pyx_string_tab[900]
-#define __pyx_n_u_Curl_getinfo __pyx_string_tab[901]
-#define __pyx_n_u_Curl_impersonate __pyx_string_tab[902]
-#define __pyx_n_u_Curl_parse_cookie_headers __pyx_string_tab[903]
-#define __pyx_n_u_Curl_parse_status_line __pyx_string_tab[904]
-#define __pyx_n_u_Curl_pause __pyx_string_tab[905]
-#define __pyx_n_u_Curl_perform __pyx_string_tab[906]
-#define __pyx_n_u_Curl_reset __pyx_string_tab[907]
-#define __pyx_n_u_Curl_setopt __pyx_string_tab[908]
-#define __pyx_n_u_Curl_upkeep __pyx_string_tab[909]
-#define __pyx_n_u_Curl_version __pyx_string_tab[910]
-#define __pyx_n_u_Curl_ws_close __pyx_string_tab[911]
-#define __pyx_n_u_Curl_ws_meta __pyx_string_tab[912]
-#define __pyx_n_u_Curl_ws_recv __pyx_string_tab[913]
-#define __pyx_n_u_Curl_ws_send __pyx_string_tab[914]
-#define __pyx_n_u_CurlError __pyx_string_tab[915]
-#define __pyx_n_u_CurlError___init __pyx_string_tab[916]
-#define __pyx_n_u_CurlMime __pyx_string_tab[917]
-#define __pyx_n_u_CurlMime___reduce_cython __pyx_string_tab[918]
-#define __pyx_n_u_CurlMime___setstate_cython __pyx_string_tab[919]
-#define __pyx_n_u_CurlMime_addpart __pyx_string_tab[920]
-#define __pyx_n_u_CurlMime_attach __pyx_string_tab[921]
-#define __pyx_n_u_CurlMime_close __pyx_string_tab[922]
-#define __pyx_n_u_CurlMime_from_list __pyx_string_tab[923]
-#define __pyx_n_u_CurlShare __pyx_string_tab[924]
-#define __pyx_n_u_CurlShare___reduce_cython __pyx_string_tab[925]
-#define __pyx_n_u_CurlShare___setstate_cython __pyx_string_tab[926]
-#define __pyx_n_u_CurlShare__cleanup __pyx_string_tab[927]
-#define __pyx_n_u_CurlShare__setopt __pyx_string_tab[928]
-#define __pyx_n_u_CurlShare_close __pyx_string_tab[929]
-#define __pyx_n_u_CurlShare_get_curl_share __pyx_string_tab[930]
-#define __pyx_n_u_CurlShare_share __pyx_string_tab[931]
-#define __pyx_n_u_CurlShare_unshare __pyx_string_tab[932]
-#define __pyx_n_u_CurlWarning __pyx_string_tab[933]
-#define __pyx_n_u_DEFAULT_CACERT __pyx_string_tab[934]
-#define __pyx_n_u_DEFAULT_CACERT_NO_ENV __pyx_string_tab[935]
-#define __pyx_n_u_EBADF __pyx_string_tab[936]
-#define __pyx_n_u_Ellipsis __pyx_string_tab[937]
-#define __pyx_n_u_Lock __pyx_string_tab[938]
-#define __pyx_n_u_MAX_SHOW_BYTES __pyx_string_tab[939]
-#define __pyx_n_u_MY_ATTRIBUTES __pyx_string_tab[940]
-#define __pyx_n_u_None __pyx_string_tab[941]
-#define __pyx_n_u_Optional __pyx_string_tab[942]
-#define __pyx_n_u_PREFIXES __pyx_string_tab[943]
-#define __pyx_n_u_PROACTOR_WARNING __pyx_string_tab[944]
-#define __pyx_n_u_Path __pyx_string_tab[945]
-#define __pyx_n_u_ProactorEventLoop __pyx_string_tab[946]
-#define __pyx_n_u_Protocol __pyx_string_tab[947]
-#define __pyx_n_u_REASON_PHRASE_RE __pyx_string_tab[948]
-#define __pyx_n_u_REQUESTS_CA_BUNDLE __pyx_string_tab[949]
-#define __pyx_n_u_SSL_CERT_FILE __pyx_string_tab[950]
-#define __pyx_n_u_STATUS_LINE_RE __pyx_string_tab[951]
-#define __pyx_n_u_SelectorThread __pyx_string_tab[952]
-#define __pyx_n_u_SelectorThread___init __pyx_string_tab[953]
-#define __pyx_n_u_SelectorThread___init___locals_l __pyx_string_tab[954]
-#define __pyx_n_u_SelectorThread___init___locals_t __pyx_string_tab[955]
-#define __pyx_n_u_SelectorThread__consume_waker __pyx_string_tab[956]
-#define __pyx_n_u_SelectorThread__handle_event __pyx_string_tab[957]
-#define __pyx_n_u_SelectorThread__handle_select __pyx_string_tab[958]
-#define __pyx_n_u_SelectorThread__run_select __pyx_string_tab[959]
-#define __pyx_n_u_SelectorThread__start_select __pyx_string_tab[960]
-#define __pyx_n_u_SelectorThread__thread_manager __pyx_string_tab[961]
-#define __pyx_n_u_SelectorThread__wake_selector __pyx_string_tab[962]
-#define __pyx_n_u_SelectorThread_add_reader __pyx_string_tab[963]
-#define __pyx_n_u_SelectorThread_add_writer __pyx_string_tab[964]
-#define __pyx_n_u_SelectorThread_close __pyx_string_tab[965]
-#define __pyx_n_u_SelectorThread_remove_reader __pyx_string_tab[966]
-#define __pyx_n_u_SelectorThread_remove_writer __pyx_string_tab[967]
-#define __pyx_n_u_Sequence __pyx_string_tab[968]
-#define __pyx_n_u_SimpleCookie __pyx_string_tab[969]
-#define __pyx_n_u_Thread __pyx_string_tab[970]
-#define __pyx_n_u_TypeVar __pyx_string_tab[971]
-#define __pyx_n_u_Union __pyx_string_tab[972]
-#define __pyx_n_u_View_MemoryView __pyx_string_tab[973]
-#define __pyx_n_u_WSAENOTSOCK __pyx_string_tab[974]
-#define __pyx_n_u_WSFrame __pyx_string_tab[975]
-#define __pyx_n_u_WSFrame___reduce_cython __pyx_string_tab[976]
-#define __pyx_n_u_WSFrame___setstate_cython __pyx_string_tab[977]
-#define __pyx_n_u_WS_RECV __pyx_string_tab[978]
-#define __pyx_n_u_WS_SEND __pyx_string_tab[979]
-#define __pyx_n_u_WeakKeyDictionary __pyx_string_tab[980]
-#define __pyx_n_u_WeakSet __pyx_string_tab[981]
-#define __pyx_n_u__15 __pyx_string_tab[982]
-#define __pyx_n_u_CallbackContext __pyx_string_tab[983]
-#define __pyx_n_u_CallbackContext___reduce_cython __pyx_string_tab[984]
-#define __pyx_n_u_CallbackContext___setstate_cyth __pyx_string_tab[985]
-#define __pyx_n_u_FileDescriptorLike __pyx_string_tab[986]
-#define __pyx_n_u_HasFileno __pyx_string_tab[987]
-#define __pyx_n_u_HasFileno_fileno __pyx_string_tab[988]
-#define __pyx_n_u_StreamBody __pyx_string_tab[989]
-#define __pyx_n_u_StreamBody___reduce_cython __pyx_string_tab[990]
-#define __pyx_n_u_StreamBody___setstate_cython __pyx_string_tab[991]
-#define __pyx_n_u_StreamBody__poll __pyx_string_tab[992]
-#define __pyx_n_u_StreamBody__poll_interval_ms __pyx_string_tab[993]
-#define __pyx_n_u_StreamBody_close __pyx_string_tab[994]
-#define __pyx_n_u_StreamBody_read __pyx_string_tab[995]
-#define __pyx_n_u_StreamBody_start __pyx_string_tab[996]
-#define __pyx_n_u_StreamBody_write __pyx_string_tab[997]
-#define __pyx_n_u_T __pyx_string_tab[998]
-#define __pyx_n_u_Pyx_PyDict_NextRef __pyx_string_tab[999]
-#define __pyx_n_u_anext __pyx_string_tab[1000]
-#define __pyx_n_u_annotate __pyx_string_tab[1001]
-#define __pyx_n_u_await __pyx_string_tab[1002]
-#define __pyx_n_u_class __pyx_string_tab[1003]
-#define __pyx_n_u_class_getitem __pyx_string_tab[1004]
-#define __pyx_n_u_dict __pyx_string_tab[1005]
-#define __pyx_n_u_doc __pyx_string_tab[1006]
-#define __pyx_n_u_enter __pyx_string_tab[1007]
-#define __pyx_n_u_exit __pyx_string_tab[1008]
-#define __pyx_n_u_func __pyx_string_tab[1009]
-#define __pyx_n_u_getattribute __pyx_string_tab[1010]
-#define __pyx_n_u_getstate __pyx_string_tab[1011]
-#define __pyx_n_u_import __pyx_string_tab[1012]
-#define __pyx_n_u_init __pyx_string_tab[1013]
-#define __pyx_n_u_main __pyx_string_tab[1014]
-#define __pyx_n_u_metaclass __pyx_string_tab[1015]
-#define __pyx_n_u_module __pyx_string_tab[1016]
-#define __pyx_n_u_mro_entries __pyx_string_tab[1017]
-#define __pyx_n_u_name_2 __pyx_string_tab[1018]
-#define __pyx_n_u_new __pyx_string_tab[1019]
-#define __pyx_n_u_prepare __pyx_string_tab[1020]
-#define __pyx_n_u_pyx_checksum __pyx_string_tab[1021]
-#define __pyx_n_u_pyx_result __pyx_string_tab[1022]
-#define __pyx_n_u_pyx_state __pyx_string_tab[1023]
-#define __pyx_n_u_pyx_type __pyx_string_tab[1024]
-#define __pyx_n_u_pyx_unpickle_Enum __pyx_string_tab[1025]
-#define __pyx_n_u_pyx_unpickle__CallbackContext __pyx_string_tab[1026]
-#define __pyx_n_u_pyx_vtable __pyx_string_tab[1027]
-#define __pyx_n_u_qualname __pyx_string_tab[1028]
-#define __pyx_n_u_reduce __pyx_string_tab[1029]
-#define __pyx_n_u_reduce_cython __pyx_string_tab[1030]
-#define __pyx_n_u_reduce_ex __pyx_string_tab[1031]
-#define __pyx_n_u_set_name __pyx_string_tab[1032]
-#define __pyx_n_u_setstate __pyx_string_tab[1033]
-#define __pyx_n_u_setstate_cython __pyx_string_tab[1034]
-#define __pyx_n_u_test __pyx_string_tab[1035]
-#define __pyx_n_u_atexit_callback __pyx_string_tab[1036]
-#define __pyx_n_u_check_error __pyx_string_tab[1037]
-#define __pyx_n_u_cleanup __pyx_string_tab[1038]
-#define __pyx_n_u_close_selector_and_loop __pyx_string_tab[1039]
-#define __pyx_n_u_closed __pyx_string_tab[1040]
-#define __pyx_n_u_closing_selector __pyx_string_tab[1041]
-#define __pyx_n_u_consume_waker __pyx_string_tab[1042]
-#define __pyx_n_u_default_cacert __pyx_string_tab[1043]
-#define __pyx_n_u_dict_2 __pyx_string_tab[1044]
-#define __pyx_n_u_force_timeout __pyx_string_tab[1045]
-#define __pyx_n_u_get_callback_exception __pyx_string_tab[1046]
-#define __pyx_n_u_handle_event __pyx_string_tab[1047]
-#define __pyx_n_u_handle_select __pyx_string_tab[1048]
-#define __pyx_n_u_is_coroutine __pyx_string_tab[1049]
-#define __pyx_n_u_poll __pyx_string_tab[1050]
-#define __pyx_n_u_poll_interval_ms __pyx_string_tab[1051]
-#define __pyx_n_u_readers __pyx_string_tab[1052]
-#define __pyx_n_u_real_loop_2 __pyx_string_tab[1053]
-#define __pyx_n_u_run_select __pyx_string_tab[1054]
-#define __pyx_n_u_select_args __pyx_string_tab[1055]
-#define __pyx_n_u_select_cond __pyx_string_tab[1056]
-#define __pyx_n_u_selector __pyx_string_tab[1057]
-#define __pyx_n_u_selector_loops __pyx_string_tab[1058]
-#define __pyx_n_u_selectors __pyx_string_tab[1059]
-#define __pyx_n_u_setopt_2 __pyx_string_tab[1060]
-#define __pyx_n_u_start_select __pyx_string_tab[1061]
-#define __pyx_n_u_thread __pyx_string_tab[1062]
-#define __pyx_n_u_thread_manager __pyx_string_tab[1063]
-#define __pyx_n_u_thread_manager_handle __pyx_string_tab[1064]
-#define __pyx_n_u_wake_selector __pyx_string_tab[1065]
-#define __pyx_n_u_waker_r __pyx_string_tab[1066]
-#define __pyx_n_u_waker_w __pyx_string_tab[1067]
-#define __pyx_n_u_writers __pyx_string_tab[1068]
-#define __pyx_n_u_a __pyx_string_tab[1069]
-#define __pyx_n_u_abc __pyx_string_tab[1070]
-#define __pyx_n_u_acquire __pyx_string_tab[1071]
-#define __pyx_n_u_action __pyx_string_tab[1072]
-#define __pyx_n_u_add __pyx_string_tab[1073]
-#define __pyx_n_u_add_handle __pyx_string_tab[1074]
-#define __pyx_n_u_add_reader __pyx_string_tab[1075]
-#define __pyx_n_u_add_writer __pyx_string_tab[1076]
-#define __pyx_n_u_addpart __pyx_string_tab[1077]
-#define __pyx_n_u_allocate_buffer __pyx_string_tab[1078]
-#define __pyx_n_u_append __pyx_string_tab[1079]
-#define __pyx_n_u_args __pyx_string_tab[1080]
-#define __pyx_n_u_asyncio __pyx_string_tab[1081]
-#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[1082]
-#define __pyx_n_u_asyncio_loop __pyx_string_tab[1083]
-#define __pyx_n_u_atexit __pyx_string_tab[1084]
-#define __pyx_n_u_attach __pyx_string_tab[1085]
-#define __pyx_n_u_backslashreplace __pyx_string_tab[1086]
-#define __pyx_n_u_base __pyx_string_tab[1087]
-#define __pyx_n_u_bool __pyx_string_tab[1088]
-#define __pyx_n_u_byte __pyx_string_tab[1089]
-#define __pyx_n_u_bytes_2 __pyx_string_tab[1090]
-#define __pyx_n_u_bytes_to_hex_locals_genexpr __pyx_string_tab[1091]
-#define __pyx_n_u_c __pyx_string_tab[1092]
-#define __pyx_n_u_c_value __pyx_string_tab[1093]
-#define __pyx_n_u_cacert __pyx_string_tab[1094]
-#define __pyx_n_u_cafile __pyx_string_tab[1095]
-#define __pyx_n_u_call_later __pyx_string_tab[1096]
-#define __pyx_n_u_call_soon __pyx_string_tab[1097]
-#define __pyx_n_u_call_soon_threadsafe __pyx_string_tab[1098]
-#define __pyx_n_u_callback __pyx_string_tab[1099]
-#define __pyx_n_u_cancel __pyx_string_tab[1100]
-#define __pyx_n_u_cancelled __pyx_string_tab[1101]
-#define __pyx_n_u_category __pyx_string_tab[1102]
-#define __pyx_n_u_cb_map __pyx_string_tab[1103]
-#define __pyx_n_u_certifi __pyx_string_tab[1104]
-#define __pyx_n_u_check_multi_error __pyx_string_tab[1105]
-#define __pyx_n_u_chunk __pyx_string_tab[1106]
-#define __pyx_n_u_clean_handles_and_buffers __pyx_string_tab[1107]
-#define __pyx_n_u_clear __pyx_string_tab[1108]
-#define __pyx_n_u_clear_headers __pyx_string_tab[1109]
-#define __pyx_n_u_clear_resolve __pyx_string_tab[1110]
-#define __pyx_n_u_cline_in_traceback __pyx_string_tab[1111]
-#define __pyx_n_u_close __pyx_string_tab[1112]
-#define __pyx_n_u_cls __pyx_string_tab[1113]
-#define __pyx_n_u_code __pyx_string_tab[1114]
-#define __pyx_n_u_collections __pyx_string_tab[1115]
-#define __pyx_n_u_collections_abc __pyx_string_tab[1116]
-#define __pyx_n_u_compile __pyx_string_tab[1117]
-#define __pyx_n_u_config_warnings __pyx_string_tab[1118]
-#define __pyx_n_u_connect __pyx_string_tab[1119]
-#define __pyx_n_u_content_type __pyx_string_tab[1120]
-#define __pyx_n_u_contextlib __pyx_string_tab[1121]
-#define __pyx_n_u_cookie __pyx_string_tab[1122]
-#define __pyx_n_u_count __pyx_string_tab[1123]
-#define __pyx_n_u_create_future __pyx_string_tab[1124]
-#define __pyx_n_u_create_task __pyx_string_tab[1125]
-#define __pyx_n_u_curl_3 __pyx_string_tab[1126]
-#define __pyx_n_u_curl_2 __pyx_string_tab[1127]
-#define __pyx_n_u_cycurl__curl __pyx_string_tab[1128]
-#define __pyx_n_u_daemon __pyx_string_tab[1129]
-#define __pyx_n_u_data __pyx_string_tab[1130]
-#define __pyx_n_u_debug __pyx_string_tab[1131]
-#define __pyx_n_u_debug_function_default __pyx_string_tab[1132]
-#define __pyx_n_u_decode __pyx_string_tab[1133]
-#define __pyx_n_u_default __pyx_string_tab[1134]
-#define __pyx_n_u_default_headers __pyx_string_tab[1135]
-#define __pyx_n_u_deque __pyx_string_tab[1136]
-#define __pyx_n_u_discard __pyx_string_tab[1137]
-#define __pyx_n_u_dns __pyx_string_tab[1138]
-#define __pyx_n_u_done __pyx_string_tab[1139]
-#define __pyx_n_u_dtype_is_object __pyx_string_tab[1140]
-#define __pyx_n_u_duphandle __pyx_string_tab[1141]
-#define __pyx_n_u_e __pyx_string_tab[1142]
-#define __pyx_n_u_encode __pyx_string_tab[1143]
-#define __pyx_n_u_enumerate __pyx_string_tab[1144]
-#define __pyx_n_u_environ __pyx_string_tab[1145]
-#define __pyx_n_u_errcode __pyx_string_tab[1146]
-#define __pyx_n_u_errmsg __pyx_string_tab[1147]
-#define __pyx_n_u_errno __pyx_string_tab[1148]
-#define __pyx_n_u_error __pyx_string_tab[1149]
-#define __pyx_n_u_errors __pyx_string_tab[1150]
-#define __pyx_n_u_ev_bitmask __pyx_string_tab[1151]
-#define __pyx_n_u_exception __pyx_string_tab[1152]
-#define __pyx_n_u_exists __pyx_string_tab[1153]
-#define __pyx_n_u_fd __pyx_string_tab[1154]
-#define __pyx_n_u_file __pyx_string_tab[1155]
-#define __pyx_n_u_filename __pyx_string_tab[1156]
-#define __pyx_n_u_fileno __pyx_string_tab[1157]
-#define __pyx_n_u_files __pyx_string_tab[1158]
-#define __pyx_n_u_flags __pyx_string_tab[1159]
-#define __pyx_n_u_form __pyx_string_tab[1160]
-#define __pyx_n_u_format __pyx_string_tab[1161]
-#define __pyx_n_u_fortran __pyx_string_tab[1162]
-#define __pyx_n_u_frame __pyx_string_tab[1163]
-#define __pyx_n_u_from_list __pyx_string_tab[1164]
-#define __pyx_n_u_functools __pyx_string_tab[1165]
-#define __pyx_n_u_future __pyx_string_tab[1166]
-#define __pyx_n_u_genexpr __pyx_string_tab[1167]
-#define __pyx_n_u_get __pyx_string_tab[1168]
-#define __pyx_n_u_get_curl __pyx_string_tab[1169]
-#define __pyx_n_u_get_curl_share __pyx_string_tab[1170]
-#define __pyx_n_u_get_default_verify_paths __pyx_string_tab[1171]
-#define __pyx_n_u_get_reason_phrase __pyx_string_tab[1172]
-#define __pyx_n_u_get_running_loop __pyx_string_tab[1173]
-#define __pyx_n_u_get_selector __pyx_string_tab[1174]
-#define __pyx_n_u_get_selector_locals__close_selec __pyx_string_tab[1175]
-#define __pyx_n_u_getinfo_2 __pyx_string_tab[1176]
-#define __pyx_n_u_getpreferredencoding __pyx_string_tab[1177]
-#define __pyx_n_u_group __pyx_string_tab[1178]
-#define __pyx_n_u_handle __pyx_string_tab[1179]
-#define __pyx_n_u_header __pyx_string_tab[1180]
-#define __pyx_n_u_headers __pyx_string_tab[1181]
-#define __pyx_n_u_hex_str __pyx_string_tab[1182]
-#define __pyx_n_u_http_cookies __pyx_string_tab[1183]
-#define __pyx_n_u_http_version __pyx_string_tab[1184]
-#define __pyx_n_u_id __pyx_string_tab[1185]
-#define __pyx_n_u_ignore __pyx_string_tab[1186]
-#define __pyx_n_u_impersonate __pyx_string_tab[1187]
-#define __pyx_n_u_index __pyx_string_tab[1188]
-#define __pyx_n_u_int __pyx_string_tab[1189]
-#define __pyx_n_u_intval __pyx_string_tab[1190]
-#define __pyx_n_u_is_pro __pyx_string_tab[1191]
-#define __pyx_n_u_items __pyx_string_tab[1192]
-#define __pyx_n_u_itemsize __pyx_string_tab[1193]
-#define __pyx_n_u_join __pyx_string_tab[1194]
-#define __pyx_n_u_keys __pyx_string_tab[1195]
-#define __pyx_n_u_kwargs __pyx_string_tab[1196]
-#define __pyx_n_u_load __pyx_string_tab[1197]
-#define __pyx_n_u_local_path __pyx_string_tab[1198]
-#define __pyx_n_u_locale __pyx_string_tab[1199]
-#define __pyx_n_u_longval __pyx_string_tab[1200]
-#define __pyx_n_u_loop __pyx_string_tab[1201]
-#define __pyx_n_u_loop_close __pyx_string_tab[1202]
-#define __pyx_n_u_lower __pyx_string_tab[1203]
-#define __pyx_n_u_m __pyx_string_tab[1204]
-#define __pyx_n_u_match __pyx_string_tab[1205]
-#define __pyx_n_u_max_chunks __pyx_string_tab[1206]
-#define __pyx_n_u_memview __pyx_string_tab[1207]
-#define __pyx_n_u_message __pyx_string_tab[1208]
-#define __pyx_n_u_mode __pyx_string_tab[1209]
-#define __pyx_n_u_msg __pyx_string_tab[1210]
-#define __pyx_n_u_name __pyx_string_tab[1211]
-#define __pyx_n_u_ndim __pyx_string_tab[1212]
-#define __pyx_n_u_next __pyx_string_tab[1213]
-#define __pyx_n_u_notify __pyx_string_tab[1214]
-#define __pyx_n_u_numfds __pyx_string_tab[1215]
-#define __pyx_n_u_obj __pyx_string_tab[1216]
-#define __pyx_n_u_on __pyx_string_tab[1217]
-#define __pyx_n_u_openssl_cafile __pyx_string_tab[1218]
-#define __pyx_n_u_option __pyx_string_tab[1219]
-#define __pyx_n_u_os __pyx_string_tab[1220]
-#define __pyx_n_u_pack __pyx_string_tab[1221]
-#define __pyx_n_u_parse_cookie_headers __pyx_string_tab[1222]
-#define __pyx_n_u_parse_status_line __pyx_string_tab[1223]
-#define __pyx_n_u_partial __pyx_string_tab[1224]
-#define __pyx_n_u_path __pyx_string_tab[1225]
-#define __pyx_n_u_pathlib __pyx_string_tab[1226]
-#define __pyx_n_u_pause __pyx_string_tab[1227]
-#define __pyx_n_u_payload __pyx_string_tab[1228]
-#define __pyx_n_u_perform __pyx_string_tab[1229]
-#define __pyx_n_u_platform __pyx_string_tab[1230]
-#define __pyx_n_u_poll_2 __pyx_string_tab[1231]
-#define __pyx_n_u_pop __pyx_string_tab[1232]
-#define __pyx_n_u_popleft __pyx_string_tab[1233]
-#define __pyx_n_u_postfix __pyx_string_tab[1234]
-#define __pyx_n_u_prefix __pyx_string_tab[1235]
-#define __pyx_n_u_print __pyx_string_tab[1236]
-#define __pyx_n_u_process_data __pyx_string_tab[1237]
-#define __pyx_n_u_r __pyx_string_tab[1238]
-#define __pyx_n_u_re __pyx_string_tab[1239]
-#define __pyx_n_u_read __pyx_string_tab[1240]
-#define __pyx_n_u_real_loop __pyx_string_tab[1241]
-#define __pyx_n_u_reason __pyx_string_tab[1242]
-#define __pyx_n_u_recv __pyx_string_tab[1243]
-#define __pyx_n_u_register __pyx_string_tab[1244]
-#define __pyx_n_u_release __pyx_string_tab[1245]
-#define __pyx_n_u_remove_handle __pyx_string_tab[1246]
-#define __pyx_n_u_remove_reader __pyx_string_tab[1247]
-#define __pyx_n_u_remove_writer __pyx_string_tab[1248]
-#define __pyx_n_u_reset __pyx_string_tab[1249]
-#define __pyx_n_u_result __pyx_string_tab[1250]
-#define __pyx_n_u_return __pyx_string_tab[1251]
-#define __pyx_n_u_rs __pyx_string_tab[1252]
-#define __pyx_n_u_run_blocking __pyx_string_tab[1253]
-#define __pyx_n_u_seek __pyx_string_tab[1254]
-#define __pyx_n_u_select __pyx_string_tab[1255]
-#define __pyx_n_u_selector_loop __pyx_string_tab[1256]
-#define __pyx_n_u_self __pyx_string_tab[1257]
-#define __pyx_n_u_send __pyx_string_tab[1258]
-#define __pyx_n_u_set_exception __pyx_string_tab[1259]
-#define __pyx_n_u_set_result __pyx_string_tab[1260]
-#define __pyx_n_u_setblocking __pyx_string_tab[1261]
-#define __pyx_n_u_setdefault __pyx_string_tab[1262]
-#define __pyx_n_u_setopt_3 __pyx_string_tab[1263]
-#define __pyx_n_u_shape __pyx_string_tab[1264]
-#define __pyx_n_u_share __pyx_string_tab[1265]
-#define __pyx_n_u_simplefilter __pyx_string_tab[1266]
-#define __pyx_n_u_size __pyx_string_tab[1267]
-#define __pyx_n_u_sleep __pyx_string_tab[1268]
-#define __pyx_n_u_socket __pyx_string_tab[1269]
-#define __pyx_n_u_socket_action __pyx_string_tab[1270]
-#define __pyx_n_u_socketpair __pyx_string_tab[1271]
-#define __pyx_n_u_sockfd __pyx_string_tab[1272]
-#define __pyx_n_u_ssl __pyx_string_tab[1273]
-#define __pyx_n_u_ssl_session __pyx_string_tab[1274]
-#define __pyx_n_u_stacklevel __pyx_string_tab[1275]
-#define __pyx_n_u_start __pyx_string_tab[1276]
-#define __pyx_n_u_startswith __pyx_string_tab[1277]
-#define __pyx_n_u_state __pyx_string_tab[1278]
-#define __pyx_n_u_staticmethod __pyx_string_tab[1279]
-#define __pyx_n_u_status_code __pyx_string_tab[1280]
-#define __pyx_n_u_status_line __pyx_string_tab[1281]
-#define __pyx_n_u_stderr __pyx_string_tab[1282]
-#define __pyx_n_u_step __pyx_string_tab[1283]
-#define __pyx_n_u_stop __pyx_string_tab[1284]
-#define __pyx_n_u_str __pyx_string_tab[1285]
-#define __pyx_n_u_strict __pyx_string_tab[1286]
-#define __pyx_n_u_struct __pyx_string_tab[1287]
-#define __pyx_n_u_super __pyx_string_tab[1288]
-#define __pyx_n_u_suppress __pyx_string_tab[1289]
-#define __pyx_n_u_sys __pyx_string_tab[1290]
-#define __pyx_n_u_target __pyx_string_tab[1291]
-#define __pyx_n_u_text __pyx_string_tab[1292]
-#define __pyx_n_u_thread_manager_anext __pyx_string_tab[1293]
-#define __pyx_n_u_threading __pyx_string_tab[1294]
-#define __pyx_n_u_throw __pyx_string_tab[1295]
-#define __pyx_n_u_timeout_ms __pyx_string_tab[1296]
-#define __pyx_n_u_to_error __pyx_string_tab[1297]
-#define __pyx_n_u_to_read __pyx_string_tab[1298]
-#define __pyx_n_u_to_write __pyx_string_tab[1299]
-#define __pyx_n_u_trust_env __pyx_string_tab[1300]
-#define __pyx_n_u_tuple __pyx_string_tab[1301]
-#define __pyx_n_u_type __pyx_string_tab[1302]
-#define __pyx_n_u_typing __pyx_string_tab[1303]
-#define __pyx_n_u_unpack __pyx_string_tab[1304]
-#define __pyx_n_u_unshare __pyx_string_tab[1305]
-#define __pyx_n_u_update __pyx_string_tab[1306]
-#define __pyx_n_u_upkeep __pyx_string_tab[1307]
-#define __pyx_n_u_use_setstate __pyx_string_tab[1308]
-#define __pyx_n_u_value __pyx_string_tab[1309]
-#define __pyx_n_u_value_type __pyx_string_tab[1310]
-#define __pyx_n_u_values __pyx_string_tab[1311]
-#define __pyx_n_u_version __pyx_string_tab[1312]
-#define __pyx_n_u_w __pyx_string_tab[1313]
-#define __pyx_n_u_wait __pyx_string_tab[1314]
-#define __pyx_n_u_warn __pyx_string_tab[1315]
-#define __pyx_n_u_warnings __pyx_string_tab[1316]
-#define __pyx_n_u_weakref __pyx_string_tab[1317]
-#define __pyx_n_u_where __pyx_string_tab[1318]
-#define __pyx_n_u_win __pyx_string_tab[1319]
-#define __pyx_n_u_win32 __pyx_string_tab[1320]
-#define __pyx_n_u_write __pyx_string_tab[1321]
-#define __pyx_n_u_ws __pyx_string_tab[1322]
-#define __pyx_n_u_ws_close __pyx_string_tab[1323]
-#define __pyx_n_u_ws_meta __pyx_string_tab[1324]
-#define __pyx_n_u_ws_recv __pyx_string_tab[1325]
-#define __pyx_n_u_ws_send __pyx_string_tab[1326]
-#define __pyx_n_u_x __pyx_string_tab[1327]
-#define __pyx_n_u_xs __pyx_string_tab[1328]
-#define __pyx_kp_b__8 __pyx_string_tab[1329]
-#define __pyx_kp_b_1_0 __pyx_string_tab[1330]
-#define __pyx_kp_b_1_1 __pyx_string_tab[1331]
-#define __pyx_kp_b_2_0 __pyx_string_tab[1332]
-#define __pyx_kp_b_HTTP_d_d_0_9_3_2 __pyx_string_tab[1333]
-#define __pyx_kp_b_HTTP_d_d_0_9_3 __pyx_string_tab[1334]
-#define __pyx_n_b_O __pyx_string_tab[1335]
-#define __pyx_n_b_a __pyx_string_tab[1336]
-#define __pyx_kp_b_set_cookie __pyx_string_tab[1337]
-#define __pyx_kp_b_iso88591_Q __pyx_string_tab[1338]
-#define __pyx_kp_b_iso88591_avQ __pyx_string_tab[1339]
-#define __pyx_kp_b_iso88591_xwa_7q_S_Qas_3d_q_1_A_a __pyx_string_tab[1340]
-#define __pyx_kp_b_iso88591_m1 __pyx_string_tab[1341]
-#define __pyx_kp_b_iso88591_q_0_kQR_81A_7_2_3FnTU_1 __pyx_string_tab[1342]
-#define __pyx_kp_b_iso88591_A_q_l_6_T_a_1_4z_S_Kwa_q_1_Qg_q __pyx_string_tab[1343]
-#define __pyx_kp_b_iso88591_A_4wc_1_q_A_q __pyx_string_tab[1344]
-#define __pyx_kp_b_iso88591_A_a __pyx_string_tab[1345]
-#define __pyx_kp_b_iso88591_A_AT_q __pyx_string_tab[1346]
-#define __pyx_kp_b_iso88591_A_A __pyx_string_tab[1347]
-#define __pyx_kp_b_iso88591_A_3_Q_iq __pyx_string_tab[1348]
-#define __pyx_kp_b_iso88591_A_1_E_as_a_E_as_a_N __pyx_string_tab[1349]
-#define __pyx_kp_b_iso88591_A_1_IQfIXQk_O1 __pyx_string_tab[1350]
-#define __pyx_kp_b_iso88591_A01_F_1_q_avWA __pyx_string_tab[1351]
-#define __pyx_kp_b_iso88591_A01_N_4q_Q_1F_3c_1_fAS_1_1_fAS_1 __pyx_string_tab[1352]
-#define __pyx_kp_b_iso88591_A_4t1_E_DMQ_N_81_4AT_1_9Cq_85_q __pyx_string_tab[1353]
-#define __pyx_kp_b_iso88591_A_G1 __pyx_string_tab[1354]
-#define __pyx_kp_b_iso88591_A_G5_G5_0 __pyx_string_tab[1355]
-#define __pyx_kp_b_iso88591_A_HE_1 __pyx_string_tab[1356]
-#define __pyx_kp_b_iso88591_A_HE_Q __pyx_string_tab[1357]
-#define __pyx_kp_b_iso88591_A_A_A_4q_AT_4z_A_AT_A __pyx_string_tab[1358]
-#define __pyx_kp_b_iso88591_A_q __pyx_string_tab[1359]
-#define __pyx_kp_b_iso88591_A_AT_vQ __pyx_string_tab[1360]
-#define __pyx_kp_b_iso88591_A_Q_7_z_q_Q_7_z_q_Q_7_z_q_Q_7_z __pyx_string_tab[1361]
-#define __pyx_kp_b_iso88591_A_T_Qa_7_d_S_D_j __pyx_string_tab[1362]
-#define __pyx_kp_b_iso88591_A_vQa __pyx_string_tab[1363]
-#define __pyx_kp_b_iso88591_A_t __pyx_string_tab[1364]
-#define __pyx_kp_b_iso88591_A_A_6_6_q_U_gQa_7_4_XQ_5_q_5QfG1 __pyx_string_tab[1365]
-#define __pyx_kp_b_iso88591_A_t4y_D_at1_5_q_1_Kq_O1_1 __pyx_string_tab[1366]
-#define __pyx_kp_b_iso88591_A_t1_q_A_q_Qd_6_LPQQR_1_Q_L_4q_a __pyx_string_tab[1367]
-#define __pyx_kp_b_iso88591_A_S_HA_1_q __pyx_string_tab[1368]
-#define __pyx_kp_b_iso88591_A_1D_HA __pyx_string_tab[1369]
-#define __pyx_kp_b_iso88591_A_Q_WBfBa_c_fA_gQa_1_Ya_gQa_7_at __pyx_string_tab[1370]
-#define __pyx_kp_b_iso88591_A_at1_t7_a_4s_1A_q_G1_oQfN_t3a_i __pyx_string_tab[1371]
-#define __pyx_kp_b_iso88591_A_4wc_1A_1_a_c_D_Zt9M_VST_4xwa_W __pyx_string_tab[1372]
-#define __pyx_kp_b_iso88591_A__A_0_Ye1_M_U_k_a_M_A_uA_Kq_q_q __pyx_string_tab[1373]
-#define __pyx_kp_b_iso88591_A_M_t9Ct83a_iq__A_a_t83a_k_q_IT __pyx_string_tab[1374]
-#define __pyx_kp_b_iso88591_A_t1_1_a_t1_at1_F __pyx_string_tab[1375]
-#define __pyx_kp_b_iso88591_A_t9A_5_q_5QfG1_1_AZuA __pyx_string_tab[1376]
-#define __pyx_kp_b_iso88591_A_4wc_1A_m1D_T_A_a_1_Qe1_wd_D0J __pyx_string_tab[1377]
-#define __pyx_kp_b_iso88591_A2_A_A_Q_7_A_4wc_y_1_q_Yc_Yc_Q_q __pyx_string_tab[1378]
-#define __pyx_kp_b_iso88591_d_q __pyx_string_tab[1379]
-#define __pyx_kp_b_iso88591__14 __pyx_string_tab[1380]
-#define __pyx_kp_b_iso88591_HD_q0DA __pyx_string_tab[1381]
-#define __pyx_kp_b_iso88591_a_2 __pyx_string_tab[1382]
-#define __pyx_kp_b_iso88591_D_q_Qk_Qj __pyx_string_tab[1383]
-#define __pyx_kp_b_iso88591_1 __pyx_string_tab[1384]
-#define __pyx_kp_b_iso88591_Q_WA_Qa_aq_4y_q_Q_6 __pyx_string_tab[1385]
-#define __pyx_kp_b_iso88591_Zq_Q_Q_Q_Q_Q_Q_Q_Q_XT_vW_V7_at2 __pyx_string_tab[1386]
-#define __pyx_kp_b_iso88591_1_q_Kq_1_2XT_uD_waq_q_s_1_X_xq __pyx_string_tab[1387]
-#define __pyx_kp_b_iso88591_a_t1_q_t1_t881_t4wd_a_Kq_E_uA_F __pyx_string_tab[1388]
-#define __pyx_kp_b_iso88591_q_4q_Q_WA_O1_4y_q_Q_xq_N_4q_IV1 __pyx_string_tab[1389]
-#define __pyx_kp_b_iso88591_q_JfA_KvQ __pyx_string_tab[1390]
-#define __pyx_kp_b_iso88591_q_2 __pyx_string_tab[1391]
-#define __pyx_kp_b_iso88591_Q_3at_S_A_1_q_HG1A_s_1 __pyx_string_tab[1392]
-#define __pyx_kp_b_iso88591_9_q __pyx_string_tab[1393]
-#define __pyx_kp_b_iso88591_E_q_Ry_xq_HA __pyx_string_tab[1394]
-#define __pyx_kp_b_iso88591_Q_Q_d_5_D_A_U_4q_t_D_A_D_V7_9Ja __pyx_string_tab[1395]
-#define __pyx_kp_b_iso88591_q_4_S_Qd_5_T_iuTU_WA __pyx_string_tab[1396]
-#define __pyx_kp_b_iso88591_4q_Qa_aq __pyx_string_tab[1397]
-#define __pyx_kp_b_iso88591_Qa_aq __pyx_string_tab[1398]
-#define __pyx_kp_b_iso88591_8_IQa_1_O1_q __pyx_string_tab[1399]
-#define __pyx_kp_b_iso88591_t_1A __pyx_string_tab[1400]
-#define __pyx_kp_b_iso88591_8_QfF_A_t81O1 __pyx_string_tab[1401]
-#define __pyx_kp_b_iso88591_N_M_q __pyx_string_tab[1402]
-#define __pyx_kp_b_iso88591_N_IZq_A_31_d_A_Kz_Q_Q_Kt_v_I_I __pyx_string_tab[1403]
-#define __pyx_kp_b_iso88591_A_1_Qa_4z_q_9NdRSST_1_Q_33MQa_I __pyx_string_tab[1404]
-#define __pyx_kp_b_iso88591_XQ_5_Q_5_1A_wat __pyx_string_tab[1405]
-#define __pyx_kp_b_iso88591_1_ivWJd_Qd_q __pyx_string_tab[1406]
-#define __pyx_kp_b_iso88591_a_4wc_1_at81_M_q_q __pyx_string_tab[1407]
-#define __pyx_kp_b_iso88591_K1_4wc_1_q_hnF __pyx_string_tab[1408]
-#define __pyx_kp_b_iso88591_4A_Q_Ja_vV2_e1F_4wa_q __pyx_string_tab[1409]
-#define __pyx_kp_b_iso88591_88SSaab_4wc_1A_O1_Q_Q_a_Qe1_1 __pyx_string_tab[1410]
-#define __pyx_kp_b_iso88591_DA_4wc_1_A_WBfBa_c_s_S_Ya_gQa_G __pyx_string_tab[1411]
-#define __pyx_kp_b_iso88591_FFaab_Q_a_Q_A_A_A_q_a_q_1_t_S_Q __pyx_string_tab[1412]
-#define __pyx_kp_b_iso88591_MQ_31D_UVVW_M_q __pyx_string_tab[1413]
-#define __pyx_kp_b_iso88591_4wc_1A_m1D_awat8SZZ_aaeeffjj_A __pyx_string_tab[1414]
-#define __pyx_kp_b_iso88591_q __pyx_string_tab[1415]
-#define __pyx_kp_b_iso88591_A __pyx_string_tab[1416]
+#define __pyx_n_u_CURLOPT_HTTPHEADER_ORDER_REDIREC __pyx_string_tab[509]
+#define __pyx_n_u_CURLOPT_HTTPPOST __pyx_string_tab[510]
+#define __pyx_n_u_CURLOPT_HTTPPROXYTUNNEL __pyx_string_tab[511]
+#define __pyx_n_u_CURLOPT_HTTPSIG_ALGORITHM __pyx_string_tab[512]
+#define __pyx_n_u_CURLOPT_HTTPSIG_HEADERS __pyx_string_tab[513]
+#define __pyx_n_u_CURLOPT_HTTPSIG_KEY __pyx_string_tab[514]
+#define __pyx_n_u_CURLOPT_HTTPSIG_KEYID __pyx_string_tab[515]
+#define __pyx_n_u_CURLOPT_HTTP_CONTENT_DECODING __pyx_string_tab[516]
+#define __pyx_n_u_CURLOPT_HTTP_TRANSFER_DECODING __pyx_string_tab[517]
+#define __pyx_n_u_CURLOPT_HTTP_VERSION __pyx_string_tab[518]
+#define __pyx_n_u_CURLOPT_IGNORE_CONTENT_LENGTH __pyx_string_tab[519]
+#define __pyx_n_u_CURLOPT_IMPERSONATE __pyx_string_tab[520]
+#define __pyx_n_u_CURLOPT_INFILE __pyx_string_tab[521]
+#define __pyx_n_u_CURLOPT_INFILESIZE __pyx_string_tab[522]
+#define __pyx_n_u_CURLOPT_INFILESIZE_LARGE __pyx_string_tab[523]
+#define __pyx_n_u_CURLOPT_INTERFACE __pyx_string_tab[524]
+#define __pyx_n_u_CURLOPT_INTERLEAVEDATA __pyx_string_tab[525]
+#define __pyx_n_u_CURLOPT_INTERLEAVEFUNCTION __pyx_string_tab[526]
+#define __pyx_n_u_CURLOPT_IOCTLDATA __pyx_string_tab[527]
+#define __pyx_n_u_CURLOPT_IOCTLFUNCTION __pyx_string_tab[528]
+#define __pyx_n_u_CURLOPT_IPRESOLVE __pyx_string_tab[529]
+#define __pyx_n_u_CURLOPT_ISSUERCERT __pyx_string_tab[530]
+#define __pyx_n_u_CURLOPT_ISSUERCERT_BLOB __pyx_string_tab[531]
+#define __pyx_n_u_CURLOPT_KEEP_SENDING_ON_ERROR __pyx_string_tab[532]
+#define __pyx_n_u_CURLOPT_KEYPASSWD __pyx_string_tab[533]
+#define __pyx_n_u_CURLOPT_KRB4LEVEL __pyx_string_tab[534]
+#define __pyx_n_u_CURLOPT_KRBLEVEL __pyx_string_tab[535]
+#define __pyx_n_u_CURLOPT_LOCALPORT __pyx_string_tab[536]
+#define __pyx_n_u_CURLOPT_LOCALPORTRANGE __pyx_string_tab[537]
+#define __pyx_n_u_CURLOPT_LOGIN_OPTIONS __pyx_string_tab[538]
+#define __pyx_n_u_CURLOPT_LOW_SPEED_LIMIT __pyx_string_tab[539]
+#define __pyx_n_u_CURLOPT_LOW_SPEED_TIME __pyx_string_tab[540]
+#define __pyx_n_u_CURLOPT_MAIL_AUTH __pyx_string_tab[541]
+#define __pyx_n_u_CURLOPT_MAIL_FROM __pyx_string_tab[542]
+#define __pyx_n_u_CURLOPT_MAIL_RCPT __pyx_string_tab[543]
+#define __pyx_n_u_CURLOPT_MAIL_RCPT_ALLLOWFAILS __pyx_string_tab[544]
+#define __pyx_n_u_CURLOPT_MAIL_RCPT_ALLOWFAILS __pyx_string_tab[545]
+#define __pyx_n_u_CURLOPT_MAXAGE_CONN __pyx_string_tab[546]
+#define __pyx_n_u_CURLOPT_MAXCONNECTS __pyx_string_tab[547]
+#define __pyx_n_u_CURLOPT_MAXFILESIZE __pyx_string_tab[548]
+#define __pyx_n_u_CURLOPT_MAXFILESIZE_LARGE __pyx_string_tab[549]
+#define __pyx_n_u_CURLOPT_MAXLIFETIME_CONN __pyx_string_tab[550]
+#define __pyx_n_u_CURLOPT_MAXREDIRS __pyx_string_tab[551]
+#define __pyx_n_u_CURLOPT_MAX_RECV_SPEED_LARGE __pyx_string_tab[552]
+#define __pyx_n_u_CURLOPT_MAX_SEND_SPEED_LARGE __pyx_string_tab[553]
+#define __pyx_n_u_CURLOPT_MIMEPOST __pyx_string_tab[554]
+#define __pyx_n_u_CURLOPT_MIME_OPTIONS __pyx_string_tab[555]
+#define __pyx_n_u_CURLOPT_NETRC __pyx_string_tab[556]
+#define __pyx_n_u_CURLOPT_NETRC_FILE __pyx_string_tab[557]
+#define __pyx_n_u_CURLOPT_NEW_DIRECTORY_PERMS __pyx_string_tab[558]
+#define __pyx_n_u_CURLOPT_NEW_FILE_PERMS __pyx_string_tab[559]
+#define __pyx_n_u_CURLOPT_NOBODY __pyx_string_tab[560]
+#define __pyx_n_u_CURLOPT_NOPROGRESS __pyx_string_tab[561]
+#define __pyx_n_u_CURLOPT_NOPROXY __pyx_string_tab[562]
+#define __pyx_n_u_CURLOPT_NOSIGNAL __pyx_string_tab[563]
+#define __pyx_n_u_CURLOPT_OBSOLETE40 __pyx_string_tab[564]
+#define __pyx_n_u_CURLOPT_OBSOLETE72 __pyx_string_tab[565]
+#define __pyx_n_u_CURLOPT_OPENSOCKETDATA __pyx_string_tab[566]
+#define __pyx_n_u_CURLOPT_OPENSOCKETFUNCTION __pyx_string_tab[567]
+#define __pyx_n_u_CURLOPT_PASSWORD __pyx_string_tab[568]
+#define __pyx_n_u_CURLOPT_PATH_AS_IS __pyx_string_tab[569]
+#define __pyx_n_u_CURLOPT_PINNEDPUBLICKEY __pyx_string_tab[570]
+#define __pyx_n_u_CURLOPT_PIPEWAIT __pyx_string_tab[571]
+#define __pyx_n_u_CURLOPT_PORT __pyx_string_tab[572]
+#define __pyx_n_u_CURLOPT_POST __pyx_string_tab[573]
+#define __pyx_n_u_CURLOPT_POST301 __pyx_string_tab[574]
+#define __pyx_n_u_CURLOPT_POSTFIELDS __pyx_string_tab[575]
+#define __pyx_n_u_CURLOPT_POSTFIELDSIZE __pyx_string_tab[576]
+#define __pyx_n_u_CURLOPT_POSTFIELDSIZE_LARGE __pyx_string_tab[577]
+#define __pyx_n_u_CURLOPT_POSTQUOTE __pyx_string_tab[578]
+#define __pyx_n_u_CURLOPT_POSTREDIR __pyx_string_tab[579]
+#define __pyx_n_u_CURLOPT_PREQUOTE __pyx_string_tab[580]
+#define __pyx_n_u_CURLOPT_PREREQDATA __pyx_string_tab[581]
+#define __pyx_n_u_CURLOPT_PREREQFUNCTION __pyx_string_tab[582]
+#define __pyx_n_u_CURLOPT_PRE_PROXY __pyx_string_tab[583]
+#define __pyx_n_u_CURLOPT_PRIVATE __pyx_string_tab[584]
+#define __pyx_n_u_CURLOPT_PROGRESSDATA __pyx_string_tab[585]
+#define __pyx_n_u_CURLOPT_PROGRESSFUNCTION __pyx_string_tab[586]
+#define __pyx_n_u_CURLOPT_PROTOCOLS __pyx_string_tab[587]
+#define __pyx_n_u_CURLOPT_PROTOCOLS_STR __pyx_string_tab[588]
+#define __pyx_n_u_CURLOPT_PROXY __pyx_string_tab[589]
+#define __pyx_n_u_CURLOPT_PROXYAUTH __pyx_string_tab[590]
+#define __pyx_n_u_CURLOPT_PROXYHEADER __pyx_string_tab[591]
+#define __pyx_n_u_CURLOPT_PROXYPASSWORD __pyx_string_tab[592]
+#define __pyx_n_u_CURLOPT_PROXYPORT __pyx_string_tab[593]
+#define __pyx_n_u_CURLOPT_PROXYTYPE __pyx_string_tab[594]
+#define __pyx_n_u_CURLOPT_PROXYUSERNAME __pyx_string_tab[595]
+#define __pyx_n_u_CURLOPT_PROXYUSERPWD __pyx_string_tab[596]
+#define __pyx_n_u_CURLOPT_PROXY_CAINFO __pyx_string_tab[597]
+#define __pyx_n_u_CURLOPT_PROXY_CAINFO_BLOB __pyx_string_tab[598]
+#define __pyx_n_u_CURLOPT_PROXY_CAPATH __pyx_string_tab[599]
+#define __pyx_n_u_CURLOPT_PROXY_CREDENTIAL_NO_REUS __pyx_string_tab[600]
+#define __pyx_n_u_CURLOPT_PROXY_CRLFILE __pyx_string_tab[601]
+#define __pyx_n_u_CURLOPT_PROXY_ISSUERCERT __pyx_string_tab[602]
+#define __pyx_n_u_CURLOPT_PROXY_ISSUERCERT_BLOB __pyx_string_tab[603]
+#define __pyx_n_u_CURLOPT_PROXY_KEYPASSWD __pyx_string_tab[604]
+#define __pyx_n_u_CURLOPT_PROXY_PINNEDPUBLICKEY __pyx_string_tab[605]
+#define __pyx_n_u_CURLOPT_PROXY_SERVICE_NAME __pyx_string_tab[606]
+#define __pyx_n_u_CURLOPT_PROXY_SSLCERT __pyx_string_tab[607]
+#define __pyx_n_u_CURLOPT_PROXY_SSLCERTTYPE __pyx_string_tab[608]
+#define __pyx_n_u_CURLOPT_PROXY_SSLCERT_BLOB __pyx_string_tab[609]
+#define __pyx_n_u_CURLOPT_PROXY_SSLKEY __pyx_string_tab[610]
+#define __pyx_n_u_CURLOPT_PROXY_SSLKEYTYPE __pyx_string_tab[611]
+#define __pyx_n_u_CURLOPT_PROXY_SSLKEY_BLOB __pyx_string_tab[612]
+#define __pyx_n_u_CURLOPT_PROXY_SSLVERSION __pyx_string_tab[613]
+#define __pyx_n_u_CURLOPT_PROXY_SSL_CIPHER_LIST __pyx_string_tab[614]
+#define __pyx_n_u_CURLOPT_PROXY_SSL_OPTIONS __pyx_string_tab[615]
+#define __pyx_n_u_CURLOPT_PROXY_SSL_VERIFYHOST __pyx_string_tab[616]
+#define __pyx_n_u_CURLOPT_PROXY_SSL_VERIFYPEER __pyx_string_tab[617]
+#define __pyx_n_u_CURLOPT_PROXY_TLS13_CIPHERS __pyx_string_tab[618]
+#define __pyx_n_u_CURLOPT_PROXY_TLSAUTH_PASSWORD __pyx_string_tab[619]
+#define __pyx_n_u_CURLOPT_PROXY_TLSAUTH_TYPE __pyx_string_tab[620]
+#define __pyx_n_u_CURLOPT_PROXY_TLSAUTH_USERNAME __pyx_string_tab[621]
+#define __pyx_n_u_CURLOPT_PROXY_TRANSFER_MODE __pyx_string_tab[622]
+#define __pyx_n_u_CURLOPT_PUT __pyx_string_tab[623]
+#define __pyx_n_u_CURLOPT_QUICK_EXIT __pyx_string_tab[624]
+#define __pyx_n_u_CURLOPT_QUIC_CID_LENGTH __pyx_string_tab[625]
+#define __pyx_n_u_CURLOPT_QUIC_INITIAL_PACKET_NUMB __pyx_string_tab[626]
+#define __pyx_n_u_CURLOPT_QUIC_TRANSPORT_PARAMETER __pyx_string_tab[627]
+#define __pyx_n_u_CURLOPT_QUOTE __pyx_string_tab[628]
+#define __pyx_n_u_CURLOPT_RANDOM_FILE __pyx_string_tab[629]
+#define __pyx_n_u_CURLOPT_RANGE __pyx_string_tab[630]
+#define __pyx_n_u_CURLOPT_READDATA __pyx_string_tab[631]
+#define __pyx_n_u_CURLOPT_READFUNCTION __pyx_string_tab[632]
+#define __pyx_n_u_CURLOPT_REDIR_PROTOCOLS __pyx_string_tab[633]
+#define __pyx_n_u_CURLOPT_REDIR_PROTOCOLS_STR __pyx_string_tab[634]
+#define __pyx_n_u_CURLOPT_REFERER __pyx_string_tab[635]
+#define __pyx_n_u_CURLOPT_REQUEST_TARGET __pyx_string_tab[636]
+#define __pyx_n_u_CURLOPT_RESOLVE __pyx_string_tab[637]
+#define __pyx_n_u_CURLOPT_RESOLVER_START_DATA __pyx_string_tab[638]
+#define __pyx_n_u_CURLOPT_RESOLVER_START_FUNCTION __pyx_string_tab[639]
+#define __pyx_n_u_CURLOPT_RESUME_FROM __pyx_string_tab[640]
+#define __pyx_n_u_CURLOPT_RESUME_FROM_LARGE __pyx_string_tab[641]
+#define __pyx_n_u_CURLOPT_RTSPHEADER __pyx_string_tab[642]
+#define __pyx_n_u_CURLOPT_RTSP_CLIENT_CSEQ __pyx_string_tab[643]
+#define __pyx_n_u_CURLOPT_RTSP_REQUEST __pyx_string_tab[644]
+#define __pyx_n_u_CURLOPT_RTSP_SERVER_CSEQ __pyx_string_tab[645]
+#define __pyx_n_u_CURLOPT_RTSP_SESSION_ID __pyx_string_tab[646]
+#define __pyx_n_u_CURLOPT_RTSP_STREAM_URI __pyx_string_tab[647]
+#define __pyx_n_u_CURLOPT_RTSP_TRANSPORT __pyx_string_tab[648]
+#define __pyx_n_u_CURLOPT_SASL_AUTHZID __pyx_string_tab[649]
+#define __pyx_n_u_CURLOPT_SASL_IR __pyx_string_tab[650]
+#define __pyx_n_u_CURLOPT_SEEKDATA __pyx_string_tab[651]
+#define __pyx_n_u_CURLOPT_SEEKFUNCTION __pyx_string_tab[652]
+#define __pyx_n_u_CURLOPT_SERVER_RESPONSE_TIMEOUT __pyx_string_tab[653]
+#define __pyx_n_u_CURLOPT_SERVER_RESPONSE_TIMEOUT_2 __pyx_string_tab[654]
+#define __pyx_n_u_CURLOPT_SERVICE_NAME __pyx_string_tab[655]
+#define __pyx_n_u_CURLOPT_SHARE __pyx_string_tab[656]
+#define __pyx_n_u_CURLOPT_SOCKOPTDATA __pyx_string_tab[657]
+#define __pyx_n_u_CURLOPT_SOCKOPTFUNCTION __pyx_string_tab[658]
+#define __pyx_n_u_CURLOPT_SOCKS5_AUTH __pyx_string_tab[659]
+#define __pyx_n_u_CURLOPT_SOCKS5_GSSAPI_NEC __pyx_string_tab[660]
+#define __pyx_n_u_CURLOPT_SOCKS5_GSSAPI_SERVICE __pyx_string_tab[661]
+#define __pyx_n_u_CURLOPT_SPLIT_COOKIES __pyx_string_tab[662]
+#define __pyx_n_u_CURLOPT_SSH_AUTH_TYPES __pyx_string_tab[663]
+#define __pyx_n_u_CURLOPT_SSH_COMPRESSION __pyx_string_tab[664]
+#define __pyx_n_u_CURLOPT_SSH_HOSTKEYDATA __pyx_string_tab[665]
+#define __pyx_n_u_CURLOPT_SSH_HOSTKEYFUNCTION __pyx_string_tab[666]
+#define __pyx_n_u_CURLOPT_SSH_HOST_PUBLIC_KEY_MD5 __pyx_string_tab[667]
+#define __pyx_n_u_CURLOPT_SSH_HOST_PUBLIC_KEY_SHA2 __pyx_string_tab[668]
+#define __pyx_n_u_CURLOPT_SSH_KEYDATA __pyx_string_tab[669]
+#define __pyx_n_u_CURLOPT_SSH_KEYFUNCTION __pyx_string_tab[670]
+#define __pyx_n_u_CURLOPT_SSH_KNOWNHOSTS __pyx_string_tab[671]
+#define __pyx_n_u_CURLOPT_SSH_PRIVATE_KEYFILE __pyx_string_tab[672]
+#define __pyx_n_u_CURLOPT_SSH_PUBLIC_KEYFILE __pyx_string_tab[673]
+#define __pyx_n_u_CURLOPT_SSLCERT __pyx_string_tab[674]
+#define __pyx_n_u_CURLOPT_SSLCERTPASSWD __pyx_string_tab[675]
+#define __pyx_n_u_CURLOPT_SSLCERTTYPE __pyx_string_tab[676]
+#define __pyx_n_u_CURLOPT_SSLCERT_BLOB __pyx_string_tab[677]
+#define __pyx_n_u_CURLOPT_SSLENGINE __pyx_string_tab[678]
+#define __pyx_n_u_CURLOPT_SSLENGINE_DEFAULT __pyx_string_tab[679]
+#define __pyx_n_u_CURLOPT_SSLKEY __pyx_string_tab[680]
+#define __pyx_n_u_CURLOPT_SSLKEYPASSWD __pyx_string_tab[681]
+#define __pyx_n_u_CURLOPT_SSLKEYTYPE __pyx_string_tab[682]
+#define __pyx_n_u_CURLOPT_SSLKEY_BLOB __pyx_string_tab[683]
+#define __pyx_n_u_CURLOPT_SSLVERSION __pyx_string_tab[684]
+#define __pyx_n_u_CURLOPT_SSL_CERT_COMPRESSION __pyx_string_tab[685]
+#define __pyx_n_u_CURLOPT_SSL_CIPHER_LIST __pyx_string_tab[686]
+#define __pyx_n_u_CURLOPT_SSL_CTX_DATA __pyx_string_tab[687]
+#define __pyx_n_u_CURLOPT_SSL_CTX_FUNCTION __pyx_string_tab[688]
+#define __pyx_n_u_CURLOPT_SSL_EC_CURVES __pyx_string_tab[689]
+#define __pyx_n_u_CURLOPT_SSL_ENABLE_ALPN __pyx_string_tab[690]
+#define __pyx_n_u_CURLOPT_SSL_ENABLE_ALPS __pyx_string_tab[691]
+#define __pyx_n_u_CURLOPT_SSL_ENABLE_NPN __pyx_string_tab[692]
+#define __pyx_n_u_CURLOPT_SSL_ENABLE_TICKET __pyx_string_tab[693]
+#define __pyx_n_u_CURLOPT_SSL_FALSESTART __pyx_string_tab[694]
+#define __pyx_n_u_CURLOPT_SSL_OPTIONS __pyx_string_tab[695]
+#define __pyx_n_u_CURLOPT_SSL_PERMUTE_EXTENSIONS __pyx_string_tab[696]
+#define __pyx_n_u_CURLOPT_SSL_SESSIONID_CACHE __pyx_string_tab[697]
+#define __pyx_n_u_CURLOPT_SSL_SIGNATURE_ALGORITHMS __pyx_string_tab[698]
+#define __pyx_n_u_CURLOPT_SSL_SIG_HASH_ALGS __pyx_string_tab[699]
+#define __pyx_n_u_CURLOPT_SSL_VERIFYHOST __pyx_string_tab[700]
+#define __pyx_n_u_CURLOPT_SSL_VERIFYPEER __pyx_string_tab[701]
+#define __pyx_n_u_CURLOPT_SSL_VERIFYSTATUS __pyx_string_tab[702]
+#define __pyx_n_u_CURLOPT_STDERR __pyx_string_tab[703]
+#define __pyx_n_u_CURLOPT_STREAM_DEPENDS __pyx_string_tab[704]
+#define __pyx_n_u_CURLOPT_STREAM_DEPENDS_E __pyx_string_tab[705]
+#define __pyx_n_u_CURLOPT_STREAM_EXCLUSIVE __pyx_string_tab[706]
+#define __pyx_n_u_CURLOPT_STREAM_WEIGHT __pyx_string_tab[707]
+#define __pyx_n_u_CURLOPT_SUPPRESS_CONNECT_HEADERS __pyx_string_tab[708]
+#define __pyx_n_u_CURLOPT_TCP_FASTOPEN __pyx_string_tab[709]
+#define __pyx_n_u_CURLOPT_TCP_KEEPALIVE __pyx_string_tab[710]
+#define __pyx_n_u_CURLOPT_TCP_KEEPCNT __pyx_string_tab[711]
+#define __pyx_n_u_CURLOPT_TCP_KEEPIDLE __pyx_string_tab[712]
+#define __pyx_n_u_CURLOPT_TCP_KEEPINTVL __pyx_string_tab[713]
+#define __pyx_n_u_CURLOPT_TCP_NODELAY __pyx_string_tab[714]
+#define __pyx_n_u_CURLOPT_TELNETOPTIONS __pyx_string_tab[715]
+#define __pyx_n_u_CURLOPT_TFTP_BLKSIZE __pyx_string_tab[716]
+#define __pyx_n_u_CURLOPT_TFTP_NO_OPTIONS __pyx_string_tab[717]
+#define __pyx_n_u_CURLOPT_TIMECONDITION __pyx_string_tab[718]
+#define __pyx_n_u_CURLOPT_TIMEOUT __pyx_string_tab[719]
+#define __pyx_n_u_CURLOPT_TIMEOUT_MS __pyx_string_tab[720]
+#define __pyx_n_u_CURLOPT_TIMEVALUE __pyx_string_tab[721]
+#define __pyx_n_u_CURLOPT_TIMEVALUE_LARGE __pyx_string_tab[722]
+#define __pyx_n_u_CURLOPT_TLS13_CIPHERS __pyx_string_tab[723]
+#define __pyx_n_u_CURLOPT_TLSAUTH_PASSWORD __pyx_string_tab[724]
+#define __pyx_n_u_CURLOPT_TLSAUTH_TYPE __pyx_string_tab[725]
+#define __pyx_n_u_CURLOPT_TLSAUTH_USERNAME __pyx_string_tab[726]
+#define __pyx_n_u_CURLOPT_TLS_DELEGATED_CREDENTIAL __pyx_string_tab[727]
+#define __pyx_n_u_CURLOPT_TLS_EXTENSION_ORDER __pyx_string_tab[728]
+#define __pyx_n_u_CURLOPT_TLS_GREASE __pyx_string_tab[729]
+#define __pyx_n_u_CURLOPT_TLS_GREASE_SIGALGS __pyx_string_tab[730]
+#define __pyx_n_u_CURLOPT_TLS_KEY_SHARES_LIMIT __pyx_string_tab[731]
+#define __pyx_n_u_CURLOPT_TLS_KEY_USAGE_NO_CHECK __pyx_string_tab[732]
+#define __pyx_n_u_CURLOPT_TLS_RECORD_SIZE_LIMIT __pyx_string_tab[733]
+#define __pyx_n_u_CURLOPT_TLS_SIGNED_CERT_TIMESTAM __pyx_string_tab[734]
+#define __pyx_n_u_CURLOPT_TLS_STATUS_REQUEST __pyx_string_tab[735]
+#define __pyx_n_u_CURLOPT_TLS_TRUST_ANCHORS __pyx_string_tab[736]
+#define __pyx_n_u_CURLOPT_TLS_USE_NEW_ALPS_CODEPOI __pyx_string_tab[737]
+#define __pyx_n_u_CURLOPT_TRAILERDATA __pyx_string_tab[738]
+#define __pyx_n_u_CURLOPT_TRAILERFUNCTION __pyx_string_tab[739]
+#define __pyx_n_u_CURLOPT_TRANSFERTEXT __pyx_string_tab[740]
+#define __pyx_n_u_CURLOPT_TRANSFER_ENCODING __pyx_string_tab[741]
+#define __pyx_n_u_CURLOPT_UNIX_SOCKET_PATH __pyx_string_tab[742]
+#define __pyx_n_u_CURLOPT_UNRESTRICTED_AUTH __pyx_string_tab[743]
+#define __pyx_n_u_CURLOPT_UPKEEP_INTERVAL_MS __pyx_string_tab[744]
+#define __pyx_n_u_CURLOPT_UPLOAD __pyx_string_tab[745]
+#define __pyx_n_u_CURLOPT_UPLOAD_BUFFERSIZE __pyx_string_tab[746]
+#define __pyx_n_u_CURLOPT_UPLOAD_FLAGS __pyx_string_tab[747]
+#define __pyx_n_u_CURLOPT_URL __pyx_string_tab[748]
+#define __pyx_n_u_CURLOPT_USERAGENT __pyx_string_tab[749]
+#define __pyx_n_u_CURLOPT_USERNAME __pyx_string_tab[750]
+#define __pyx_n_u_CURLOPT_USERPWD __pyx_string_tab[751]
+#define __pyx_n_u_CURLOPT_USE_SSL __pyx_string_tab[752]
+#define __pyx_n_u_CURLOPT_VERBOSE __pyx_string_tab[753]
+#define __pyx_n_u_CURLOPT_WILDCARDMATCH __pyx_string_tab[754]
+#define __pyx_n_u_CURLOPT_WRITEDATA __pyx_string_tab[755]
+#define __pyx_n_u_CURLOPT_WRITEFUNCTION __pyx_string_tab[756]
+#define __pyx_n_u_CURLOPT_WRITEHEADER __pyx_string_tab[757]
+#define __pyx_n_u_CURLOPT_WRITEINFO __pyx_string_tab[758]
+#define __pyx_n_u_CURLOPT_WS_HTTPHEADER __pyx_string_tab[759]
+#define __pyx_n_u_CURLOPT_WS_HTTPHEADER_ORDER __pyx_string_tab[760]
+#define __pyx_n_u_CURLOPT_WS_OPTIONS __pyx_string_tab[761]
+#define __pyx_n_u_CURLOPT_WS_SSL_CERT_COMPRESSION __pyx_string_tab[762]
+#define __pyx_n_u_CURLOPT_WS_SSL_DISABLE_TICKET __pyx_string_tab[763]
+#define __pyx_n_u_CURLOPT_XFERINFODATA __pyx_string_tab[764]
+#define __pyx_n_u_CURLOPT_XFERINFOFUNCTION __pyx_string_tab[765]
+#define __pyx_n_u_CURLOPT_XOAUTH2_BEARER __pyx_string_tab[766]
+#define __pyx_n_u_CURLPAUSE_ALL __pyx_string_tab[767]
+#define __pyx_n_u_CURLPAUSE_CONT __pyx_string_tab[768]
+#define __pyx_n_u_CURLPAUSE_RECV __pyx_string_tab[769]
+#define __pyx_n_u_CURLPAUSE_RECV_CONT __pyx_string_tab[770]
+#define __pyx_n_u_CURLPAUSE_SEND __pyx_string_tab[771]
+#define __pyx_n_u_CURLPAUSE_SEND_CONT __pyx_string_tab[772]
+#define __pyx_n_u_CURLPIPE_HTTP1 __pyx_string_tab[773]
+#define __pyx_n_u_CURLPIPE_MULTIPLEX __pyx_string_tab[774]
+#define __pyx_n_u_CURLPIPE_NOTHING __pyx_string_tab[775]
+#define __pyx_n_u_CURLPROXY_HTTP __pyx_string_tab[776]
+#define __pyx_n_u_CURLPROXY_HTTPS __pyx_string_tab[777]
+#define __pyx_n_u_CURLPROXY_HTTPS2 __pyx_string_tab[778]
+#define __pyx_n_u_CURLPROXY_HTTPS3 __pyx_string_tab[779]
+#define __pyx_n_u_CURLPROXY_HTTP_1_0 __pyx_string_tab[780]
+#define __pyx_n_u_CURLPROXY_LAST __pyx_string_tab[781]
+#define __pyx_n_u_CURLPROXY_SOCKS4 __pyx_string_tab[782]
+#define __pyx_n_u_CURLPROXY_SOCKS4A __pyx_string_tab[783]
+#define __pyx_n_u_CURLPROXY_SOCKS5 __pyx_string_tab[784]
+#define __pyx_n_u_CURLPROXY_SOCKS5_HOSTNAME __pyx_string_tab[785]
+#define __pyx_n_u_CURLSHE_BAD_OPTION __pyx_string_tab[786]
+#define __pyx_n_u_CURLSHE_INVALID __pyx_string_tab[787]
+#define __pyx_n_u_CURLSHE_IN_USE __pyx_string_tab[788]
+#define __pyx_n_u_CURLSHE_LAST __pyx_string_tab[789]
+#define __pyx_n_u_CURLSHE_NOMEM __pyx_string_tab[790]
+#define __pyx_n_u_CURLSHE_NOT_BUILT_IN __pyx_string_tab[791]
+#define __pyx_n_u_CURLSHE_OK __pyx_string_tab[792]
+#define __pyx_n_u_CURLSHOPT_LAST __pyx_string_tab[793]
+#define __pyx_n_u_CURLSHOPT_LOCKFUNC __pyx_string_tab[794]
+#define __pyx_n_u_CURLSHOPT_NONE __pyx_string_tab[795]
+#define __pyx_n_u_CURLSHOPT_SHARE __pyx_string_tab[796]
+#define __pyx_n_u_CURLSHOPT_UNLOCKFUNC __pyx_string_tab[797]
+#define __pyx_n_u_CURLSHOPT_UNSHARE __pyx_string_tab[798]
+#define __pyx_n_u_CURLSHOPT_USERDATA __pyx_string_tab[799]
+#define __pyx_n_u_CURLSSH_AUTH_AGENT __pyx_string_tab[800]
+#define __pyx_n_u_CURLSSH_AUTH_ANY __pyx_string_tab[801]
+#define __pyx_n_u_CURLSSH_AUTH_DEFAULT __pyx_string_tab[802]
+#define __pyx_n_u_CURLSSH_AUTH_GSSAPI __pyx_string_tab[803]
+#define __pyx_n_u_CURLSSH_AUTH_HOST __pyx_string_tab[804]
+#define __pyx_n_u_CURLSSH_AUTH_KEYBOARD __pyx_string_tab[805]
+#define __pyx_n_u_CURLSSH_AUTH_NONE __pyx_string_tab[806]
+#define __pyx_n_u_CURLSSH_AUTH_PASSWORD __pyx_string_tab[807]
+#define __pyx_n_u_CURLSSH_AUTH_PUBLICKEY __pyx_string_tab[808]
+#define __pyx_n_u_CURLWS_BINARY __pyx_string_tab[809]
+#define __pyx_n_u_CURLWS_CLOSE __pyx_string_tab[810]
+#define __pyx_n_u_CURLWS_CONT __pyx_string_tab[811]
+#define __pyx_n_u_CURLWS_NOAUTOPONG __pyx_string_tab[812]
+#define __pyx_n_u_CURLWS_OFFSET __pyx_string_tab[813]
+#define __pyx_n_u_CURLWS_PERMESSAGE_DEFLATE __pyx_string_tab[814]
+#define __pyx_n_u_CURLWS_PING __pyx_string_tab[815]
+#define __pyx_n_u_CURLWS_PONG __pyx_string_tab[816]
+#define __pyx_n_u_CURLWS_RAW_MODE __pyx_string_tab[817]
+#define __pyx_n_u_CURLWS_TEXT __pyx_string_tab[818]
+#define __pyx_n_u_CURL_BLOB_COPY __pyx_string_tab[819]
+#define __pyx_n_u_CURL_BLOB_NOCOPY __pyx_string_tab[820]
+#define __pyx_n_u_CURL_CA_BUNDLE __pyx_string_tab[821]
+#define __pyx_n_u_CURL_CSELECT_ERR __pyx_string_tab[822]
+#define __pyx_n_u_CURL_CSELECT_IN __pyx_string_tab[823]
+#define __pyx_n_u_CURL_CSELECT_OUT __pyx_string_tab[824]
+#define __pyx_n_u_CURL_ERROR_SIZE __pyx_string_tab[825]
+#define __pyx_n_u_CURL_FNMATCHFUNC_FAIL __pyx_string_tab[826]
+#define __pyx_n_u_CURL_FNMATCHFUNC_MATCH __pyx_string_tab[827]
+#define __pyx_n_u_CURL_FNMATCHFUNC_NOMATCH __pyx_string_tab[828]
+#define __pyx_n_u_CURL_HTTP_VERSION_1_0 __pyx_string_tab[829]
+#define __pyx_n_u_CURL_HTTP_VERSION_1_1 __pyx_string_tab[830]
+#define __pyx_n_u_CURL_HTTP_VERSION_2 __pyx_string_tab[831]
+#define __pyx_n_u_CURL_HTTP_VERSION_2TLS __pyx_string_tab[832]
+#define __pyx_n_u_CURL_HTTP_VERSION_2_0 __pyx_string_tab[833]
+#define __pyx_n_u_CURL_HTTP_VERSION_2_PRIOR_KNOWLE __pyx_string_tab[834]
+#define __pyx_n_u_CURL_HTTP_VERSION_3 __pyx_string_tab[835]
+#define __pyx_n_u_CURL_HTTP_VERSION_3ONLY __pyx_string_tab[836]
+#define __pyx_n_u_CURL_HTTP_VERSION_LAST __pyx_string_tab[837]
+#define __pyx_n_u_CURL_HTTP_VERSION_NONE __pyx_string_tab[838]
+#define __pyx_n_u_CURL_IPRESOLVE_V4 __pyx_string_tab[839]
+#define __pyx_n_u_CURL_IPRESOLVE_V6 __pyx_string_tab[840]
+#define __pyx_n_u_CURL_IPRESOLVE_WHATEVER __pyx_string_tab[841]
+#define __pyx_n_u_CURL_LOCK_ACCESS_LAST __pyx_string_tab[842]
+#define __pyx_n_u_CURL_LOCK_ACCESS_NONE __pyx_string_tab[843]
+#define __pyx_n_u_CURL_LOCK_ACCESS_SHARED __pyx_string_tab[844]
+#define __pyx_n_u_CURL_LOCK_ACCESS_SINGLE __pyx_string_tab[845]
+#define __pyx_n_u_CURL_LOCK_DATA_CONNECT __pyx_string_tab[846]
+#define __pyx_n_u_CURL_LOCK_DATA_COOKIE __pyx_string_tab[847]
+#define __pyx_n_u_CURL_LOCK_DATA_DNS __pyx_string_tab[848]
+#define __pyx_n_u_CURL_LOCK_DATA_HSTS __pyx_string_tab[849]
+#define __pyx_n_u_CURL_LOCK_DATA_LAST __pyx_string_tab[850]
+#define __pyx_n_u_CURL_LOCK_DATA_NONE __pyx_string_tab[851]
+#define __pyx_n_u_CURL_LOCK_DATA_PSL __pyx_string_tab[852]
+#define __pyx_n_u_CURL_LOCK_DATA_SHARE __pyx_string_tab[853]
+#define __pyx_n_u_CURL_LOCK_DATA_SSL_SESSION __pyx_string_tab[854]
+#define __pyx_n_u_CURL_POLL_IN __pyx_string_tab[855]
+#define __pyx_n_u_CURL_POLL_INOUT __pyx_string_tab[856]
+#define __pyx_n_u_CURL_POLL_NONE __pyx_string_tab[857]
+#define __pyx_n_u_CURL_POLL_OUT __pyx_string_tab[858]
+#define __pyx_n_u_CURL_POLL_REMOVE __pyx_string_tab[859]
+#define __pyx_n_u_CURL_PREREQFUNC_ABORT __pyx_string_tab[860]
+#define __pyx_n_u_CURL_PREREQFUNC_OK __pyx_string_tab[861]
+#define __pyx_n_u_CURL_READFUNC_ABORT __pyx_string_tab[862]
+#define __pyx_n_u_CURL_READFUNC_PAUSE __pyx_string_tab[863]
+#define __pyx_n_u_CURL_SEEKFUNC_CANTSEEK __pyx_string_tab[864]
+#define __pyx_n_u_CURL_SEEKFUNC_FAIL __pyx_string_tab[865]
+#define __pyx_n_u_CURL_SEEKFUNC_OK __pyx_string_tab[866]
+#define __pyx_n_u_CURL_SOCKET_BAD __pyx_string_tab[867]
+#define __pyx_n_u_CURL_SOCKET_TIMEOUT __pyx_string_tab[868]
+#define __pyx_n_u_CURL_SSLVERSION_DEFAULT __pyx_string_tab[869]
+#define __pyx_n_u_CURL_SSLVERSION_LAST __pyx_string_tab[870]
+#define __pyx_n_u_CURL_SSLVERSION_MAX_DEFAULT __pyx_string_tab[871]
+#define __pyx_n_u_CURL_SSLVERSION_MAX_LAST __pyx_string_tab[872]
+#define __pyx_n_u_CURL_SSLVERSION_MAX_NONE __pyx_string_tab[873]
+#define __pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_0 __pyx_string_tab[874]
+#define __pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_1 __pyx_string_tab[875]
+#define __pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_2 __pyx_string_tab[876]
+#define __pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_3 __pyx_string_tab[877]
+#define __pyx_n_u_CURL_SSLVERSION_SSLv2 __pyx_string_tab[878]
+#define __pyx_n_u_CURL_SSLVERSION_SSLv3 __pyx_string_tab[879]
+#define __pyx_n_u_CURL_SSLVERSION_TLSv1 __pyx_string_tab[880]
+#define __pyx_n_u_CURL_SSLVERSION_TLSv1_0 __pyx_string_tab[881]
+#define __pyx_n_u_CURL_SSLVERSION_TLSv1_1 __pyx_string_tab[882]
+#define __pyx_n_u_CURL_SSLVERSION_TLSv1_2 __pyx_string_tab[883]
+#define __pyx_n_u_CURL_SSLVERSION_TLSv1_3 __pyx_string_tab[884]
+#define __pyx_n_u_CURL_TRAILERFUNC_ABORT __pyx_string_tab[885]
+#define __pyx_n_u_CURL_TRAILERFUNC_OK __pyx_string_tab[886]
+#define __pyx_n_u_CURL_WRITEFUNC_ERROR __pyx_string_tab[887]
+#define __pyx_n_u_CURL_WRITEFUNC_PAUSE __pyx_string_tab[888]
+#define __pyx_n_u_Callable __pyx_string_tab[889]
+#define __pyx_n_u_CancelledError __pyx_string_tab[890]
+#define __pyx_n_u_Condition __pyx_string_tab[891]
+#define __pyx_n_u_Curl __pyx_string_tab[892]
+#define __pyx_n_u_Curl___reduce_cython __pyx_string_tab[893]
+#define __pyx_n_u_Curl___setstate_cython __pyx_string_tab[894]
+#define __pyx_n_u_Curl__get_callback_exception __pyx_string_tab[895]
+#define __pyx_n_u_Curl_clean_handles_and_buffers __pyx_string_tab[896]
+#define __pyx_n_u_Curl_close __pyx_string_tab[897]
+#define __pyx_n_u_Curl_debug __pyx_string_tab[898]
+#define __pyx_n_u_Curl_duphandle __pyx_string_tab[899]
+#define __pyx_n_u_Curl_get_curl __pyx_string_tab[900]
+#define __pyx_n_u_Curl_get_reason_phrase __pyx_string_tab[901]
+#define __pyx_n_u_Curl_getinfo __pyx_string_tab[902]
+#define __pyx_n_u_Curl_impersonate __pyx_string_tab[903]
+#define __pyx_n_u_Curl_parse_cookie_headers __pyx_string_tab[904]
+#define __pyx_n_u_Curl_parse_status_line __pyx_string_tab[905]
+#define __pyx_n_u_Curl_pause __pyx_string_tab[906]
+#define __pyx_n_u_Curl_perform __pyx_string_tab[907]
+#define __pyx_n_u_Curl_reset __pyx_string_tab[908]
+#define __pyx_n_u_Curl_setopt __pyx_string_tab[909]
+#define __pyx_n_u_Curl_upkeep __pyx_string_tab[910]
+#define __pyx_n_u_Curl_version __pyx_string_tab[911]
+#define __pyx_n_u_Curl_ws_close __pyx_string_tab[912]
+#define __pyx_n_u_Curl_ws_meta __pyx_string_tab[913]
+#define __pyx_n_u_Curl_ws_recv __pyx_string_tab[914]
+#define __pyx_n_u_Curl_ws_send __pyx_string_tab[915]
+#define __pyx_n_u_CurlError __pyx_string_tab[916]
+#define __pyx_n_u_CurlError___init __pyx_string_tab[917]
+#define __pyx_n_u_CurlMime __pyx_string_tab[918]
+#define __pyx_n_u_CurlMime___reduce_cython __pyx_string_tab[919]
+#define __pyx_n_u_CurlMime___setstate_cython __pyx_string_tab[920]
+#define __pyx_n_u_CurlMime_addpart __pyx_string_tab[921]
+#define __pyx_n_u_CurlMime_attach __pyx_string_tab[922]
+#define __pyx_n_u_CurlMime_close __pyx_string_tab[923]
+#define __pyx_n_u_CurlMime_from_list __pyx_string_tab[924]
+#define __pyx_n_u_CurlShare __pyx_string_tab[925]
+#define __pyx_n_u_CurlShare___reduce_cython __pyx_string_tab[926]
+#define __pyx_n_u_CurlShare___setstate_cython __pyx_string_tab[927]
+#define __pyx_n_u_CurlShare__cleanup __pyx_string_tab[928]
+#define __pyx_n_u_CurlShare__setopt __pyx_string_tab[929]
+#define __pyx_n_u_CurlShare_close __pyx_string_tab[930]
+#define __pyx_n_u_CurlShare_get_curl_share __pyx_string_tab[931]
+#define __pyx_n_u_CurlShare_share __pyx_string_tab[932]
+#define __pyx_n_u_CurlShare_unshare __pyx_string_tab[933]
+#define __pyx_n_u_CurlWarning __pyx_string_tab[934]
+#define __pyx_n_u_DEFAULT_CACERT __pyx_string_tab[935]
+#define __pyx_n_u_DEFAULT_CACERT_NO_ENV __pyx_string_tab[936]
+#define __pyx_n_u_EBADF __pyx_string_tab[937]
+#define __pyx_n_u_Ellipsis __pyx_string_tab[938]
+#define __pyx_n_u_Lock __pyx_string_tab[939]
+#define __pyx_n_u_MAX_SHOW_BYTES __pyx_string_tab[940]
+#define __pyx_n_u_MY_ATTRIBUTES __pyx_string_tab[941]
+#define __pyx_n_u_None __pyx_string_tab[942]
+#define __pyx_n_u_Optional __pyx_string_tab[943]
+#define __pyx_n_u_PREFIXES __pyx_string_tab[944]
+#define __pyx_n_u_PROACTOR_WARNING __pyx_string_tab[945]
+#define __pyx_n_u_Path __pyx_string_tab[946]
+#define __pyx_n_u_ProactorEventLoop __pyx_string_tab[947]
+#define __pyx_n_u_Protocol __pyx_string_tab[948]
+#define __pyx_n_u_REASON_PHRASE_RE __pyx_string_tab[949]
+#define __pyx_n_u_REQUESTS_CA_BUNDLE __pyx_string_tab[950]
+#define __pyx_n_u_SSL_CERT_FILE __pyx_string_tab[951]
+#define __pyx_n_u_STATUS_LINE_RE __pyx_string_tab[952]
+#define __pyx_n_u_SelectorThread __pyx_string_tab[953]
+#define __pyx_n_u_SelectorThread___init __pyx_string_tab[954]
+#define __pyx_n_u_SelectorThread___init___locals_l __pyx_string_tab[955]
+#define __pyx_n_u_SelectorThread___init___locals_t __pyx_string_tab[956]
+#define __pyx_n_u_SelectorThread__consume_waker __pyx_string_tab[957]
+#define __pyx_n_u_SelectorThread__handle_event __pyx_string_tab[958]
+#define __pyx_n_u_SelectorThread__handle_select __pyx_string_tab[959]
+#define __pyx_n_u_SelectorThread__run_select __pyx_string_tab[960]
+#define __pyx_n_u_SelectorThread__start_select __pyx_string_tab[961]
+#define __pyx_n_u_SelectorThread__thread_manager __pyx_string_tab[962]
+#define __pyx_n_u_SelectorThread__wake_selector __pyx_string_tab[963]
+#define __pyx_n_u_SelectorThread_add_reader __pyx_string_tab[964]
+#define __pyx_n_u_SelectorThread_add_writer __pyx_string_tab[965]
+#define __pyx_n_u_SelectorThread_close __pyx_string_tab[966]
+#define __pyx_n_u_SelectorThread_remove_reader __pyx_string_tab[967]
+#define __pyx_n_u_SelectorThread_remove_writer __pyx_string_tab[968]
+#define __pyx_n_u_Sequence __pyx_string_tab[969]
+#define __pyx_n_u_SimpleCookie __pyx_string_tab[970]
+#define __pyx_n_u_Thread __pyx_string_tab[971]
+#define __pyx_n_u_TypeVar __pyx_string_tab[972]
+#define __pyx_n_u_Union __pyx_string_tab[973]
+#define __pyx_n_u_View_MemoryView __pyx_string_tab[974]
+#define __pyx_n_u_WSAENOTSOCK __pyx_string_tab[975]
+#define __pyx_n_u_WSFrame __pyx_string_tab[976]
+#define __pyx_n_u_WSFrame___reduce_cython __pyx_string_tab[977]
+#define __pyx_n_u_WSFrame___setstate_cython __pyx_string_tab[978]
+#define __pyx_n_u_WS_RECV __pyx_string_tab[979]
+#define __pyx_n_u_WS_SEND __pyx_string_tab[980]
+#define __pyx_n_u_WeakKeyDictionary __pyx_string_tab[981]
+#define __pyx_n_u_WeakSet __pyx_string_tab[982]
+#define __pyx_n_u__15 __pyx_string_tab[983]
+#define __pyx_n_u_CallbackContext __pyx_string_tab[984]
+#define __pyx_n_u_CallbackContext___reduce_cython __pyx_string_tab[985]
+#define __pyx_n_u_CallbackContext___setstate_cyth __pyx_string_tab[986]
+#define __pyx_n_u_FileDescriptorLike __pyx_string_tab[987]
+#define __pyx_n_u_HasFileno __pyx_string_tab[988]
+#define __pyx_n_u_HasFileno_fileno __pyx_string_tab[989]
+#define __pyx_n_u_StreamBody __pyx_string_tab[990]
+#define __pyx_n_u_StreamBody___reduce_cython __pyx_string_tab[991]
+#define __pyx_n_u_StreamBody___setstate_cython __pyx_string_tab[992]
+#define __pyx_n_u_StreamBody__poll __pyx_string_tab[993]
+#define __pyx_n_u_StreamBody__poll_interval_ms __pyx_string_tab[994]
+#define __pyx_n_u_StreamBody_close __pyx_string_tab[995]
+#define __pyx_n_u_StreamBody_read __pyx_string_tab[996]
+#define __pyx_n_u_StreamBody_start __pyx_string_tab[997]
+#define __pyx_n_u_StreamBody_write __pyx_string_tab[998]
+#define __pyx_n_u_T __pyx_string_tab[999]
+#define __pyx_n_u_Pyx_PyDict_NextRef __pyx_string_tab[1000]
+#define __pyx_n_u_anext __pyx_string_tab[1001]
+#define __pyx_n_u_annotate __pyx_string_tab[1002]
+#define __pyx_n_u_await __pyx_string_tab[1003]
+#define __pyx_n_u_class __pyx_string_tab[1004]
+#define __pyx_n_u_class_getitem __pyx_string_tab[1005]
+#define __pyx_n_u_dict __pyx_string_tab[1006]
+#define __pyx_n_u_doc __pyx_string_tab[1007]
+#define __pyx_n_u_enter __pyx_string_tab[1008]
+#define __pyx_n_u_exit __pyx_string_tab[1009]
+#define __pyx_n_u_func __pyx_string_tab[1010]
+#define __pyx_n_u_getattribute __pyx_string_tab[1011]
+#define __pyx_n_u_getstate __pyx_string_tab[1012]
+#define __pyx_n_u_import __pyx_string_tab[1013]
+#define __pyx_n_u_init __pyx_string_tab[1014]
+#define __pyx_n_u_main __pyx_string_tab[1015]
+#define __pyx_n_u_metaclass __pyx_string_tab[1016]
+#define __pyx_n_u_module __pyx_string_tab[1017]
+#define __pyx_n_u_mro_entries __pyx_string_tab[1018]
+#define __pyx_n_u_name_2 __pyx_string_tab[1019]
+#define __pyx_n_u_new __pyx_string_tab[1020]
+#define __pyx_n_u_prepare __pyx_string_tab[1021]
+#define __pyx_n_u_pyx_checksum __pyx_string_tab[1022]
+#define __pyx_n_u_pyx_result __pyx_string_tab[1023]
+#define __pyx_n_u_pyx_state __pyx_string_tab[1024]
+#define __pyx_n_u_pyx_type __pyx_string_tab[1025]
+#define __pyx_n_u_pyx_unpickle_Enum __pyx_string_tab[1026]
+#define __pyx_n_u_pyx_unpickle__CallbackContext __pyx_string_tab[1027]
+#define __pyx_n_u_pyx_vtable __pyx_string_tab[1028]
+#define __pyx_n_u_qualname __pyx_string_tab[1029]
+#define __pyx_n_u_reduce __pyx_string_tab[1030]
+#define __pyx_n_u_reduce_cython __pyx_string_tab[1031]
+#define __pyx_n_u_reduce_ex __pyx_string_tab[1032]
+#define __pyx_n_u_set_name __pyx_string_tab[1033]
+#define __pyx_n_u_setstate __pyx_string_tab[1034]
+#define __pyx_n_u_setstate_cython __pyx_string_tab[1035]
+#define __pyx_n_u_test __pyx_string_tab[1036]
+#define __pyx_n_u_atexit_callback __pyx_string_tab[1037]
+#define __pyx_n_u_check_error __pyx_string_tab[1038]
+#define __pyx_n_u_cleanup __pyx_string_tab[1039]
+#define __pyx_n_u_close_selector_and_loop __pyx_string_tab[1040]
+#define __pyx_n_u_closed __pyx_string_tab[1041]
+#define __pyx_n_u_closing_selector __pyx_string_tab[1042]
+#define __pyx_n_u_consume_waker __pyx_string_tab[1043]
+#define __pyx_n_u_default_cacert __pyx_string_tab[1044]
+#define __pyx_n_u_dict_2 __pyx_string_tab[1045]
+#define __pyx_n_u_force_timeout __pyx_string_tab[1046]
+#define __pyx_n_u_get_callback_exception __pyx_string_tab[1047]
+#define __pyx_n_u_handle_event __pyx_string_tab[1048]
+#define __pyx_n_u_handle_select __pyx_string_tab[1049]
+#define __pyx_n_u_is_coroutine __pyx_string_tab[1050]
+#define __pyx_n_u_poll __pyx_string_tab[1051]
+#define __pyx_n_u_poll_interval_ms __pyx_string_tab[1052]
+#define __pyx_n_u_readers __pyx_string_tab[1053]
+#define __pyx_n_u_real_loop_2 __pyx_string_tab[1054]
+#define __pyx_n_u_run_select __pyx_string_tab[1055]
+#define __pyx_n_u_select_args __pyx_string_tab[1056]
+#define __pyx_n_u_select_cond __pyx_string_tab[1057]
+#define __pyx_n_u_selector __pyx_string_tab[1058]
+#define __pyx_n_u_selector_loops __pyx_string_tab[1059]
+#define __pyx_n_u_selectors __pyx_string_tab[1060]
+#define __pyx_n_u_setopt_2 __pyx_string_tab[1061]
+#define __pyx_n_u_start_select __pyx_string_tab[1062]
+#define __pyx_n_u_thread __pyx_string_tab[1063]
+#define __pyx_n_u_thread_manager __pyx_string_tab[1064]
+#define __pyx_n_u_thread_manager_handle __pyx_string_tab[1065]
+#define __pyx_n_u_wake_selector __pyx_string_tab[1066]
+#define __pyx_n_u_waker_r __pyx_string_tab[1067]
+#define __pyx_n_u_waker_w __pyx_string_tab[1068]
+#define __pyx_n_u_writers __pyx_string_tab[1069]
+#define __pyx_n_u_a __pyx_string_tab[1070]
+#define __pyx_n_u_abc __pyx_string_tab[1071]
+#define __pyx_n_u_acquire __pyx_string_tab[1072]
+#define __pyx_n_u_action __pyx_string_tab[1073]
+#define __pyx_n_u_add __pyx_string_tab[1074]
+#define __pyx_n_u_add_handle __pyx_string_tab[1075]
+#define __pyx_n_u_add_reader __pyx_string_tab[1076]
+#define __pyx_n_u_add_writer __pyx_string_tab[1077]
+#define __pyx_n_u_addpart __pyx_string_tab[1078]
+#define __pyx_n_u_allocate_buffer __pyx_string_tab[1079]
+#define __pyx_n_u_append __pyx_string_tab[1080]
+#define __pyx_n_u_args __pyx_string_tab[1081]
+#define __pyx_n_u_asyncio __pyx_string_tab[1082]
+#define __pyx_n_u_asyncio_coroutines __pyx_string_tab[1083]
+#define __pyx_n_u_asyncio_loop __pyx_string_tab[1084]
+#define __pyx_n_u_atexit __pyx_string_tab[1085]
+#define __pyx_n_u_attach __pyx_string_tab[1086]
+#define __pyx_n_u_backslashreplace __pyx_string_tab[1087]
+#define __pyx_n_u_base __pyx_string_tab[1088]
+#define __pyx_n_u_bool __pyx_string_tab[1089]
+#define __pyx_n_u_byte __pyx_string_tab[1090]
+#define __pyx_n_u_bytes_2 __pyx_string_tab[1091]
+#define __pyx_n_u_bytes_to_hex_locals_genexpr __pyx_string_tab[1092]
+#define __pyx_n_u_c __pyx_string_tab[1093]
+#define __pyx_n_u_c_value __pyx_string_tab[1094]
+#define __pyx_n_u_cacert __pyx_string_tab[1095]
+#define __pyx_n_u_cafile __pyx_string_tab[1096]
+#define __pyx_n_u_call_later __pyx_string_tab[1097]
+#define __pyx_n_u_call_soon __pyx_string_tab[1098]
+#define __pyx_n_u_call_soon_threadsafe __pyx_string_tab[1099]
+#define __pyx_n_u_callback __pyx_string_tab[1100]
+#define __pyx_n_u_cancel __pyx_string_tab[1101]
+#define __pyx_n_u_cancelled __pyx_string_tab[1102]
+#define __pyx_n_u_category __pyx_string_tab[1103]
+#define __pyx_n_u_cb_map __pyx_string_tab[1104]
+#define __pyx_n_u_certifi __pyx_string_tab[1105]
+#define __pyx_n_u_check_multi_error __pyx_string_tab[1106]
+#define __pyx_n_u_chunk __pyx_string_tab[1107]
+#define __pyx_n_u_clean_handles_and_buffers __pyx_string_tab[1108]
+#define __pyx_n_u_clear __pyx_string_tab[1109]
+#define __pyx_n_u_clear_headers __pyx_string_tab[1110]
+#define __pyx_n_u_clear_resolve __pyx_string_tab[1111]
+#define __pyx_n_u_cline_in_traceback __pyx_string_tab[1112]
+#define __pyx_n_u_close __pyx_string_tab[1113]
+#define __pyx_n_u_cls __pyx_string_tab[1114]
+#define __pyx_n_u_code __pyx_string_tab[1115]
+#define __pyx_n_u_collections __pyx_string_tab[1116]
+#define __pyx_n_u_collections_abc __pyx_string_tab[1117]
+#define __pyx_n_u_compile __pyx_string_tab[1118]
+#define __pyx_n_u_config_warnings __pyx_string_tab[1119]
+#define __pyx_n_u_connect __pyx_string_tab[1120]
+#define __pyx_n_u_content_type __pyx_string_tab[1121]
+#define __pyx_n_u_contextlib __pyx_string_tab[1122]
+#define __pyx_n_u_cookie __pyx_string_tab[1123]
+#define __pyx_n_u_count __pyx_string_tab[1124]
+#define __pyx_n_u_create_future __pyx_string_tab[1125]
+#define __pyx_n_u_create_task __pyx_string_tab[1126]
+#define __pyx_n_u_curl_3 __pyx_string_tab[1127]
+#define __pyx_n_u_curl_2 __pyx_string_tab[1128]
+#define __pyx_n_u_cycurl__curl __pyx_string_tab[1129]
+#define __pyx_n_u_daemon __pyx_string_tab[1130]
+#define __pyx_n_u_data __pyx_string_tab[1131]
+#define __pyx_n_u_debug __pyx_string_tab[1132]
+#define __pyx_n_u_debug_function_default __pyx_string_tab[1133]
+#define __pyx_n_u_decode __pyx_string_tab[1134]
+#define __pyx_n_u_default __pyx_string_tab[1135]
+#define __pyx_n_u_default_headers __pyx_string_tab[1136]
+#define __pyx_n_u_deque __pyx_string_tab[1137]
+#define __pyx_n_u_discard __pyx_string_tab[1138]
+#define __pyx_n_u_dns __pyx_string_tab[1139]
+#define __pyx_n_u_done __pyx_string_tab[1140]
+#define __pyx_n_u_dtype_is_object __pyx_string_tab[1141]
+#define __pyx_n_u_duphandle __pyx_string_tab[1142]
+#define __pyx_n_u_e __pyx_string_tab[1143]
+#define __pyx_n_u_encode __pyx_string_tab[1144]
+#define __pyx_n_u_enumerate __pyx_string_tab[1145]
+#define __pyx_n_u_environ __pyx_string_tab[1146]
+#define __pyx_n_u_errcode __pyx_string_tab[1147]
+#define __pyx_n_u_errmsg __pyx_string_tab[1148]
+#define __pyx_n_u_errno __pyx_string_tab[1149]
+#define __pyx_n_u_error __pyx_string_tab[1150]
+#define __pyx_n_u_errors __pyx_string_tab[1151]
+#define __pyx_n_u_ev_bitmask __pyx_string_tab[1152]
+#define __pyx_n_u_exception __pyx_string_tab[1153]
+#define __pyx_n_u_exists __pyx_string_tab[1154]
+#define __pyx_n_u_fd __pyx_string_tab[1155]
+#define __pyx_n_u_file __pyx_string_tab[1156]
+#define __pyx_n_u_filename __pyx_string_tab[1157]
+#define __pyx_n_u_fileno __pyx_string_tab[1158]
+#define __pyx_n_u_files __pyx_string_tab[1159]
+#define __pyx_n_u_flags __pyx_string_tab[1160]
+#define __pyx_n_u_form __pyx_string_tab[1161]
+#define __pyx_n_u_format __pyx_string_tab[1162]
+#define __pyx_n_u_fortran __pyx_string_tab[1163]
+#define __pyx_n_u_frame __pyx_string_tab[1164]
+#define __pyx_n_u_from_list __pyx_string_tab[1165]
+#define __pyx_n_u_functools __pyx_string_tab[1166]
+#define __pyx_n_u_future __pyx_string_tab[1167]
+#define __pyx_n_u_genexpr __pyx_string_tab[1168]
+#define __pyx_n_u_get __pyx_string_tab[1169]
+#define __pyx_n_u_get_curl __pyx_string_tab[1170]
+#define __pyx_n_u_get_curl_share __pyx_string_tab[1171]
+#define __pyx_n_u_get_default_verify_paths __pyx_string_tab[1172]
+#define __pyx_n_u_get_reason_phrase __pyx_string_tab[1173]
+#define __pyx_n_u_get_running_loop __pyx_string_tab[1174]
+#define __pyx_n_u_get_selector __pyx_string_tab[1175]
+#define __pyx_n_u_get_selector_locals__close_selec __pyx_string_tab[1176]
+#define __pyx_n_u_getinfo_2 __pyx_string_tab[1177]
+#define __pyx_n_u_getpreferredencoding __pyx_string_tab[1178]
+#define __pyx_n_u_group __pyx_string_tab[1179]
+#define __pyx_n_u_handle __pyx_string_tab[1180]
+#define __pyx_n_u_header __pyx_string_tab[1181]
+#define __pyx_n_u_headers __pyx_string_tab[1182]
+#define __pyx_n_u_hex_str __pyx_string_tab[1183]
+#define __pyx_n_u_http_cookies __pyx_string_tab[1184]
+#define __pyx_n_u_http_version __pyx_string_tab[1185]
+#define __pyx_n_u_id __pyx_string_tab[1186]
+#define __pyx_n_u_ignore __pyx_string_tab[1187]
+#define __pyx_n_u_impersonate __pyx_string_tab[1188]
+#define __pyx_n_u_index __pyx_string_tab[1189]
+#define __pyx_n_u_int __pyx_string_tab[1190]
+#define __pyx_n_u_intval __pyx_string_tab[1191]
+#define __pyx_n_u_is_pro __pyx_string_tab[1192]
+#define __pyx_n_u_items __pyx_string_tab[1193]
+#define __pyx_n_u_itemsize __pyx_string_tab[1194]
+#define __pyx_n_u_join __pyx_string_tab[1195]
+#define __pyx_n_u_keys __pyx_string_tab[1196]
+#define __pyx_n_u_kwargs __pyx_string_tab[1197]
+#define __pyx_n_u_load __pyx_string_tab[1198]
+#define __pyx_n_u_local_path __pyx_string_tab[1199]
+#define __pyx_n_u_locale __pyx_string_tab[1200]
+#define __pyx_n_u_longval __pyx_string_tab[1201]
+#define __pyx_n_u_loop __pyx_string_tab[1202]
+#define __pyx_n_u_loop_close __pyx_string_tab[1203]
+#define __pyx_n_u_lower __pyx_string_tab[1204]
+#define __pyx_n_u_m __pyx_string_tab[1205]
+#define __pyx_n_u_match __pyx_string_tab[1206]
+#define __pyx_n_u_max_chunks __pyx_string_tab[1207]
+#define __pyx_n_u_memview __pyx_string_tab[1208]
+#define __pyx_n_u_message __pyx_string_tab[1209]
+#define __pyx_n_u_mode __pyx_string_tab[1210]
+#define __pyx_n_u_msg __pyx_string_tab[1211]
+#define __pyx_n_u_name __pyx_string_tab[1212]
+#define __pyx_n_u_ndim __pyx_string_tab[1213]
+#define __pyx_n_u_next __pyx_string_tab[1214]
+#define __pyx_n_u_notify __pyx_string_tab[1215]
+#define __pyx_n_u_numfds __pyx_string_tab[1216]
+#define __pyx_n_u_obj __pyx_string_tab[1217]
+#define __pyx_n_u_on __pyx_string_tab[1218]
+#define __pyx_n_u_openssl_cafile __pyx_string_tab[1219]
+#define __pyx_n_u_option __pyx_string_tab[1220]
+#define __pyx_n_u_os __pyx_string_tab[1221]
+#define __pyx_n_u_pack __pyx_string_tab[1222]
+#define __pyx_n_u_parse_cookie_headers __pyx_string_tab[1223]
+#define __pyx_n_u_parse_status_line __pyx_string_tab[1224]
+#define __pyx_n_u_partial __pyx_string_tab[1225]
+#define __pyx_n_u_path __pyx_string_tab[1226]
+#define __pyx_n_u_pathlib __pyx_string_tab[1227]
+#define __pyx_n_u_pause __pyx_string_tab[1228]
+#define __pyx_n_u_payload __pyx_string_tab[1229]
+#define __pyx_n_u_perform __pyx_string_tab[1230]
+#define __pyx_n_u_platform __pyx_string_tab[1231]
+#define __pyx_n_u_poll_2 __pyx_string_tab[1232]
+#define __pyx_n_u_pop __pyx_string_tab[1233]
+#define __pyx_n_u_popleft __pyx_string_tab[1234]
+#define __pyx_n_u_postfix __pyx_string_tab[1235]
+#define __pyx_n_u_prefix __pyx_string_tab[1236]
+#define __pyx_n_u_print __pyx_string_tab[1237]
+#define __pyx_n_u_process_data __pyx_string_tab[1238]
+#define __pyx_n_u_r __pyx_string_tab[1239]
+#define __pyx_n_u_re __pyx_string_tab[1240]
+#define __pyx_n_u_read __pyx_string_tab[1241]
+#define __pyx_n_u_real_loop __pyx_string_tab[1242]
+#define __pyx_n_u_reason __pyx_string_tab[1243]
+#define __pyx_n_u_recv __pyx_string_tab[1244]
+#define __pyx_n_u_register __pyx_string_tab[1245]
+#define __pyx_n_u_release __pyx_string_tab[1246]
+#define __pyx_n_u_remove_handle __pyx_string_tab[1247]
+#define __pyx_n_u_remove_reader __pyx_string_tab[1248]
+#define __pyx_n_u_remove_writer __pyx_string_tab[1249]
+#define __pyx_n_u_reset __pyx_string_tab[1250]
+#define __pyx_n_u_result __pyx_string_tab[1251]
+#define __pyx_n_u_return __pyx_string_tab[1252]
+#define __pyx_n_u_rs __pyx_string_tab[1253]
+#define __pyx_n_u_run_blocking __pyx_string_tab[1254]
+#define __pyx_n_u_seek __pyx_string_tab[1255]
+#define __pyx_n_u_select __pyx_string_tab[1256]
+#define __pyx_n_u_selector_loop __pyx_string_tab[1257]
+#define __pyx_n_u_self __pyx_string_tab[1258]
+#define __pyx_n_u_send __pyx_string_tab[1259]
+#define __pyx_n_u_set_exception __pyx_string_tab[1260]
+#define __pyx_n_u_set_result __pyx_string_tab[1261]
+#define __pyx_n_u_setblocking __pyx_string_tab[1262]
+#define __pyx_n_u_setdefault __pyx_string_tab[1263]
+#define __pyx_n_u_setopt_3 __pyx_string_tab[1264]
+#define __pyx_n_u_shape __pyx_string_tab[1265]
+#define __pyx_n_u_share __pyx_string_tab[1266]
+#define __pyx_n_u_simplefilter __pyx_string_tab[1267]
+#define __pyx_n_u_size __pyx_string_tab[1268]
+#define __pyx_n_u_sleep __pyx_string_tab[1269]
+#define __pyx_n_u_socket __pyx_string_tab[1270]
+#define __pyx_n_u_socket_action __pyx_string_tab[1271]
+#define __pyx_n_u_socketpair __pyx_string_tab[1272]
+#define __pyx_n_u_sockfd __pyx_string_tab[1273]
+#define __pyx_n_u_ssl __pyx_string_tab[1274]
+#define __pyx_n_u_ssl_session __pyx_string_tab[1275]
+#define __pyx_n_u_stacklevel __pyx_string_tab[1276]
+#define __pyx_n_u_start __pyx_string_tab[1277]
+#define __pyx_n_u_startswith __pyx_string_tab[1278]
+#define __pyx_n_u_state __pyx_string_tab[1279]
+#define __pyx_n_u_staticmethod __pyx_string_tab[1280]
+#define __pyx_n_u_status_code __pyx_string_tab[1281]
+#define __pyx_n_u_status_line __pyx_string_tab[1282]
+#define __pyx_n_u_stderr __pyx_string_tab[1283]
+#define __pyx_n_u_step __pyx_string_tab[1284]
+#define __pyx_n_u_stop __pyx_string_tab[1285]
+#define __pyx_n_u_str __pyx_string_tab[1286]
+#define __pyx_n_u_strict __pyx_string_tab[1287]
+#define __pyx_n_u_struct __pyx_string_tab[1288]
+#define __pyx_n_u_super __pyx_string_tab[1289]
+#define __pyx_n_u_suppress __pyx_string_tab[1290]
+#define __pyx_n_u_sys __pyx_string_tab[1291]
+#define __pyx_n_u_target __pyx_string_tab[1292]
+#define __pyx_n_u_text __pyx_string_tab[1293]
+#define __pyx_n_u_thread_manager_anext __pyx_string_tab[1294]
+#define __pyx_n_u_threading __pyx_string_tab[1295]
+#define __pyx_n_u_throw __pyx_string_tab[1296]
+#define __pyx_n_u_timeout_ms __pyx_string_tab[1297]
+#define __pyx_n_u_to_error __pyx_string_tab[1298]
+#define __pyx_n_u_to_read __pyx_string_tab[1299]
+#define __pyx_n_u_to_write __pyx_string_tab[1300]
+#define __pyx_n_u_trust_env __pyx_string_tab[1301]
+#define __pyx_n_u_tuple __pyx_string_tab[1302]
+#define __pyx_n_u_type __pyx_string_tab[1303]
+#define __pyx_n_u_typing __pyx_string_tab[1304]
+#define __pyx_n_u_unpack __pyx_string_tab[1305]
+#define __pyx_n_u_unshare __pyx_string_tab[1306]
+#define __pyx_n_u_update __pyx_string_tab[1307]
+#define __pyx_n_u_upkeep __pyx_string_tab[1308]
+#define __pyx_n_u_use_setstate __pyx_string_tab[1309]
+#define __pyx_n_u_value __pyx_string_tab[1310]
+#define __pyx_n_u_value_type __pyx_string_tab[1311]
+#define __pyx_n_u_values __pyx_string_tab[1312]
+#define __pyx_n_u_version __pyx_string_tab[1313]
+#define __pyx_n_u_w __pyx_string_tab[1314]
+#define __pyx_n_u_wait __pyx_string_tab[1315]
+#define __pyx_n_u_warn __pyx_string_tab[1316]
+#define __pyx_n_u_warnings __pyx_string_tab[1317]
+#define __pyx_n_u_weakref __pyx_string_tab[1318]
+#define __pyx_n_u_where __pyx_string_tab[1319]
+#define __pyx_n_u_win __pyx_string_tab[1320]
+#define __pyx_n_u_win32 __pyx_string_tab[1321]
+#define __pyx_n_u_write __pyx_string_tab[1322]
+#define __pyx_n_u_ws __pyx_string_tab[1323]
+#define __pyx_n_u_ws_close __pyx_string_tab[1324]
+#define __pyx_n_u_ws_meta __pyx_string_tab[1325]
+#define __pyx_n_u_ws_recv __pyx_string_tab[1326]
+#define __pyx_n_u_ws_send __pyx_string_tab[1327]
+#define __pyx_n_u_x __pyx_string_tab[1328]
+#define __pyx_n_u_xs __pyx_string_tab[1329]
+#define __pyx_kp_b__8 __pyx_string_tab[1330]
+#define __pyx_kp_b_1_0 __pyx_string_tab[1331]
+#define __pyx_kp_b_1_1 __pyx_string_tab[1332]
+#define __pyx_kp_b_2_0 __pyx_string_tab[1333]
+#define __pyx_kp_b_HTTP_d_d_0_9_3_2 __pyx_string_tab[1334]
+#define __pyx_kp_b_HTTP_d_d_0_9_3 __pyx_string_tab[1335]
+#define __pyx_n_b_O __pyx_string_tab[1336]
+#define __pyx_n_b_a __pyx_string_tab[1337]
+#define __pyx_kp_b_set_cookie __pyx_string_tab[1338]
+#define __pyx_kp_b_iso88591_Q __pyx_string_tab[1339]
+#define __pyx_kp_b_iso88591_avQ __pyx_string_tab[1340]
+#define __pyx_kp_b_iso88591_xwa_7q_S_Qas_3d_q_1_A_a __pyx_string_tab[1341]
+#define __pyx_kp_b_iso88591_m1 __pyx_string_tab[1342]
+#define __pyx_kp_b_iso88591_q_0_kQR_81A_7_2_3FnTU_1 __pyx_string_tab[1343]
+#define __pyx_kp_b_iso88591_A_q_l_6_T_a_1_4z_S_Kwa_q_1_Qg_q __pyx_string_tab[1344]
+#define __pyx_kp_b_iso88591_A_4wc_1_q_A_q __pyx_string_tab[1345]
+#define __pyx_kp_b_iso88591_A_a __pyx_string_tab[1346]
+#define __pyx_kp_b_iso88591_A_AT_q __pyx_string_tab[1347]
+#define __pyx_kp_b_iso88591_A_A __pyx_string_tab[1348]
+#define __pyx_kp_b_iso88591_A_3_Q_iq __pyx_string_tab[1349]
+#define __pyx_kp_b_iso88591_A_1_E_as_a_E_as_a_N __pyx_string_tab[1350]
+#define __pyx_kp_b_iso88591_A_1_IQfIXQk_O1 __pyx_string_tab[1351]
+#define __pyx_kp_b_iso88591_A01_F_1_q_avWA __pyx_string_tab[1352]
+#define __pyx_kp_b_iso88591_A01_N_4q_Q_1F_3c_1_fAS_1_1_fAS_1 __pyx_string_tab[1353]
+#define __pyx_kp_b_iso88591_A_4t1_E_DMQ_N_81_4AT_1_9Cq_85_q __pyx_string_tab[1354]
+#define __pyx_kp_b_iso88591_A_G1 __pyx_string_tab[1355]
+#define __pyx_kp_b_iso88591_A_G5_G5_0 __pyx_string_tab[1356]
+#define __pyx_kp_b_iso88591_A_HE_1 __pyx_string_tab[1357]
+#define __pyx_kp_b_iso88591_A_HE_Q __pyx_string_tab[1358]
+#define __pyx_kp_b_iso88591_A_A_A_4q_AT_4z_A_AT_A __pyx_string_tab[1359]
+#define __pyx_kp_b_iso88591_A_q __pyx_string_tab[1360]
+#define __pyx_kp_b_iso88591_A_AT_vQ __pyx_string_tab[1361]
+#define __pyx_kp_b_iso88591_A_Q_7_z_q_Q_7_z_q_Q_7_z_q_Q_7_z __pyx_string_tab[1362]
+#define __pyx_kp_b_iso88591_A_T_Qa_7_d_S_D_j __pyx_string_tab[1363]
+#define __pyx_kp_b_iso88591_A_vQa __pyx_string_tab[1364]
+#define __pyx_kp_b_iso88591_A_t __pyx_string_tab[1365]
+#define __pyx_kp_b_iso88591_A_A_6_6_q_U_gQa_7_4_XQ_5_q_5QfG1 __pyx_string_tab[1366]
+#define __pyx_kp_b_iso88591_A_t4y_D_at1_5_q_1_Kq_O1_1 __pyx_string_tab[1367]
+#define __pyx_kp_b_iso88591_A_t1_q_A_q_Qd_6_LPQQR_1_Q_L_4q_a __pyx_string_tab[1368]
+#define __pyx_kp_b_iso88591_A_S_HA_1_q __pyx_string_tab[1369]
+#define __pyx_kp_b_iso88591_A_1D_HA __pyx_string_tab[1370]
+#define __pyx_kp_b_iso88591_A_Q_WBfBa_c_fA_gQa_1_Ya_gQa_7_at __pyx_string_tab[1371]
+#define __pyx_kp_b_iso88591_A_at1_t7_a_4s_1A_q_G1_oQfN_t3a_i __pyx_string_tab[1372]
+#define __pyx_kp_b_iso88591_A_4wc_1A_1_a_c_D_Zt9M_VST_4xwa_W __pyx_string_tab[1373]
+#define __pyx_kp_b_iso88591_A__A_0_Ye1_M_U_k_a_M_A_uA_Kq_q_q __pyx_string_tab[1374]
+#define __pyx_kp_b_iso88591_A_M_t9Ct83a_iq__A_a_t83a_k_q_IT __pyx_string_tab[1375]
+#define __pyx_kp_b_iso88591_A_t1_1_a_t1_at1_F __pyx_string_tab[1376]
+#define __pyx_kp_b_iso88591_A_t9A_5_q_5QfG1_1_AZuA __pyx_string_tab[1377]
+#define __pyx_kp_b_iso88591_A_4wc_1A_m1D_T_A_a_1_Qe1_wd_D0J __pyx_string_tab[1378]
+#define __pyx_kp_b_iso88591_A2_A_A_Q_7_A_4wc_y_1_q_Yc_Yc_Q_q __pyx_string_tab[1379]
+#define __pyx_kp_b_iso88591_d_q __pyx_string_tab[1380]
+#define __pyx_kp_b_iso88591__14 __pyx_string_tab[1381]
+#define __pyx_kp_b_iso88591_HD_q0DA __pyx_string_tab[1382]
+#define __pyx_kp_b_iso88591_a_2 __pyx_string_tab[1383]
+#define __pyx_kp_b_iso88591_D_q_Qk_Qj __pyx_string_tab[1384]
+#define __pyx_kp_b_iso88591_1 __pyx_string_tab[1385]
+#define __pyx_kp_b_iso88591_Q_WA_Qa_aq_4y_q_Q_6 __pyx_string_tab[1386]
+#define __pyx_kp_b_iso88591_Zq_Q_Q_Q_Q_Q_Q_Q_Q_XT_vW_V7_at2 __pyx_string_tab[1387]
+#define __pyx_kp_b_iso88591_1_q_Kq_1_2XT_uD_waq_q_s_1_X_xq __pyx_string_tab[1388]
+#define __pyx_kp_b_iso88591_a_t1_q_t1_t881_t4wd_a_Kq_E_uA_F __pyx_string_tab[1389]
+#define __pyx_kp_b_iso88591_q_4q_Q_WA_O1_4y_q_Q_xq_N_4q_IV1 __pyx_string_tab[1390]
+#define __pyx_kp_b_iso88591_q_JfA_KvQ __pyx_string_tab[1391]
+#define __pyx_kp_b_iso88591_q_2 __pyx_string_tab[1392]
+#define __pyx_kp_b_iso88591_Q_3at_S_A_1_q_HG1A_s_1 __pyx_string_tab[1393]
+#define __pyx_kp_b_iso88591_9_q __pyx_string_tab[1394]
+#define __pyx_kp_b_iso88591_E_q_Ry_xq_HA __pyx_string_tab[1395]
+#define __pyx_kp_b_iso88591_Q_Q_d_5_D_A_U_4q_t_D_A_D_V7_9Ja __pyx_string_tab[1396]
+#define __pyx_kp_b_iso88591_q_4_S_Qd_5_T_iuTU_WA __pyx_string_tab[1397]
+#define __pyx_kp_b_iso88591_4q_Qa_aq __pyx_string_tab[1398]
+#define __pyx_kp_b_iso88591_Qa_aq __pyx_string_tab[1399]
+#define __pyx_kp_b_iso88591_8_IQa_1_O1_q __pyx_string_tab[1400]
+#define __pyx_kp_b_iso88591_t_1A __pyx_string_tab[1401]
+#define __pyx_kp_b_iso88591_8_QfF_A_t81O1 __pyx_string_tab[1402]
+#define __pyx_kp_b_iso88591_N_M_q __pyx_string_tab[1403]
+#define __pyx_kp_b_iso88591_N_IZq_A_31_d_A_Kz_Q_Q_Kt_v_I_I __pyx_string_tab[1404]
+#define __pyx_kp_b_iso88591_A_1_Qa_4z_q_9NdRSST_1_Q_33MQa_I __pyx_string_tab[1405]
+#define __pyx_kp_b_iso88591_XQ_5_Q_5_1A_wat __pyx_string_tab[1406]
+#define __pyx_kp_b_iso88591_1_ivWJd_Qd_q __pyx_string_tab[1407]
+#define __pyx_kp_b_iso88591_a_4wc_1_at81_M_q_q __pyx_string_tab[1408]
+#define __pyx_kp_b_iso88591_K1_4wc_1_q_hnF __pyx_string_tab[1409]
+#define __pyx_kp_b_iso88591_4A_Q_Ja_vV2_e1F_4wa_q __pyx_string_tab[1410]
+#define __pyx_kp_b_iso88591_88SSaab_4wc_1A_O1_Q_Q_a_Qe1_1 __pyx_string_tab[1411]
+#define __pyx_kp_b_iso88591_DA_4wc_1_A_WBfBa_c_s_S_Ya_gQa_G __pyx_string_tab[1412]
+#define __pyx_kp_b_iso88591_FFaab_Q_a_Q_A_A_A_q_a_q_1_t_S_Q __pyx_string_tab[1413]
+#define __pyx_kp_b_iso88591_MQ_31D_UVVW_M_q __pyx_string_tab[1414]
+#define __pyx_kp_b_iso88591_4wc_1A_m1D_awat8SZZ_aaeeffjj_A __pyx_string_tab[1415]
+#define __pyx_kp_b_iso88591_q __pyx_string_tab[1416]
+#define __pyx_kp_b_iso88591_A __pyx_string_tab[1417]
 #define __pyx_float_0_0 __pyx_number_tab[0]
 #define __pyx_float_0_1 __pyx_number_tab[1]
 #define __pyx_int_0 __pyx_number_tab[2]
@@ -6846,7 +6847,7 @@ static CYTHON_SMALL_CODE int __pyx_m_clear(PyObject *m) {
   for (int i=0; i<2; ++i) { Py_CLEAR(clear_module_state->__pyx_slice[i]); }
   for (int i=0; i<15; ++i) { Py_CLEAR(clear_module_state->__pyx_tuple[i]); }
   for (int i=0; i<95; ++i) { Py_CLEAR(clear_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<1417; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<1418; ++i) { Py_CLEAR(clear_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<12; ++i) { Py_CLEAR(clear_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_clear_contents ### */
 /* CommonTypesMetaclass.module_state_clear */
@@ -6930,7 +6931,7 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
   for (int i=0; i<2; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_slice[i]); }
   for (int i=0; i<15; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_tuple[i]); }
   for (int i=0; i<95; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_codeobj_tab[i]); }
-  for (int i=0; i<1417; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
+  for (int i=0; i<1418; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_string_tab[i]); }
   for (int i=0; i<12; ++i) { __Pyx_VISIT_CONST(traverse_module_state->__pyx_number_tab[i]); }
 /* #### Code section: module_state_traverse_contents ### */
 /* CommonTypesMetaclass.module_state_traverse */
@@ -74281,7 +74282,7 @@ __Pyx_RefNannySetupContext("PyInit__curl", 0);
  * CURLOPT_TLS_TRUST_ANCHORS = curl.CURLOPT_TLS_TRUST_ANCHORS
  * CURLOPT_QUIC_INITIAL_PACKET_NUMBER = curl.CURLOPT_QUIC_INITIAL_PACKET_NUMBER             # <<<<<<<<<<<<<<
  * CURLOPT_TLS_GREASE_SIGALGS = curl.CURLOPT_TLS_GREASE_SIGALGS
- * CURLOPT_ENCODING = curl.CURLOPT_ENCODING
+ * CURLOPT_HTTPHEADER_ORDER_REDIRECTED = curl.CURLOPT_HTTPHEADER_ORDER_REDIRECTED
 */
   __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_QUIC_INITIAL_PACKET_NUMBER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 358, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
@@ -74292,8 +74293,8 @@ __Pyx_RefNannySetupContext("PyInit__curl", 0);
  * CURLOPT_TLS_TRUST_ANCHORS = curl.CURLOPT_TLS_TRUST_ANCHORS
  * CURLOPT_QUIC_INITIAL_PACKET_NUMBER = curl.CURLOPT_QUIC_INITIAL_PACKET_NUMBER
  * CURLOPT_TLS_GREASE_SIGALGS = curl.CURLOPT_TLS_GREASE_SIGALGS             # <<<<<<<<<<<<<<
+ * CURLOPT_HTTPHEADER_ORDER_REDIRECTED = curl.CURLOPT_HTTPHEADER_ORDER_REDIRECTED
  * CURLOPT_ENCODING = curl.CURLOPT_ENCODING
- * CURLOPT_FILE = curl.CURLOPT_FILE
 */
   __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_TLS_GREASE_SIGALGS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 359, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
@@ -74303,4978 +74304,4990 @@ __Pyx_RefNannySetupContext("PyInit__curl", 0);
   /* "cycurl/consts.pxi":360
  * CURLOPT_QUIC_INITIAL_PACKET_NUMBER = curl.CURLOPT_QUIC_INITIAL_PACKET_NUMBER
  * CURLOPT_TLS_GREASE_SIGALGS = curl.CURLOPT_TLS_GREASE_SIGALGS
- * CURLOPT_ENCODING = curl.CURLOPT_ENCODING             # <<<<<<<<<<<<<<
+ * CURLOPT_HTTPHEADER_ORDER_REDIRECTED = curl.CURLOPT_HTTPHEADER_ORDER_REDIRECTED             # <<<<<<<<<<<<<<
+ * CURLOPT_ENCODING = curl.CURLOPT_ENCODING
  * CURLOPT_FILE = curl.CURLOPT_FILE
- * CURLOPT_INFILE = curl.CURLOPT_INFILE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_ENCODING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 360, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_HTTPHEADER_ORDER_REDIRECTED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 360, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_ENCODING, __pyx_t_4) < (0)) __PYX_ERR(5, 360, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_HTTPHEADER_ORDER_REDIREC, __pyx_t_4) < (0)) __PYX_ERR(5, 360, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
   /* "cycurl/consts.pxi":361
  * CURLOPT_TLS_GREASE_SIGALGS = curl.CURLOPT_TLS_GREASE_SIGALGS
+ * CURLOPT_HTTPHEADER_ORDER_REDIRECTED = curl.CURLOPT_HTTPHEADER_ORDER_REDIRECTED
+ * CURLOPT_ENCODING = curl.CURLOPT_ENCODING             # <<<<<<<<<<<<<<
+ * CURLOPT_FILE = curl.CURLOPT_FILE
+ * CURLOPT_INFILE = curl.CURLOPT_INFILE
+*/
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_ENCODING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 361, __pyx_L1_error)
+  __Pyx_GOTREF(__pyx_t_4);
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_ENCODING, __pyx_t_4) < (0)) __PYX_ERR(5, 361, __pyx_L1_error)
+  __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+
+  /* "cycurl/consts.pxi":362
+ * CURLOPT_HTTPHEADER_ORDER_REDIRECTED = curl.CURLOPT_HTTPHEADER_ORDER_REDIRECTED
  * CURLOPT_ENCODING = curl.CURLOPT_ENCODING
  * CURLOPT_FILE = curl.CURLOPT_FILE             # <<<<<<<<<<<<<<
  * CURLOPT_INFILE = curl.CURLOPT_INFILE
  * CURLOPT_WRITEHEADER = curl.CURLOPT_WRITEHEADER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 361, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 362, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 361, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 362, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":362
+  /* "cycurl/consts.pxi":363
  * CURLOPT_ENCODING = curl.CURLOPT_ENCODING
  * CURLOPT_FILE = curl.CURLOPT_FILE
  * CURLOPT_INFILE = curl.CURLOPT_INFILE             # <<<<<<<<<<<<<<
  * CURLOPT_WRITEHEADER = curl.CURLOPT_WRITEHEADER
  * CURLOPT_WRITEINFO = curl.CURLOPT_WRITEINFO
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_INFILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 362, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_INFILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 363, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_INFILE, __pyx_t_4) < (0)) __PYX_ERR(5, 362, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_INFILE, __pyx_t_4) < (0)) __PYX_ERR(5, 363, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":363
+  /* "cycurl/consts.pxi":364
  * CURLOPT_FILE = curl.CURLOPT_FILE
  * CURLOPT_INFILE = curl.CURLOPT_INFILE
  * CURLOPT_WRITEHEADER = curl.CURLOPT_WRITEHEADER             # <<<<<<<<<<<<<<
  * CURLOPT_WRITEINFO = curl.CURLOPT_WRITEINFO
  * CURLOPT_CLOSEPOLICY = curl.CURLOPT_CLOSEPOLICY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_WRITEHEADER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 363, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_WRITEHEADER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 364, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_WRITEHEADER, __pyx_t_4) < (0)) __PYX_ERR(5, 363, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_WRITEHEADER, __pyx_t_4) < (0)) __PYX_ERR(5, 364, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":364
+  /* "cycurl/consts.pxi":365
  * CURLOPT_INFILE = curl.CURLOPT_INFILE
  * CURLOPT_WRITEHEADER = curl.CURLOPT_WRITEHEADER
  * CURLOPT_WRITEINFO = curl.CURLOPT_WRITEINFO             # <<<<<<<<<<<<<<
  * CURLOPT_CLOSEPOLICY = curl.CURLOPT_CLOSEPOLICY
  * CURLOPT_OBSOLETE72 = curl.CURLOPT_OBSOLETE72
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_WRITEINFO); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 364, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_WRITEINFO); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 365, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_WRITEINFO, __pyx_t_4) < (0)) __PYX_ERR(5, 364, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_WRITEINFO, __pyx_t_4) < (0)) __PYX_ERR(5, 365, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":365
+  /* "cycurl/consts.pxi":366
  * CURLOPT_WRITEHEADER = curl.CURLOPT_WRITEHEADER
  * CURLOPT_WRITEINFO = curl.CURLOPT_WRITEINFO
  * CURLOPT_CLOSEPOLICY = curl.CURLOPT_CLOSEPOLICY             # <<<<<<<<<<<<<<
  * CURLOPT_OBSOLETE72 = curl.CURLOPT_OBSOLETE72
  * CURLOPT_OBSOLETE40 = curl.CURLOPT_OBSOLETE40
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_CLOSEPOLICY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 365, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_CLOSEPOLICY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 366, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_CLOSEPOLICY, __pyx_t_4) < (0)) __PYX_ERR(5, 365, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_CLOSEPOLICY, __pyx_t_4) < (0)) __PYX_ERR(5, 366, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":366
+  /* "cycurl/consts.pxi":367
  * CURLOPT_WRITEINFO = curl.CURLOPT_WRITEINFO
  * CURLOPT_CLOSEPOLICY = curl.CURLOPT_CLOSEPOLICY
  * CURLOPT_OBSOLETE72 = curl.CURLOPT_OBSOLETE72             # <<<<<<<<<<<<<<
  * CURLOPT_OBSOLETE40 = curl.CURLOPT_OBSOLETE40
  * CURLOPT_PROGRESSDATA = curl.CURLOPT_PROGRESSDATA
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_OBSOLETE72); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 366, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_OBSOLETE72); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 367, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_OBSOLETE72, __pyx_t_4) < (0)) __PYX_ERR(5, 366, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_OBSOLETE72, __pyx_t_4) < (0)) __PYX_ERR(5, 367, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":367
+  /* "cycurl/consts.pxi":368
  * CURLOPT_CLOSEPOLICY = curl.CURLOPT_CLOSEPOLICY
  * CURLOPT_OBSOLETE72 = curl.CURLOPT_OBSOLETE72
  * CURLOPT_OBSOLETE40 = curl.CURLOPT_OBSOLETE40             # <<<<<<<<<<<<<<
  * CURLOPT_PROGRESSDATA = curl.CURLOPT_PROGRESSDATA
  * CURLOPT_POST301 = curl.CURLOPT_POST301
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_OBSOLETE40); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 367, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_OBSOLETE40); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 368, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_OBSOLETE40, __pyx_t_4) < (0)) __PYX_ERR(5, 367, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_OBSOLETE40, __pyx_t_4) < (0)) __PYX_ERR(5, 368, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":368
+  /* "cycurl/consts.pxi":369
  * CURLOPT_OBSOLETE72 = curl.CURLOPT_OBSOLETE72
  * CURLOPT_OBSOLETE40 = curl.CURLOPT_OBSOLETE40
  * CURLOPT_PROGRESSDATA = curl.CURLOPT_PROGRESSDATA             # <<<<<<<<<<<<<<
  * CURLOPT_POST301 = curl.CURLOPT_POST301
  * CURLOPT_SSLKEYPASSWD = curl.CURLOPT_SSLKEYPASSWD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_PROGRESSDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 368, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_PROGRESSDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 369, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_PROGRESSDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 368, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_PROGRESSDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 369, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":369
+  /* "cycurl/consts.pxi":370
  * CURLOPT_OBSOLETE40 = curl.CURLOPT_OBSOLETE40
  * CURLOPT_PROGRESSDATA = curl.CURLOPT_PROGRESSDATA
  * CURLOPT_POST301 = curl.CURLOPT_POST301             # <<<<<<<<<<<<<<
  * CURLOPT_SSLKEYPASSWD = curl.CURLOPT_SSLKEYPASSWD
  * CURLOPT_FTPAPPEND = curl.CURLOPT_FTPAPPEND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_POST301); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 369, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_POST301); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 370, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_POST301, __pyx_t_4) < (0)) __PYX_ERR(5, 369, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_POST301, __pyx_t_4) < (0)) __PYX_ERR(5, 370, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":370
+  /* "cycurl/consts.pxi":371
  * CURLOPT_PROGRESSDATA = curl.CURLOPT_PROGRESSDATA
  * CURLOPT_POST301 = curl.CURLOPT_POST301
  * CURLOPT_SSLKEYPASSWD = curl.CURLOPT_SSLKEYPASSWD             # <<<<<<<<<<<<<<
  * CURLOPT_FTPAPPEND = curl.CURLOPT_FTPAPPEND
  * CURLOPT_FTPLISTONLY = curl.CURLOPT_FTPLISTONLY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_SSLKEYPASSWD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 370, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_SSLKEYPASSWD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 371, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_SSLKEYPASSWD, __pyx_t_4) < (0)) __PYX_ERR(5, 370, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_SSLKEYPASSWD, __pyx_t_4) < (0)) __PYX_ERR(5, 371, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":371
+  /* "cycurl/consts.pxi":372
  * CURLOPT_POST301 = curl.CURLOPT_POST301
  * CURLOPT_SSLKEYPASSWD = curl.CURLOPT_SSLKEYPASSWD
  * CURLOPT_FTPAPPEND = curl.CURLOPT_FTPAPPEND             # <<<<<<<<<<<<<<
  * CURLOPT_FTPLISTONLY = curl.CURLOPT_FTPLISTONLY
  * CURLOPT_FTP_SSL = curl.CURLOPT_FTP_SSL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FTPAPPEND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 371, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FTPAPPEND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 372, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FTPAPPEND, __pyx_t_4) < (0)) __PYX_ERR(5, 371, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FTPAPPEND, __pyx_t_4) < (0)) __PYX_ERR(5, 372, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":372
+  /* "cycurl/consts.pxi":373
  * CURLOPT_SSLKEYPASSWD = curl.CURLOPT_SSLKEYPASSWD
  * CURLOPT_FTPAPPEND = curl.CURLOPT_FTPAPPEND
  * CURLOPT_FTPLISTONLY = curl.CURLOPT_FTPLISTONLY             # <<<<<<<<<<<<<<
  * CURLOPT_FTP_SSL = curl.CURLOPT_FTP_SSL
  * CURLOPT_SSLCERTPASSWD = curl.CURLOPT_SSLCERTPASSWD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FTPLISTONLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 372, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FTPLISTONLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 373, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FTPLISTONLY, __pyx_t_4) < (0)) __PYX_ERR(5, 372, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FTPLISTONLY, __pyx_t_4) < (0)) __PYX_ERR(5, 373, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":373
+  /* "cycurl/consts.pxi":374
  * CURLOPT_FTPAPPEND = curl.CURLOPT_FTPAPPEND
  * CURLOPT_FTPLISTONLY = curl.CURLOPT_FTPLISTONLY
  * CURLOPT_FTP_SSL = curl.CURLOPT_FTP_SSL             # <<<<<<<<<<<<<<
  * CURLOPT_SSLCERTPASSWD = curl.CURLOPT_SSLCERTPASSWD
  * CURLOPT_KRB4LEVEL = curl.CURLOPT_KRB4LEVEL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FTP_SSL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 373, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FTP_SSL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 374, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FTP_SSL, __pyx_t_4) < (0)) __PYX_ERR(5, 373, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FTP_SSL, __pyx_t_4) < (0)) __PYX_ERR(5, 374, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":374
+  /* "cycurl/consts.pxi":375
  * CURLOPT_FTPLISTONLY = curl.CURLOPT_FTPLISTONLY
  * CURLOPT_FTP_SSL = curl.CURLOPT_FTP_SSL
  * CURLOPT_SSLCERTPASSWD = curl.CURLOPT_SSLCERTPASSWD             # <<<<<<<<<<<<<<
  * CURLOPT_KRB4LEVEL = curl.CURLOPT_KRB4LEVEL
  * CURLOPT_FTP_RESPONSE_TIMEOUT = curl.CURLOPT_FTP_RESPONSE_TIMEOUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_SSLCERTPASSWD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 374, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_SSLCERTPASSWD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 375, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_SSLCERTPASSWD, __pyx_t_4) < (0)) __PYX_ERR(5, 374, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_SSLCERTPASSWD, __pyx_t_4) < (0)) __PYX_ERR(5, 375, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":375
+  /* "cycurl/consts.pxi":376
  * CURLOPT_FTP_SSL = curl.CURLOPT_FTP_SSL
  * CURLOPT_SSLCERTPASSWD = curl.CURLOPT_SSLCERTPASSWD
  * CURLOPT_KRB4LEVEL = curl.CURLOPT_KRB4LEVEL             # <<<<<<<<<<<<<<
  * CURLOPT_FTP_RESPONSE_TIMEOUT = curl.CURLOPT_FTP_RESPONSE_TIMEOUT
  * CURLOPT_MAIL_RCPT_ALLLOWFAILS = curl.CURLOPT_MAIL_RCPT_ALLLOWFAILS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_KRB4LEVEL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 375, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_KRB4LEVEL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 376, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_KRB4LEVEL, __pyx_t_4) < (0)) __PYX_ERR(5, 375, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_KRB4LEVEL, __pyx_t_4) < (0)) __PYX_ERR(5, 376, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":376
+  /* "cycurl/consts.pxi":377
  * CURLOPT_SSLCERTPASSWD = curl.CURLOPT_SSLCERTPASSWD
  * CURLOPT_KRB4LEVEL = curl.CURLOPT_KRB4LEVEL
  * CURLOPT_FTP_RESPONSE_TIMEOUT = curl.CURLOPT_FTP_RESPONSE_TIMEOUT             # <<<<<<<<<<<<<<
  * CURLOPT_MAIL_RCPT_ALLLOWFAILS = curl.CURLOPT_MAIL_RCPT_ALLLOWFAILS
  * CURLOPT_RTSPHEADER = curl.CURLOPT_RTSPHEADER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FTP_RESPONSE_TIMEOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 376, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_FTP_RESPONSE_TIMEOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 377, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FTP_RESPONSE_TIMEOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 376, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_FTP_RESPONSE_TIMEOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 377, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":377
+  /* "cycurl/consts.pxi":378
  * CURLOPT_KRB4LEVEL = curl.CURLOPT_KRB4LEVEL
  * CURLOPT_FTP_RESPONSE_TIMEOUT = curl.CURLOPT_FTP_RESPONSE_TIMEOUT
  * CURLOPT_MAIL_RCPT_ALLLOWFAILS = curl.CURLOPT_MAIL_RCPT_ALLLOWFAILS             # <<<<<<<<<<<<<<
  * CURLOPT_RTSPHEADER = curl.CURLOPT_RTSPHEADER
  * #CURLINFO_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_MAIL_RCPT_ALLLOWFAILS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 377, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_MAIL_RCPT_ALLLOWFAILS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 378, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_MAIL_RCPT_ALLLOWFAILS, __pyx_t_4) < (0)) __PYX_ERR(5, 377, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_MAIL_RCPT_ALLLOWFAILS, __pyx_t_4) < (0)) __PYX_ERR(5, 378, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":378
+  /* "cycurl/consts.pxi":379
  * CURLOPT_FTP_RESPONSE_TIMEOUT = curl.CURLOPT_FTP_RESPONSE_TIMEOUT
  * CURLOPT_MAIL_RCPT_ALLLOWFAILS = curl.CURLOPT_MAIL_RCPT_ALLLOWFAILS
  * CURLOPT_RTSPHEADER = curl.CURLOPT_RTSPHEADER             # <<<<<<<<<<<<<<
  * #CURLINFO_
  * CURLINFO_TEXT = curl.CURLINFO_TEXT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_RTSPHEADER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 378, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLOPT_RTSPHEADER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 379, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_RTSPHEADER, __pyx_t_4) < (0)) __PYX_ERR(5, 378, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLOPT_RTSPHEADER, __pyx_t_4) < (0)) __PYX_ERR(5, 379, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":380
+  /* "cycurl/consts.pxi":381
  * CURLOPT_RTSPHEADER = curl.CURLOPT_RTSPHEADER
  * #CURLINFO_
  * CURLINFO_TEXT = curl.CURLINFO_TEXT             # <<<<<<<<<<<<<<
  * CURLINFO_HEADER_IN = curl.CURLINFO_HEADER_IN
  * CURLINFO_HEADER_OUT = curl.CURLINFO_HEADER_OUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TEXT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 380, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TEXT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 381, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TEXT, __pyx_t_4) < (0)) __PYX_ERR(5, 380, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TEXT, __pyx_t_4) < (0)) __PYX_ERR(5, 381, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":381
+  /* "cycurl/consts.pxi":382
  * #CURLINFO_
  * CURLINFO_TEXT = curl.CURLINFO_TEXT
  * CURLINFO_HEADER_IN = curl.CURLINFO_HEADER_IN             # <<<<<<<<<<<<<<
  * CURLINFO_HEADER_OUT = curl.CURLINFO_HEADER_OUT
  * CURLINFO_DATA_IN = curl.CURLINFO_DATA_IN
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HEADER_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 381, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HEADER_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 382, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HEADER_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 381, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HEADER_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 382, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":382
+  /* "cycurl/consts.pxi":383
  * CURLINFO_TEXT = curl.CURLINFO_TEXT
  * CURLINFO_HEADER_IN = curl.CURLINFO_HEADER_IN
  * CURLINFO_HEADER_OUT = curl.CURLINFO_HEADER_OUT             # <<<<<<<<<<<<<<
  * CURLINFO_DATA_IN = curl.CURLINFO_DATA_IN
  * CURLINFO_DATA_OUT = curl.CURLINFO_DATA_OUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HEADER_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 382, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HEADER_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 383, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HEADER_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 382, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HEADER_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 383, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":383
+  /* "cycurl/consts.pxi":384
  * CURLINFO_HEADER_IN = curl.CURLINFO_HEADER_IN
  * CURLINFO_HEADER_OUT = curl.CURLINFO_HEADER_OUT
  * CURLINFO_DATA_IN = curl.CURLINFO_DATA_IN             # <<<<<<<<<<<<<<
  * CURLINFO_DATA_OUT = curl.CURLINFO_DATA_OUT
  * CURLINFO_SSL_DATA_IN = curl.CURLINFO_SSL_DATA_IN
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_DATA_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 383, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_DATA_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 384, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_DATA_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 383, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_DATA_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 384, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":384
+  /* "cycurl/consts.pxi":385
  * CURLINFO_HEADER_OUT = curl.CURLINFO_HEADER_OUT
  * CURLINFO_DATA_IN = curl.CURLINFO_DATA_IN
  * CURLINFO_DATA_OUT = curl.CURLINFO_DATA_OUT             # <<<<<<<<<<<<<<
  * CURLINFO_SSL_DATA_IN = curl.CURLINFO_SSL_DATA_IN
  * CURLINFO_SSL_DATA_OUT = curl.CURLINFO_SSL_DATA_OUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_DATA_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 384, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_DATA_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 385, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_DATA_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 384, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_DATA_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 385, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":385
+  /* "cycurl/consts.pxi":386
  * CURLINFO_DATA_IN = curl.CURLINFO_DATA_IN
  * CURLINFO_DATA_OUT = curl.CURLINFO_DATA_OUT
  * CURLINFO_SSL_DATA_IN = curl.CURLINFO_SSL_DATA_IN             # <<<<<<<<<<<<<<
  * CURLINFO_SSL_DATA_OUT = curl.CURLINFO_SSL_DATA_OUT
  * CURLINFO_END = curl.CURLINFO_END
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SSL_DATA_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 385, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SSL_DATA_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 386, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SSL_DATA_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 385, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SSL_DATA_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 386, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":386
+  /* "cycurl/consts.pxi":387
  * CURLINFO_DATA_OUT = curl.CURLINFO_DATA_OUT
  * CURLINFO_SSL_DATA_IN = curl.CURLINFO_SSL_DATA_IN
  * CURLINFO_SSL_DATA_OUT = curl.CURLINFO_SSL_DATA_OUT             # <<<<<<<<<<<<<<
  * CURLINFO_END = curl.CURLINFO_END
  * CURLINFO_NONE = curl.CURLINFO_NONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SSL_DATA_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 386, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SSL_DATA_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 387, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SSL_DATA_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 386, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SSL_DATA_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 387, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":387
+  /* "cycurl/consts.pxi":388
  * CURLINFO_SSL_DATA_IN = curl.CURLINFO_SSL_DATA_IN
  * CURLINFO_SSL_DATA_OUT = curl.CURLINFO_SSL_DATA_OUT
  * CURLINFO_END = curl.CURLINFO_END             # <<<<<<<<<<<<<<
  * CURLINFO_NONE = curl.CURLINFO_NONE
  * CURLINFO_EFFECTIVE_URL = curl.CURLINFO_EFFECTIVE_URL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_END); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 387, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_END); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 388, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_END, __pyx_t_4) < (0)) __PYX_ERR(5, 387, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_END, __pyx_t_4) < (0)) __PYX_ERR(5, 388, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":388
+  /* "cycurl/consts.pxi":389
  * CURLINFO_SSL_DATA_OUT = curl.CURLINFO_SSL_DATA_OUT
  * CURLINFO_END = curl.CURLINFO_END
  * CURLINFO_NONE = curl.CURLINFO_NONE             # <<<<<<<<<<<<<<
  * CURLINFO_EFFECTIVE_URL = curl.CURLINFO_EFFECTIVE_URL
  * CURLINFO_RESPONSE_CODE = curl.CURLINFO_RESPONSE_CODE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 388, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 389, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 388, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 389, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":389
+  /* "cycurl/consts.pxi":390
  * CURLINFO_END = curl.CURLINFO_END
  * CURLINFO_NONE = curl.CURLINFO_NONE
  * CURLINFO_EFFECTIVE_URL = curl.CURLINFO_EFFECTIVE_URL             # <<<<<<<<<<<<<<
  * CURLINFO_RESPONSE_CODE = curl.CURLINFO_RESPONSE_CODE
  * CURLINFO_TOTAL_TIME = curl.CURLINFO_TOTAL_TIME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_EFFECTIVE_URL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 389, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_EFFECTIVE_URL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 390, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_EFFECTIVE_URL, __pyx_t_4) < (0)) __PYX_ERR(5, 389, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_EFFECTIVE_URL, __pyx_t_4) < (0)) __PYX_ERR(5, 390, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":390
+  /* "cycurl/consts.pxi":391
  * CURLINFO_NONE = curl.CURLINFO_NONE
  * CURLINFO_EFFECTIVE_URL = curl.CURLINFO_EFFECTIVE_URL
  * CURLINFO_RESPONSE_CODE = curl.CURLINFO_RESPONSE_CODE             # <<<<<<<<<<<<<<
  * CURLINFO_TOTAL_TIME = curl.CURLINFO_TOTAL_TIME
  * CURLINFO_NAMELOOKUP_TIME = curl.CURLINFO_NAMELOOKUP_TIME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RESPONSE_CODE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 390, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RESPONSE_CODE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 391, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RESPONSE_CODE, __pyx_t_4) < (0)) __PYX_ERR(5, 390, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RESPONSE_CODE, __pyx_t_4) < (0)) __PYX_ERR(5, 391, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":391
+  /* "cycurl/consts.pxi":392
  * CURLINFO_EFFECTIVE_URL = curl.CURLINFO_EFFECTIVE_URL
  * CURLINFO_RESPONSE_CODE = curl.CURLINFO_RESPONSE_CODE
  * CURLINFO_TOTAL_TIME = curl.CURLINFO_TOTAL_TIME             # <<<<<<<<<<<<<<
  * CURLINFO_NAMELOOKUP_TIME = curl.CURLINFO_NAMELOOKUP_TIME
  * CURLINFO_CONNECT_TIME = curl.CURLINFO_CONNECT_TIME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TOTAL_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 391, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TOTAL_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 392, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TOTAL_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 391, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TOTAL_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 392, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":392
+  /* "cycurl/consts.pxi":393
  * CURLINFO_RESPONSE_CODE = curl.CURLINFO_RESPONSE_CODE
  * CURLINFO_TOTAL_TIME = curl.CURLINFO_TOTAL_TIME
  * CURLINFO_NAMELOOKUP_TIME = curl.CURLINFO_NAMELOOKUP_TIME             # <<<<<<<<<<<<<<
  * CURLINFO_CONNECT_TIME = curl.CURLINFO_CONNECT_TIME
  * CURLINFO_PRETRANSFER_TIME = curl.CURLINFO_PRETRANSFER_TIME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_NAMELOOKUP_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 392, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_NAMELOOKUP_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 393, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_NAMELOOKUP_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 392, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_NAMELOOKUP_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 393, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":393
+  /* "cycurl/consts.pxi":394
  * CURLINFO_TOTAL_TIME = curl.CURLINFO_TOTAL_TIME
  * CURLINFO_NAMELOOKUP_TIME = curl.CURLINFO_NAMELOOKUP_TIME
  * CURLINFO_CONNECT_TIME = curl.CURLINFO_CONNECT_TIME             # <<<<<<<<<<<<<<
  * CURLINFO_PRETRANSFER_TIME = curl.CURLINFO_PRETRANSFER_TIME
  * CURLINFO_SIZE_UPLOAD = curl.CURLINFO_SIZE_UPLOAD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONNECT_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 393, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONNECT_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 394, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONNECT_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 393, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONNECT_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 394, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":394
+  /* "cycurl/consts.pxi":395
  * CURLINFO_NAMELOOKUP_TIME = curl.CURLINFO_NAMELOOKUP_TIME
  * CURLINFO_CONNECT_TIME = curl.CURLINFO_CONNECT_TIME
  * CURLINFO_PRETRANSFER_TIME = curl.CURLINFO_PRETRANSFER_TIME             # <<<<<<<<<<<<<<
  * CURLINFO_SIZE_UPLOAD = curl.CURLINFO_SIZE_UPLOAD
  * CURLINFO_SIZE_UPLOAD_T = curl.CURLINFO_SIZE_UPLOAD_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRETRANSFER_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 394, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRETRANSFER_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 395, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRETRANSFER_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 394, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRETRANSFER_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 395, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":395
+  /* "cycurl/consts.pxi":396
  * CURLINFO_CONNECT_TIME = curl.CURLINFO_CONNECT_TIME
  * CURLINFO_PRETRANSFER_TIME = curl.CURLINFO_PRETRANSFER_TIME
  * CURLINFO_SIZE_UPLOAD = curl.CURLINFO_SIZE_UPLOAD             # <<<<<<<<<<<<<<
  * CURLINFO_SIZE_UPLOAD_T = curl.CURLINFO_SIZE_UPLOAD_T
  * CURLINFO_SIZE_DOWNLOAD = curl.CURLINFO_SIZE_DOWNLOAD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_UPLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 395, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_UPLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 396, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_UPLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 395, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_UPLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 396, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":396
+  /* "cycurl/consts.pxi":397
  * CURLINFO_PRETRANSFER_TIME = curl.CURLINFO_PRETRANSFER_TIME
  * CURLINFO_SIZE_UPLOAD = curl.CURLINFO_SIZE_UPLOAD
  * CURLINFO_SIZE_UPLOAD_T = curl.CURLINFO_SIZE_UPLOAD_T             # <<<<<<<<<<<<<<
  * CURLINFO_SIZE_DOWNLOAD = curl.CURLINFO_SIZE_DOWNLOAD
  * CURLINFO_SIZE_DOWNLOAD_T = curl.CURLINFO_SIZE_DOWNLOAD_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_UPLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 396, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_UPLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 397, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_UPLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 396, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_UPLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 397, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":397
+  /* "cycurl/consts.pxi":398
  * CURLINFO_SIZE_UPLOAD = curl.CURLINFO_SIZE_UPLOAD
  * CURLINFO_SIZE_UPLOAD_T = curl.CURLINFO_SIZE_UPLOAD_T
  * CURLINFO_SIZE_DOWNLOAD = curl.CURLINFO_SIZE_DOWNLOAD             # <<<<<<<<<<<<<<
  * CURLINFO_SIZE_DOWNLOAD_T = curl.CURLINFO_SIZE_DOWNLOAD_T
  * CURLINFO_SPEED_DOWNLOAD = curl.CURLINFO_SPEED_DOWNLOAD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_DOWNLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 397, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_DOWNLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 398, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_DOWNLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 397, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_DOWNLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 398, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":398
+  /* "cycurl/consts.pxi":399
  * CURLINFO_SIZE_UPLOAD_T = curl.CURLINFO_SIZE_UPLOAD_T
  * CURLINFO_SIZE_DOWNLOAD = curl.CURLINFO_SIZE_DOWNLOAD
  * CURLINFO_SIZE_DOWNLOAD_T = curl.CURLINFO_SIZE_DOWNLOAD_T             # <<<<<<<<<<<<<<
  * CURLINFO_SPEED_DOWNLOAD = curl.CURLINFO_SPEED_DOWNLOAD
  * CURLINFO_SPEED_DOWNLOAD_T = curl.CURLINFO_SPEED_DOWNLOAD_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_DOWNLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 398, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_DOWNLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 399, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_DOWNLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 398, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_DOWNLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 399, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":399
+  /* "cycurl/consts.pxi":400
  * CURLINFO_SIZE_DOWNLOAD = curl.CURLINFO_SIZE_DOWNLOAD
  * CURLINFO_SIZE_DOWNLOAD_T = curl.CURLINFO_SIZE_DOWNLOAD_T
  * CURLINFO_SPEED_DOWNLOAD = curl.CURLINFO_SPEED_DOWNLOAD             # <<<<<<<<<<<<<<
  * CURLINFO_SPEED_DOWNLOAD_T = curl.CURLINFO_SPEED_DOWNLOAD_T
  * CURLINFO_SPEED_UPLOAD = curl.CURLINFO_SPEED_UPLOAD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SPEED_DOWNLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 399, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SPEED_DOWNLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 400, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SPEED_DOWNLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 399, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SPEED_DOWNLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 400, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":400
+  /* "cycurl/consts.pxi":401
  * CURLINFO_SIZE_DOWNLOAD_T = curl.CURLINFO_SIZE_DOWNLOAD_T
  * CURLINFO_SPEED_DOWNLOAD = curl.CURLINFO_SPEED_DOWNLOAD
  * CURLINFO_SPEED_DOWNLOAD_T = curl.CURLINFO_SPEED_DOWNLOAD_T             # <<<<<<<<<<<<<<
  * CURLINFO_SPEED_UPLOAD = curl.CURLINFO_SPEED_UPLOAD
  * CURLINFO_SPEED_UPLOAD_T = curl.CURLINFO_SPEED_UPLOAD_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SPEED_DOWNLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 400, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SPEED_DOWNLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 401, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SPEED_DOWNLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 400, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SPEED_DOWNLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 401, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":401
+  /* "cycurl/consts.pxi":402
  * CURLINFO_SPEED_DOWNLOAD = curl.CURLINFO_SPEED_DOWNLOAD
  * CURLINFO_SPEED_DOWNLOAD_T = curl.CURLINFO_SPEED_DOWNLOAD_T
  * CURLINFO_SPEED_UPLOAD = curl.CURLINFO_SPEED_UPLOAD             # <<<<<<<<<<<<<<
  * CURLINFO_SPEED_UPLOAD_T = curl.CURLINFO_SPEED_UPLOAD_T
  * CURLINFO_HEADER_SIZE = curl.CURLINFO_HEADER_SIZE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SPEED_UPLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 401, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SPEED_UPLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 402, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SPEED_UPLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 401, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SPEED_UPLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 402, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":402
+  /* "cycurl/consts.pxi":403
  * CURLINFO_SPEED_DOWNLOAD_T = curl.CURLINFO_SPEED_DOWNLOAD_T
  * CURLINFO_SPEED_UPLOAD = curl.CURLINFO_SPEED_UPLOAD
  * CURLINFO_SPEED_UPLOAD_T = curl.CURLINFO_SPEED_UPLOAD_T             # <<<<<<<<<<<<<<
  * CURLINFO_HEADER_SIZE = curl.CURLINFO_HEADER_SIZE
  * CURLINFO_REQUEST_SIZE = curl.CURLINFO_REQUEST_SIZE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SPEED_UPLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 402, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SPEED_UPLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 403, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SPEED_UPLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 402, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SPEED_UPLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 403, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":403
+  /* "cycurl/consts.pxi":404
  * CURLINFO_SPEED_UPLOAD = curl.CURLINFO_SPEED_UPLOAD
  * CURLINFO_SPEED_UPLOAD_T = curl.CURLINFO_SPEED_UPLOAD_T
  * CURLINFO_HEADER_SIZE = curl.CURLINFO_HEADER_SIZE             # <<<<<<<<<<<<<<
  * CURLINFO_REQUEST_SIZE = curl.CURLINFO_REQUEST_SIZE
  * CURLINFO_SSL_VERIFYRESULT = curl.CURLINFO_SSL_VERIFYRESULT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HEADER_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 403, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HEADER_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 404, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HEADER_SIZE, __pyx_t_4) < (0)) __PYX_ERR(5, 403, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HEADER_SIZE, __pyx_t_4) < (0)) __PYX_ERR(5, 404, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":404
+  /* "cycurl/consts.pxi":405
  * CURLINFO_SPEED_UPLOAD_T = curl.CURLINFO_SPEED_UPLOAD_T
  * CURLINFO_HEADER_SIZE = curl.CURLINFO_HEADER_SIZE
  * CURLINFO_REQUEST_SIZE = curl.CURLINFO_REQUEST_SIZE             # <<<<<<<<<<<<<<
  * CURLINFO_SSL_VERIFYRESULT = curl.CURLINFO_SSL_VERIFYRESULT
  * CURLINFO_FILETIME = curl.CURLINFO_FILETIME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REQUEST_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 404, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REQUEST_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 405, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REQUEST_SIZE, __pyx_t_4) < (0)) __PYX_ERR(5, 404, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REQUEST_SIZE, __pyx_t_4) < (0)) __PYX_ERR(5, 405, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":405
+  /* "cycurl/consts.pxi":406
  * CURLINFO_HEADER_SIZE = curl.CURLINFO_HEADER_SIZE
  * CURLINFO_REQUEST_SIZE = curl.CURLINFO_REQUEST_SIZE
  * CURLINFO_SSL_VERIFYRESULT = curl.CURLINFO_SSL_VERIFYRESULT             # <<<<<<<<<<<<<<
  * CURLINFO_FILETIME = curl.CURLINFO_FILETIME
  * CURLINFO_FILETIME_T = curl.CURLINFO_FILETIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SSL_VERIFYRESULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 405, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SSL_VERIFYRESULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 406, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SSL_VERIFYRESULT, __pyx_t_4) < (0)) __PYX_ERR(5, 405, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SSL_VERIFYRESULT, __pyx_t_4) < (0)) __PYX_ERR(5, 406, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":406
+  /* "cycurl/consts.pxi":407
  * CURLINFO_REQUEST_SIZE = curl.CURLINFO_REQUEST_SIZE
  * CURLINFO_SSL_VERIFYRESULT = curl.CURLINFO_SSL_VERIFYRESULT
  * CURLINFO_FILETIME = curl.CURLINFO_FILETIME             # <<<<<<<<<<<<<<
  * CURLINFO_FILETIME_T = curl.CURLINFO_FILETIME_T
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_FILETIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 406, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_FILETIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 407, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_FILETIME, __pyx_t_4) < (0)) __PYX_ERR(5, 406, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_FILETIME, __pyx_t_4) < (0)) __PYX_ERR(5, 407, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":407
+  /* "cycurl/consts.pxi":408
  * CURLINFO_SSL_VERIFYRESULT = curl.CURLINFO_SSL_VERIFYRESULT
  * CURLINFO_FILETIME = curl.CURLINFO_FILETIME
  * CURLINFO_FILETIME_T = curl.CURLINFO_FILETIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD_T = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_FILETIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 407, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_FILETIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 408, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_FILETIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 407, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_FILETIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 408, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":408
+  /* "cycurl/consts.pxi":409
  * CURLINFO_FILETIME = curl.CURLINFO_FILETIME
  * CURLINFO_FILETIME_T = curl.CURLINFO_FILETIME_T
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD             # <<<<<<<<<<<<<<
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD_T = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD_T
  * CURLINFO_CONTENT_LENGTH_UPLOAD = curl.CURLINFO_CONTENT_LENGTH_UPLOAD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_LENGTH_DOWNLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 408, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_LENGTH_DOWNLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 409, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_LENGTH_DOWNLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 408, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_LENGTH_DOWNLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 409, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":409
+  /* "cycurl/consts.pxi":410
  * CURLINFO_FILETIME_T = curl.CURLINFO_FILETIME_T
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD_T = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD_T             # <<<<<<<<<<<<<<
  * CURLINFO_CONTENT_LENGTH_UPLOAD = curl.CURLINFO_CONTENT_LENGTH_UPLOAD
  * CURLINFO_CONTENT_LENGTH_UPLOAD_T = curl.CURLINFO_CONTENT_LENGTH_UPLOAD_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_LENGTH_DOWNLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 409, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_LENGTH_DOWNLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 410, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_LENGTH_DOWNLOAD_2, __pyx_t_4) < (0)) __PYX_ERR(5, 409, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_LENGTH_DOWNLOAD_2, __pyx_t_4) < (0)) __PYX_ERR(5, 410, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":410
+  /* "cycurl/consts.pxi":411
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD_T = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD_T
  * CURLINFO_CONTENT_LENGTH_UPLOAD = curl.CURLINFO_CONTENT_LENGTH_UPLOAD             # <<<<<<<<<<<<<<
  * CURLINFO_CONTENT_LENGTH_UPLOAD_T = curl.CURLINFO_CONTENT_LENGTH_UPLOAD_T
  * CURLINFO_STARTTRANSFER_TIME = curl.CURLINFO_STARTTRANSFER_TIME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_LENGTH_UPLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 410, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_LENGTH_UPLOAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 411, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_LENGTH_UPLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 410, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_LENGTH_UPLOAD, __pyx_t_4) < (0)) __PYX_ERR(5, 411, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":411
+  /* "cycurl/consts.pxi":412
  * CURLINFO_CONTENT_LENGTH_DOWNLOAD_T = curl.CURLINFO_CONTENT_LENGTH_DOWNLOAD_T
  * CURLINFO_CONTENT_LENGTH_UPLOAD = curl.CURLINFO_CONTENT_LENGTH_UPLOAD
  * CURLINFO_CONTENT_LENGTH_UPLOAD_T = curl.CURLINFO_CONTENT_LENGTH_UPLOAD_T             # <<<<<<<<<<<<<<
  * CURLINFO_STARTTRANSFER_TIME = curl.CURLINFO_STARTTRANSFER_TIME
  * CURLINFO_CONTENT_TYPE = curl.CURLINFO_CONTENT_TYPE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_LENGTH_UPLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 411, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_LENGTH_UPLOAD_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 412, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_LENGTH_UPLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 411, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_LENGTH_UPLOAD_T, __pyx_t_4) < (0)) __PYX_ERR(5, 412, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":412
+  /* "cycurl/consts.pxi":413
  * CURLINFO_CONTENT_LENGTH_UPLOAD = curl.CURLINFO_CONTENT_LENGTH_UPLOAD
  * CURLINFO_CONTENT_LENGTH_UPLOAD_T = curl.CURLINFO_CONTENT_LENGTH_UPLOAD_T
  * CURLINFO_STARTTRANSFER_TIME = curl.CURLINFO_STARTTRANSFER_TIME             # <<<<<<<<<<<<<<
  * CURLINFO_CONTENT_TYPE = curl.CURLINFO_CONTENT_TYPE
  * CURLINFO_REDIRECT_TIME = curl.CURLINFO_REDIRECT_TIME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_STARTTRANSFER_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 412, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_STARTTRANSFER_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 413, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_STARTTRANSFER_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 412, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_STARTTRANSFER_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 413, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":413
+  /* "cycurl/consts.pxi":414
  * CURLINFO_CONTENT_LENGTH_UPLOAD_T = curl.CURLINFO_CONTENT_LENGTH_UPLOAD_T
  * CURLINFO_STARTTRANSFER_TIME = curl.CURLINFO_STARTTRANSFER_TIME
  * CURLINFO_CONTENT_TYPE = curl.CURLINFO_CONTENT_TYPE             # <<<<<<<<<<<<<<
  * CURLINFO_REDIRECT_TIME = curl.CURLINFO_REDIRECT_TIME
  * CURLINFO_REDIRECT_COUNT = curl.CURLINFO_REDIRECT_COUNT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_TYPE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 413, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONTENT_TYPE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 414, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_TYPE, __pyx_t_4) < (0)) __PYX_ERR(5, 413, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONTENT_TYPE, __pyx_t_4) < (0)) __PYX_ERR(5, 414, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":414
+  /* "cycurl/consts.pxi":415
  * CURLINFO_STARTTRANSFER_TIME = curl.CURLINFO_STARTTRANSFER_TIME
  * CURLINFO_CONTENT_TYPE = curl.CURLINFO_CONTENT_TYPE
  * CURLINFO_REDIRECT_TIME = curl.CURLINFO_REDIRECT_TIME             # <<<<<<<<<<<<<<
  * CURLINFO_REDIRECT_COUNT = curl.CURLINFO_REDIRECT_COUNT
  * CURLINFO_PRIVATE = curl.CURLINFO_PRIVATE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 414, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 415, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 414, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 415, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":415
+  /* "cycurl/consts.pxi":416
  * CURLINFO_CONTENT_TYPE = curl.CURLINFO_CONTENT_TYPE
  * CURLINFO_REDIRECT_TIME = curl.CURLINFO_REDIRECT_TIME
  * CURLINFO_REDIRECT_COUNT = curl.CURLINFO_REDIRECT_COUNT             # <<<<<<<<<<<<<<
  * CURLINFO_PRIVATE = curl.CURLINFO_PRIVATE
  * CURLINFO_HTTP_CONNECTCODE = curl.CURLINFO_HTTP_CONNECTCODE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_COUNT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 415, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_COUNT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 416, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_COUNT, __pyx_t_4) < (0)) __PYX_ERR(5, 415, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_COUNT, __pyx_t_4) < (0)) __PYX_ERR(5, 416, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":416
+  /* "cycurl/consts.pxi":417
  * CURLINFO_REDIRECT_TIME = curl.CURLINFO_REDIRECT_TIME
  * CURLINFO_REDIRECT_COUNT = curl.CURLINFO_REDIRECT_COUNT
  * CURLINFO_PRIVATE = curl.CURLINFO_PRIVATE             # <<<<<<<<<<<<<<
  * CURLINFO_HTTP_CONNECTCODE = curl.CURLINFO_HTTP_CONNECTCODE
  * CURLINFO_HTTPAUTH_AVAIL = curl.CURLINFO_HTTPAUTH_AVAIL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRIVATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 416, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRIVATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 417, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRIVATE, __pyx_t_4) < (0)) __PYX_ERR(5, 416, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRIVATE, __pyx_t_4) < (0)) __PYX_ERR(5, 417, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":417
+  /* "cycurl/consts.pxi":418
  * CURLINFO_REDIRECT_COUNT = curl.CURLINFO_REDIRECT_COUNT
  * CURLINFO_PRIVATE = curl.CURLINFO_PRIVATE
  * CURLINFO_HTTP_CONNECTCODE = curl.CURLINFO_HTTP_CONNECTCODE             # <<<<<<<<<<<<<<
  * CURLINFO_HTTPAUTH_AVAIL = curl.CURLINFO_HTTPAUTH_AVAIL
  * CURLINFO_PROXYAUTH_AVAIL = curl.CURLINFO_PROXYAUTH_AVAIL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HTTP_CONNECTCODE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 417, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HTTP_CONNECTCODE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 418, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HTTP_CONNECTCODE, __pyx_t_4) < (0)) __PYX_ERR(5, 417, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HTTP_CONNECTCODE, __pyx_t_4) < (0)) __PYX_ERR(5, 418, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":418
+  /* "cycurl/consts.pxi":419
  * CURLINFO_PRIVATE = curl.CURLINFO_PRIVATE
  * CURLINFO_HTTP_CONNECTCODE = curl.CURLINFO_HTTP_CONNECTCODE
  * CURLINFO_HTTPAUTH_AVAIL = curl.CURLINFO_HTTPAUTH_AVAIL             # <<<<<<<<<<<<<<
  * CURLINFO_PROXYAUTH_AVAIL = curl.CURLINFO_PROXYAUTH_AVAIL
  * CURLINFO_OS_ERRNO = curl.CURLINFO_OS_ERRNO
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HTTPAUTH_AVAIL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 418, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HTTPAUTH_AVAIL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 419, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HTTPAUTH_AVAIL, __pyx_t_4) < (0)) __PYX_ERR(5, 418, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HTTPAUTH_AVAIL, __pyx_t_4) < (0)) __PYX_ERR(5, 419, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":419
+  /* "cycurl/consts.pxi":420
  * CURLINFO_HTTP_CONNECTCODE = curl.CURLINFO_HTTP_CONNECTCODE
  * CURLINFO_HTTPAUTH_AVAIL = curl.CURLINFO_HTTPAUTH_AVAIL
  * CURLINFO_PROXYAUTH_AVAIL = curl.CURLINFO_PROXYAUTH_AVAIL             # <<<<<<<<<<<<<<
  * CURLINFO_OS_ERRNO = curl.CURLINFO_OS_ERRNO
  * CURLINFO_NUM_CONNECTS = curl.CURLINFO_NUM_CONNECTS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROXYAUTH_AVAIL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 419, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROXYAUTH_AVAIL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 420, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROXYAUTH_AVAIL, __pyx_t_4) < (0)) __PYX_ERR(5, 419, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROXYAUTH_AVAIL, __pyx_t_4) < (0)) __PYX_ERR(5, 420, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":420
+  /* "cycurl/consts.pxi":421
  * CURLINFO_HTTPAUTH_AVAIL = curl.CURLINFO_HTTPAUTH_AVAIL
  * CURLINFO_PROXYAUTH_AVAIL = curl.CURLINFO_PROXYAUTH_AVAIL
  * CURLINFO_OS_ERRNO = curl.CURLINFO_OS_ERRNO             # <<<<<<<<<<<<<<
  * CURLINFO_NUM_CONNECTS = curl.CURLINFO_NUM_CONNECTS
  * CURLINFO_SSL_ENGINES = curl.CURLINFO_SSL_ENGINES
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_OS_ERRNO); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 420, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_OS_ERRNO); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 421, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_OS_ERRNO, __pyx_t_4) < (0)) __PYX_ERR(5, 420, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_OS_ERRNO, __pyx_t_4) < (0)) __PYX_ERR(5, 421, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":421
+  /* "cycurl/consts.pxi":422
  * CURLINFO_PROXYAUTH_AVAIL = curl.CURLINFO_PROXYAUTH_AVAIL
  * CURLINFO_OS_ERRNO = curl.CURLINFO_OS_ERRNO
  * CURLINFO_NUM_CONNECTS = curl.CURLINFO_NUM_CONNECTS             # <<<<<<<<<<<<<<
  * CURLINFO_SSL_ENGINES = curl.CURLINFO_SSL_ENGINES
  * CURLINFO_COOKIELIST = curl.CURLINFO_COOKIELIST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_NUM_CONNECTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 421, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_NUM_CONNECTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 422, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_NUM_CONNECTS, __pyx_t_4) < (0)) __PYX_ERR(5, 421, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_NUM_CONNECTS, __pyx_t_4) < (0)) __PYX_ERR(5, 422, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":422
+  /* "cycurl/consts.pxi":423
  * CURLINFO_OS_ERRNO = curl.CURLINFO_OS_ERRNO
  * CURLINFO_NUM_CONNECTS = curl.CURLINFO_NUM_CONNECTS
  * CURLINFO_SSL_ENGINES = curl.CURLINFO_SSL_ENGINES             # <<<<<<<<<<<<<<
  * CURLINFO_COOKIELIST = curl.CURLINFO_COOKIELIST
  * CURLINFO_LASTSOCKET = curl.CURLINFO_LASTSOCKET
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SSL_ENGINES); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 422, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SSL_ENGINES); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 423, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SSL_ENGINES, __pyx_t_4) < (0)) __PYX_ERR(5, 422, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SSL_ENGINES, __pyx_t_4) < (0)) __PYX_ERR(5, 423, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":423
+  /* "cycurl/consts.pxi":424
  * CURLINFO_NUM_CONNECTS = curl.CURLINFO_NUM_CONNECTS
  * CURLINFO_SSL_ENGINES = curl.CURLINFO_SSL_ENGINES
  * CURLINFO_COOKIELIST = curl.CURLINFO_COOKIELIST             # <<<<<<<<<<<<<<
  * CURLINFO_LASTSOCKET = curl.CURLINFO_LASTSOCKET
  * CURLINFO_FTP_ENTRY_PATH = curl.CURLINFO_FTP_ENTRY_PATH
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_COOKIELIST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 423, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_COOKIELIST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 424, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_COOKIELIST, __pyx_t_4) < (0)) __PYX_ERR(5, 423, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_COOKIELIST, __pyx_t_4) < (0)) __PYX_ERR(5, 424, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":424
+  /* "cycurl/consts.pxi":425
  * CURLINFO_SSL_ENGINES = curl.CURLINFO_SSL_ENGINES
  * CURLINFO_COOKIELIST = curl.CURLINFO_COOKIELIST
  * CURLINFO_LASTSOCKET = curl.CURLINFO_LASTSOCKET             # <<<<<<<<<<<<<<
  * CURLINFO_FTP_ENTRY_PATH = curl.CURLINFO_FTP_ENTRY_PATH
  * CURLINFO_REDIRECT_URL = curl.CURLINFO_REDIRECT_URL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_LASTSOCKET); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 424, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_LASTSOCKET); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 425, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_LASTSOCKET, __pyx_t_4) < (0)) __PYX_ERR(5, 424, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_LASTSOCKET, __pyx_t_4) < (0)) __PYX_ERR(5, 425, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":425
+  /* "cycurl/consts.pxi":426
  * CURLINFO_COOKIELIST = curl.CURLINFO_COOKIELIST
  * CURLINFO_LASTSOCKET = curl.CURLINFO_LASTSOCKET
  * CURLINFO_FTP_ENTRY_PATH = curl.CURLINFO_FTP_ENTRY_PATH             # <<<<<<<<<<<<<<
  * CURLINFO_REDIRECT_URL = curl.CURLINFO_REDIRECT_URL
  * CURLINFO_PRIMARY_IP = curl.CURLINFO_PRIMARY_IP
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_FTP_ENTRY_PATH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 425, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_FTP_ENTRY_PATH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 426, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_FTP_ENTRY_PATH, __pyx_t_4) < (0)) __PYX_ERR(5, 425, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_FTP_ENTRY_PATH, __pyx_t_4) < (0)) __PYX_ERR(5, 426, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":426
+  /* "cycurl/consts.pxi":427
  * CURLINFO_LASTSOCKET = curl.CURLINFO_LASTSOCKET
  * CURLINFO_FTP_ENTRY_PATH = curl.CURLINFO_FTP_ENTRY_PATH
  * CURLINFO_REDIRECT_URL = curl.CURLINFO_REDIRECT_URL             # <<<<<<<<<<<<<<
  * CURLINFO_PRIMARY_IP = curl.CURLINFO_PRIMARY_IP
  * CURLINFO_APPCONNECT_TIME = curl.CURLINFO_APPCONNECT_TIME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_URL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 426, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_URL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 427, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_URL, __pyx_t_4) < (0)) __PYX_ERR(5, 426, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_URL, __pyx_t_4) < (0)) __PYX_ERR(5, 427, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":427
+  /* "cycurl/consts.pxi":428
  * CURLINFO_FTP_ENTRY_PATH = curl.CURLINFO_FTP_ENTRY_PATH
  * CURLINFO_REDIRECT_URL = curl.CURLINFO_REDIRECT_URL
  * CURLINFO_PRIMARY_IP = curl.CURLINFO_PRIMARY_IP             # <<<<<<<<<<<<<<
  * CURLINFO_APPCONNECT_TIME = curl.CURLINFO_APPCONNECT_TIME
  * CURLINFO_CERTINFO = curl.CURLINFO_CERTINFO
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRIMARY_IP); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 427, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRIMARY_IP); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 428, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRIMARY_IP, __pyx_t_4) < (0)) __PYX_ERR(5, 427, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRIMARY_IP, __pyx_t_4) < (0)) __PYX_ERR(5, 428, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":428
+  /* "cycurl/consts.pxi":429
  * CURLINFO_REDIRECT_URL = curl.CURLINFO_REDIRECT_URL
  * CURLINFO_PRIMARY_IP = curl.CURLINFO_PRIMARY_IP
  * CURLINFO_APPCONNECT_TIME = curl.CURLINFO_APPCONNECT_TIME             # <<<<<<<<<<<<<<
  * CURLINFO_CERTINFO = curl.CURLINFO_CERTINFO
  * CURLINFO_CONDITION_UNMET = curl.CURLINFO_CONDITION_UNMET
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_APPCONNECT_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 428, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_APPCONNECT_TIME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 429, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_APPCONNECT_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 428, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_APPCONNECT_TIME, __pyx_t_4) < (0)) __PYX_ERR(5, 429, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":429
+  /* "cycurl/consts.pxi":430
  * CURLINFO_PRIMARY_IP = curl.CURLINFO_PRIMARY_IP
  * CURLINFO_APPCONNECT_TIME = curl.CURLINFO_APPCONNECT_TIME
  * CURLINFO_CERTINFO = curl.CURLINFO_CERTINFO             # <<<<<<<<<<<<<<
  * CURLINFO_CONDITION_UNMET = curl.CURLINFO_CONDITION_UNMET
  * CURLINFO_RTSP_SESSION_ID = curl.CURLINFO_RTSP_SESSION_ID
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CERTINFO); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 429, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CERTINFO); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 430, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CERTINFO, __pyx_t_4) < (0)) __PYX_ERR(5, 429, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CERTINFO, __pyx_t_4) < (0)) __PYX_ERR(5, 430, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":430
+  /* "cycurl/consts.pxi":431
  * CURLINFO_APPCONNECT_TIME = curl.CURLINFO_APPCONNECT_TIME
  * CURLINFO_CERTINFO = curl.CURLINFO_CERTINFO
  * CURLINFO_CONDITION_UNMET = curl.CURLINFO_CONDITION_UNMET             # <<<<<<<<<<<<<<
  * CURLINFO_RTSP_SESSION_ID = curl.CURLINFO_RTSP_SESSION_ID
  * CURLINFO_RTSP_CLIENT_CSEQ = curl.CURLINFO_RTSP_CLIENT_CSEQ
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONDITION_UNMET); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 430, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONDITION_UNMET); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 431, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONDITION_UNMET, __pyx_t_4) < (0)) __PYX_ERR(5, 430, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONDITION_UNMET, __pyx_t_4) < (0)) __PYX_ERR(5, 431, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":431
+  /* "cycurl/consts.pxi":432
  * CURLINFO_CERTINFO = curl.CURLINFO_CERTINFO
  * CURLINFO_CONDITION_UNMET = curl.CURLINFO_CONDITION_UNMET
  * CURLINFO_RTSP_SESSION_ID = curl.CURLINFO_RTSP_SESSION_ID             # <<<<<<<<<<<<<<
  * CURLINFO_RTSP_CLIENT_CSEQ = curl.CURLINFO_RTSP_CLIENT_CSEQ
  * CURLINFO_RTSP_SERVER_CSEQ = curl.CURLINFO_RTSP_SERVER_CSEQ
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RTSP_SESSION_ID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 431, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RTSP_SESSION_ID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 432, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RTSP_SESSION_ID, __pyx_t_4) < (0)) __PYX_ERR(5, 431, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RTSP_SESSION_ID, __pyx_t_4) < (0)) __PYX_ERR(5, 432, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":432
+  /* "cycurl/consts.pxi":433
  * CURLINFO_CONDITION_UNMET = curl.CURLINFO_CONDITION_UNMET
  * CURLINFO_RTSP_SESSION_ID = curl.CURLINFO_RTSP_SESSION_ID
  * CURLINFO_RTSP_CLIENT_CSEQ = curl.CURLINFO_RTSP_CLIENT_CSEQ             # <<<<<<<<<<<<<<
  * CURLINFO_RTSP_SERVER_CSEQ = curl.CURLINFO_RTSP_SERVER_CSEQ
  * CURLINFO_RTSP_CSEQ_RECV = curl.CURLINFO_RTSP_CSEQ_RECV
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RTSP_CLIENT_CSEQ); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 432, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RTSP_CLIENT_CSEQ); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 433, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RTSP_CLIENT_CSEQ, __pyx_t_4) < (0)) __PYX_ERR(5, 432, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RTSP_CLIENT_CSEQ, __pyx_t_4) < (0)) __PYX_ERR(5, 433, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":433
+  /* "cycurl/consts.pxi":434
  * CURLINFO_RTSP_SESSION_ID = curl.CURLINFO_RTSP_SESSION_ID
  * CURLINFO_RTSP_CLIENT_CSEQ = curl.CURLINFO_RTSP_CLIENT_CSEQ
  * CURLINFO_RTSP_SERVER_CSEQ = curl.CURLINFO_RTSP_SERVER_CSEQ             # <<<<<<<<<<<<<<
  * CURLINFO_RTSP_CSEQ_RECV = curl.CURLINFO_RTSP_CSEQ_RECV
  * CURLINFO_PRIMARY_PORT = curl.CURLINFO_PRIMARY_PORT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RTSP_SERVER_CSEQ); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 433, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RTSP_SERVER_CSEQ); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 434, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RTSP_SERVER_CSEQ, __pyx_t_4) < (0)) __PYX_ERR(5, 433, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RTSP_SERVER_CSEQ, __pyx_t_4) < (0)) __PYX_ERR(5, 434, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":434
+  /* "cycurl/consts.pxi":435
  * CURLINFO_RTSP_CLIENT_CSEQ = curl.CURLINFO_RTSP_CLIENT_CSEQ
  * CURLINFO_RTSP_SERVER_CSEQ = curl.CURLINFO_RTSP_SERVER_CSEQ
  * CURLINFO_RTSP_CSEQ_RECV = curl.CURLINFO_RTSP_CSEQ_RECV             # <<<<<<<<<<<<<<
  * CURLINFO_PRIMARY_PORT = curl.CURLINFO_PRIMARY_PORT
  * CURLINFO_LOCAL_IP = curl.CURLINFO_LOCAL_IP
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RTSP_CSEQ_RECV); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 434, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RTSP_CSEQ_RECV); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 435, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RTSP_CSEQ_RECV, __pyx_t_4) < (0)) __PYX_ERR(5, 434, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RTSP_CSEQ_RECV, __pyx_t_4) < (0)) __PYX_ERR(5, 435, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":435
+  /* "cycurl/consts.pxi":436
  * CURLINFO_RTSP_SERVER_CSEQ = curl.CURLINFO_RTSP_SERVER_CSEQ
  * CURLINFO_RTSP_CSEQ_RECV = curl.CURLINFO_RTSP_CSEQ_RECV
  * CURLINFO_PRIMARY_PORT = curl.CURLINFO_PRIMARY_PORT             # <<<<<<<<<<<<<<
  * CURLINFO_LOCAL_IP = curl.CURLINFO_LOCAL_IP
  * CURLINFO_LOCAL_PORT = curl.CURLINFO_LOCAL_PORT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRIMARY_PORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 435, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRIMARY_PORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 436, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRIMARY_PORT, __pyx_t_4) < (0)) __PYX_ERR(5, 435, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRIMARY_PORT, __pyx_t_4) < (0)) __PYX_ERR(5, 436, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":436
+  /* "cycurl/consts.pxi":437
  * CURLINFO_RTSP_CSEQ_RECV = curl.CURLINFO_RTSP_CSEQ_RECV
  * CURLINFO_PRIMARY_PORT = curl.CURLINFO_PRIMARY_PORT
  * CURLINFO_LOCAL_IP = curl.CURLINFO_LOCAL_IP             # <<<<<<<<<<<<<<
  * CURLINFO_LOCAL_PORT = curl.CURLINFO_LOCAL_PORT
  * CURLINFO_TLS_SESSION = curl.CURLINFO_TLS_SESSION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_LOCAL_IP); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 436, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_LOCAL_IP); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 437, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_LOCAL_IP, __pyx_t_4) < (0)) __PYX_ERR(5, 436, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_LOCAL_IP, __pyx_t_4) < (0)) __PYX_ERR(5, 437, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":437
+  /* "cycurl/consts.pxi":438
  * CURLINFO_PRIMARY_PORT = curl.CURLINFO_PRIMARY_PORT
  * CURLINFO_LOCAL_IP = curl.CURLINFO_LOCAL_IP
  * CURLINFO_LOCAL_PORT = curl.CURLINFO_LOCAL_PORT             # <<<<<<<<<<<<<<
  * CURLINFO_TLS_SESSION = curl.CURLINFO_TLS_SESSION
  * CURLINFO_ACTIVESOCKET = curl.CURLINFO_ACTIVESOCKET
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_LOCAL_PORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 437, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_LOCAL_PORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 438, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_LOCAL_PORT, __pyx_t_4) < (0)) __PYX_ERR(5, 437, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_LOCAL_PORT, __pyx_t_4) < (0)) __PYX_ERR(5, 438, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":438
+  /* "cycurl/consts.pxi":439
  * CURLINFO_LOCAL_IP = curl.CURLINFO_LOCAL_IP
  * CURLINFO_LOCAL_PORT = curl.CURLINFO_LOCAL_PORT
  * CURLINFO_TLS_SESSION = curl.CURLINFO_TLS_SESSION             # <<<<<<<<<<<<<<
  * CURLINFO_ACTIVESOCKET = curl.CURLINFO_ACTIVESOCKET
  * CURLINFO_TLS_SSL_PTR = curl.CURLINFO_TLS_SSL_PTR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TLS_SESSION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 438, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TLS_SESSION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 439, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TLS_SESSION, __pyx_t_4) < (0)) __PYX_ERR(5, 438, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TLS_SESSION, __pyx_t_4) < (0)) __PYX_ERR(5, 439, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":439
+  /* "cycurl/consts.pxi":440
  * CURLINFO_LOCAL_PORT = curl.CURLINFO_LOCAL_PORT
  * CURLINFO_TLS_SESSION = curl.CURLINFO_TLS_SESSION
  * CURLINFO_ACTIVESOCKET = curl.CURLINFO_ACTIVESOCKET             # <<<<<<<<<<<<<<
  * CURLINFO_TLS_SSL_PTR = curl.CURLINFO_TLS_SSL_PTR
  * CURLINFO_HTTP_VERSION = curl.CURLINFO_HTTP_VERSION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_ACTIVESOCKET); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 439, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_ACTIVESOCKET); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 440, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_ACTIVESOCKET, __pyx_t_4) < (0)) __PYX_ERR(5, 439, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_ACTIVESOCKET, __pyx_t_4) < (0)) __PYX_ERR(5, 440, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":440
+  /* "cycurl/consts.pxi":441
  * CURLINFO_TLS_SESSION = curl.CURLINFO_TLS_SESSION
  * CURLINFO_ACTIVESOCKET = curl.CURLINFO_ACTIVESOCKET
  * CURLINFO_TLS_SSL_PTR = curl.CURLINFO_TLS_SSL_PTR             # <<<<<<<<<<<<<<
  * CURLINFO_HTTP_VERSION = curl.CURLINFO_HTTP_VERSION
  * CURLINFO_PROXY_SSL_VERIFYRESULT = curl.CURLINFO_PROXY_SSL_VERIFYRESULT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TLS_SSL_PTR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 440, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TLS_SSL_PTR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 441, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TLS_SSL_PTR, __pyx_t_4) < (0)) __PYX_ERR(5, 440, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TLS_SSL_PTR, __pyx_t_4) < (0)) __PYX_ERR(5, 441, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":441
+  /* "cycurl/consts.pxi":442
  * CURLINFO_ACTIVESOCKET = curl.CURLINFO_ACTIVESOCKET
  * CURLINFO_TLS_SSL_PTR = curl.CURLINFO_TLS_SSL_PTR
  * CURLINFO_HTTP_VERSION = curl.CURLINFO_HTTP_VERSION             # <<<<<<<<<<<<<<
  * CURLINFO_PROXY_SSL_VERIFYRESULT = curl.CURLINFO_PROXY_SSL_VERIFYRESULT
  * CURLINFO_PROTOCOL = curl.CURLINFO_PROTOCOL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HTTP_VERSION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 441, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HTTP_VERSION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 442, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HTTP_VERSION, __pyx_t_4) < (0)) __PYX_ERR(5, 441, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HTTP_VERSION, __pyx_t_4) < (0)) __PYX_ERR(5, 442, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":442
+  /* "cycurl/consts.pxi":443
  * CURLINFO_TLS_SSL_PTR = curl.CURLINFO_TLS_SSL_PTR
  * CURLINFO_HTTP_VERSION = curl.CURLINFO_HTTP_VERSION
  * CURLINFO_PROXY_SSL_VERIFYRESULT = curl.CURLINFO_PROXY_SSL_VERIFYRESULT             # <<<<<<<<<<<<<<
  * CURLINFO_PROTOCOL = curl.CURLINFO_PROTOCOL
  * CURLINFO_SCHEME = curl.CURLINFO_SCHEME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROXY_SSL_VERIFYRESULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 442, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROXY_SSL_VERIFYRESULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 443, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROXY_SSL_VERIFYRESULT, __pyx_t_4) < (0)) __PYX_ERR(5, 442, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROXY_SSL_VERIFYRESULT, __pyx_t_4) < (0)) __PYX_ERR(5, 443, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":443
+  /* "cycurl/consts.pxi":444
  * CURLINFO_HTTP_VERSION = curl.CURLINFO_HTTP_VERSION
  * CURLINFO_PROXY_SSL_VERIFYRESULT = curl.CURLINFO_PROXY_SSL_VERIFYRESULT
  * CURLINFO_PROTOCOL = curl.CURLINFO_PROTOCOL             # <<<<<<<<<<<<<<
  * CURLINFO_SCHEME = curl.CURLINFO_SCHEME
  * CURLINFO_TOTAL_TIME_T = curl.CURLINFO_TOTAL_TIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROTOCOL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 443, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROTOCOL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 444, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROTOCOL, __pyx_t_4) < (0)) __PYX_ERR(5, 443, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROTOCOL, __pyx_t_4) < (0)) __PYX_ERR(5, 444, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":444
+  /* "cycurl/consts.pxi":445
  * CURLINFO_PROXY_SSL_VERIFYRESULT = curl.CURLINFO_PROXY_SSL_VERIFYRESULT
  * CURLINFO_PROTOCOL = curl.CURLINFO_PROTOCOL
  * CURLINFO_SCHEME = curl.CURLINFO_SCHEME             # <<<<<<<<<<<<<<
  * CURLINFO_TOTAL_TIME_T = curl.CURLINFO_TOTAL_TIME_T
  * CURLINFO_NAMELOOKUP_TIME_T = curl.CURLINFO_NAMELOOKUP_TIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SCHEME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 444, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SCHEME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 445, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SCHEME, __pyx_t_4) < (0)) __PYX_ERR(5, 444, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SCHEME, __pyx_t_4) < (0)) __PYX_ERR(5, 445, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":445
+  /* "cycurl/consts.pxi":446
  * CURLINFO_PROTOCOL = curl.CURLINFO_PROTOCOL
  * CURLINFO_SCHEME = curl.CURLINFO_SCHEME
  * CURLINFO_TOTAL_TIME_T = curl.CURLINFO_TOTAL_TIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_NAMELOOKUP_TIME_T = curl.CURLINFO_NAMELOOKUP_TIME_T
  * CURLINFO_CONNECT_TIME_T = curl.CURLINFO_CONNECT_TIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TOTAL_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 445, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_TOTAL_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 446, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TOTAL_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 445, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_TOTAL_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 446, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":446
+  /* "cycurl/consts.pxi":447
  * CURLINFO_SCHEME = curl.CURLINFO_SCHEME
  * CURLINFO_TOTAL_TIME_T = curl.CURLINFO_TOTAL_TIME_T
  * CURLINFO_NAMELOOKUP_TIME_T = curl.CURLINFO_NAMELOOKUP_TIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_CONNECT_TIME_T = curl.CURLINFO_CONNECT_TIME_T
  * CURLINFO_PRETRANSFER_TIME_T = curl.CURLINFO_PRETRANSFER_TIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_NAMELOOKUP_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 446, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_NAMELOOKUP_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 447, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_NAMELOOKUP_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 446, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_NAMELOOKUP_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 447, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":447
+  /* "cycurl/consts.pxi":448
  * CURLINFO_TOTAL_TIME_T = curl.CURLINFO_TOTAL_TIME_T
  * CURLINFO_NAMELOOKUP_TIME_T = curl.CURLINFO_NAMELOOKUP_TIME_T
  * CURLINFO_CONNECT_TIME_T = curl.CURLINFO_CONNECT_TIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_PRETRANSFER_TIME_T = curl.CURLINFO_PRETRANSFER_TIME_T
  * CURLINFO_STARTTRANSFER_TIME_T = curl.CURLINFO_STARTTRANSFER_TIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONNECT_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 447, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONNECT_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 448, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONNECT_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 447, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONNECT_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 448, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":448
+  /* "cycurl/consts.pxi":449
  * CURLINFO_NAMELOOKUP_TIME_T = curl.CURLINFO_NAMELOOKUP_TIME_T
  * CURLINFO_CONNECT_TIME_T = curl.CURLINFO_CONNECT_TIME_T
  * CURLINFO_PRETRANSFER_TIME_T = curl.CURLINFO_PRETRANSFER_TIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_STARTTRANSFER_TIME_T = curl.CURLINFO_STARTTRANSFER_TIME_T
  * CURLINFO_REDIRECT_TIME_T = curl.CURLINFO_REDIRECT_TIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRETRANSFER_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 448, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PRETRANSFER_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 449, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRETRANSFER_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 448, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PRETRANSFER_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 449, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":449
+  /* "cycurl/consts.pxi":450
  * CURLINFO_CONNECT_TIME_T = curl.CURLINFO_CONNECT_TIME_T
  * CURLINFO_PRETRANSFER_TIME_T = curl.CURLINFO_PRETRANSFER_TIME_T
  * CURLINFO_STARTTRANSFER_TIME_T = curl.CURLINFO_STARTTRANSFER_TIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_REDIRECT_TIME_T = curl.CURLINFO_REDIRECT_TIME_T
  * CURLINFO_APPCONNECT_TIME_T = curl.CURLINFO_APPCONNECT_TIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_STARTTRANSFER_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 449, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_STARTTRANSFER_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 450, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_STARTTRANSFER_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 449, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_STARTTRANSFER_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 450, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":450
+  /* "cycurl/consts.pxi":451
  * CURLINFO_PRETRANSFER_TIME_T = curl.CURLINFO_PRETRANSFER_TIME_T
  * CURLINFO_STARTTRANSFER_TIME_T = curl.CURLINFO_STARTTRANSFER_TIME_T
  * CURLINFO_REDIRECT_TIME_T = curl.CURLINFO_REDIRECT_TIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_APPCONNECT_TIME_T = curl.CURLINFO_APPCONNECT_TIME_T
  * CURLINFO_RETRY_AFTER = curl.CURLINFO_RETRY_AFTER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 450, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 451, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 450, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 451, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":451
+  /* "cycurl/consts.pxi":452
  * CURLINFO_STARTTRANSFER_TIME_T = curl.CURLINFO_STARTTRANSFER_TIME_T
  * CURLINFO_REDIRECT_TIME_T = curl.CURLINFO_REDIRECT_TIME_T
  * CURLINFO_APPCONNECT_TIME_T = curl.CURLINFO_APPCONNECT_TIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_RETRY_AFTER = curl.CURLINFO_RETRY_AFTER
  * CURLINFO_EFFECTIVE_METHOD = curl.CURLINFO_EFFECTIVE_METHOD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_APPCONNECT_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 451, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_APPCONNECT_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 452, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_APPCONNECT_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 451, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_APPCONNECT_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 452, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":452
+  /* "cycurl/consts.pxi":453
  * CURLINFO_REDIRECT_TIME_T = curl.CURLINFO_REDIRECT_TIME_T
  * CURLINFO_APPCONNECT_TIME_T = curl.CURLINFO_APPCONNECT_TIME_T
  * CURLINFO_RETRY_AFTER = curl.CURLINFO_RETRY_AFTER             # <<<<<<<<<<<<<<
  * CURLINFO_EFFECTIVE_METHOD = curl.CURLINFO_EFFECTIVE_METHOD
  * CURLINFO_PROXY_ERROR = curl.CURLINFO_PROXY_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RETRY_AFTER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 452, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_RETRY_AFTER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 453, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RETRY_AFTER, __pyx_t_4) < (0)) __PYX_ERR(5, 452, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_RETRY_AFTER, __pyx_t_4) < (0)) __PYX_ERR(5, 453, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":453
+  /* "cycurl/consts.pxi":454
  * CURLINFO_APPCONNECT_TIME_T = curl.CURLINFO_APPCONNECT_TIME_T
  * CURLINFO_RETRY_AFTER = curl.CURLINFO_RETRY_AFTER
  * CURLINFO_EFFECTIVE_METHOD = curl.CURLINFO_EFFECTIVE_METHOD             # <<<<<<<<<<<<<<
  * CURLINFO_PROXY_ERROR = curl.CURLINFO_PROXY_ERROR
  * CURLINFO_REFERER = curl.CURLINFO_REFERER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_EFFECTIVE_METHOD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 453, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_EFFECTIVE_METHOD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 454, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_EFFECTIVE_METHOD, __pyx_t_4) < (0)) __PYX_ERR(5, 453, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_EFFECTIVE_METHOD, __pyx_t_4) < (0)) __PYX_ERR(5, 454, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":454
+  /* "cycurl/consts.pxi":455
  * CURLINFO_RETRY_AFTER = curl.CURLINFO_RETRY_AFTER
  * CURLINFO_EFFECTIVE_METHOD = curl.CURLINFO_EFFECTIVE_METHOD
  * CURLINFO_PROXY_ERROR = curl.CURLINFO_PROXY_ERROR             # <<<<<<<<<<<<<<
  * CURLINFO_REFERER = curl.CURLINFO_REFERER
  * CURLINFO_CAINFO = curl.CURLINFO_CAINFO
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROXY_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 454, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROXY_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 455, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROXY_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 454, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROXY_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 455, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":455
+  /* "cycurl/consts.pxi":456
  * CURLINFO_EFFECTIVE_METHOD = curl.CURLINFO_EFFECTIVE_METHOD
  * CURLINFO_PROXY_ERROR = curl.CURLINFO_PROXY_ERROR
  * CURLINFO_REFERER = curl.CURLINFO_REFERER             # <<<<<<<<<<<<<<
  * CURLINFO_CAINFO = curl.CURLINFO_CAINFO
  * CURLINFO_CAPATH = curl.CURLINFO_CAPATH
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REFERER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 455, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REFERER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 456, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REFERER, __pyx_t_4) < (0)) __PYX_ERR(5, 455, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REFERER, __pyx_t_4) < (0)) __PYX_ERR(5, 456, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":456
+  /* "cycurl/consts.pxi":457
  * CURLINFO_PROXY_ERROR = curl.CURLINFO_PROXY_ERROR
  * CURLINFO_REFERER = curl.CURLINFO_REFERER
  * CURLINFO_CAINFO = curl.CURLINFO_CAINFO             # <<<<<<<<<<<<<<
  * CURLINFO_CAPATH = curl.CURLINFO_CAPATH
  * CURLINFO_XFER_ID = curl.CURLINFO_XFER_ID
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CAINFO); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 456, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CAINFO); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 457, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CAINFO, __pyx_t_4) < (0)) __PYX_ERR(5, 456, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CAINFO, __pyx_t_4) < (0)) __PYX_ERR(5, 457, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":457
+  /* "cycurl/consts.pxi":458
  * CURLINFO_REFERER = curl.CURLINFO_REFERER
  * CURLINFO_CAINFO = curl.CURLINFO_CAINFO
  * CURLINFO_CAPATH = curl.CURLINFO_CAPATH             # <<<<<<<<<<<<<<
  * CURLINFO_XFER_ID = curl.CURLINFO_XFER_ID
  * CURLINFO_CONN_ID = curl.CURLINFO_CONN_ID
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CAPATH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 457, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CAPATH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 458, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CAPATH, __pyx_t_4) < (0)) __PYX_ERR(5, 457, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CAPATH, __pyx_t_4) < (0)) __PYX_ERR(5, 458, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":458
+  /* "cycurl/consts.pxi":459
  * CURLINFO_CAINFO = curl.CURLINFO_CAINFO
  * CURLINFO_CAPATH = curl.CURLINFO_CAPATH
  * CURLINFO_XFER_ID = curl.CURLINFO_XFER_ID             # <<<<<<<<<<<<<<
  * CURLINFO_CONN_ID = curl.CURLINFO_CONN_ID
  * CURLINFO_QUEUE_TIME_T = curl.CURLINFO_QUEUE_TIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_XFER_ID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 458, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_XFER_ID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 459, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_XFER_ID, __pyx_t_4) < (0)) __PYX_ERR(5, 458, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_XFER_ID, __pyx_t_4) < (0)) __PYX_ERR(5, 459, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":459
+  /* "cycurl/consts.pxi":460
  * CURLINFO_CAPATH = curl.CURLINFO_CAPATH
  * CURLINFO_XFER_ID = curl.CURLINFO_XFER_ID
  * CURLINFO_CONN_ID = curl.CURLINFO_CONN_ID             # <<<<<<<<<<<<<<
  * CURLINFO_QUEUE_TIME_T = curl.CURLINFO_QUEUE_TIME_T
  * CURLINFO_USED_PROXY = curl.CURLINFO_USED_PROXY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONN_ID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 459, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_CONN_ID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 460, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONN_ID, __pyx_t_4) < (0)) __PYX_ERR(5, 459, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_CONN_ID, __pyx_t_4) < (0)) __PYX_ERR(5, 460, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":460
+  /* "cycurl/consts.pxi":461
  * CURLINFO_XFER_ID = curl.CURLINFO_XFER_ID
  * CURLINFO_CONN_ID = curl.CURLINFO_CONN_ID
  * CURLINFO_QUEUE_TIME_T = curl.CURLINFO_QUEUE_TIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_USED_PROXY = curl.CURLINFO_USED_PROXY
  * CURLINFO_POSTTRANSFER_TIME_T = curl.CURLINFO_POSTTRANSFER_TIME_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_QUEUE_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 460, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_QUEUE_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 461, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_QUEUE_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 460, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_QUEUE_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 461, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":461
+  /* "cycurl/consts.pxi":462
  * CURLINFO_CONN_ID = curl.CURLINFO_CONN_ID
  * CURLINFO_QUEUE_TIME_T = curl.CURLINFO_QUEUE_TIME_T
  * CURLINFO_USED_PROXY = curl.CURLINFO_USED_PROXY             # <<<<<<<<<<<<<<
  * CURLINFO_POSTTRANSFER_TIME_T = curl.CURLINFO_POSTTRANSFER_TIME_T
  * CURLINFO_EARLYDATA_SENT_T = curl.CURLINFO_EARLYDATA_SENT_T
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_USED_PROXY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 461, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_USED_PROXY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 462, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_USED_PROXY, __pyx_t_4) < (0)) __PYX_ERR(5, 461, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_USED_PROXY, __pyx_t_4) < (0)) __PYX_ERR(5, 462, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":462
+  /* "cycurl/consts.pxi":463
  * CURLINFO_QUEUE_TIME_T = curl.CURLINFO_QUEUE_TIME_T
  * CURLINFO_USED_PROXY = curl.CURLINFO_USED_PROXY
  * CURLINFO_POSTTRANSFER_TIME_T = curl.CURLINFO_POSTTRANSFER_TIME_T             # <<<<<<<<<<<<<<
  * CURLINFO_EARLYDATA_SENT_T = curl.CURLINFO_EARLYDATA_SENT_T
  * CURLINFO_HTTPAUTH_USED = curl.CURLINFO_HTTPAUTH_USED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_POSTTRANSFER_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 462, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_POSTTRANSFER_TIME_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 463, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_POSTTRANSFER_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 462, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_POSTTRANSFER_TIME_T, __pyx_t_4) < (0)) __PYX_ERR(5, 463, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":463
+  /* "cycurl/consts.pxi":464
  * CURLINFO_USED_PROXY = curl.CURLINFO_USED_PROXY
  * CURLINFO_POSTTRANSFER_TIME_T = curl.CURLINFO_POSTTRANSFER_TIME_T
  * CURLINFO_EARLYDATA_SENT_T = curl.CURLINFO_EARLYDATA_SENT_T             # <<<<<<<<<<<<<<
  * CURLINFO_HTTPAUTH_USED = curl.CURLINFO_HTTPAUTH_USED
  * CURLINFO_PROXYAUTH_USED = curl.CURLINFO_PROXYAUTH_USED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_EARLYDATA_SENT_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 463, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_EARLYDATA_SENT_T); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 464, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_EARLYDATA_SENT_T, __pyx_t_4) < (0)) __PYX_ERR(5, 463, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_EARLYDATA_SENT_T, __pyx_t_4) < (0)) __PYX_ERR(5, 464, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":464
+  /* "cycurl/consts.pxi":465
  * CURLINFO_POSTTRANSFER_TIME_T = curl.CURLINFO_POSTTRANSFER_TIME_T
  * CURLINFO_EARLYDATA_SENT_T = curl.CURLINFO_EARLYDATA_SENT_T
  * CURLINFO_HTTPAUTH_USED = curl.CURLINFO_HTTPAUTH_USED             # <<<<<<<<<<<<<<
  * CURLINFO_PROXYAUTH_USED = curl.CURLINFO_PROXYAUTH_USED
  * CURLINFO_SIZE_DELIVERED = curl.CURLINFO_SIZE_DELIVERED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HTTPAUTH_USED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 464, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_HTTPAUTH_USED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 465, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HTTPAUTH_USED, __pyx_t_4) < (0)) __PYX_ERR(5, 464, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_HTTPAUTH_USED, __pyx_t_4) < (0)) __PYX_ERR(5, 465, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":465
+  /* "cycurl/consts.pxi":466
  * CURLINFO_EARLYDATA_SENT_T = curl.CURLINFO_EARLYDATA_SENT_T
  * CURLINFO_HTTPAUTH_USED = curl.CURLINFO_HTTPAUTH_USED
  * CURLINFO_PROXYAUTH_USED = curl.CURLINFO_PROXYAUTH_USED             # <<<<<<<<<<<<<<
  * CURLINFO_SIZE_DELIVERED = curl.CURLINFO_SIZE_DELIVERED
  * CURLINFO_COOKIECHANGES = curl.CURLINFO_COOKIECHANGES
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROXYAUTH_USED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 465, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_PROXYAUTH_USED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 466, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROXYAUTH_USED, __pyx_t_4) < (0)) __PYX_ERR(5, 465, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_PROXYAUTH_USED, __pyx_t_4) < (0)) __PYX_ERR(5, 466, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":466
+  /* "cycurl/consts.pxi":467
  * CURLINFO_HTTPAUTH_USED = curl.CURLINFO_HTTPAUTH_USED
  * CURLINFO_PROXYAUTH_USED = curl.CURLINFO_PROXYAUTH_USED
  * CURLINFO_SIZE_DELIVERED = curl.CURLINFO_SIZE_DELIVERED             # <<<<<<<<<<<<<<
  * CURLINFO_COOKIECHANGES = curl.CURLINFO_COOKIECHANGES
  * CURLINFO_REDIRECT_HISTORY = curl.CURLINFO_REDIRECT_HISTORY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_DELIVERED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 466, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_SIZE_DELIVERED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 467, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_DELIVERED, __pyx_t_4) < (0)) __PYX_ERR(5, 466, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_SIZE_DELIVERED, __pyx_t_4) < (0)) __PYX_ERR(5, 467, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":467
+  /* "cycurl/consts.pxi":468
  * CURLINFO_PROXYAUTH_USED = curl.CURLINFO_PROXYAUTH_USED
  * CURLINFO_SIZE_DELIVERED = curl.CURLINFO_SIZE_DELIVERED
  * CURLINFO_COOKIECHANGES = curl.CURLINFO_COOKIECHANGES             # <<<<<<<<<<<<<<
  * CURLINFO_REDIRECT_HISTORY = curl.CURLINFO_REDIRECT_HISTORY
  * CURLINFO_LASTONE = curl.CURLINFO_LASTONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_COOKIECHANGES); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 467, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_COOKIECHANGES); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 468, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_COOKIECHANGES, __pyx_t_4) < (0)) __PYX_ERR(5, 467, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_COOKIECHANGES, __pyx_t_4) < (0)) __PYX_ERR(5, 468, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":468
+  /* "cycurl/consts.pxi":469
  * CURLINFO_SIZE_DELIVERED = curl.CURLINFO_SIZE_DELIVERED
  * CURLINFO_COOKIECHANGES = curl.CURLINFO_COOKIECHANGES
  * CURLINFO_REDIRECT_HISTORY = curl.CURLINFO_REDIRECT_HISTORY             # <<<<<<<<<<<<<<
  * CURLINFO_LASTONE = curl.CURLINFO_LASTONE
  * #CURLMOPT_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_HISTORY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 468, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_REDIRECT_HISTORY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 469, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_HISTORY, __pyx_t_4) < (0)) __PYX_ERR(5, 468, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_REDIRECT_HISTORY, __pyx_t_4) < (0)) __PYX_ERR(5, 469, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":469
+  /* "cycurl/consts.pxi":470
  * CURLINFO_COOKIECHANGES = curl.CURLINFO_COOKIECHANGES
  * CURLINFO_REDIRECT_HISTORY = curl.CURLINFO_REDIRECT_HISTORY
  * CURLINFO_LASTONE = curl.CURLINFO_LASTONE             # <<<<<<<<<<<<<<
  * #CURLMOPT_
  * CURLMOPT_SOCKETFUNCTION = curl.CURLMOPT_SOCKETFUNCTION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_LASTONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 469, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLINFO_LASTONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 470, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_LASTONE, __pyx_t_4) < (0)) __PYX_ERR(5, 469, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLINFO_LASTONE, __pyx_t_4) < (0)) __PYX_ERR(5, 470, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":471
+  /* "cycurl/consts.pxi":472
  * CURLINFO_LASTONE = curl.CURLINFO_LASTONE
  * #CURLMOPT_
  * CURLMOPT_SOCKETFUNCTION = curl.CURLMOPT_SOCKETFUNCTION             # <<<<<<<<<<<<<<
  * CURLMOPT_SOCKETDATA = curl.CURLMOPT_SOCKETDATA
  * CURLMOPT_PIPELINING = curl.CURLMOPT_PIPELINING
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_SOCKETFUNCTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 471, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_SOCKETFUNCTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 472, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_SOCKETFUNCTION, __pyx_t_4) < (0)) __PYX_ERR(5, 471, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_SOCKETFUNCTION, __pyx_t_4) < (0)) __PYX_ERR(5, 472, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":472
+  /* "cycurl/consts.pxi":473
  * #CURLMOPT_
  * CURLMOPT_SOCKETFUNCTION = curl.CURLMOPT_SOCKETFUNCTION
  * CURLMOPT_SOCKETDATA = curl.CURLMOPT_SOCKETDATA             # <<<<<<<<<<<<<<
  * CURLMOPT_PIPELINING = curl.CURLMOPT_PIPELINING
  * CURLMOPT_TIMERFUNCTION = curl.CURLMOPT_TIMERFUNCTION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_SOCKETDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 472, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_SOCKETDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 473, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_SOCKETDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 472, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_SOCKETDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 473, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":473
+  /* "cycurl/consts.pxi":474
  * CURLMOPT_SOCKETFUNCTION = curl.CURLMOPT_SOCKETFUNCTION
  * CURLMOPT_SOCKETDATA = curl.CURLMOPT_SOCKETDATA
  * CURLMOPT_PIPELINING = curl.CURLMOPT_PIPELINING             # <<<<<<<<<<<<<<
  * CURLMOPT_TIMERFUNCTION = curl.CURLMOPT_TIMERFUNCTION
  * CURLMOPT_TIMERDATA = curl.CURLMOPT_TIMERDATA
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PIPELINING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 473, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PIPELINING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 474, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PIPELINING, __pyx_t_4) < (0)) __PYX_ERR(5, 473, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PIPELINING, __pyx_t_4) < (0)) __PYX_ERR(5, 474, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":474
+  /* "cycurl/consts.pxi":475
  * CURLMOPT_SOCKETDATA = curl.CURLMOPT_SOCKETDATA
  * CURLMOPT_PIPELINING = curl.CURLMOPT_PIPELINING
  * CURLMOPT_TIMERFUNCTION = curl.CURLMOPT_TIMERFUNCTION             # <<<<<<<<<<<<<<
  * CURLMOPT_TIMERDATA = curl.CURLMOPT_TIMERDATA
  * CURLMOPT_MAXCONNECTS = curl.CURLMOPT_MAXCONNECTS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_TIMERFUNCTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 474, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_TIMERFUNCTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 475, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_TIMERFUNCTION, __pyx_t_4) < (0)) __PYX_ERR(5, 474, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_TIMERFUNCTION, __pyx_t_4) < (0)) __PYX_ERR(5, 475, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":475
+  /* "cycurl/consts.pxi":476
  * CURLMOPT_PIPELINING = curl.CURLMOPT_PIPELINING
  * CURLMOPT_TIMERFUNCTION = curl.CURLMOPT_TIMERFUNCTION
  * CURLMOPT_TIMERDATA = curl.CURLMOPT_TIMERDATA             # <<<<<<<<<<<<<<
  * CURLMOPT_MAXCONNECTS = curl.CURLMOPT_MAXCONNECTS
  * CURLMOPT_MAX_HOST_CONNECTIONS = curl.CURLMOPT_MAX_HOST_CONNECTIONS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_TIMERDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 475, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_TIMERDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 476, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_TIMERDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 475, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_TIMERDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 476, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":476
+  /* "cycurl/consts.pxi":477
  * CURLMOPT_TIMERFUNCTION = curl.CURLMOPT_TIMERFUNCTION
  * CURLMOPT_TIMERDATA = curl.CURLMOPT_TIMERDATA
  * CURLMOPT_MAXCONNECTS = curl.CURLMOPT_MAXCONNECTS             # <<<<<<<<<<<<<<
  * CURLMOPT_MAX_HOST_CONNECTIONS = curl.CURLMOPT_MAX_HOST_CONNECTIONS
  * CURLMOPT_MAX_PIPELINE_LENGTH = curl.CURLMOPT_MAX_PIPELINE_LENGTH
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAXCONNECTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 476, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAXCONNECTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 477, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAXCONNECTS, __pyx_t_4) < (0)) __PYX_ERR(5, 476, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAXCONNECTS, __pyx_t_4) < (0)) __PYX_ERR(5, 477, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":477
+  /* "cycurl/consts.pxi":478
  * CURLMOPT_TIMERDATA = curl.CURLMOPT_TIMERDATA
  * CURLMOPT_MAXCONNECTS = curl.CURLMOPT_MAXCONNECTS
  * CURLMOPT_MAX_HOST_CONNECTIONS = curl.CURLMOPT_MAX_HOST_CONNECTIONS             # <<<<<<<<<<<<<<
  * CURLMOPT_MAX_PIPELINE_LENGTH = curl.CURLMOPT_MAX_PIPELINE_LENGTH
  * CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAX_HOST_CONNECTIONS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 477, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAX_HOST_CONNECTIONS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 478, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAX_HOST_CONNECTIONS, __pyx_t_4) < (0)) __PYX_ERR(5, 477, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAX_HOST_CONNECTIONS, __pyx_t_4) < (0)) __PYX_ERR(5, 478, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":478
+  /* "cycurl/consts.pxi":479
  * CURLMOPT_MAXCONNECTS = curl.CURLMOPT_MAXCONNECTS
  * CURLMOPT_MAX_HOST_CONNECTIONS = curl.CURLMOPT_MAX_HOST_CONNECTIONS
  * CURLMOPT_MAX_PIPELINE_LENGTH = curl.CURLMOPT_MAX_PIPELINE_LENGTH             # <<<<<<<<<<<<<<
  * CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE
  * CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAX_PIPELINE_LENGTH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 478, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAX_PIPELINE_LENGTH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 479, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAX_PIPELINE_LENGTH, __pyx_t_4) < (0)) __PYX_ERR(5, 478, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAX_PIPELINE_LENGTH, __pyx_t_4) < (0)) __PYX_ERR(5, 479, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":479
+  /* "cycurl/consts.pxi":480
  * CURLMOPT_MAX_HOST_CONNECTIONS = curl.CURLMOPT_MAX_HOST_CONNECTIONS
  * CURLMOPT_MAX_PIPELINE_LENGTH = curl.CURLMOPT_MAX_PIPELINE_LENGTH
  * CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE             # <<<<<<<<<<<<<<
  * CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE
  * CURLMOPT_PIPELINING_SITE_BL = curl.CURLMOPT_PIPELINING_SITE_BL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 479, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 480, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_CONTENT_LENGTH_PENALTY, __pyx_t_4) < (0)) __PYX_ERR(5, 479, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_CONTENT_LENGTH_PENALTY, __pyx_t_4) < (0)) __PYX_ERR(5, 480, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":480
+  /* "cycurl/consts.pxi":481
  * CURLMOPT_MAX_PIPELINE_LENGTH = curl.CURLMOPT_MAX_PIPELINE_LENGTH
  * CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE
  * CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE             # <<<<<<<<<<<<<<
  * CURLMOPT_PIPELINING_SITE_BL = curl.CURLMOPT_PIPELINING_SITE_BL
  * CURLMOPT_PIPELINING_SERVER_BL = curl.CURLMOPT_PIPELINING_SERVER_BL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 480, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 481, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_CHUNK_LENGTH_PENALTY_SI, __pyx_t_4) < (0)) __PYX_ERR(5, 480, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_CHUNK_LENGTH_PENALTY_SI, __pyx_t_4) < (0)) __PYX_ERR(5, 481, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":481
+  /* "cycurl/consts.pxi":482
  * CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CONTENT_LENGTH_PENALTY_SIZE
  * CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE
  * CURLMOPT_PIPELINING_SITE_BL = curl.CURLMOPT_PIPELINING_SITE_BL             # <<<<<<<<<<<<<<
  * CURLMOPT_PIPELINING_SERVER_BL = curl.CURLMOPT_PIPELINING_SERVER_BL
  * CURLMOPT_MAX_TOTAL_CONNECTIONS = curl.CURLMOPT_MAX_TOTAL_CONNECTIONS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PIPELINING_SITE_BL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 481, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PIPELINING_SITE_BL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 482, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PIPELINING_SITE_BL, __pyx_t_4) < (0)) __PYX_ERR(5, 481, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PIPELINING_SITE_BL, __pyx_t_4) < (0)) __PYX_ERR(5, 482, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":482
+  /* "cycurl/consts.pxi":483
  * CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE = curl.CURLMOPT_CHUNK_LENGTH_PENALTY_SIZE
  * CURLMOPT_PIPELINING_SITE_BL = curl.CURLMOPT_PIPELINING_SITE_BL
  * CURLMOPT_PIPELINING_SERVER_BL = curl.CURLMOPT_PIPELINING_SERVER_BL             # <<<<<<<<<<<<<<
  * CURLMOPT_MAX_TOTAL_CONNECTIONS = curl.CURLMOPT_MAX_TOTAL_CONNECTIONS
  * CURLMOPT_PUSHFUNCTION = curl.CURLMOPT_PUSHFUNCTION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PIPELINING_SERVER_BL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 482, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PIPELINING_SERVER_BL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 483, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PIPELINING_SERVER_BL, __pyx_t_4) < (0)) __PYX_ERR(5, 482, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PIPELINING_SERVER_BL, __pyx_t_4) < (0)) __PYX_ERR(5, 483, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":483
+  /* "cycurl/consts.pxi":484
  * CURLMOPT_PIPELINING_SITE_BL = curl.CURLMOPT_PIPELINING_SITE_BL
  * CURLMOPT_PIPELINING_SERVER_BL = curl.CURLMOPT_PIPELINING_SERVER_BL
  * CURLMOPT_MAX_TOTAL_CONNECTIONS = curl.CURLMOPT_MAX_TOTAL_CONNECTIONS             # <<<<<<<<<<<<<<
  * CURLMOPT_PUSHFUNCTION = curl.CURLMOPT_PUSHFUNCTION
  * CURLMOPT_PUSHDATA = curl.CURLMOPT_PUSHDATA
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAX_TOTAL_CONNECTIONS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 483, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAX_TOTAL_CONNECTIONS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 484, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAX_TOTAL_CONNECTIONS, __pyx_t_4) < (0)) __PYX_ERR(5, 483, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAX_TOTAL_CONNECTIONS, __pyx_t_4) < (0)) __PYX_ERR(5, 484, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":484
+  /* "cycurl/consts.pxi":485
  * CURLMOPT_PIPELINING_SERVER_BL = curl.CURLMOPT_PIPELINING_SERVER_BL
  * CURLMOPT_MAX_TOTAL_CONNECTIONS = curl.CURLMOPT_MAX_TOTAL_CONNECTIONS
  * CURLMOPT_PUSHFUNCTION = curl.CURLMOPT_PUSHFUNCTION             # <<<<<<<<<<<<<<
  * CURLMOPT_PUSHDATA = curl.CURLMOPT_PUSHDATA
  * CURLMOPT_MAX_CONCURRENT_STREAMS = curl.CURLMOPT_MAX_CONCURRENT_STREAMS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PUSHFUNCTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 484, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PUSHFUNCTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 485, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PUSHFUNCTION, __pyx_t_4) < (0)) __PYX_ERR(5, 484, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PUSHFUNCTION, __pyx_t_4) < (0)) __PYX_ERR(5, 485, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":485
+  /* "cycurl/consts.pxi":486
  * CURLMOPT_MAX_TOTAL_CONNECTIONS = curl.CURLMOPT_MAX_TOTAL_CONNECTIONS
  * CURLMOPT_PUSHFUNCTION = curl.CURLMOPT_PUSHFUNCTION
  * CURLMOPT_PUSHDATA = curl.CURLMOPT_PUSHDATA             # <<<<<<<<<<<<<<
  * CURLMOPT_MAX_CONCURRENT_STREAMS = curl.CURLMOPT_MAX_CONCURRENT_STREAMS
  * CURLMOPT_NETWORK_CHANGED = curl.CURLMOPT_NETWORK_CHANGED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PUSHDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 485, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_PUSHDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 486, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PUSHDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 485, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_PUSHDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 486, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":486
+  /* "cycurl/consts.pxi":487
  * CURLMOPT_PUSHFUNCTION = curl.CURLMOPT_PUSHFUNCTION
  * CURLMOPT_PUSHDATA = curl.CURLMOPT_PUSHDATA
  * CURLMOPT_MAX_CONCURRENT_STREAMS = curl.CURLMOPT_MAX_CONCURRENT_STREAMS             # <<<<<<<<<<<<<<
  * CURLMOPT_NETWORK_CHANGED = curl.CURLMOPT_NETWORK_CHANGED
  * CURLMOPT_NOTIFYFUNCTION = curl.CURLMOPT_NOTIFYFUNCTION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAX_CONCURRENT_STREAMS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 486, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_MAX_CONCURRENT_STREAMS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 487, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAX_CONCURRENT_STREAMS, __pyx_t_4) < (0)) __PYX_ERR(5, 486, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_MAX_CONCURRENT_STREAMS, __pyx_t_4) < (0)) __PYX_ERR(5, 487, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":487
+  /* "cycurl/consts.pxi":488
  * CURLMOPT_PUSHDATA = curl.CURLMOPT_PUSHDATA
  * CURLMOPT_MAX_CONCURRENT_STREAMS = curl.CURLMOPT_MAX_CONCURRENT_STREAMS
  * CURLMOPT_NETWORK_CHANGED = curl.CURLMOPT_NETWORK_CHANGED             # <<<<<<<<<<<<<<
  * CURLMOPT_NOTIFYFUNCTION = curl.CURLMOPT_NOTIFYFUNCTION
  * CURLMOPT_NOTIFYDATA = curl.CURLMOPT_NOTIFYDATA
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_NETWORK_CHANGED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 487, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_NETWORK_CHANGED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 488, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_NETWORK_CHANGED, __pyx_t_4) < (0)) __PYX_ERR(5, 487, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_NETWORK_CHANGED, __pyx_t_4) < (0)) __PYX_ERR(5, 488, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":488
+  /* "cycurl/consts.pxi":489
  * CURLMOPT_MAX_CONCURRENT_STREAMS = curl.CURLMOPT_MAX_CONCURRENT_STREAMS
  * CURLMOPT_NETWORK_CHANGED = curl.CURLMOPT_NETWORK_CHANGED
  * CURLMOPT_NOTIFYFUNCTION = curl.CURLMOPT_NOTIFYFUNCTION             # <<<<<<<<<<<<<<
  * CURLMOPT_NOTIFYDATA = curl.CURLMOPT_NOTIFYDATA
  * CURLMOPT_RESOLVE_THREADS_MAX = curl.CURLMOPT_RESOLVE_THREADS_MAX
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_NOTIFYFUNCTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 488, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_NOTIFYFUNCTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 489, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_NOTIFYFUNCTION, __pyx_t_4) < (0)) __PYX_ERR(5, 488, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_NOTIFYFUNCTION, __pyx_t_4) < (0)) __PYX_ERR(5, 489, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":489
+  /* "cycurl/consts.pxi":490
  * CURLMOPT_NETWORK_CHANGED = curl.CURLMOPT_NETWORK_CHANGED
  * CURLMOPT_NOTIFYFUNCTION = curl.CURLMOPT_NOTIFYFUNCTION
  * CURLMOPT_NOTIFYDATA = curl.CURLMOPT_NOTIFYDATA             # <<<<<<<<<<<<<<
  * CURLMOPT_RESOLVE_THREADS_MAX = curl.CURLMOPT_RESOLVE_THREADS_MAX
  * CURLMOPT_QUICK_EXIT = curl.CURLMOPT_QUICK_EXIT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_NOTIFYDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 489, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_NOTIFYDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 490, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_NOTIFYDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 489, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_NOTIFYDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 490, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":490
+  /* "cycurl/consts.pxi":491
  * CURLMOPT_NOTIFYFUNCTION = curl.CURLMOPT_NOTIFYFUNCTION
  * CURLMOPT_NOTIFYDATA = curl.CURLMOPT_NOTIFYDATA
  * CURLMOPT_RESOLVE_THREADS_MAX = curl.CURLMOPT_RESOLVE_THREADS_MAX             # <<<<<<<<<<<<<<
  * CURLMOPT_QUICK_EXIT = curl.CURLMOPT_QUICK_EXIT
  * #CURLE_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_RESOLVE_THREADS_MAX); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 490, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_RESOLVE_THREADS_MAX); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 491, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_RESOLVE_THREADS_MAX, __pyx_t_4) < (0)) __PYX_ERR(5, 490, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_RESOLVE_THREADS_MAX, __pyx_t_4) < (0)) __PYX_ERR(5, 491, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":491
+  /* "cycurl/consts.pxi":492
  * CURLMOPT_NOTIFYDATA = curl.CURLMOPT_NOTIFYDATA
  * CURLMOPT_RESOLVE_THREADS_MAX = curl.CURLMOPT_RESOLVE_THREADS_MAX
  * CURLMOPT_QUICK_EXIT = curl.CURLMOPT_QUICK_EXIT             # <<<<<<<<<<<<<<
  * #CURLE_
  * CURLE_OK = curl.CURLE_OK
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_QUICK_EXIT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 491, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMOPT_QUICK_EXIT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 492, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_QUICK_EXIT, __pyx_t_4) < (0)) __PYX_ERR(5, 491, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMOPT_QUICK_EXIT, __pyx_t_4) < (0)) __PYX_ERR(5, 492, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":493
+  /* "cycurl/consts.pxi":494
  * CURLMOPT_QUICK_EXIT = curl.CURLMOPT_QUICK_EXIT
  * #CURLE_
  * CURLE_OK = curl.CURLE_OK             # <<<<<<<<<<<<<<
  * CURLE_UNSUPPORTED_PROTOCOL = curl.CURLE_UNSUPPORTED_PROTOCOL
  * CURLE_FAILED_INIT = curl.CURLE_FAILED_INIT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 493, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 494, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 493, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 494, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":494
+  /* "cycurl/consts.pxi":495
  * #CURLE_
  * CURLE_OK = curl.CURLE_OK
  * CURLE_UNSUPPORTED_PROTOCOL = curl.CURLE_UNSUPPORTED_PROTOCOL             # <<<<<<<<<<<<<<
  * CURLE_FAILED_INIT = curl.CURLE_FAILED_INIT
  * CURLE_URL_MALFORMAT = curl.CURLE_URL_MALFORMAT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UNSUPPORTED_PROTOCOL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 494, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UNSUPPORTED_PROTOCOL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 495, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UNSUPPORTED_PROTOCOL, __pyx_t_4) < (0)) __PYX_ERR(5, 494, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UNSUPPORTED_PROTOCOL, __pyx_t_4) < (0)) __PYX_ERR(5, 495, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":495
+  /* "cycurl/consts.pxi":496
  * CURLE_OK = curl.CURLE_OK
  * CURLE_UNSUPPORTED_PROTOCOL = curl.CURLE_UNSUPPORTED_PROTOCOL
  * CURLE_FAILED_INIT = curl.CURLE_FAILED_INIT             # <<<<<<<<<<<<<<
  * CURLE_URL_MALFORMAT = curl.CURLE_URL_MALFORMAT
  * CURLE_NOT_BUILT_IN = curl.CURLE_NOT_BUILT_IN
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FAILED_INIT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 495, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FAILED_INIT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 496, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FAILED_INIT, __pyx_t_4) < (0)) __PYX_ERR(5, 495, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FAILED_INIT, __pyx_t_4) < (0)) __PYX_ERR(5, 496, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":496
+  /* "cycurl/consts.pxi":497
  * CURLE_UNSUPPORTED_PROTOCOL = curl.CURLE_UNSUPPORTED_PROTOCOL
  * CURLE_FAILED_INIT = curl.CURLE_FAILED_INIT
  * CURLE_URL_MALFORMAT = curl.CURLE_URL_MALFORMAT             # <<<<<<<<<<<<<<
  * CURLE_NOT_BUILT_IN = curl.CURLE_NOT_BUILT_IN
  * CURLE_COULDNT_RESOLVE_PROXY = curl.CURLE_COULDNT_RESOLVE_PROXY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_URL_MALFORMAT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 496, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_URL_MALFORMAT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 497, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_URL_MALFORMAT, __pyx_t_4) < (0)) __PYX_ERR(5, 496, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_URL_MALFORMAT, __pyx_t_4) < (0)) __PYX_ERR(5, 497, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":497
+  /* "cycurl/consts.pxi":498
  * CURLE_FAILED_INIT = curl.CURLE_FAILED_INIT
  * CURLE_URL_MALFORMAT = curl.CURLE_URL_MALFORMAT
  * CURLE_NOT_BUILT_IN = curl.CURLE_NOT_BUILT_IN             # <<<<<<<<<<<<<<
  * CURLE_COULDNT_RESOLVE_PROXY = curl.CURLE_COULDNT_RESOLVE_PROXY
  * CURLE_COULDNT_RESOLVE_HOST = curl.CURLE_COULDNT_RESOLVE_HOST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_NOT_BUILT_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 497, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_NOT_BUILT_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 498, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_NOT_BUILT_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 497, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_NOT_BUILT_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 498, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":498
+  /* "cycurl/consts.pxi":499
  * CURLE_URL_MALFORMAT = curl.CURLE_URL_MALFORMAT
  * CURLE_NOT_BUILT_IN = curl.CURLE_NOT_BUILT_IN
  * CURLE_COULDNT_RESOLVE_PROXY = curl.CURLE_COULDNT_RESOLVE_PROXY             # <<<<<<<<<<<<<<
  * CURLE_COULDNT_RESOLVE_HOST = curl.CURLE_COULDNT_RESOLVE_HOST
  * CURLE_COULDNT_CONNECT = curl.CURLE_COULDNT_CONNECT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_COULDNT_RESOLVE_PROXY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 498, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_COULDNT_RESOLVE_PROXY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 499, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_COULDNT_RESOLVE_PROXY, __pyx_t_4) < (0)) __PYX_ERR(5, 498, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_COULDNT_RESOLVE_PROXY, __pyx_t_4) < (0)) __PYX_ERR(5, 499, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":499
+  /* "cycurl/consts.pxi":500
  * CURLE_NOT_BUILT_IN = curl.CURLE_NOT_BUILT_IN
  * CURLE_COULDNT_RESOLVE_PROXY = curl.CURLE_COULDNT_RESOLVE_PROXY
  * CURLE_COULDNT_RESOLVE_HOST = curl.CURLE_COULDNT_RESOLVE_HOST             # <<<<<<<<<<<<<<
  * CURLE_COULDNT_CONNECT = curl.CURLE_COULDNT_CONNECT
  * CURLE_WEIRD_SERVER_REPLY = curl.CURLE_WEIRD_SERVER_REPLY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_COULDNT_RESOLVE_HOST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 499, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_COULDNT_RESOLVE_HOST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 500, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_COULDNT_RESOLVE_HOST, __pyx_t_4) < (0)) __PYX_ERR(5, 499, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_COULDNT_RESOLVE_HOST, __pyx_t_4) < (0)) __PYX_ERR(5, 500, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":500
+  /* "cycurl/consts.pxi":501
  * CURLE_COULDNT_RESOLVE_PROXY = curl.CURLE_COULDNT_RESOLVE_PROXY
  * CURLE_COULDNT_RESOLVE_HOST = curl.CURLE_COULDNT_RESOLVE_HOST
  * CURLE_COULDNT_CONNECT = curl.CURLE_COULDNT_CONNECT             # <<<<<<<<<<<<<<
  * CURLE_WEIRD_SERVER_REPLY = curl.CURLE_WEIRD_SERVER_REPLY
  * CURLE_REMOTE_ACCESS_DENIED = curl.CURLE_REMOTE_ACCESS_DENIED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_COULDNT_CONNECT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 500, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_COULDNT_CONNECT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 501, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_COULDNT_CONNECT, __pyx_t_4) < (0)) __PYX_ERR(5, 500, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_COULDNT_CONNECT, __pyx_t_4) < (0)) __PYX_ERR(5, 501, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":501
+  /* "cycurl/consts.pxi":502
  * CURLE_COULDNT_RESOLVE_HOST = curl.CURLE_COULDNT_RESOLVE_HOST
  * CURLE_COULDNT_CONNECT = curl.CURLE_COULDNT_CONNECT
  * CURLE_WEIRD_SERVER_REPLY = curl.CURLE_WEIRD_SERVER_REPLY             # <<<<<<<<<<<<<<
  * CURLE_REMOTE_ACCESS_DENIED = curl.CURLE_REMOTE_ACCESS_DENIED
  * CURLE_FTP_ACCEPT_FAILED = curl.CURLE_FTP_ACCEPT_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_WEIRD_SERVER_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 501, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_WEIRD_SERVER_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 502, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_WEIRD_SERVER_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 501, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_WEIRD_SERVER_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 502, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":502
+  /* "cycurl/consts.pxi":503
  * CURLE_COULDNT_CONNECT = curl.CURLE_COULDNT_CONNECT
  * CURLE_WEIRD_SERVER_REPLY = curl.CURLE_WEIRD_SERVER_REPLY
  * CURLE_REMOTE_ACCESS_DENIED = curl.CURLE_REMOTE_ACCESS_DENIED             # <<<<<<<<<<<<<<
  * CURLE_FTP_ACCEPT_FAILED = curl.CURLE_FTP_ACCEPT_FAILED
  * CURLE_FTP_WEIRD_PASS_REPLY = curl.CURLE_FTP_WEIRD_PASS_REPLY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_REMOTE_ACCESS_DENIED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 502, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_REMOTE_ACCESS_DENIED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 503, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_REMOTE_ACCESS_DENIED, __pyx_t_4) < (0)) __PYX_ERR(5, 502, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_REMOTE_ACCESS_DENIED, __pyx_t_4) < (0)) __PYX_ERR(5, 503, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":503
+  /* "cycurl/consts.pxi":504
  * CURLE_WEIRD_SERVER_REPLY = curl.CURLE_WEIRD_SERVER_REPLY
  * CURLE_REMOTE_ACCESS_DENIED = curl.CURLE_REMOTE_ACCESS_DENIED
  * CURLE_FTP_ACCEPT_FAILED = curl.CURLE_FTP_ACCEPT_FAILED             # <<<<<<<<<<<<<<
  * CURLE_FTP_WEIRD_PASS_REPLY = curl.CURLE_FTP_WEIRD_PASS_REPLY
  * CURLE_FTP_ACCEPT_TIMEOUT = curl.CURLE_FTP_ACCEPT_TIMEOUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_ACCEPT_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 503, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_ACCEPT_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 504, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_ACCEPT_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 503, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_ACCEPT_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 504, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":504
+  /* "cycurl/consts.pxi":505
  * CURLE_REMOTE_ACCESS_DENIED = curl.CURLE_REMOTE_ACCESS_DENIED
  * CURLE_FTP_ACCEPT_FAILED = curl.CURLE_FTP_ACCEPT_FAILED
  * CURLE_FTP_WEIRD_PASS_REPLY = curl.CURLE_FTP_WEIRD_PASS_REPLY             # <<<<<<<<<<<<<<
  * CURLE_FTP_ACCEPT_TIMEOUT = curl.CURLE_FTP_ACCEPT_TIMEOUT
  * CURLE_FTP_WEIRD_PASV_REPLY = curl.CURLE_FTP_WEIRD_PASV_REPLY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_PASS_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 504, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_PASS_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 505, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_PASS_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 504, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_PASS_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 505, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":505
+  /* "cycurl/consts.pxi":506
  * CURLE_FTP_ACCEPT_FAILED = curl.CURLE_FTP_ACCEPT_FAILED
  * CURLE_FTP_WEIRD_PASS_REPLY = curl.CURLE_FTP_WEIRD_PASS_REPLY
  * CURLE_FTP_ACCEPT_TIMEOUT = curl.CURLE_FTP_ACCEPT_TIMEOUT             # <<<<<<<<<<<<<<
  * CURLE_FTP_WEIRD_PASV_REPLY = curl.CURLE_FTP_WEIRD_PASV_REPLY
  * CURLE_FTP_WEIRD_227_FORMAT = curl.CURLE_FTP_WEIRD_227_FORMAT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_ACCEPT_TIMEOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 505, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_ACCEPT_TIMEOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 506, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_ACCEPT_TIMEOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 505, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_ACCEPT_TIMEOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 506, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":506
+  /* "cycurl/consts.pxi":507
  * CURLE_FTP_WEIRD_PASS_REPLY = curl.CURLE_FTP_WEIRD_PASS_REPLY
  * CURLE_FTP_ACCEPT_TIMEOUT = curl.CURLE_FTP_ACCEPT_TIMEOUT
  * CURLE_FTP_WEIRD_PASV_REPLY = curl.CURLE_FTP_WEIRD_PASV_REPLY             # <<<<<<<<<<<<<<
  * CURLE_FTP_WEIRD_227_FORMAT = curl.CURLE_FTP_WEIRD_227_FORMAT
  * CURLE_FTP_CANT_GET_HOST = curl.CURLE_FTP_CANT_GET_HOST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_PASV_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 506, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_PASV_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 507, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_PASV_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 506, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_PASV_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 507, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":507
+  /* "cycurl/consts.pxi":508
  * CURLE_FTP_ACCEPT_TIMEOUT = curl.CURLE_FTP_ACCEPT_TIMEOUT
  * CURLE_FTP_WEIRD_PASV_REPLY = curl.CURLE_FTP_WEIRD_PASV_REPLY
  * CURLE_FTP_WEIRD_227_FORMAT = curl.CURLE_FTP_WEIRD_227_FORMAT             # <<<<<<<<<<<<<<
  * CURLE_FTP_CANT_GET_HOST = curl.CURLE_FTP_CANT_GET_HOST
  * CURLE_HTTP2 = curl.CURLE_HTTP2
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_227_FORMAT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 507, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_227_FORMAT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 508, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_227_FORMAT, __pyx_t_4) < (0)) __PYX_ERR(5, 507, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_227_FORMAT, __pyx_t_4) < (0)) __PYX_ERR(5, 508, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":508
+  /* "cycurl/consts.pxi":509
  * CURLE_FTP_WEIRD_PASV_REPLY = curl.CURLE_FTP_WEIRD_PASV_REPLY
  * CURLE_FTP_WEIRD_227_FORMAT = curl.CURLE_FTP_WEIRD_227_FORMAT
  * CURLE_FTP_CANT_GET_HOST = curl.CURLE_FTP_CANT_GET_HOST             # <<<<<<<<<<<<<<
  * CURLE_HTTP2 = curl.CURLE_HTTP2
  * CURLE_FTP_COULDNT_SET_TYPE = curl.CURLE_FTP_COULDNT_SET_TYPE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_CANT_GET_HOST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 508, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_CANT_GET_HOST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 509, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_CANT_GET_HOST, __pyx_t_4) < (0)) __PYX_ERR(5, 508, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_CANT_GET_HOST, __pyx_t_4) < (0)) __PYX_ERR(5, 509, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":509
+  /* "cycurl/consts.pxi":510
  * CURLE_FTP_WEIRD_227_FORMAT = curl.CURLE_FTP_WEIRD_227_FORMAT
  * CURLE_FTP_CANT_GET_HOST = curl.CURLE_FTP_CANT_GET_HOST
  * CURLE_HTTP2 = curl.CURLE_HTTP2             # <<<<<<<<<<<<<<
  * CURLE_FTP_COULDNT_SET_TYPE = curl.CURLE_FTP_COULDNT_SET_TYPE
  * CURLE_PARTIAL_FILE = curl.CURLE_PARTIAL_FILE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 509, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 510, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP2, __pyx_t_4) < (0)) __PYX_ERR(5, 509, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP2, __pyx_t_4) < (0)) __PYX_ERR(5, 510, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":510
+  /* "cycurl/consts.pxi":511
  * CURLE_FTP_CANT_GET_HOST = curl.CURLE_FTP_CANT_GET_HOST
  * CURLE_HTTP2 = curl.CURLE_HTTP2
  * CURLE_FTP_COULDNT_SET_TYPE = curl.CURLE_FTP_COULDNT_SET_TYPE             # <<<<<<<<<<<<<<
  * CURLE_PARTIAL_FILE = curl.CURLE_PARTIAL_FILE
  * CURLE_FTP_COULDNT_RETR_FILE = curl.CURLE_FTP_COULDNT_RETR_FILE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_SET_TYPE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 510, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_SET_TYPE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 511, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_SET_TYPE, __pyx_t_4) < (0)) __PYX_ERR(5, 510, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_SET_TYPE, __pyx_t_4) < (0)) __PYX_ERR(5, 511, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":511
+  /* "cycurl/consts.pxi":512
  * CURLE_HTTP2 = curl.CURLE_HTTP2
  * CURLE_FTP_COULDNT_SET_TYPE = curl.CURLE_FTP_COULDNT_SET_TYPE
  * CURLE_PARTIAL_FILE = curl.CURLE_PARTIAL_FILE             # <<<<<<<<<<<<<<
  * CURLE_FTP_COULDNT_RETR_FILE = curl.CURLE_FTP_COULDNT_RETR_FILE
  * CURLE_OBSOLETE20 = curl.CURLE_OBSOLETE20
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_PARTIAL_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 511, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_PARTIAL_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 512, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_PARTIAL_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 511, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_PARTIAL_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 512, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":512
+  /* "cycurl/consts.pxi":513
  * CURLE_FTP_COULDNT_SET_TYPE = curl.CURLE_FTP_COULDNT_SET_TYPE
  * CURLE_PARTIAL_FILE = curl.CURLE_PARTIAL_FILE
  * CURLE_FTP_COULDNT_RETR_FILE = curl.CURLE_FTP_COULDNT_RETR_FILE             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE20 = curl.CURLE_OBSOLETE20
  * CURLE_QUOTE_ERROR = curl.CURLE_QUOTE_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_RETR_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 512, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_RETR_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 513, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_RETR_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 512, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_RETR_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 513, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":513
+  /* "cycurl/consts.pxi":514
  * CURLE_PARTIAL_FILE = curl.CURLE_PARTIAL_FILE
  * CURLE_FTP_COULDNT_RETR_FILE = curl.CURLE_FTP_COULDNT_RETR_FILE
  * CURLE_OBSOLETE20 = curl.CURLE_OBSOLETE20             # <<<<<<<<<<<<<<
  * CURLE_QUOTE_ERROR = curl.CURLE_QUOTE_ERROR
  * CURLE_HTTP_RETURNED_ERROR = curl.CURLE_HTTP_RETURNED_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE20); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 513, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE20); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 514, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE20, __pyx_t_4) < (0)) __PYX_ERR(5, 513, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE20, __pyx_t_4) < (0)) __PYX_ERR(5, 514, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":514
+  /* "cycurl/consts.pxi":515
  * CURLE_FTP_COULDNT_RETR_FILE = curl.CURLE_FTP_COULDNT_RETR_FILE
  * CURLE_OBSOLETE20 = curl.CURLE_OBSOLETE20
  * CURLE_QUOTE_ERROR = curl.CURLE_QUOTE_ERROR             # <<<<<<<<<<<<<<
  * CURLE_HTTP_RETURNED_ERROR = curl.CURLE_HTTP_RETURNED_ERROR
  * CURLE_WRITE_ERROR = curl.CURLE_WRITE_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_QUOTE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 514, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_QUOTE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 515, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_QUOTE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 514, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_QUOTE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 515, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":515
+  /* "cycurl/consts.pxi":516
  * CURLE_OBSOLETE20 = curl.CURLE_OBSOLETE20
  * CURLE_QUOTE_ERROR = curl.CURLE_QUOTE_ERROR
  * CURLE_HTTP_RETURNED_ERROR = curl.CURLE_HTTP_RETURNED_ERROR             # <<<<<<<<<<<<<<
  * CURLE_WRITE_ERROR = curl.CURLE_WRITE_ERROR
  * CURLE_OBSOLETE24 = curl.CURLE_OBSOLETE24
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_RETURNED_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 515, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_RETURNED_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 516, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_RETURNED_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 515, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_RETURNED_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 516, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":516
+  /* "cycurl/consts.pxi":517
  * CURLE_QUOTE_ERROR = curl.CURLE_QUOTE_ERROR
  * CURLE_HTTP_RETURNED_ERROR = curl.CURLE_HTTP_RETURNED_ERROR
  * CURLE_WRITE_ERROR = curl.CURLE_WRITE_ERROR             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE24 = curl.CURLE_OBSOLETE24
  * CURLE_UPLOAD_FAILED = curl.CURLE_UPLOAD_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_WRITE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 516, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_WRITE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 517, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_WRITE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 516, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_WRITE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 517, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":517
+  /* "cycurl/consts.pxi":518
  * CURLE_HTTP_RETURNED_ERROR = curl.CURLE_HTTP_RETURNED_ERROR
  * CURLE_WRITE_ERROR = curl.CURLE_WRITE_ERROR
  * CURLE_OBSOLETE24 = curl.CURLE_OBSOLETE24             # <<<<<<<<<<<<<<
  * CURLE_UPLOAD_FAILED = curl.CURLE_UPLOAD_FAILED
  * CURLE_READ_ERROR = curl.CURLE_READ_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE24); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 517, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE24); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 518, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE24, __pyx_t_4) < (0)) __PYX_ERR(5, 517, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE24, __pyx_t_4) < (0)) __PYX_ERR(5, 518, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":518
+  /* "cycurl/consts.pxi":519
  * CURLE_WRITE_ERROR = curl.CURLE_WRITE_ERROR
  * CURLE_OBSOLETE24 = curl.CURLE_OBSOLETE24
  * CURLE_UPLOAD_FAILED = curl.CURLE_UPLOAD_FAILED             # <<<<<<<<<<<<<<
  * CURLE_READ_ERROR = curl.CURLE_READ_ERROR
  * CURLE_OUT_OF_MEMORY = curl.CURLE_OUT_OF_MEMORY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UPLOAD_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 518, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UPLOAD_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 519, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UPLOAD_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 518, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UPLOAD_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 519, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":519
+  /* "cycurl/consts.pxi":520
  * CURLE_OBSOLETE24 = curl.CURLE_OBSOLETE24
  * CURLE_UPLOAD_FAILED = curl.CURLE_UPLOAD_FAILED
  * CURLE_READ_ERROR = curl.CURLE_READ_ERROR             # <<<<<<<<<<<<<<
  * CURLE_OUT_OF_MEMORY = curl.CURLE_OUT_OF_MEMORY
  * CURLE_OPERATION_TIMEDOUT = curl.CURLE_OPERATION_TIMEDOUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_READ_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 519, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_READ_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 520, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_READ_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 519, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_READ_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 520, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":520
+  /* "cycurl/consts.pxi":521
  * CURLE_UPLOAD_FAILED = curl.CURLE_UPLOAD_FAILED
  * CURLE_READ_ERROR = curl.CURLE_READ_ERROR
  * CURLE_OUT_OF_MEMORY = curl.CURLE_OUT_OF_MEMORY             # <<<<<<<<<<<<<<
  * CURLE_OPERATION_TIMEDOUT = curl.CURLE_OPERATION_TIMEDOUT
  * CURLE_OBSOLETE29 = curl.CURLE_OBSOLETE29
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OUT_OF_MEMORY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 520, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OUT_OF_MEMORY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 521, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OUT_OF_MEMORY, __pyx_t_4) < (0)) __PYX_ERR(5, 520, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OUT_OF_MEMORY, __pyx_t_4) < (0)) __PYX_ERR(5, 521, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":521
+  /* "cycurl/consts.pxi":522
  * CURLE_READ_ERROR = curl.CURLE_READ_ERROR
  * CURLE_OUT_OF_MEMORY = curl.CURLE_OUT_OF_MEMORY
  * CURLE_OPERATION_TIMEDOUT = curl.CURLE_OPERATION_TIMEDOUT             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE29 = curl.CURLE_OBSOLETE29
  * CURLE_FTP_PORT_FAILED = curl.CURLE_FTP_PORT_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OPERATION_TIMEDOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 521, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OPERATION_TIMEDOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 522, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OPERATION_TIMEDOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 521, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OPERATION_TIMEDOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 522, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":522
+  /* "cycurl/consts.pxi":523
  * CURLE_OUT_OF_MEMORY = curl.CURLE_OUT_OF_MEMORY
  * CURLE_OPERATION_TIMEDOUT = curl.CURLE_OPERATION_TIMEDOUT
  * CURLE_OBSOLETE29 = curl.CURLE_OBSOLETE29             # <<<<<<<<<<<<<<
  * CURLE_FTP_PORT_FAILED = curl.CURLE_FTP_PORT_FAILED
  * CURLE_FTP_COULDNT_USE_REST = curl.CURLE_FTP_COULDNT_USE_REST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE29); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 522, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE29); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 523, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE29, __pyx_t_4) < (0)) __PYX_ERR(5, 522, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE29, __pyx_t_4) < (0)) __PYX_ERR(5, 523, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":523
+  /* "cycurl/consts.pxi":524
  * CURLE_OPERATION_TIMEDOUT = curl.CURLE_OPERATION_TIMEDOUT
  * CURLE_OBSOLETE29 = curl.CURLE_OBSOLETE29
  * CURLE_FTP_PORT_FAILED = curl.CURLE_FTP_PORT_FAILED             # <<<<<<<<<<<<<<
  * CURLE_FTP_COULDNT_USE_REST = curl.CURLE_FTP_COULDNT_USE_REST
  * CURLE_OBSOLETE32 = curl.CURLE_OBSOLETE32
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_PORT_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 523, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_PORT_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 524, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_PORT_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 523, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_PORT_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 524, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":524
+  /* "cycurl/consts.pxi":525
  * CURLE_OBSOLETE29 = curl.CURLE_OBSOLETE29
  * CURLE_FTP_PORT_FAILED = curl.CURLE_FTP_PORT_FAILED
  * CURLE_FTP_COULDNT_USE_REST = curl.CURLE_FTP_COULDNT_USE_REST             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE32 = curl.CURLE_OBSOLETE32
  * CURLE_RANGE_ERROR = curl.CURLE_RANGE_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_USE_REST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 524, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_USE_REST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 525, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_USE_REST, __pyx_t_4) < (0)) __PYX_ERR(5, 524, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_USE_REST, __pyx_t_4) < (0)) __PYX_ERR(5, 525, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":525
+  /* "cycurl/consts.pxi":526
  * CURLE_FTP_PORT_FAILED = curl.CURLE_FTP_PORT_FAILED
  * CURLE_FTP_COULDNT_USE_REST = curl.CURLE_FTP_COULDNT_USE_REST
  * CURLE_OBSOLETE32 = curl.CURLE_OBSOLETE32             # <<<<<<<<<<<<<<
  * CURLE_RANGE_ERROR = curl.CURLE_RANGE_ERROR
  * CURLE_OBSOLETE34 = curl.CURLE_OBSOLETE34
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE32); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 525, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE32); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 526, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE32, __pyx_t_4) < (0)) __PYX_ERR(5, 525, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE32, __pyx_t_4) < (0)) __PYX_ERR(5, 526, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":526
+  /* "cycurl/consts.pxi":527
  * CURLE_FTP_COULDNT_USE_REST = curl.CURLE_FTP_COULDNT_USE_REST
  * CURLE_OBSOLETE32 = curl.CURLE_OBSOLETE32
  * CURLE_RANGE_ERROR = curl.CURLE_RANGE_ERROR             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE34 = curl.CURLE_OBSOLETE34
  * CURLE_SSL_CONNECT_ERROR = curl.CURLE_SSL_CONNECT_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RANGE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 526, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RANGE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 527, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RANGE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 526, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RANGE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 527, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":527
+  /* "cycurl/consts.pxi":528
  * CURLE_OBSOLETE32 = curl.CURLE_OBSOLETE32
  * CURLE_RANGE_ERROR = curl.CURLE_RANGE_ERROR
  * CURLE_OBSOLETE34 = curl.CURLE_OBSOLETE34             # <<<<<<<<<<<<<<
  * CURLE_SSL_CONNECT_ERROR = curl.CURLE_SSL_CONNECT_ERROR
  * CURLE_BAD_DOWNLOAD_RESUME = curl.CURLE_BAD_DOWNLOAD_RESUME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE34); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 527, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE34); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 528, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE34, __pyx_t_4) < (0)) __PYX_ERR(5, 527, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE34, __pyx_t_4) < (0)) __PYX_ERR(5, 528, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":528
+  /* "cycurl/consts.pxi":529
  * CURLE_RANGE_ERROR = curl.CURLE_RANGE_ERROR
  * CURLE_OBSOLETE34 = curl.CURLE_OBSOLETE34
  * CURLE_SSL_CONNECT_ERROR = curl.CURLE_SSL_CONNECT_ERROR             # <<<<<<<<<<<<<<
  * CURLE_BAD_DOWNLOAD_RESUME = curl.CURLE_BAD_DOWNLOAD_RESUME
  * CURLE_FILE_COULDNT_READ_FILE = curl.CURLE_FILE_COULDNT_READ_FILE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CONNECT_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 528, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CONNECT_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 529, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CONNECT_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 528, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CONNECT_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 529, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":529
+  /* "cycurl/consts.pxi":530
  * CURLE_OBSOLETE34 = curl.CURLE_OBSOLETE34
  * CURLE_SSL_CONNECT_ERROR = curl.CURLE_SSL_CONNECT_ERROR
  * CURLE_BAD_DOWNLOAD_RESUME = curl.CURLE_BAD_DOWNLOAD_RESUME             # <<<<<<<<<<<<<<
  * CURLE_FILE_COULDNT_READ_FILE = curl.CURLE_FILE_COULDNT_READ_FILE
  * CURLE_LDAP_CANNOT_BIND = curl.CURLE_LDAP_CANNOT_BIND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_DOWNLOAD_RESUME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 529, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_DOWNLOAD_RESUME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 530, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_DOWNLOAD_RESUME, __pyx_t_4) < (0)) __PYX_ERR(5, 529, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_DOWNLOAD_RESUME, __pyx_t_4) < (0)) __PYX_ERR(5, 530, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":530
+  /* "cycurl/consts.pxi":531
  * CURLE_SSL_CONNECT_ERROR = curl.CURLE_SSL_CONNECT_ERROR
  * CURLE_BAD_DOWNLOAD_RESUME = curl.CURLE_BAD_DOWNLOAD_RESUME
  * CURLE_FILE_COULDNT_READ_FILE = curl.CURLE_FILE_COULDNT_READ_FILE             # <<<<<<<<<<<<<<
  * CURLE_LDAP_CANNOT_BIND = curl.CURLE_LDAP_CANNOT_BIND
  * CURLE_LDAP_SEARCH_FAILED = curl.CURLE_LDAP_SEARCH_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FILE_COULDNT_READ_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 530, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FILE_COULDNT_READ_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 531, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FILE_COULDNT_READ_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 530, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FILE_COULDNT_READ_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 531, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":531
+  /* "cycurl/consts.pxi":532
  * CURLE_BAD_DOWNLOAD_RESUME = curl.CURLE_BAD_DOWNLOAD_RESUME
  * CURLE_FILE_COULDNT_READ_FILE = curl.CURLE_FILE_COULDNT_READ_FILE
  * CURLE_LDAP_CANNOT_BIND = curl.CURLE_LDAP_CANNOT_BIND             # <<<<<<<<<<<<<<
  * CURLE_LDAP_SEARCH_FAILED = curl.CURLE_LDAP_SEARCH_FAILED
  * CURLE_OBSOLETE40 = curl.CURLE_OBSOLETE40
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LDAP_CANNOT_BIND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 531, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LDAP_CANNOT_BIND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 532, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LDAP_CANNOT_BIND, __pyx_t_4) < (0)) __PYX_ERR(5, 531, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LDAP_CANNOT_BIND, __pyx_t_4) < (0)) __PYX_ERR(5, 532, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":532
+  /* "cycurl/consts.pxi":533
  * CURLE_FILE_COULDNT_READ_FILE = curl.CURLE_FILE_COULDNT_READ_FILE
  * CURLE_LDAP_CANNOT_BIND = curl.CURLE_LDAP_CANNOT_BIND
  * CURLE_LDAP_SEARCH_FAILED = curl.CURLE_LDAP_SEARCH_FAILED             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE40 = curl.CURLE_OBSOLETE40
  * CURLE_OBSOLETE41 = curl.CURLE_OBSOLETE41
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LDAP_SEARCH_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 532, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LDAP_SEARCH_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 533, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LDAP_SEARCH_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 532, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LDAP_SEARCH_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 533, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":533
+  /* "cycurl/consts.pxi":534
  * CURLE_LDAP_CANNOT_BIND = curl.CURLE_LDAP_CANNOT_BIND
  * CURLE_LDAP_SEARCH_FAILED = curl.CURLE_LDAP_SEARCH_FAILED
  * CURLE_OBSOLETE40 = curl.CURLE_OBSOLETE40             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE41 = curl.CURLE_OBSOLETE41
  * CURLE_ABORTED_BY_CALLBACK = curl.CURLE_ABORTED_BY_CALLBACK
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE40); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 533, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE40); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 534, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE40, __pyx_t_4) < (0)) __PYX_ERR(5, 533, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE40, __pyx_t_4) < (0)) __PYX_ERR(5, 534, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":534
+  /* "cycurl/consts.pxi":535
  * CURLE_LDAP_SEARCH_FAILED = curl.CURLE_LDAP_SEARCH_FAILED
  * CURLE_OBSOLETE40 = curl.CURLE_OBSOLETE40
  * CURLE_OBSOLETE41 = curl.CURLE_OBSOLETE41             # <<<<<<<<<<<<<<
  * CURLE_ABORTED_BY_CALLBACK = curl.CURLE_ABORTED_BY_CALLBACK
  * CURLE_BAD_FUNCTION_ARGUMENT = curl.CURLE_BAD_FUNCTION_ARGUMENT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE41); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 534, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE41); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 535, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE41, __pyx_t_4) < (0)) __PYX_ERR(5, 534, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE41, __pyx_t_4) < (0)) __PYX_ERR(5, 535, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":535
+  /* "cycurl/consts.pxi":536
  * CURLE_OBSOLETE40 = curl.CURLE_OBSOLETE40
  * CURLE_OBSOLETE41 = curl.CURLE_OBSOLETE41
  * CURLE_ABORTED_BY_CALLBACK = curl.CURLE_ABORTED_BY_CALLBACK             # <<<<<<<<<<<<<<
  * CURLE_BAD_FUNCTION_ARGUMENT = curl.CURLE_BAD_FUNCTION_ARGUMENT
  * CURLE_OBSOLETE44 = curl.CURLE_OBSOLETE44
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_ABORTED_BY_CALLBACK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 535, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_ABORTED_BY_CALLBACK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 536, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_ABORTED_BY_CALLBACK, __pyx_t_4) < (0)) __PYX_ERR(5, 535, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_ABORTED_BY_CALLBACK, __pyx_t_4) < (0)) __PYX_ERR(5, 536, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":536
+  /* "cycurl/consts.pxi":537
  * CURLE_OBSOLETE41 = curl.CURLE_OBSOLETE41
  * CURLE_ABORTED_BY_CALLBACK = curl.CURLE_ABORTED_BY_CALLBACK
  * CURLE_BAD_FUNCTION_ARGUMENT = curl.CURLE_BAD_FUNCTION_ARGUMENT             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE44 = curl.CURLE_OBSOLETE44
  * CURLE_INTERFACE_FAILED = curl.CURLE_INTERFACE_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_FUNCTION_ARGUMENT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 536, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_FUNCTION_ARGUMENT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 537, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_FUNCTION_ARGUMENT, __pyx_t_4) < (0)) __PYX_ERR(5, 536, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_FUNCTION_ARGUMENT, __pyx_t_4) < (0)) __PYX_ERR(5, 537, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":537
+  /* "cycurl/consts.pxi":538
  * CURLE_ABORTED_BY_CALLBACK = curl.CURLE_ABORTED_BY_CALLBACK
  * CURLE_BAD_FUNCTION_ARGUMENT = curl.CURLE_BAD_FUNCTION_ARGUMENT
  * CURLE_OBSOLETE44 = curl.CURLE_OBSOLETE44             # <<<<<<<<<<<<<<
  * CURLE_INTERFACE_FAILED = curl.CURLE_INTERFACE_FAILED
  * CURLE_OBSOLETE46 = curl.CURLE_OBSOLETE46
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE44); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 537, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE44); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 538, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE44, __pyx_t_4) < (0)) __PYX_ERR(5, 537, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE44, __pyx_t_4) < (0)) __PYX_ERR(5, 538, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":538
+  /* "cycurl/consts.pxi":539
  * CURLE_BAD_FUNCTION_ARGUMENT = curl.CURLE_BAD_FUNCTION_ARGUMENT
  * CURLE_OBSOLETE44 = curl.CURLE_OBSOLETE44
  * CURLE_INTERFACE_FAILED = curl.CURLE_INTERFACE_FAILED             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE46 = curl.CURLE_OBSOLETE46
  * CURLE_TOO_MANY_REDIRECTS = curl.CURLE_TOO_MANY_REDIRECTS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_INTERFACE_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 538, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_INTERFACE_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 539, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_INTERFACE_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 538, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_INTERFACE_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 539, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":539
+  /* "cycurl/consts.pxi":540
  * CURLE_OBSOLETE44 = curl.CURLE_OBSOLETE44
  * CURLE_INTERFACE_FAILED = curl.CURLE_INTERFACE_FAILED
  * CURLE_OBSOLETE46 = curl.CURLE_OBSOLETE46             # <<<<<<<<<<<<<<
  * CURLE_TOO_MANY_REDIRECTS = curl.CURLE_TOO_MANY_REDIRECTS
  * CURLE_UNKNOWN_OPTION = curl.CURLE_UNKNOWN_OPTION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE46); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 539, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE46); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 540, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE46, __pyx_t_4) < (0)) __PYX_ERR(5, 539, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE46, __pyx_t_4) < (0)) __PYX_ERR(5, 540, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":540
+  /* "cycurl/consts.pxi":541
  * CURLE_INTERFACE_FAILED = curl.CURLE_INTERFACE_FAILED
  * CURLE_OBSOLETE46 = curl.CURLE_OBSOLETE46
  * CURLE_TOO_MANY_REDIRECTS = curl.CURLE_TOO_MANY_REDIRECTS             # <<<<<<<<<<<<<<
  * CURLE_UNKNOWN_OPTION = curl.CURLE_UNKNOWN_OPTION
  * CURLE_SETOPT_OPTION_SYNTAX = curl.CURLE_SETOPT_OPTION_SYNTAX
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TOO_MANY_REDIRECTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 540, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TOO_MANY_REDIRECTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 541, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TOO_MANY_REDIRECTS, __pyx_t_4) < (0)) __PYX_ERR(5, 540, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TOO_MANY_REDIRECTS, __pyx_t_4) < (0)) __PYX_ERR(5, 541, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":541
+  /* "cycurl/consts.pxi":542
  * CURLE_OBSOLETE46 = curl.CURLE_OBSOLETE46
  * CURLE_TOO_MANY_REDIRECTS = curl.CURLE_TOO_MANY_REDIRECTS
  * CURLE_UNKNOWN_OPTION = curl.CURLE_UNKNOWN_OPTION             # <<<<<<<<<<<<<<
  * CURLE_SETOPT_OPTION_SYNTAX = curl.CURLE_SETOPT_OPTION_SYNTAX
  * CURLE_OBSOLETE50 = curl.CURLE_OBSOLETE50
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UNKNOWN_OPTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 541, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UNKNOWN_OPTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 542, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UNKNOWN_OPTION, __pyx_t_4) < (0)) __PYX_ERR(5, 541, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UNKNOWN_OPTION, __pyx_t_4) < (0)) __PYX_ERR(5, 542, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":542
+  /* "cycurl/consts.pxi":543
  * CURLE_TOO_MANY_REDIRECTS = curl.CURLE_TOO_MANY_REDIRECTS
  * CURLE_UNKNOWN_OPTION = curl.CURLE_UNKNOWN_OPTION
  * CURLE_SETOPT_OPTION_SYNTAX = curl.CURLE_SETOPT_OPTION_SYNTAX             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE50 = curl.CURLE_OBSOLETE50
  * CURLE_OBSOLETE51 = curl.CURLE_OBSOLETE51
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SETOPT_OPTION_SYNTAX); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 542, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SETOPT_OPTION_SYNTAX); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 543, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SETOPT_OPTION_SYNTAX, __pyx_t_4) < (0)) __PYX_ERR(5, 542, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SETOPT_OPTION_SYNTAX, __pyx_t_4) < (0)) __PYX_ERR(5, 543, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":543
+  /* "cycurl/consts.pxi":544
  * CURLE_UNKNOWN_OPTION = curl.CURLE_UNKNOWN_OPTION
  * CURLE_SETOPT_OPTION_SYNTAX = curl.CURLE_SETOPT_OPTION_SYNTAX
  * CURLE_OBSOLETE50 = curl.CURLE_OBSOLETE50             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE51 = curl.CURLE_OBSOLETE51
  * CURLE_GOT_NOTHING = curl.CURLE_GOT_NOTHING
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE50); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 543, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE50); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 544, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE50, __pyx_t_4) < (0)) __PYX_ERR(5, 543, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE50, __pyx_t_4) < (0)) __PYX_ERR(5, 544, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":544
+  /* "cycurl/consts.pxi":545
  * CURLE_SETOPT_OPTION_SYNTAX = curl.CURLE_SETOPT_OPTION_SYNTAX
  * CURLE_OBSOLETE50 = curl.CURLE_OBSOLETE50
  * CURLE_OBSOLETE51 = curl.CURLE_OBSOLETE51             # <<<<<<<<<<<<<<
  * CURLE_GOT_NOTHING = curl.CURLE_GOT_NOTHING
  * CURLE_SSL_ENGINE_NOTFOUND = curl.CURLE_SSL_ENGINE_NOTFOUND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE51); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 544, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE51); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 545, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE51, __pyx_t_4) < (0)) __PYX_ERR(5, 544, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE51, __pyx_t_4) < (0)) __PYX_ERR(5, 545, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":545
+  /* "cycurl/consts.pxi":546
  * CURLE_OBSOLETE50 = curl.CURLE_OBSOLETE50
  * CURLE_OBSOLETE51 = curl.CURLE_OBSOLETE51
  * CURLE_GOT_NOTHING = curl.CURLE_GOT_NOTHING             # <<<<<<<<<<<<<<
  * CURLE_SSL_ENGINE_NOTFOUND = curl.CURLE_SSL_ENGINE_NOTFOUND
  * CURLE_SSL_ENGINE_SETFAILED = curl.CURLE_SSL_ENGINE_SETFAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_GOT_NOTHING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 545, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_GOT_NOTHING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 546, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_GOT_NOTHING, __pyx_t_4) < (0)) __PYX_ERR(5, 545, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_GOT_NOTHING, __pyx_t_4) < (0)) __PYX_ERR(5, 546, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":546
+  /* "cycurl/consts.pxi":547
  * CURLE_OBSOLETE51 = curl.CURLE_OBSOLETE51
  * CURLE_GOT_NOTHING = curl.CURLE_GOT_NOTHING
  * CURLE_SSL_ENGINE_NOTFOUND = curl.CURLE_SSL_ENGINE_NOTFOUND             # <<<<<<<<<<<<<<
  * CURLE_SSL_ENGINE_SETFAILED = curl.CURLE_SSL_ENGINE_SETFAILED
  * CURLE_SEND_ERROR = curl.CURLE_SEND_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_ENGINE_NOTFOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 546, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_ENGINE_NOTFOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 547, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_ENGINE_NOTFOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 546, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_ENGINE_NOTFOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 547, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":547
+  /* "cycurl/consts.pxi":548
  * CURLE_GOT_NOTHING = curl.CURLE_GOT_NOTHING
  * CURLE_SSL_ENGINE_NOTFOUND = curl.CURLE_SSL_ENGINE_NOTFOUND
  * CURLE_SSL_ENGINE_SETFAILED = curl.CURLE_SSL_ENGINE_SETFAILED             # <<<<<<<<<<<<<<
  * CURLE_SEND_ERROR = curl.CURLE_SEND_ERROR
  * CURLE_RECV_ERROR = curl.CURLE_RECV_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_ENGINE_SETFAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 547, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_ENGINE_SETFAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 548, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_ENGINE_SETFAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 547, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_ENGINE_SETFAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 548, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":548
+  /* "cycurl/consts.pxi":549
  * CURLE_SSL_ENGINE_NOTFOUND = curl.CURLE_SSL_ENGINE_NOTFOUND
  * CURLE_SSL_ENGINE_SETFAILED = curl.CURLE_SSL_ENGINE_SETFAILED
  * CURLE_SEND_ERROR = curl.CURLE_SEND_ERROR             # <<<<<<<<<<<<<<
  * CURLE_RECV_ERROR = curl.CURLE_RECV_ERROR
  * CURLE_OBSOLETE57 = curl.CURLE_OBSOLETE57
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SEND_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 548, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SEND_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 549, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SEND_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 548, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SEND_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 549, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":549
+  /* "cycurl/consts.pxi":550
  * CURLE_SSL_ENGINE_SETFAILED = curl.CURLE_SSL_ENGINE_SETFAILED
  * CURLE_SEND_ERROR = curl.CURLE_SEND_ERROR
  * CURLE_RECV_ERROR = curl.CURLE_RECV_ERROR             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE57 = curl.CURLE_OBSOLETE57
  * CURLE_SSL_CERTPROBLEM = curl.CURLE_SSL_CERTPROBLEM
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RECV_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 549, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RECV_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 550, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RECV_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 549, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RECV_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 550, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":550
+  /* "cycurl/consts.pxi":551
  * CURLE_SEND_ERROR = curl.CURLE_SEND_ERROR
  * CURLE_RECV_ERROR = curl.CURLE_RECV_ERROR
  * CURLE_OBSOLETE57 = curl.CURLE_OBSOLETE57             # <<<<<<<<<<<<<<
  * CURLE_SSL_CERTPROBLEM = curl.CURLE_SSL_CERTPROBLEM
  * CURLE_SSL_CIPHER = curl.CURLE_SSL_CIPHER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE57); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 550, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE57); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 551, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE57, __pyx_t_4) < (0)) __PYX_ERR(5, 550, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE57, __pyx_t_4) < (0)) __PYX_ERR(5, 551, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":551
+  /* "cycurl/consts.pxi":552
  * CURLE_RECV_ERROR = curl.CURLE_RECV_ERROR
  * CURLE_OBSOLETE57 = curl.CURLE_OBSOLETE57
  * CURLE_SSL_CERTPROBLEM = curl.CURLE_SSL_CERTPROBLEM             # <<<<<<<<<<<<<<
  * CURLE_SSL_CIPHER = curl.CURLE_SSL_CIPHER
  * CURLE_PEER_FAILED_VERIFICATION = curl.CURLE_PEER_FAILED_VERIFICATION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CERTPROBLEM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 551, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CERTPROBLEM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 552, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CERTPROBLEM, __pyx_t_4) < (0)) __PYX_ERR(5, 551, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CERTPROBLEM, __pyx_t_4) < (0)) __PYX_ERR(5, 552, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":552
+  /* "cycurl/consts.pxi":553
  * CURLE_OBSOLETE57 = curl.CURLE_OBSOLETE57
  * CURLE_SSL_CERTPROBLEM = curl.CURLE_SSL_CERTPROBLEM
  * CURLE_SSL_CIPHER = curl.CURLE_SSL_CIPHER             # <<<<<<<<<<<<<<
  * CURLE_PEER_FAILED_VERIFICATION = curl.CURLE_PEER_FAILED_VERIFICATION
  * CURLE_BAD_CONTENT_ENCODING = curl.CURLE_BAD_CONTENT_ENCODING
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CIPHER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 552, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CIPHER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 553, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CIPHER, __pyx_t_4) < (0)) __PYX_ERR(5, 552, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CIPHER, __pyx_t_4) < (0)) __PYX_ERR(5, 553, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":553
+  /* "cycurl/consts.pxi":554
  * CURLE_SSL_CERTPROBLEM = curl.CURLE_SSL_CERTPROBLEM
  * CURLE_SSL_CIPHER = curl.CURLE_SSL_CIPHER
  * CURLE_PEER_FAILED_VERIFICATION = curl.CURLE_PEER_FAILED_VERIFICATION             # <<<<<<<<<<<<<<
  * CURLE_BAD_CONTENT_ENCODING = curl.CURLE_BAD_CONTENT_ENCODING
  * CURLE_OBSOLETE62 = curl.CURLE_OBSOLETE62
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_PEER_FAILED_VERIFICATION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 553, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_PEER_FAILED_VERIFICATION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 554, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_PEER_FAILED_VERIFICATION, __pyx_t_4) < (0)) __PYX_ERR(5, 553, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_PEER_FAILED_VERIFICATION, __pyx_t_4) < (0)) __PYX_ERR(5, 554, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":554
+  /* "cycurl/consts.pxi":555
  * CURLE_SSL_CIPHER = curl.CURLE_SSL_CIPHER
  * CURLE_PEER_FAILED_VERIFICATION = curl.CURLE_PEER_FAILED_VERIFICATION
  * CURLE_BAD_CONTENT_ENCODING = curl.CURLE_BAD_CONTENT_ENCODING             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE62 = curl.CURLE_OBSOLETE62
  * CURLE_FILESIZE_EXCEEDED = curl.CURLE_FILESIZE_EXCEEDED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_CONTENT_ENCODING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 554, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_CONTENT_ENCODING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 555, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_CONTENT_ENCODING, __pyx_t_4) < (0)) __PYX_ERR(5, 554, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_CONTENT_ENCODING, __pyx_t_4) < (0)) __PYX_ERR(5, 555, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":555
+  /* "cycurl/consts.pxi":556
  * CURLE_PEER_FAILED_VERIFICATION = curl.CURLE_PEER_FAILED_VERIFICATION
  * CURLE_BAD_CONTENT_ENCODING = curl.CURLE_BAD_CONTENT_ENCODING
  * CURLE_OBSOLETE62 = curl.CURLE_OBSOLETE62             # <<<<<<<<<<<<<<
  * CURLE_FILESIZE_EXCEEDED = curl.CURLE_FILESIZE_EXCEEDED
  * CURLE_USE_SSL_FAILED = curl.CURLE_USE_SSL_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE62); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 555, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE62); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 556, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE62, __pyx_t_4) < (0)) __PYX_ERR(5, 555, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE62, __pyx_t_4) < (0)) __PYX_ERR(5, 556, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":556
+  /* "cycurl/consts.pxi":557
  * CURLE_BAD_CONTENT_ENCODING = curl.CURLE_BAD_CONTENT_ENCODING
  * CURLE_OBSOLETE62 = curl.CURLE_OBSOLETE62
  * CURLE_FILESIZE_EXCEEDED = curl.CURLE_FILESIZE_EXCEEDED             # <<<<<<<<<<<<<<
  * CURLE_USE_SSL_FAILED = curl.CURLE_USE_SSL_FAILED
  * CURLE_SEND_FAIL_REWIND = curl.CURLE_SEND_FAIL_REWIND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FILESIZE_EXCEEDED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 556, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FILESIZE_EXCEEDED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 557, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FILESIZE_EXCEEDED, __pyx_t_4) < (0)) __PYX_ERR(5, 556, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FILESIZE_EXCEEDED, __pyx_t_4) < (0)) __PYX_ERR(5, 557, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":557
+  /* "cycurl/consts.pxi":558
  * CURLE_OBSOLETE62 = curl.CURLE_OBSOLETE62
  * CURLE_FILESIZE_EXCEEDED = curl.CURLE_FILESIZE_EXCEEDED
  * CURLE_USE_SSL_FAILED = curl.CURLE_USE_SSL_FAILED             # <<<<<<<<<<<<<<
  * CURLE_SEND_FAIL_REWIND = curl.CURLE_SEND_FAIL_REWIND
  * CURLE_SSL_ENGINE_INITFAILED = curl.CURLE_SSL_ENGINE_INITFAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_USE_SSL_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 557, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_USE_SSL_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 558, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_USE_SSL_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 557, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_USE_SSL_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 558, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":558
+  /* "cycurl/consts.pxi":559
  * CURLE_FILESIZE_EXCEEDED = curl.CURLE_FILESIZE_EXCEEDED
  * CURLE_USE_SSL_FAILED = curl.CURLE_USE_SSL_FAILED
  * CURLE_SEND_FAIL_REWIND = curl.CURLE_SEND_FAIL_REWIND             # <<<<<<<<<<<<<<
  * CURLE_SSL_ENGINE_INITFAILED = curl.CURLE_SSL_ENGINE_INITFAILED
  * CURLE_LOGIN_DENIED = curl.CURLE_LOGIN_DENIED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SEND_FAIL_REWIND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 558, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SEND_FAIL_REWIND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 559, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SEND_FAIL_REWIND, __pyx_t_4) < (0)) __PYX_ERR(5, 558, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SEND_FAIL_REWIND, __pyx_t_4) < (0)) __PYX_ERR(5, 559, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":559
+  /* "cycurl/consts.pxi":560
  * CURLE_USE_SSL_FAILED = curl.CURLE_USE_SSL_FAILED
  * CURLE_SEND_FAIL_REWIND = curl.CURLE_SEND_FAIL_REWIND
  * CURLE_SSL_ENGINE_INITFAILED = curl.CURLE_SSL_ENGINE_INITFAILED             # <<<<<<<<<<<<<<
  * CURLE_LOGIN_DENIED = curl.CURLE_LOGIN_DENIED
  * CURLE_TFTP_NOTFOUND = curl.CURLE_TFTP_NOTFOUND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_ENGINE_INITFAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 559, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_ENGINE_INITFAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 560, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_ENGINE_INITFAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 559, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_ENGINE_INITFAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 560, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":560
+  /* "cycurl/consts.pxi":561
  * CURLE_SEND_FAIL_REWIND = curl.CURLE_SEND_FAIL_REWIND
  * CURLE_SSL_ENGINE_INITFAILED = curl.CURLE_SSL_ENGINE_INITFAILED
  * CURLE_LOGIN_DENIED = curl.CURLE_LOGIN_DENIED             # <<<<<<<<<<<<<<
  * CURLE_TFTP_NOTFOUND = curl.CURLE_TFTP_NOTFOUND
  * CURLE_TFTP_PERM = curl.CURLE_TFTP_PERM
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LOGIN_DENIED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 560, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LOGIN_DENIED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 561, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LOGIN_DENIED, __pyx_t_4) < (0)) __PYX_ERR(5, 560, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LOGIN_DENIED, __pyx_t_4) < (0)) __PYX_ERR(5, 561, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":561
+  /* "cycurl/consts.pxi":562
  * CURLE_SSL_ENGINE_INITFAILED = curl.CURLE_SSL_ENGINE_INITFAILED
  * CURLE_LOGIN_DENIED = curl.CURLE_LOGIN_DENIED
  * CURLE_TFTP_NOTFOUND = curl.CURLE_TFTP_NOTFOUND             # <<<<<<<<<<<<<<
  * CURLE_TFTP_PERM = curl.CURLE_TFTP_PERM
  * CURLE_REMOTE_DISK_FULL = curl.CURLE_REMOTE_DISK_FULL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_NOTFOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 561, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_NOTFOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 562, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_NOTFOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 561, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_NOTFOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 562, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":562
+  /* "cycurl/consts.pxi":563
  * CURLE_LOGIN_DENIED = curl.CURLE_LOGIN_DENIED
  * CURLE_TFTP_NOTFOUND = curl.CURLE_TFTP_NOTFOUND
  * CURLE_TFTP_PERM = curl.CURLE_TFTP_PERM             # <<<<<<<<<<<<<<
  * CURLE_REMOTE_DISK_FULL = curl.CURLE_REMOTE_DISK_FULL
  * CURLE_TFTP_ILLEGAL = curl.CURLE_TFTP_ILLEGAL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_PERM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 562, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_PERM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 563, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_PERM, __pyx_t_4) < (0)) __PYX_ERR(5, 562, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_PERM, __pyx_t_4) < (0)) __PYX_ERR(5, 563, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":563
+  /* "cycurl/consts.pxi":564
  * CURLE_TFTP_NOTFOUND = curl.CURLE_TFTP_NOTFOUND
  * CURLE_TFTP_PERM = curl.CURLE_TFTP_PERM
  * CURLE_REMOTE_DISK_FULL = curl.CURLE_REMOTE_DISK_FULL             # <<<<<<<<<<<<<<
  * CURLE_TFTP_ILLEGAL = curl.CURLE_TFTP_ILLEGAL
  * CURLE_TFTP_UNKNOWNID = curl.CURLE_TFTP_UNKNOWNID
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_REMOTE_DISK_FULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 563, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_REMOTE_DISK_FULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 564, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_REMOTE_DISK_FULL, __pyx_t_4) < (0)) __PYX_ERR(5, 563, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_REMOTE_DISK_FULL, __pyx_t_4) < (0)) __PYX_ERR(5, 564, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":564
+  /* "cycurl/consts.pxi":565
  * CURLE_TFTP_PERM = curl.CURLE_TFTP_PERM
  * CURLE_REMOTE_DISK_FULL = curl.CURLE_REMOTE_DISK_FULL
  * CURLE_TFTP_ILLEGAL = curl.CURLE_TFTP_ILLEGAL             # <<<<<<<<<<<<<<
  * CURLE_TFTP_UNKNOWNID = curl.CURLE_TFTP_UNKNOWNID
  * CURLE_REMOTE_FILE_EXISTS = curl.CURLE_REMOTE_FILE_EXISTS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_ILLEGAL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 564, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_ILLEGAL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 565, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_ILLEGAL, __pyx_t_4) < (0)) __PYX_ERR(5, 564, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_ILLEGAL, __pyx_t_4) < (0)) __PYX_ERR(5, 565, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":565
+  /* "cycurl/consts.pxi":566
  * CURLE_REMOTE_DISK_FULL = curl.CURLE_REMOTE_DISK_FULL
  * CURLE_TFTP_ILLEGAL = curl.CURLE_TFTP_ILLEGAL
  * CURLE_TFTP_UNKNOWNID = curl.CURLE_TFTP_UNKNOWNID             # <<<<<<<<<<<<<<
  * CURLE_REMOTE_FILE_EXISTS = curl.CURLE_REMOTE_FILE_EXISTS
  * CURLE_TFTP_NOSUCHUSER = curl.CURLE_TFTP_NOSUCHUSER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_UNKNOWNID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 565, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_UNKNOWNID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 566, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_UNKNOWNID, __pyx_t_4) < (0)) __PYX_ERR(5, 565, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_UNKNOWNID, __pyx_t_4) < (0)) __PYX_ERR(5, 566, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":566
+  /* "cycurl/consts.pxi":567
  * CURLE_TFTP_ILLEGAL = curl.CURLE_TFTP_ILLEGAL
  * CURLE_TFTP_UNKNOWNID = curl.CURLE_TFTP_UNKNOWNID
  * CURLE_REMOTE_FILE_EXISTS = curl.CURLE_REMOTE_FILE_EXISTS             # <<<<<<<<<<<<<<
  * CURLE_TFTP_NOSUCHUSER = curl.CURLE_TFTP_NOSUCHUSER
  * CURLE_OBSOLETE75 = curl.CURLE_OBSOLETE75
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_REMOTE_FILE_EXISTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 566, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_REMOTE_FILE_EXISTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 567, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_REMOTE_FILE_EXISTS, __pyx_t_4) < (0)) __PYX_ERR(5, 566, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_REMOTE_FILE_EXISTS, __pyx_t_4) < (0)) __PYX_ERR(5, 567, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":567
+  /* "cycurl/consts.pxi":568
  * CURLE_TFTP_UNKNOWNID = curl.CURLE_TFTP_UNKNOWNID
  * CURLE_REMOTE_FILE_EXISTS = curl.CURLE_REMOTE_FILE_EXISTS
  * CURLE_TFTP_NOSUCHUSER = curl.CURLE_TFTP_NOSUCHUSER             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE75 = curl.CURLE_OBSOLETE75
  * CURLE_OBSOLETE76 = curl.CURLE_OBSOLETE76
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_NOSUCHUSER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 567, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_NOSUCHUSER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 568, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_NOSUCHUSER, __pyx_t_4) < (0)) __PYX_ERR(5, 567, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_NOSUCHUSER, __pyx_t_4) < (0)) __PYX_ERR(5, 568, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":568
+  /* "cycurl/consts.pxi":569
  * CURLE_REMOTE_FILE_EXISTS = curl.CURLE_REMOTE_FILE_EXISTS
  * CURLE_TFTP_NOSUCHUSER = curl.CURLE_TFTP_NOSUCHUSER
  * CURLE_OBSOLETE75 = curl.CURLE_OBSOLETE75             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE76 = curl.CURLE_OBSOLETE76
  * CURLE_SSL_CACERT_BADFILE = curl.CURLE_SSL_CACERT_BADFILE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE75); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 568, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE75); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 569, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE75, __pyx_t_4) < (0)) __PYX_ERR(5, 568, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE75, __pyx_t_4) < (0)) __PYX_ERR(5, 569, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":569
+  /* "cycurl/consts.pxi":570
  * CURLE_TFTP_NOSUCHUSER = curl.CURLE_TFTP_NOSUCHUSER
  * CURLE_OBSOLETE75 = curl.CURLE_OBSOLETE75
  * CURLE_OBSOLETE76 = curl.CURLE_OBSOLETE76             # <<<<<<<<<<<<<<
  * CURLE_SSL_CACERT_BADFILE = curl.CURLE_SSL_CACERT_BADFILE
  * CURLE_REMOTE_FILE_NOT_FOUND = curl.CURLE_REMOTE_FILE_NOT_FOUND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE76); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 569, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE76); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 570, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE76, __pyx_t_4) < (0)) __PYX_ERR(5, 569, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE76, __pyx_t_4) < (0)) __PYX_ERR(5, 570, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":570
+  /* "cycurl/consts.pxi":571
  * CURLE_OBSOLETE75 = curl.CURLE_OBSOLETE75
  * CURLE_OBSOLETE76 = curl.CURLE_OBSOLETE76
  * CURLE_SSL_CACERT_BADFILE = curl.CURLE_SSL_CACERT_BADFILE             # <<<<<<<<<<<<<<
  * CURLE_REMOTE_FILE_NOT_FOUND = curl.CURLE_REMOTE_FILE_NOT_FOUND
  * CURLE_SSH = curl.CURLE_SSH
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CACERT_BADFILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 570, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CACERT_BADFILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 571, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CACERT_BADFILE, __pyx_t_4) < (0)) __PYX_ERR(5, 570, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CACERT_BADFILE, __pyx_t_4) < (0)) __PYX_ERR(5, 571, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":571
+  /* "cycurl/consts.pxi":572
  * CURLE_OBSOLETE76 = curl.CURLE_OBSOLETE76
  * CURLE_SSL_CACERT_BADFILE = curl.CURLE_SSL_CACERT_BADFILE
  * CURLE_REMOTE_FILE_NOT_FOUND = curl.CURLE_REMOTE_FILE_NOT_FOUND             # <<<<<<<<<<<<<<
  * CURLE_SSH = curl.CURLE_SSH
  * CURLE_SSL_SHUTDOWN_FAILED = curl.CURLE_SSL_SHUTDOWN_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_REMOTE_FILE_NOT_FOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 571, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_REMOTE_FILE_NOT_FOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 572, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_REMOTE_FILE_NOT_FOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 571, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_REMOTE_FILE_NOT_FOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 572, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":572
+  /* "cycurl/consts.pxi":573
  * CURLE_SSL_CACERT_BADFILE = curl.CURLE_SSL_CACERT_BADFILE
  * CURLE_REMOTE_FILE_NOT_FOUND = curl.CURLE_REMOTE_FILE_NOT_FOUND
  * CURLE_SSH = curl.CURLE_SSH             # <<<<<<<<<<<<<<
  * CURLE_SSL_SHUTDOWN_FAILED = curl.CURLE_SSL_SHUTDOWN_FAILED
  * CURLE_AGAIN = curl.CURLE_AGAIN
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 572, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 573, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSH, __pyx_t_4) < (0)) __PYX_ERR(5, 572, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSH, __pyx_t_4) < (0)) __PYX_ERR(5, 573, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":573
+  /* "cycurl/consts.pxi":574
  * CURLE_REMOTE_FILE_NOT_FOUND = curl.CURLE_REMOTE_FILE_NOT_FOUND
  * CURLE_SSH = curl.CURLE_SSH
  * CURLE_SSL_SHUTDOWN_FAILED = curl.CURLE_SSL_SHUTDOWN_FAILED             # <<<<<<<<<<<<<<
  * CURLE_AGAIN = curl.CURLE_AGAIN
  * CURLE_SSL_CRL_BADFILE = curl.CURLE_SSL_CRL_BADFILE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_SHUTDOWN_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 573, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_SHUTDOWN_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 574, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_SHUTDOWN_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 573, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_SHUTDOWN_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 574, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":574
+  /* "cycurl/consts.pxi":575
  * CURLE_SSH = curl.CURLE_SSH
  * CURLE_SSL_SHUTDOWN_FAILED = curl.CURLE_SSL_SHUTDOWN_FAILED
  * CURLE_AGAIN = curl.CURLE_AGAIN             # <<<<<<<<<<<<<<
  * CURLE_SSL_CRL_BADFILE = curl.CURLE_SSL_CRL_BADFILE
  * CURLE_SSL_ISSUER_ERROR = curl.CURLE_SSL_ISSUER_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_AGAIN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 574, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_AGAIN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 575, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_AGAIN, __pyx_t_4) < (0)) __PYX_ERR(5, 574, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_AGAIN, __pyx_t_4) < (0)) __PYX_ERR(5, 575, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":575
+  /* "cycurl/consts.pxi":576
  * CURLE_SSL_SHUTDOWN_FAILED = curl.CURLE_SSL_SHUTDOWN_FAILED
  * CURLE_AGAIN = curl.CURLE_AGAIN
  * CURLE_SSL_CRL_BADFILE = curl.CURLE_SSL_CRL_BADFILE             # <<<<<<<<<<<<<<
  * CURLE_SSL_ISSUER_ERROR = curl.CURLE_SSL_ISSUER_ERROR
  * CURLE_FTP_PRET_FAILED = curl.CURLE_FTP_PRET_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CRL_BADFILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 575, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CRL_BADFILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 576, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CRL_BADFILE, __pyx_t_4) < (0)) __PYX_ERR(5, 575, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CRL_BADFILE, __pyx_t_4) < (0)) __PYX_ERR(5, 576, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":576
+  /* "cycurl/consts.pxi":577
  * CURLE_AGAIN = curl.CURLE_AGAIN
  * CURLE_SSL_CRL_BADFILE = curl.CURLE_SSL_CRL_BADFILE
  * CURLE_SSL_ISSUER_ERROR = curl.CURLE_SSL_ISSUER_ERROR             # <<<<<<<<<<<<<<
  * CURLE_FTP_PRET_FAILED = curl.CURLE_FTP_PRET_FAILED
  * CURLE_RTSP_CSEQ_ERROR = curl.CURLE_RTSP_CSEQ_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_ISSUER_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 576, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_ISSUER_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 577, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_ISSUER_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 576, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_ISSUER_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 577, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":577
+  /* "cycurl/consts.pxi":578
  * CURLE_SSL_CRL_BADFILE = curl.CURLE_SSL_CRL_BADFILE
  * CURLE_SSL_ISSUER_ERROR = curl.CURLE_SSL_ISSUER_ERROR
  * CURLE_FTP_PRET_FAILED = curl.CURLE_FTP_PRET_FAILED             # <<<<<<<<<<<<<<
  * CURLE_RTSP_CSEQ_ERROR = curl.CURLE_RTSP_CSEQ_ERROR
  * CURLE_RTSP_SESSION_ERROR = curl.CURLE_RTSP_SESSION_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_PRET_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 577, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_PRET_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 578, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_PRET_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 577, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_PRET_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 578, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":578
+  /* "cycurl/consts.pxi":579
  * CURLE_SSL_ISSUER_ERROR = curl.CURLE_SSL_ISSUER_ERROR
  * CURLE_FTP_PRET_FAILED = curl.CURLE_FTP_PRET_FAILED
  * CURLE_RTSP_CSEQ_ERROR = curl.CURLE_RTSP_CSEQ_ERROR             # <<<<<<<<<<<<<<
  * CURLE_RTSP_SESSION_ERROR = curl.CURLE_RTSP_SESSION_ERROR
  * CURLE_FTP_BAD_FILE_LIST = curl.CURLE_FTP_BAD_FILE_LIST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RTSP_CSEQ_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 578, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RTSP_CSEQ_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 579, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RTSP_CSEQ_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 578, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RTSP_CSEQ_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 579, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":579
+  /* "cycurl/consts.pxi":580
  * CURLE_FTP_PRET_FAILED = curl.CURLE_FTP_PRET_FAILED
  * CURLE_RTSP_CSEQ_ERROR = curl.CURLE_RTSP_CSEQ_ERROR
  * CURLE_RTSP_SESSION_ERROR = curl.CURLE_RTSP_SESSION_ERROR             # <<<<<<<<<<<<<<
  * CURLE_FTP_BAD_FILE_LIST = curl.CURLE_FTP_BAD_FILE_LIST
  * CURLE_CHUNK_FAILED = curl.CURLE_CHUNK_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RTSP_SESSION_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 579, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RTSP_SESSION_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 580, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RTSP_SESSION_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 579, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RTSP_SESSION_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 580, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":580
+  /* "cycurl/consts.pxi":581
  * CURLE_RTSP_CSEQ_ERROR = curl.CURLE_RTSP_CSEQ_ERROR
  * CURLE_RTSP_SESSION_ERROR = curl.CURLE_RTSP_SESSION_ERROR
  * CURLE_FTP_BAD_FILE_LIST = curl.CURLE_FTP_BAD_FILE_LIST             # <<<<<<<<<<<<<<
  * CURLE_CHUNK_FAILED = curl.CURLE_CHUNK_FAILED
  * CURLE_NO_CONNECTION_AVAILABLE = curl.CURLE_NO_CONNECTION_AVAILABLE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_BAD_FILE_LIST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 580, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_BAD_FILE_LIST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 581, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_BAD_FILE_LIST, __pyx_t_4) < (0)) __PYX_ERR(5, 580, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_BAD_FILE_LIST, __pyx_t_4) < (0)) __PYX_ERR(5, 581, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":581
+  /* "cycurl/consts.pxi":582
  * CURLE_RTSP_SESSION_ERROR = curl.CURLE_RTSP_SESSION_ERROR
  * CURLE_FTP_BAD_FILE_LIST = curl.CURLE_FTP_BAD_FILE_LIST
  * CURLE_CHUNK_FAILED = curl.CURLE_CHUNK_FAILED             # <<<<<<<<<<<<<<
  * CURLE_NO_CONNECTION_AVAILABLE = curl.CURLE_NO_CONNECTION_AVAILABLE
  * CURLE_SSL_PINNEDPUBKEYNOTMATCH = curl.CURLE_SSL_PINNEDPUBKEYNOTMATCH
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_CHUNK_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 581, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_CHUNK_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 582, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_CHUNK_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 581, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_CHUNK_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 582, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":582
+  /* "cycurl/consts.pxi":583
  * CURLE_FTP_BAD_FILE_LIST = curl.CURLE_FTP_BAD_FILE_LIST
  * CURLE_CHUNK_FAILED = curl.CURLE_CHUNK_FAILED
  * CURLE_NO_CONNECTION_AVAILABLE = curl.CURLE_NO_CONNECTION_AVAILABLE             # <<<<<<<<<<<<<<
  * CURLE_SSL_PINNEDPUBKEYNOTMATCH = curl.CURLE_SSL_PINNEDPUBKEYNOTMATCH
  * CURLE_SSL_INVALIDCERTSTATUS = curl.CURLE_SSL_INVALIDCERTSTATUS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_NO_CONNECTION_AVAILABLE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 582, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_NO_CONNECTION_AVAILABLE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 583, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_NO_CONNECTION_AVAILABLE, __pyx_t_4) < (0)) __PYX_ERR(5, 582, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_NO_CONNECTION_AVAILABLE, __pyx_t_4) < (0)) __PYX_ERR(5, 583, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":583
+  /* "cycurl/consts.pxi":584
  * CURLE_CHUNK_FAILED = curl.CURLE_CHUNK_FAILED
  * CURLE_NO_CONNECTION_AVAILABLE = curl.CURLE_NO_CONNECTION_AVAILABLE
  * CURLE_SSL_PINNEDPUBKEYNOTMATCH = curl.CURLE_SSL_PINNEDPUBKEYNOTMATCH             # <<<<<<<<<<<<<<
  * CURLE_SSL_INVALIDCERTSTATUS = curl.CURLE_SSL_INVALIDCERTSTATUS
  * CURLE_HTTP2_STREAM = curl.CURLE_HTTP2_STREAM
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_PINNEDPUBKEYNOTMATCH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 583, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_PINNEDPUBKEYNOTMATCH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 584, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_PINNEDPUBKEYNOTMATCH, __pyx_t_4) < (0)) __PYX_ERR(5, 583, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_PINNEDPUBKEYNOTMATCH, __pyx_t_4) < (0)) __PYX_ERR(5, 584, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":584
+  /* "cycurl/consts.pxi":585
  * CURLE_NO_CONNECTION_AVAILABLE = curl.CURLE_NO_CONNECTION_AVAILABLE
  * CURLE_SSL_PINNEDPUBKEYNOTMATCH = curl.CURLE_SSL_PINNEDPUBKEYNOTMATCH
  * CURLE_SSL_INVALIDCERTSTATUS = curl.CURLE_SSL_INVALIDCERTSTATUS             # <<<<<<<<<<<<<<
  * CURLE_HTTP2_STREAM = curl.CURLE_HTTP2_STREAM
  * CURLE_RECURSIVE_API_CALL = curl.CURLE_RECURSIVE_API_CALL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_INVALIDCERTSTATUS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 584, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_INVALIDCERTSTATUS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 585, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_INVALIDCERTSTATUS, __pyx_t_4) < (0)) __PYX_ERR(5, 584, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_INVALIDCERTSTATUS, __pyx_t_4) < (0)) __PYX_ERR(5, 585, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":585
+  /* "cycurl/consts.pxi":586
  * CURLE_SSL_PINNEDPUBKEYNOTMATCH = curl.CURLE_SSL_PINNEDPUBKEYNOTMATCH
  * CURLE_SSL_INVALIDCERTSTATUS = curl.CURLE_SSL_INVALIDCERTSTATUS
  * CURLE_HTTP2_STREAM = curl.CURLE_HTTP2_STREAM             # <<<<<<<<<<<<<<
  * CURLE_RECURSIVE_API_CALL = curl.CURLE_RECURSIVE_API_CALL
  * CURLE_AUTH_ERROR = curl.CURLE_AUTH_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP2_STREAM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 585, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP2_STREAM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 586, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP2_STREAM, __pyx_t_4) < (0)) __PYX_ERR(5, 585, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP2_STREAM, __pyx_t_4) < (0)) __PYX_ERR(5, 586, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":586
+  /* "cycurl/consts.pxi":587
  * CURLE_SSL_INVALIDCERTSTATUS = curl.CURLE_SSL_INVALIDCERTSTATUS
  * CURLE_HTTP2_STREAM = curl.CURLE_HTTP2_STREAM
  * CURLE_RECURSIVE_API_CALL = curl.CURLE_RECURSIVE_API_CALL             # <<<<<<<<<<<<<<
  * CURLE_AUTH_ERROR = curl.CURLE_AUTH_ERROR
  * CURLE_HTTP3 = curl.CURLE_HTTP3
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RECURSIVE_API_CALL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 586, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_RECURSIVE_API_CALL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 587, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RECURSIVE_API_CALL, __pyx_t_4) < (0)) __PYX_ERR(5, 586, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_RECURSIVE_API_CALL, __pyx_t_4) < (0)) __PYX_ERR(5, 587, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":587
+  /* "cycurl/consts.pxi":588
  * CURLE_HTTP2_STREAM = curl.CURLE_HTTP2_STREAM
  * CURLE_RECURSIVE_API_CALL = curl.CURLE_RECURSIVE_API_CALL
  * CURLE_AUTH_ERROR = curl.CURLE_AUTH_ERROR             # <<<<<<<<<<<<<<
  * CURLE_HTTP3 = curl.CURLE_HTTP3
  * CURLE_QUIC_CONNECT_ERROR = curl.CURLE_QUIC_CONNECT_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_AUTH_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 587, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_AUTH_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 588, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_AUTH_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 587, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_AUTH_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 588, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":588
+  /* "cycurl/consts.pxi":589
  * CURLE_RECURSIVE_API_CALL = curl.CURLE_RECURSIVE_API_CALL
  * CURLE_AUTH_ERROR = curl.CURLE_AUTH_ERROR
  * CURLE_HTTP3 = curl.CURLE_HTTP3             # <<<<<<<<<<<<<<
  * CURLE_QUIC_CONNECT_ERROR = curl.CURLE_QUIC_CONNECT_ERROR
  * CURLE_PROXY = curl.CURLE_PROXY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 588, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 589, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP3, __pyx_t_4) < (0)) __PYX_ERR(5, 588, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP3, __pyx_t_4) < (0)) __PYX_ERR(5, 589, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":589
+  /* "cycurl/consts.pxi":590
  * CURLE_AUTH_ERROR = curl.CURLE_AUTH_ERROR
  * CURLE_HTTP3 = curl.CURLE_HTTP3
  * CURLE_QUIC_CONNECT_ERROR = curl.CURLE_QUIC_CONNECT_ERROR             # <<<<<<<<<<<<<<
  * CURLE_PROXY = curl.CURLE_PROXY
  * CURLE_SSL_CLIENTCERT = curl.CURLE_SSL_CLIENTCERT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_QUIC_CONNECT_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 589, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_QUIC_CONNECT_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 590, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_QUIC_CONNECT_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 589, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_QUIC_CONNECT_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 590, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":590
+  /* "cycurl/consts.pxi":591
  * CURLE_HTTP3 = curl.CURLE_HTTP3
  * CURLE_QUIC_CONNECT_ERROR = curl.CURLE_QUIC_CONNECT_ERROR
  * CURLE_PROXY = curl.CURLE_PROXY             # <<<<<<<<<<<<<<
  * CURLE_SSL_CLIENTCERT = curl.CURLE_SSL_CLIENTCERT
  * CURLE_UNRECOVERABLE_POLL = curl.CURLE_UNRECOVERABLE_POLL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_PROXY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 590, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_PROXY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 591, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_PROXY, __pyx_t_4) < (0)) __PYX_ERR(5, 590, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_PROXY, __pyx_t_4) < (0)) __PYX_ERR(5, 591, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":591
+  /* "cycurl/consts.pxi":592
  * CURLE_QUIC_CONNECT_ERROR = curl.CURLE_QUIC_CONNECT_ERROR
  * CURLE_PROXY = curl.CURLE_PROXY
  * CURLE_SSL_CLIENTCERT = curl.CURLE_SSL_CLIENTCERT             # <<<<<<<<<<<<<<
  * CURLE_UNRECOVERABLE_POLL = curl.CURLE_UNRECOVERABLE_POLL
  * CURLE_TOO_LARGE = curl.CURLE_TOO_LARGE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CLIENTCERT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 591, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CLIENTCERT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 592, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CLIENTCERT, __pyx_t_4) < (0)) __PYX_ERR(5, 591, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CLIENTCERT, __pyx_t_4) < (0)) __PYX_ERR(5, 592, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":592
+  /* "cycurl/consts.pxi":593
  * CURLE_PROXY = curl.CURLE_PROXY
  * CURLE_SSL_CLIENTCERT = curl.CURLE_SSL_CLIENTCERT
  * CURLE_UNRECOVERABLE_POLL = curl.CURLE_UNRECOVERABLE_POLL             # <<<<<<<<<<<<<<
  * CURLE_TOO_LARGE = curl.CURLE_TOO_LARGE
  * CURLE_ECH_REQUIRED = curl.CURLE_ECH_REQUIRED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UNRECOVERABLE_POLL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 592, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UNRECOVERABLE_POLL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 593, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UNRECOVERABLE_POLL, __pyx_t_4) < (0)) __PYX_ERR(5, 592, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UNRECOVERABLE_POLL, __pyx_t_4) < (0)) __PYX_ERR(5, 593, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":593
+  /* "cycurl/consts.pxi":594
  * CURLE_SSL_CLIENTCERT = curl.CURLE_SSL_CLIENTCERT
  * CURLE_UNRECOVERABLE_POLL = curl.CURLE_UNRECOVERABLE_POLL
  * CURLE_TOO_LARGE = curl.CURLE_TOO_LARGE             # <<<<<<<<<<<<<<
  * CURLE_ECH_REQUIRED = curl.CURLE_ECH_REQUIRED
  * CURLE_FUNCTION_NOT_FOUND = curl.CURLE_FUNCTION_NOT_FOUND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TOO_LARGE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 593, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TOO_LARGE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 594, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TOO_LARGE, __pyx_t_4) < (0)) __PYX_ERR(5, 593, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TOO_LARGE, __pyx_t_4) < (0)) __PYX_ERR(5, 594, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":594
+  /* "cycurl/consts.pxi":595
  * CURLE_UNRECOVERABLE_POLL = curl.CURLE_UNRECOVERABLE_POLL
  * CURLE_TOO_LARGE = curl.CURLE_TOO_LARGE
  * CURLE_ECH_REQUIRED = curl.CURLE_ECH_REQUIRED             # <<<<<<<<<<<<<<
  * CURLE_FUNCTION_NOT_FOUND = curl.CURLE_FUNCTION_NOT_FOUND
  * CURLE_HTTP_POST_ERROR = curl.CURLE_HTTP_POST_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_ECH_REQUIRED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 594, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_ECH_REQUIRED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 595, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_ECH_REQUIRED, __pyx_t_4) < (0)) __PYX_ERR(5, 594, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_ECH_REQUIRED, __pyx_t_4) < (0)) __PYX_ERR(5, 595, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":595
+  /* "cycurl/consts.pxi":596
  * CURLE_TOO_LARGE = curl.CURLE_TOO_LARGE
  * CURLE_ECH_REQUIRED = curl.CURLE_ECH_REQUIRED
  * CURLE_FUNCTION_NOT_FOUND = curl.CURLE_FUNCTION_NOT_FOUND             # <<<<<<<<<<<<<<
  * CURLE_HTTP_POST_ERROR = curl.CURLE_HTTP_POST_ERROR
  * CURLE_OBSOLETE16 = curl.CURLE_OBSOLETE16
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FUNCTION_NOT_FOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 595, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FUNCTION_NOT_FOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 596, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FUNCTION_NOT_FOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 595, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FUNCTION_NOT_FOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 596, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":596
+  /* "cycurl/consts.pxi":597
  * CURLE_ECH_REQUIRED = curl.CURLE_ECH_REQUIRED
  * CURLE_FUNCTION_NOT_FOUND = curl.CURLE_FUNCTION_NOT_FOUND
  * CURLE_HTTP_POST_ERROR = curl.CURLE_HTTP_POST_ERROR             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE16 = curl.CURLE_OBSOLETE16
  * CURLE_OBSOLETE10 = curl.CURLE_OBSOLETE10
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_POST_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 596, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_POST_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 597, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_POST_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 596, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_POST_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 597, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":597
+  /* "cycurl/consts.pxi":598
  * CURLE_FUNCTION_NOT_FOUND = curl.CURLE_FUNCTION_NOT_FOUND
  * CURLE_HTTP_POST_ERROR = curl.CURLE_HTTP_POST_ERROR
  * CURLE_OBSOLETE16 = curl.CURLE_OBSOLETE16             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE10 = curl.CURLE_OBSOLETE10
  * CURLE_OBSOLETE12 = curl.CURLE_OBSOLETE12
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE16); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 597, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE16); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 598, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE16, __pyx_t_4) < (0)) __PYX_ERR(5, 597, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE16, __pyx_t_4) < (0)) __PYX_ERR(5, 598, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":598
+  /* "cycurl/consts.pxi":599
  * CURLE_HTTP_POST_ERROR = curl.CURLE_HTTP_POST_ERROR
  * CURLE_OBSOLETE16 = curl.CURLE_OBSOLETE16
  * CURLE_OBSOLETE10 = curl.CURLE_OBSOLETE10             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE12 = curl.CURLE_OBSOLETE12
  * CURLE_FTP_WEIRD_SERVER_REPLY = curl.CURLE_FTP_WEIRD_SERVER_REPLY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE10); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 598, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE10); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 599, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE10, __pyx_t_4) < (0)) __PYX_ERR(5, 598, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE10, __pyx_t_4) < (0)) __PYX_ERR(5, 599, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":599
+  /* "cycurl/consts.pxi":600
  * CURLE_OBSOLETE16 = curl.CURLE_OBSOLETE16
  * CURLE_OBSOLETE10 = curl.CURLE_OBSOLETE10
  * CURLE_OBSOLETE12 = curl.CURLE_OBSOLETE12             # <<<<<<<<<<<<<<
  * CURLE_FTP_WEIRD_SERVER_REPLY = curl.CURLE_FTP_WEIRD_SERVER_REPLY
  * CURLE_SSL_CACERT = curl.CURLE_SSL_CACERT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE12); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 599, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE12); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 600, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE12, __pyx_t_4) < (0)) __PYX_ERR(5, 599, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE12, __pyx_t_4) < (0)) __PYX_ERR(5, 600, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":600
+  /* "cycurl/consts.pxi":601
  * CURLE_OBSOLETE10 = curl.CURLE_OBSOLETE10
  * CURLE_OBSOLETE12 = curl.CURLE_OBSOLETE12
  * CURLE_FTP_WEIRD_SERVER_REPLY = curl.CURLE_FTP_WEIRD_SERVER_REPLY             # <<<<<<<<<<<<<<
  * CURLE_SSL_CACERT = curl.CURLE_SSL_CACERT
  * CURLE_UNKNOWN_TELNET_OPTION = curl.CURLE_UNKNOWN_TELNET_OPTION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_SERVER_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 600, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_SERVER_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 601, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_SERVER_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 600, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_SERVER_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 601, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":601
+  /* "cycurl/consts.pxi":602
  * CURLE_OBSOLETE12 = curl.CURLE_OBSOLETE12
  * CURLE_FTP_WEIRD_SERVER_REPLY = curl.CURLE_FTP_WEIRD_SERVER_REPLY
  * CURLE_SSL_CACERT = curl.CURLE_SSL_CACERT             # <<<<<<<<<<<<<<
  * CURLE_UNKNOWN_TELNET_OPTION = curl.CURLE_UNKNOWN_TELNET_OPTION
  * CURLE_TELNET_OPTION_SYNTAX = curl.CURLE_TELNET_OPTION_SYNTAX
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CACERT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 601, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_CACERT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 602, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CACERT, __pyx_t_4) < (0)) __PYX_ERR(5, 601, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_CACERT, __pyx_t_4) < (0)) __PYX_ERR(5, 602, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":602
+  /* "cycurl/consts.pxi":603
  * CURLE_FTP_WEIRD_SERVER_REPLY = curl.CURLE_FTP_WEIRD_SERVER_REPLY
  * CURLE_SSL_CACERT = curl.CURLE_SSL_CACERT
  * CURLE_UNKNOWN_TELNET_OPTION = curl.CURLE_UNKNOWN_TELNET_OPTION             # <<<<<<<<<<<<<<
  * CURLE_TELNET_OPTION_SYNTAX = curl.CURLE_TELNET_OPTION_SYNTAX
  * CURLE_SSL_PEER_CERTIFICATE = curl.CURLE_SSL_PEER_CERTIFICATE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UNKNOWN_TELNET_OPTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 602, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_UNKNOWN_TELNET_OPTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 603, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UNKNOWN_TELNET_OPTION, __pyx_t_4) < (0)) __PYX_ERR(5, 602, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_UNKNOWN_TELNET_OPTION, __pyx_t_4) < (0)) __PYX_ERR(5, 603, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":603
+  /* "cycurl/consts.pxi":604
  * CURLE_SSL_CACERT = curl.CURLE_SSL_CACERT
  * CURLE_UNKNOWN_TELNET_OPTION = curl.CURLE_UNKNOWN_TELNET_OPTION
  * CURLE_TELNET_OPTION_SYNTAX = curl.CURLE_TELNET_OPTION_SYNTAX             # <<<<<<<<<<<<<<
  * CURLE_SSL_PEER_CERTIFICATE = curl.CURLE_SSL_PEER_CERTIFICATE
  * CURLE_OBSOLETE = curl.CURLE_OBSOLETE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TELNET_OPTION_SYNTAX); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 603, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TELNET_OPTION_SYNTAX); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 604, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TELNET_OPTION_SYNTAX, __pyx_t_4) < (0)) __PYX_ERR(5, 603, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TELNET_OPTION_SYNTAX, __pyx_t_4) < (0)) __PYX_ERR(5, 604, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":604
+  /* "cycurl/consts.pxi":605
  * CURLE_UNKNOWN_TELNET_OPTION = curl.CURLE_UNKNOWN_TELNET_OPTION
  * CURLE_TELNET_OPTION_SYNTAX = curl.CURLE_TELNET_OPTION_SYNTAX
  * CURLE_SSL_PEER_CERTIFICATE = curl.CURLE_SSL_PEER_CERTIFICATE             # <<<<<<<<<<<<<<
  * CURLE_OBSOLETE = curl.CURLE_OBSOLETE
  * CURLE_BAD_PASSWORD_ENTERED = curl.CURLE_BAD_PASSWORD_ENTERED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_PEER_CERTIFICATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 604, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SSL_PEER_CERTIFICATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 605, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_PEER_CERTIFICATE, __pyx_t_4) < (0)) __PYX_ERR(5, 604, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SSL_PEER_CERTIFICATE, __pyx_t_4) < (0)) __PYX_ERR(5, 605, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":605
+  /* "cycurl/consts.pxi":606
  * CURLE_TELNET_OPTION_SYNTAX = curl.CURLE_TELNET_OPTION_SYNTAX
  * CURLE_SSL_PEER_CERTIFICATE = curl.CURLE_SSL_PEER_CERTIFICATE
  * CURLE_OBSOLETE = curl.CURLE_OBSOLETE             # <<<<<<<<<<<<<<
  * CURLE_BAD_PASSWORD_ENTERED = curl.CURLE_BAD_PASSWORD_ENTERED
  * CURLE_BAD_CALLING_ORDER = curl.CURLE_BAD_CALLING_ORDER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 605, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OBSOLETE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 606, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE, __pyx_t_4) < (0)) __PYX_ERR(5, 605, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OBSOLETE, __pyx_t_4) < (0)) __PYX_ERR(5, 606, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":606
+  /* "cycurl/consts.pxi":607
  * CURLE_SSL_PEER_CERTIFICATE = curl.CURLE_SSL_PEER_CERTIFICATE
  * CURLE_OBSOLETE = curl.CURLE_OBSOLETE
  * CURLE_BAD_PASSWORD_ENTERED = curl.CURLE_BAD_PASSWORD_ENTERED             # <<<<<<<<<<<<<<
  * CURLE_BAD_CALLING_ORDER = curl.CURLE_BAD_CALLING_ORDER
  * CURLE_FTP_USER_PASSWORD_INCORRECT = curl.CURLE_FTP_USER_PASSWORD_INCORRECT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_PASSWORD_ENTERED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 606, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_PASSWORD_ENTERED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 607, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_PASSWORD_ENTERED, __pyx_t_4) < (0)) __PYX_ERR(5, 606, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_PASSWORD_ENTERED, __pyx_t_4) < (0)) __PYX_ERR(5, 607, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":607
+  /* "cycurl/consts.pxi":608
  * CURLE_OBSOLETE = curl.CURLE_OBSOLETE
  * CURLE_BAD_PASSWORD_ENTERED = curl.CURLE_BAD_PASSWORD_ENTERED
  * CURLE_BAD_CALLING_ORDER = curl.CURLE_BAD_CALLING_ORDER             # <<<<<<<<<<<<<<
  * CURLE_FTP_USER_PASSWORD_INCORRECT = curl.CURLE_FTP_USER_PASSWORD_INCORRECT
  * CURLE_FTP_CANT_RECONNECT = curl.CURLE_FTP_CANT_RECONNECT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_CALLING_ORDER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 607, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_BAD_CALLING_ORDER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 608, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_CALLING_ORDER, __pyx_t_4) < (0)) __PYX_ERR(5, 607, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_BAD_CALLING_ORDER, __pyx_t_4) < (0)) __PYX_ERR(5, 608, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":608
+  /* "cycurl/consts.pxi":609
  * CURLE_BAD_PASSWORD_ENTERED = curl.CURLE_BAD_PASSWORD_ENTERED
  * CURLE_BAD_CALLING_ORDER = curl.CURLE_BAD_CALLING_ORDER
  * CURLE_FTP_USER_PASSWORD_INCORRECT = curl.CURLE_FTP_USER_PASSWORD_INCORRECT             # <<<<<<<<<<<<<<
  * CURLE_FTP_CANT_RECONNECT = curl.CURLE_FTP_CANT_RECONNECT
  * CURLE_FTP_COULDNT_GET_SIZE = curl.CURLE_FTP_COULDNT_GET_SIZE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_USER_PASSWORD_INCORRECT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 608, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_USER_PASSWORD_INCORRECT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 609, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_USER_PASSWORD_INCORREC, __pyx_t_4) < (0)) __PYX_ERR(5, 608, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_USER_PASSWORD_INCORREC, __pyx_t_4) < (0)) __PYX_ERR(5, 609, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":609
+  /* "cycurl/consts.pxi":610
  * CURLE_BAD_CALLING_ORDER = curl.CURLE_BAD_CALLING_ORDER
  * CURLE_FTP_USER_PASSWORD_INCORRECT = curl.CURLE_FTP_USER_PASSWORD_INCORRECT
  * CURLE_FTP_CANT_RECONNECT = curl.CURLE_FTP_CANT_RECONNECT             # <<<<<<<<<<<<<<
  * CURLE_FTP_COULDNT_GET_SIZE = curl.CURLE_FTP_COULDNT_GET_SIZE
  * CURLE_FTP_COULDNT_SET_ASCII = curl.CURLE_FTP_COULDNT_SET_ASCII
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_CANT_RECONNECT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 609, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_CANT_RECONNECT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 610, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_CANT_RECONNECT, __pyx_t_4) < (0)) __PYX_ERR(5, 609, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_CANT_RECONNECT, __pyx_t_4) < (0)) __PYX_ERR(5, 610, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":610
+  /* "cycurl/consts.pxi":611
  * CURLE_FTP_USER_PASSWORD_INCORRECT = curl.CURLE_FTP_USER_PASSWORD_INCORRECT
  * CURLE_FTP_CANT_RECONNECT = curl.CURLE_FTP_CANT_RECONNECT
  * CURLE_FTP_COULDNT_GET_SIZE = curl.CURLE_FTP_COULDNT_GET_SIZE             # <<<<<<<<<<<<<<
  * CURLE_FTP_COULDNT_SET_ASCII = curl.CURLE_FTP_COULDNT_SET_ASCII
  * CURLE_FTP_WEIRD_USER_REPLY = curl.CURLE_FTP_WEIRD_USER_REPLY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_GET_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 610, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_GET_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 611, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_GET_SIZE, __pyx_t_4) < (0)) __PYX_ERR(5, 610, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_GET_SIZE, __pyx_t_4) < (0)) __PYX_ERR(5, 611, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":611
+  /* "cycurl/consts.pxi":612
  * CURLE_FTP_CANT_RECONNECT = curl.CURLE_FTP_CANT_RECONNECT
  * CURLE_FTP_COULDNT_GET_SIZE = curl.CURLE_FTP_COULDNT_GET_SIZE
  * CURLE_FTP_COULDNT_SET_ASCII = curl.CURLE_FTP_COULDNT_SET_ASCII             # <<<<<<<<<<<<<<
  * CURLE_FTP_WEIRD_USER_REPLY = curl.CURLE_FTP_WEIRD_USER_REPLY
  * CURLE_FTP_WRITE_ERROR = curl.CURLE_FTP_WRITE_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_SET_ASCII); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 611, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_SET_ASCII); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 612, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_SET_ASCII, __pyx_t_4) < (0)) __PYX_ERR(5, 611, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_SET_ASCII, __pyx_t_4) < (0)) __PYX_ERR(5, 612, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":612
+  /* "cycurl/consts.pxi":613
  * CURLE_FTP_COULDNT_GET_SIZE = curl.CURLE_FTP_COULDNT_GET_SIZE
  * CURLE_FTP_COULDNT_SET_ASCII = curl.CURLE_FTP_COULDNT_SET_ASCII
  * CURLE_FTP_WEIRD_USER_REPLY = curl.CURLE_FTP_WEIRD_USER_REPLY             # <<<<<<<<<<<<<<
  * CURLE_FTP_WRITE_ERROR = curl.CURLE_FTP_WRITE_ERROR
  * CURLE_LIBRARY_NOT_FOUND = curl.CURLE_LIBRARY_NOT_FOUND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_USER_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 612, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WEIRD_USER_REPLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 613, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_USER_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 612, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WEIRD_USER_REPLY, __pyx_t_4) < (0)) __PYX_ERR(5, 613, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":613
+  /* "cycurl/consts.pxi":614
  * CURLE_FTP_COULDNT_SET_ASCII = curl.CURLE_FTP_COULDNT_SET_ASCII
  * CURLE_FTP_WEIRD_USER_REPLY = curl.CURLE_FTP_WEIRD_USER_REPLY
  * CURLE_FTP_WRITE_ERROR = curl.CURLE_FTP_WRITE_ERROR             # <<<<<<<<<<<<<<
  * CURLE_LIBRARY_NOT_FOUND = curl.CURLE_LIBRARY_NOT_FOUND
  * CURLE_MALFORMAT_USER = curl.CURLE_MALFORMAT_USER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WRITE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 613, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_WRITE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 614, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WRITE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 613, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_WRITE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 614, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":614
+  /* "cycurl/consts.pxi":615
  * CURLE_FTP_WEIRD_USER_REPLY = curl.CURLE_FTP_WEIRD_USER_REPLY
  * CURLE_FTP_WRITE_ERROR = curl.CURLE_FTP_WRITE_ERROR
  * CURLE_LIBRARY_NOT_FOUND = curl.CURLE_LIBRARY_NOT_FOUND             # <<<<<<<<<<<<<<
  * CURLE_MALFORMAT_USER = curl.CURLE_MALFORMAT_USER
  * CURLE_SHARE_IN_USE = curl.CURLE_SHARE_IN_USE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LIBRARY_NOT_FOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 614, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LIBRARY_NOT_FOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 615, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LIBRARY_NOT_FOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 614, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LIBRARY_NOT_FOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 615, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":615
+  /* "cycurl/consts.pxi":616
  * CURLE_FTP_WRITE_ERROR = curl.CURLE_FTP_WRITE_ERROR
  * CURLE_LIBRARY_NOT_FOUND = curl.CURLE_LIBRARY_NOT_FOUND
  * CURLE_MALFORMAT_USER = curl.CURLE_MALFORMAT_USER             # <<<<<<<<<<<<<<
  * CURLE_SHARE_IN_USE = curl.CURLE_SHARE_IN_USE
  * CURLE_URL_MALFORMAT_USER = curl.CURLE_URL_MALFORMAT_USER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_MALFORMAT_USER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 615, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_MALFORMAT_USER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 616, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_MALFORMAT_USER, __pyx_t_4) < (0)) __PYX_ERR(5, 615, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_MALFORMAT_USER, __pyx_t_4) < (0)) __PYX_ERR(5, 616, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":616
+  /* "cycurl/consts.pxi":617
  * CURLE_LIBRARY_NOT_FOUND = curl.CURLE_LIBRARY_NOT_FOUND
  * CURLE_MALFORMAT_USER = curl.CURLE_MALFORMAT_USER
  * CURLE_SHARE_IN_USE = curl.CURLE_SHARE_IN_USE             # <<<<<<<<<<<<<<
  * CURLE_URL_MALFORMAT_USER = curl.CURLE_URL_MALFORMAT_USER
  * CURLE_FTP_ACCESS_DENIED = curl.CURLE_FTP_ACCESS_DENIED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SHARE_IN_USE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 616, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_SHARE_IN_USE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 617, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SHARE_IN_USE, __pyx_t_4) < (0)) __PYX_ERR(5, 616, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_SHARE_IN_USE, __pyx_t_4) < (0)) __PYX_ERR(5, 617, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":617
+  /* "cycurl/consts.pxi":618
  * CURLE_MALFORMAT_USER = curl.CURLE_MALFORMAT_USER
  * CURLE_SHARE_IN_USE = curl.CURLE_SHARE_IN_USE
  * CURLE_URL_MALFORMAT_USER = curl.CURLE_URL_MALFORMAT_USER             # <<<<<<<<<<<<<<
  * CURLE_FTP_ACCESS_DENIED = curl.CURLE_FTP_ACCESS_DENIED
  * CURLE_FTP_COULDNT_SET_BINARY = curl.CURLE_FTP_COULDNT_SET_BINARY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_URL_MALFORMAT_USER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 617, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_URL_MALFORMAT_USER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 618, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_URL_MALFORMAT_USER, __pyx_t_4) < (0)) __PYX_ERR(5, 617, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_URL_MALFORMAT_USER, __pyx_t_4) < (0)) __PYX_ERR(5, 618, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":618
+  /* "cycurl/consts.pxi":619
  * CURLE_SHARE_IN_USE = curl.CURLE_SHARE_IN_USE
  * CURLE_URL_MALFORMAT_USER = curl.CURLE_URL_MALFORMAT_USER
  * CURLE_FTP_ACCESS_DENIED = curl.CURLE_FTP_ACCESS_DENIED             # <<<<<<<<<<<<<<
  * CURLE_FTP_COULDNT_SET_BINARY = curl.CURLE_FTP_COULDNT_SET_BINARY
  * CURLE_FTP_QUOTE_ERROR = curl.CURLE_FTP_QUOTE_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_ACCESS_DENIED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 618, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_ACCESS_DENIED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 619, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_ACCESS_DENIED, __pyx_t_4) < (0)) __PYX_ERR(5, 618, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_ACCESS_DENIED, __pyx_t_4) < (0)) __PYX_ERR(5, 619, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":619
+  /* "cycurl/consts.pxi":620
  * CURLE_URL_MALFORMAT_USER = curl.CURLE_URL_MALFORMAT_USER
  * CURLE_FTP_ACCESS_DENIED = curl.CURLE_FTP_ACCESS_DENIED
  * CURLE_FTP_COULDNT_SET_BINARY = curl.CURLE_FTP_COULDNT_SET_BINARY             # <<<<<<<<<<<<<<
  * CURLE_FTP_QUOTE_ERROR = curl.CURLE_FTP_QUOTE_ERROR
  * CURLE_TFTP_DISKFULL = curl.CURLE_TFTP_DISKFULL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_SET_BINARY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 619, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_SET_BINARY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 620, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_SET_BINARY, __pyx_t_4) < (0)) __PYX_ERR(5, 619, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_SET_BINARY, __pyx_t_4) < (0)) __PYX_ERR(5, 620, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":620
+  /* "cycurl/consts.pxi":621
  * CURLE_FTP_ACCESS_DENIED = curl.CURLE_FTP_ACCESS_DENIED
  * CURLE_FTP_COULDNT_SET_BINARY = curl.CURLE_FTP_COULDNT_SET_BINARY
  * CURLE_FTP_QUOTE_ERROR = curl.CURLE_FTP_QUOTE_ERROR             # <<<<<<<<<<<<<<
  * CURLE_TFTP_DISKFULL = curl.CURLE_TFTP_DISKFULL
  * CURLE_TFTP_EXISTS = curl.CURLE_TFTP_EXISTS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_QUOTE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 620, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_QUOTE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 621, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_QUOTE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 620, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_QUOTE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 621, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":621
+  /* "cycurl/consts.pxi":622
  * CURLE_FTP_COULDNT_SET_BINARY = curl.CURLE_FTP_COULDNT_SET_BINARY
  * CURLE_FTP_QUOTE_ERROR = curl.CURLE_FTP_QUOTE_ERROR
  * CURLE_TFTP_DISKFULL = curl.CURLE_TFTP_DISKFULL             # <<<<<<<<<<<<<<
  * CURLE_TFTP_EXISTS = curl.CURLE_TFTP_EXISTS
  * CURLE_HTTP_RANGE_ERROR = curl.CURLE_HTTP_RANGE_ERROR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_DISKFULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 621, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_DISKFULL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 622, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_DISKFULL, __pyx_t_4) < (0)) __PYX_ERR(5, 621, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_DISKFULL, __pyx_t_4) < (0)) __PYX_ERR(5, 622, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":622
+  /* "cycurl/consts.pxi":623
  * CURLE_FTP_QUOTE_ERROR = curl.CURLE_FTP_QUOTE_ERROR
  * CURLE_TFTP_DISKFULL = curl.CURLE_TFTP_DISKFULL
  * CURLE_TFTP_EXISTS = curl.CURLE_TFTP_EXISTS             # <<<<<<<<<<<<<<
  * CURLE_HTTP_RANGE_ERROR = curl.CURLE_HTTP_RANGE_ERROR
  * CURLE_FTP_SSL_FAILED = curl.CURLE_FTP_SSL_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_EXISTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 622, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_TFTP_EXISTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 623, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_EXISTS, __pyx_t_4) < (0)) __PYX_ERR(5, 622, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_TFTP_EXISTS, __pyx_t_4) < (0)) __PYX_ERR(5, 623, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":623
+  /* "cycurl/consts.pxi":624
  * CURLE_TFTP_DISKFULL = curl.CURLE_TFTP_DISKFULL
  * CURLE_TFTP_EXISTS = curl.CURLE_TFTP_EXISTS
  * CURLE_HTTP_RANGE_ERROR = curl.CURLE_HTTP_RANGE_ERROR             # <<<<<<<<<<<<<<
  * CURLE_FTP_SSL_FAILED = curl.CURLE_FTP_SSL_FAILED
  * CURLE_OPERATION_TIMEOUTED = curl.CURLE_OPERATION_TIMEOUTED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_RANGE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 623, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_RANGE_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 624, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_RANGE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 623, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_RANGE_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 624, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":624
+  /* "cycurl/consts.pxi":625
  * CURLE_TFTP_EXISTS = curl.CURLE_TFTP_EXISTS
  * CURLE_HTTP_RANGE_ERROR = curl.CURLE_HTTP_RANGE_ERROR
  * CURLE_FTP_SSL_FAILED = curl.CURLE_FTP_SSL_FAILED             # <<<<<<<<<<<<<<
  * CURLE_OPERATION_TIMEOUTED = curl.CURLE_OPERATION_TIMEOUTED
  * CURLE_HTTP_NOT_FOUND = curl.CURLE_HTTP_NOT_FOUND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_SSL_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 624, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_SSL_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 625, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_SSL_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 624, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_SSL_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 625, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":625
+  /* "cycurl/consts.pxi":626
  * CURLE_HTTP_RANGE_ERROR = curl.CURLE_HTTP_RANGE_ERROR
  * CURLE_FTP_SSL_FAILED = curl.CURLE_FTP_SSL_FAILED
  * CURLE_OPERATION_TIMEOUTED = curl.CURLE_OPERATION_TIMEOUTED             # <<<<<<<<<<<<<<
  * CURLE_HTTP_NOT_FOUND = curl.CURLE_HTTP_NOT_FOUND
  * CURLE_HTTP_PORT_FAILED = curl.CURLE_HTTP_PORT_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OPERATION_TIMEOUTED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 625, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_OPERATION_TIMEOUTED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 626, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OPERATION_TIMEOUTED, __pyx_t_4) < (0)) __PYX_ERR(5, 625, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_OPERATION_TIMEOUTED, __pyx_t_4) < (0)) __PYX_ERR(5, 626, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":626
+  /* "cycurl/consts.pxi":627
  * CURLE_FTP_SSL_FAILED = curl.CURLE_FTP_SSL_FAILED
  * CURLE_OPERATION_TIMEOUTED = curl.CURLE_OPERATION_TIMEOUTED
  * CURLE_HTTP_NOT_FOUND = curl.CURLE_HTTP_NOT_FOUND             # <<<<<<<<<<<<<<
  * CURLE_HTTP_PORT_FAILED = curl.CURLE_HTTP_PORT_FAILED
  * CURLE_FTP_COULDNT_STOR_FILE = curl.CURLE_FTP_COULDNT_STOR_FILE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_NOT_FOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 626, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_NOT_FOUND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 627, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_NOT_FOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 626, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_NOT_FOUND, __pyx_t_4) < (0)) __PYX_ERR(5, 627, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":627
+  /* "cycurl/consts.pxi":628
  * CURLE_OPERATION_TIMEOUTED = curl.CURLE_OPERATION_TIMEOUTED
  * CURLE_HTTP_NOT_FOUND = curl.CURLE_HTTP_NOT_FOUND
  * CURLE_HTTP_PORT_FAILED = curl.CURLE_HTTP_PORT_FAILED             # <<<<<<<<<<<<<<
  * CURLE_FTP_COULDNT_STOR_FILE = curl.CURLE_FTP_COULDNT_STOR_FILE
  * CURLE_FTP_PARTIAL_FILE = curl.CURLE_FTP_PARTIAL_FILE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_PORT_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 627, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_HTTP_PORT_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 628, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_PORT_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 627, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_HTTP_PORT_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 628, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":628
+  /* "cycurl/consts.pxi":629
  * CURLE_HTTP_NOT_FOUND = curl.CURLE_HTTP_NOT_FOUND
  * CURLE_HTTP_PORT_FAILED = curl.CURLE_HTTP_PORT_FAILED
  * CURLE_FTP_COULDNT_STOR_FILE = curl.CURLE_FTP_COULDNT_STOR_FILE             # <<<<<<<<<<<<<<
  * CURLE_FTP_PARTIAL_FILE = curl.CURLE_FTP_PARTIAL_FILE
  * CURLE_FTP_BAD_DOWNLOAD_RESUME = curl.CURLE_FTP_BAD_DOWNLOAD_RESUME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_STOR_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 628, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_COULDNT_STOR_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 629, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_STOR_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 628, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_COULDNT_STOR_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 629, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":629
+  /* "cycurl/consts.pxi":630
  * CURLE_HTTP_PORT_FAILED = curl.CURLE_HTTP_PORT_FAILED
  * CURLE_FTP_COULDNT_STOR_FILE = curl.CURLE_FTP_COULDNT_STOR_FILE
  * CURLE_FTP_PARTIAL_FILE = curl.CURLE_FTP_PARTIAL_FILE             # <<<<<<<<<<<<<<
  * CURLE_FTP_BAD_DOWNLOAD_RESUME = curl.CURLE_FTP_BAD_DOWNLOAD_RESUME
  * CURLE_LDAP_INVALID_URL = curl.CURLE_LDAP_INVALID_URL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_PARTIAL_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 629, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_PARTIAL_FILE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 630, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_PARTIAL_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 629, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_PARTIAL_FILE, __pyx_t_4) < (0)) __PYX_ERR(5, 630, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":630
+  /* "cycurl/consts.pxi":631
  * CURLE_FTP_COULDNT_STOR_FILE = curl.CURLE_FTP_COULDNT_STOR_FILE
  * CURLE_FTP_PARTIAL_FILE = curl.CURLE_FTP_PARTIAL_FILE
  * CURLE_FTP_BAD_DOWNLOAD_RESUME = curl.CURLE_FTP_BAD_DOWNLOAD_RESUME             # <<<<<<<<<<<<<<
  * CURLE_LDAP_INVALID_URL = curl.CURLE_LDAP_INVALID_URL
  * CURLE_CONV_REQD = curl.CURLE_CONV_REQD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_BAD_DOWNLOAD_RESUME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 630, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_FTP_BAD_DOWNLOAD_RESUME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 631, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_BAD_DOWNLOAD_RESUME, __pyx_t_4) < (0)) __PYX_ERR(5, 630, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_FTP_BAD_DOWNLOAD_RESUME, __pyx_t_4) < (0)) __PYX_ERR(5, 631, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":631
+  /* "cycurl/consts.pxi":632
  * CURLE_FTP_PARTIAL_FILE = curl.CURLE_FTP_PARTIAL_FILE
  * CURLE_FTP_BAD_DOWNLOAD_RESUME = curl.CURLE_FTP_BAD_DOWNLOAD_RESUME
  * CURLE_LDAP_INVALID_URL = curl.CURLE_LDAP_INVALID_URL             # <<<<<<<<<<<<<<
  * CURLE_CONV_REQD = curl.CURLE_CONV_REQD
  * CURLE_CONV_FAILED = curl.CURLE_CONV_FAILED
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LDAP_INVALID_URL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 631, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_LDAP_INVALID_URL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 632, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LDAP_INVALID_URL, __pyx_t_4) < (0)) __PYX_ERR(5, 631, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_LDAP_INVALID_URL, __pyx_t_4) < (0)) __PYX_ERR(5, 632, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":632
+  /* "cycurl/consts.pxi":633
  * CURLE_FTP_BAD_DOWNLOAD_RESUME = curl.CURLE_FTP_BAD_DOWNLOAD_RESUME
  * CURLE_LDAP_INVALID_URL = curl.CURLE_LDAP_INVALID_URL
  * CURLE_CONV_REQD = curl.CURLE_CONV_REQD             # <<<<<<<<<<<<<<
  * CURLE_CONV_FAILED = curl.CURLE_CONV_FAILED
  * CURLE_ALREADY_COMPLETE = curl.CURLE_ALREADY_COMPLETE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_CONV_REQD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 632, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_CONV_REQD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 633, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_CONV_REQD, __pyx_t_4) < (0)) __PYX_ERR(5, 632, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_CONV_REQD, __pyx_t_4) < (0)) __PYX_ERR(5, 633, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":633
+  /* "cycurl/consts.pxi":634
  * CURLE_LDAP_INVALID_URL = curl.CURLE_LDAP_INVALID_URL
  * CURLE_CONV_REQD = curl.CURLE_CONV_REQD
  * CURLE_CONV_FAILED = curl.CURLE_CONV_FAILED             # <<<<<<<<<<<<<<
  * CURLE_ALREADY_COMPLETE = curl.CURLE_ALREADY_COMPLETE
  * #CURL_HTTP_VERSION_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_CONV_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 633, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_CONV_FAILED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 634, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_CONV_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 633, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_CONV_FAILED, __pyx_t_4) < (0)) __PYX_ERR(5, 634, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":634
+  /* "cycurl/consts.pxi":635
  * CURLE_CONV_REQD = curl.CURLE_CONV_REQD
  * CURLE_CONV_FAILED = curl.CURLE_CONV_FAILED
  * CURLE_ALREADY_COMPLETE = curl.CURLE_ALREADY_COMPLETE             # <<<<<<<<<<<<<<
  * #CURL_HTTP_VERSION_
  * CURL_HTTP_VERSION_NONE = curl.CURL_HTTP_VERSION_NONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_ALREADY_COMPLETE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 634, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLE_ALREADY_COMPLETE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 635, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_ALREADY_COMPLETE, __pyx_t_4) < (0)) __PYX_ERR(5, 634, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLE_ALREADY_COMPLETE, __pyx_t_4) < (0)) __PYX_ERR(5, 635, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":636
+  /* "cycurl/consts.pxi":637
  * CURLE_ALREADY_COMPLETE = curl.CURLE_ALREADY_COMPLETE
  * #CURL_HTTP_VERSION_
  * CURL_HTTP_VERSION_NONE = curl.CURL_HTTP_VERSION_NONE             # <<<<<<<<<<<<<<
  * CURL_HTTP_VERSION_1_0 = curl.CURL_HTTP_VERSION_1_0
  * CURL_HTTP_VERSION_1_1 = curl.CURL_HTTP_VERSION_1_1
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 636, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 637, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 636, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 637, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":637
+  /* "cycurl/consts.pxi":638
  * #CURL_HTTP_VERSION_
  * CURL_HTTP_VERSION_NONE = curl.CURL_HTTP_VERSION_NONE
  * CURL_HTTP_VERSION_1_0 = curl.CURL_HTTP_VERSION_1_0             # <<<<<<<<<<<<<<
  * CURL_HTTP_VERSION_1_1 = curl.CURL_HTTP_VERSION_1_1
  * CURL_HTTP_VERSION_2_0 = curl.CURL_HTTP_VERSION_2_0
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_1_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 637, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_1_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 638, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_1_0, __pyx_t_4) < (0)) __PYX_ERR(5, 637, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_1_0, __pyx_t_4) < (0)) __PYX_ERR(5, 638, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":638
+  /* "cycurl/consts.pxi":639
  * CURL_HTTP_VERSION_NONE = curl.CURL_HTTP_VERSION_NONE
  * CURL_HTTP_VERSION_1_0 = curl.CURL_HTTP_VERSION_1_0
  * CURL_HTTP_VERSION_1_1 = curl.CURL_HTTP_VERSION_1_1             # <<<<<<<<<<<<<<
  * CURL_HTTP_VERSION_2_0 = curl.CURL_HTTP_VERSION_2_0
  * CURL_HTTP_VERSION_2TLS = curl.CURL_HTTP_VERSION_2TLS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_1_1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 638, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_1_1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 639, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_1_1, __pyx_t_4) < (0)) __PYX_ERR(5, 638, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_1_1, __pyx_t_4) < (0)) __PYX_ERR(5, 639, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":639
+  /* "cycurl/consts.pxi":640
  * CURL_HTTP_VERSION_1_0 = curl.CURL_HTTP_VERSION_1_0
  * CURL_HTTP_VERSION_1_1 = curl.CURL_HTTP_VERSION_1_1
  * CURL_HTTP_VERSION_2_0 = curl.CURL_HTTP_VERSION_2_0             # <<<<<<<<<<<<<<
  * CURL_HTTP_VERSION_2TLS = curl.CURL_HTTP_VERSION_2TLS
  * CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE = curl.CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_2_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 639, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_2_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 640, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_2_0, __pyx_t_4) < (0)) __PYX_ERR(5, 639, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_2_0, __pyx_t_4) < (0)) __PYX_ERR(5, 640, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":640
+  /* "cycurl/consts.pxi":641
  * CURL_HTTP_VERSION_1_1 = curl.CURL_HTTP_VERSION_1_1
  * CURL_HTTP_VERSION_2_0 = curl.CURL_HTTP_VERSION_2_0
  * CURL_HTTP_VERSION_2TLS = curl.CURL_HTTP_VERSION_2TLS             # <<<<<<<<<<<<<<
  * CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE = curl.CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE
  * CURL_HTTP_VERSION_3 = curl.CURL_HTTP_VERSION_3
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_2TLS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 640, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_2TLS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 641, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_2TLS, __pyx_t_4) < (0)) __PYX_ERR(5, 640, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_2TLS, __pyx_t_4) < (0)) __PYX_ERR(5, 641, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":641
+  /* "cycurl/consts.pxi":642
  * CURL_HTTP_VERSION_2_0 = curl.CURL_HTTP_VERSION_2_0
  * CURL_HTTP_VERSION_2TLS = curl.CURL_HTTP_VERSION_2TLS
  * CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE = curl.CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE             # <<<<<<<<<<<<<<
  * CURL_HTTP_VERSION_3 = curl.CURL_HTTP_VERSION_3
  * CURL_HTTP_VERSION_3ONLY = curl.CURL_HTTP_VERSION_3ONLY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 641, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 642, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_2_PRIOR_KNOWLE, __pyx_t_4) < (0)) __PYX_ERR(5, 641, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_2_PRIOR_KNOWLE, __pyx_t_4) < (0)) __PYX_ERR(5, 642, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":642
+  /* "cycurl/consts.pxi":643
  * CURL_HTTP_VERSION_2TLS = curl.CURL_HTTP_VERSION_2TLS
  * CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE = curl.CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE
  * CURL_HTTP_VERSION_3 = curl.CURL_HTTP_VERSION_3             # <<<<<<<<<<<<<<
  * CURL_HTTP_VERSION_3ONLY = curl.CURL_HTTP_VERSION_3ONLY
  * CURL_HTTP_VERSION_LAST = curl.CURL_HTTP_VERSION_LAST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 642, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 643, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_3, __pyx_t_4) < (0)) __PYX_ERR(5, 642, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_3, __pyx_t_4) < (0)) __PYX_ERR(5, 643, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":643
+  /* "cycurl/consts.pxi":644
  * CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE = curl.CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGE
  * CURL_HTTP_VERSION_3 = curl.CURL_HTTP_VERSION_3
  * CURL_HTTP_VERSION_3ONLY = curl.CURL_HTTP_VERSION_3ONLY             # <<<<<<<<<<<<<<
  * CURL_HTTP_VERSION_LAST = curl.CURL_HTTP_VERSION_LAST
  * CURL_HTTP_VERSION_2 = curl.CURL_HTTP_VERSION_2
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_3ONLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 643, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_3ONLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 644, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_3ONLY, __pyx_t_4) < (0)) __PYX_ERR(5, 643, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_3ONLY, __pyx_t_4) < (0)) __PYX_ERR(5, 644, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":644
+  /* "cycurl/consts.pxi":645
  * CURL_HTTP_VERSION_3 = curl.CURL_HTTP_VERSION_3
  * CURL_HTTP_VERSION_3ONLY = curl.CURL_HTTP_VERSION_3ONLY
  * CURL_HTTP_VERSION_LAST = curl.CURL_HTTP_VERSION_LAST             # <<<<<<<<<<<<<<
  * CURL_HTTP_VERSION_2 = curl.CURL_HTTP_VERSION_2
  * #CURLWS_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 644, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 645, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 644, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 645, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":645
+  /* "cycurl/consts.pxi":646
  * CURL_HTTP_VERSION_3ONLY = curl.CURL_HTTP_VERSION_3ONLY
  * CURL_HTTP_VERSION_LAST = curl.CURL_HTTP_VERSION_LAST
  * CURL_HTTP_VERSION_2 = curl.CURL_HTTP_VERSION_2             # <<<<<<<<<<<<<<
  * #CURLWS_
  * CURLWS_TEXT = curl.CURLWS_TEXT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 645, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_HTTP_VERSION_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 646, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_2, __pyx_t_4) < (0)) __PYX_ERR(5, 645, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_HTTP_VERSION_2, __pyx_t_4) < (0)) __PYX_ERR(5, 646, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":647
+  /* "cycurl/consts.pxi":648
  * CURL_HTTP_VERSION_2 = curl.CURL_HTTP_VERSION_2
  * #CURLWS_
  * CURLWS_TEXT = curl.CURLWS_TEXT             # <<<<<<<<<<<<<<
  * CURLWS_BINARY = curl.CURLWS_BINARY
  * CURLWS_CONT = curl.CURLWS_CONT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_TEXT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 647, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_TEXT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 648, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_TEXT, __pyx_t_4) < (0)) __PYX_ERR(5, 647, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_TEXT, __pyx_t_4) < (0)) __PYX_ERR(5, 648, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":648
+  /* "cycurl/consts.pxi":649
  * #CURLWS_
  * CURLWS_TEXT = curl.CURLWS_TEXT
  * CURLWS_BINARY = curl.CURLWS_BINARY             # <<<<<<<<<<<<<<
  * CURLWS_CONT = curl.CURLWS_CONT
  * CURLWS_CLOSE = curl.CURLWS_CLOSE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_BINARY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 648, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_BINARY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 649, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_BINARY, __pyx_t_4) < (0)) __PYX_ERR(5, 648, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_BINARY, __pyx_t_4) < (0)) __PYX_ERR(5, 649, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":649
+  /* "cycurl/consts.pxi":650
  * CURLWS_TEXT = curl.CURLWS_TEXT
  * CURLWS_BINARY = curl.CURLWS_BINARY
  * CURLWS_CONT = curl.CURLWS_CONT             # <<<<<<<<<<<<<<
  * CURLWS_CLOSE = curl.CURLWS_CLOSE
  * CURLWS_PING = curl.CURLWS_PING
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_CONT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 649, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_CONT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 650, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_CONT, __pyx_t_4) < (0)) __PYX_ERR(5, 649, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_CONT, __pyx_t_4) < (0)) __PYX_ERR(5, 650, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":650
+  /* "cycurl/consts.pxi":651
  * CURLWS_BINARY = curl.CURLWS_BINARY
  * CURLWS_CONT = curl.CURLWS_CONT
  * CURLWS_CLOSE = curl.CURLWS_CLOSE             # <<<<<<<<<<<<<<
  * CURLWS_PING = curl.CURLWS_PING
  * CURLWS_OFFSET = curl.CURLWS_OFFSET
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_CLOSE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 650, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_CLOSE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 651, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_CLOSE, __pyx_t_4) < (0)) __PYX_ERR(5, 650, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_CLOSE, __pyx_t_4) < (0)) __PYX_ERR(5, 651, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":651
+  /* "cycurl/consts.pxi":652
  * CURLWS_CONT = curl.CURLWS_CONT
  * CURLWS_CLOSE = curl.CURLWS_CLOSE
  * CURLWS_PING = curl.CURLWS_PING             # <<<<<<<<<<<<<<
  * CURLWS_OFFSET = curl.CURLWS_OFFSET
  * CURLWS_PONG = curl.CURLWS_PONG
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_PING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 651, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_PING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 652, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_PING, __pyx_t_4) < (0)) __PYX_ERR(5, 651, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_PING, __pyx_t_4) < (0)) __PYX_ERR(5, 652, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":652
+  /* "cycurl/consts.pxi":653
  * CURLWS_CLOSE = curl.CURLWS_CLOSE
  * CURLWS_PING = curl.CURLWS_PING
  * CURLWS_OFFSET = curl.CURLWS_OFFSET             # <<<<<<<<<<<<<<
  * CURLWS_PONG = curl.CURLWS_PONG
  * CURLWS_RAW_MODE = curl.CURLWS_RAW_MODE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_OFFSET); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 652, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_OFFSET); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 653, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_OFFSET, __pyx_t_4) < (0)) __PYX_ERR(5, 652, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_OFFSET, __pyx_t_4) < (0)) __PYX_ERR(5, 653, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":653
+  /* "cycurl/consts.pxi":654
  * CURLWS_PING = curl.CURLWS_PING
  * CURLWS_OFFSET = curl.CURLWS_OFFSET
  * CURLWS_PONG = curl.CURLWS_PONG             # <<<<<<<<<<<<<<
  * CURLWS_RAW_MODE = curl.CURLWS_RAW_MODE
  * CURLWS_NOAUTOPONG = curl.CURLWS_NOAUTOPONG
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_PONG); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 653, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_PONG); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 654, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_PONG, __pyx_t_4) < (0)) __PYX_ERR(5, 653, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_PONG, __pyx_t_4) < (0)) __PYX_ERR(5, 654, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":654
+  /* "cycurl/consts.pxi":655
  * CURLWS_OFFSET = curl.CURLWS_OFFSET
  * CURLWS_PONG = curl.CURLWS_PONG
  * CURLWS_RAW_MODE = curl.CURLWS_RAW_MODE             # <<<<<<<<<<<<<<
  * CURLWS_NOAUTOPONG = curl.CURLWS_NOAUTOPONG
  * CURLWS_PERMESSAGE_DEFLATE = curl.CURLWS_PERMESSAGE_DEFLATE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_RAW_MODE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 654, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_RAW_MODE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 655, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_RAW_MODE, __pyx_t_4) < (0)) __PYX_ERR(5, 654, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_RAW_MODE, __pyx_t_4) < (0)) __PYX_ERR(5, 655, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":655
+  /* "cycurl/consts.pxi":656
  * CURLWS_PONG = curl.CURLWS_PONG
  * CURLWS_RAW_MODE = curl.CURLWS_RAW_MODE
  * CURLWS_NOAUTOPONG = curl.CURLWS_NOAUTOPONG             # <<<<<<<<<<<<<<
  * CURLWS_PERMESSAGE_DEFLATE = curl.CURLWS_PERMESSAGE_DEFLATE
  * #CURL_SSLVERSION_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_NOAUTOPONG); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 655, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_NOAUTOPONG); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 656, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_NOAUTOPONG, __pyx_t_4) < (0)) __PYX_ERR(5, 655, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_NOAUTOPONG, __pyx_t_4) < (0)) __PYX_ERR(5, 656, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":656
+  /* "cycurl/consts.pxi":657
  * CURLWS_RAW_MODE = curl.CURLWS_RAW_MODE
  * CURLWS_NOAUTOPONG = curl.CURLWS_NOAUTOPONG
  * CURLWS_PERMESSAGE_DEFLATE = curl.CURLWS_PERMESSAGE_DEFLATE             # <<<<<<<<<<<<<<
  * #CURL_SSLVERSION_
  * CURL_SSLVERSION_DEFAULT = curl.CURL_SSLVERSION_DEFAULT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_PERMESSAGE_DEFLATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 656, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLWS_PERMESSAGE_DEFLATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 657, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_PERMESSAGE_DEFLATE, __pyx_t_4) < (0)) __PYX_ERR(5, 656, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLWS_PERMESSAGE_DEFLATE, __pyx_t_4) < (0)) __PYX_ERR(5, 657, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":658
+  /* "cycurl/consts.pxi":659
  * CURLWS_PERMESSAGE_DEFLATE = curl.CURLWS_PERMESSAGE_DEFLATE
  * #CURL_SSLVERSION_
  * CURL_SSLVERSION_DEFAULT = curl.CURL_SSLVERSION_DEFAULT             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_TLSv1 = curl.CURL_SSLVERSION_TLSv1
  * CURL_SSLVERSION_SSLv2 = curl.CURL_SSLVERSION_SSLv2
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_DEFAULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 658, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_DEFAULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 659, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_DEFAULT, __pyx_t_4) < (0)) __PYX_ERR(5, 658, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_DEFAULT, __pyx_t_4) < (0)) __PYX_ERR(5, 659, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":659
+  /* "cycurl/consts.pxi":660
  * #CURL_SSLVERSION_
  * CURL_SSLVERSION_DEFAULT = curl.CURL_SSLVERSION_DEFAULT
  * CURL_SSLVERSION_TLSv1 = curl.CURL_SSLVERSION_TLSv1             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_SSLv2 = curl.CURL_SSLVERSION_SSLv2
  * CURL_SSLVERSION_SSLv3 = curl.CURL_SSLVERSION_SSLv3
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 659, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 660, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1, __pyx_t_4) < (0)) __PYX_ERR(5, 659, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1, __pyx_t_4) < (0)) __PYX_ERR(5, 660, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":660
+  /* "cycurl/consts.pxi":661
  * CURL_SSLVERSION_DEFAULT = curl.CURL_SSLVERSION_DEFAULT
  * CURL_SSLVERSION_TLSv1 = curl.CURL_SSLVERSION_TLSv1
  * CURL_SSLVERSION_SSLv2 = curl.CURL_SSLVERSION_SSLv2             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_SSLv3 = curl.CURL_SSLVERSION_SSLv3
  * CURL_SSLVERSION_TLSv1_0 = curl.CURL_SSLVERSION_TLSv1_0
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_SSLv2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 660, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_SSLv2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 661, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_SSLv2, __pyx_t_4) < (0)) __PYX_ERR(5, 660, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_SSLv2, __pyx_t_4) < (0)) __PYX_ERR(5, 661, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":661
+  /* "cycurl/consts.pxi":662
  * CURL_SSLVERSION_TLSv1 = curl.CURL_SSLVERSION_TLSv1
  * CURL_SSLVERSION_SSLv2 = curl.CURL_SSLVERSION_SSLv2
  * CURL_SSLVERSION_SSLv3 = curl.CURL_SSLVERSION_SSLv3             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_TLSv1_0 = curl.CURL_SSLVERSION_TLSv1_0
  * CURL_SSLVERSION_TLSv1_1 = curl.CURL_SSLVERSION_TLSv1_1
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_SSLv3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 661, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_SSLv3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 662, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_SSLv3, __pyx_t_4) < (0)) __PYX_ERR(5, 661, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_SSLv3, __pyx_t_4) < (0)) __PYX_ERR(5, 662, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":662
+  /* "cycurl/consts.pxi":663
  * CURL_SSLVERSION_SSLv2 = curl.CURL_SSLVERSION_SSLv2
  * CURL_SSLVERSION_SSLv3 = curl.CURL_SSLVERSION_SSLv3
  * CURL_SSLVERSION_TLSv1_0 = curl.CURL_SSLVERSION_TLSv1_0             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_TLSv1_1 = curl.CURL_SSLVERSION_TLSv1_1
  * CURL_SSLVERSION_TLSv1_2 = curl.CURL_SSLVERSION_TLSv1_2
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 662, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 663, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1_0, __pyx_t_4) < (0)) __PYX_ERR(5, 662, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1_0, __pyx_t_4) < (0)) __PYX_ERR(5, 663, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":663
+  /* "cycurl/consts.pxi":664
  * CURL_SSLVERSION_SSLv3 = curl.CURL_SSLVERSION_SSLv3
  * CURL_SSLVERSION_TLSv1_0 = curl.CURL_SSLVERSION_TLSv1_0
  * CURL_SSLVERSION_TLSv1_1 = curl.CURL_SSLVERSION_TLSv1_1             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_TLSv1_2 = curl.CURL_SSLVERSION_TLSv1_2
  * CURL_SSLVERSION_TLSv1_3 = curl.CURL_SSLVERSION_TLSv1_3
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1_1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 663, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1_1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 664, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1_1, __pyx_t_4) < (0)) __PYX_ERR(5, 663, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1_1, __pyx_t_4) < (0)) __PYX_ERR(5, 664, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":664
+  /* "cycurl/consts.pxi":665
  * CURL_SSLVERSION_TLSv1_0 = curl.CURL_SSLVERSION_TLSv1_0
  * CURL_SSLVERSION_TLSv1_1 = curl.CURL_SSLVERSION_TLSv1_1
  * CURL_SSLVERSION_TLSv1_2 = curl.CURL_SSLVERSION_TLSv1_2             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_TLSv1_3 = curl.CURL_SSLVERSION_TLSv1_3
  * CURL_SSLVERSION_LAST = curl.CURL_SSLVERSION_LAST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 664, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 665, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1_2, __pyx_t_4) < (0)) __PYX_ERR(5, 664, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1_2, __pyx_t_4) < (0)) __PYX_ERR(5, 665, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":665
+  /* "cycurl/consts.pxi":666
  * CURL_SSLVERSION_TLSv1_1 = curl.CURL_SSLVERSION_TLSv1_1
  * CURL_SSLVERSION_TLSv1_2 = curl.CURL_SSLVERSION_TLSv1_2
  * CURL_SSLVERSION_TLSv1_3 = curl.CURL_SSLVERSION_TLSv1_3             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_LAST = curl.CURL_SSLVERSION_LAST
  * CURL_SSLVERSION_MAX_NONE = curl.CURL_SSLVERSION_MAX_NONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 665, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_TLSv1_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 666, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1_3, __pyx_t_4) < (0)) __PYX_ERR(5, 665, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_TLSv1_3, __pyx_t_4) < (0)) __PYX_ERR(5, 666, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":666
+  /* "cycurl/consts.pxi":667
  * CURL_SSLVERSION_TLSv1_2 = curl.CURL_SSLVERSION_TLSv1_2
  * CURL_SSLVERSION_TLSv1_3 = curl.CURL_SSLVERSION_TLSv1_3
  * CURL_SSLVERSION_LAST = curl.CURL_SSLVERSION_LAST             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_MAX_NONE = curl.CURL_SSLVERSION_MAX_NONE
  * CURL_SSLVERSION_MAX_DEFAULT = curl.CURL_SSLVERSION_MAX_DEFAULT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 666, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 667, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 666, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 667, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":667
+  /* "cycurl/consts.pxi":668
  * CURL_SSLVERSION_TLSv1_3 = curl.CURL_SSLVERSION_TLSv1_3
  * CURL_SSLVERSION_LAST = curl.CURL_SSLVERSION_LAST
  * CURL_SSLVERSION_MAX_NONE = curl.CURL_SSLVERSION_MAX_NONE             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_MAX_DEFAULT = curl.CURL_SSLVERSION_MAX_DEFAULT
  * CURL_SSLVERSION_MAX_TLSv1_0 = curl.CURL_SSLVERSION_MAX_TLSv1_0
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 667, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 668, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 667, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 668, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":668
+  /* "cycurl/consts.pxi":669
  * CURL_SSLVERSION_LAST = curl.CURL_SSLVERSION_LAST
  * CURL_SSLVERSION_MAX_NONE = curl.CURL_SSLVERSION_MAX_NONE
  * CURL_SSLVERSION_MAX_DEFAULT = curl.CURL_SSLVERSION_MAX_DEFAULT             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_MAX_TLSv1_0 = curl.CURL_SSLVERSION_MAX_TLSv1_0
  * CURL_SSLVERSION_MAX_TLSv1_1 = curl.CURL_SSLVERSION_MAX_TLSv1_1
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_DEFAULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 668, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_DEFAULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 669, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_DEFAULT, __pyx_t_4) < (0)) __PYX_ERR(5, 668, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_DEFAULT, __pyx_t_4) < (0)) __PYX_ERR(5, 669, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":669
+  /* "cycurl/consts.pxi":670
  * CURL_SSLVERSION_MAX_NONE = curl.CURL_SSLVERSION_MAX_NONE
  * CURL_SSLVERSION_MAX_DEFAULT = curl.CURL_SSLVERSION_MAX_DEFAULT
  * CURL_SSLVERSION_MAX_TLSv1_0 = curl.CURL_SSLVERSION_MAX_TLSv1_0             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_MAX_TLSv1_1 = curl.CURL_SSLVERSION_MAX_TLSv1_1
  * CURL_SSLVERSION_MAX_TLSv1_2 = curl.CURL_SSLVERSION_MAX_TLSv1_2
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_TLSv1_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 669, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_TLSv1_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 670, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_0, __pyx_t_4) < (0)) __PYX_ERR(5, 669, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_0, __pyx_t_4) < (0)) __PYX_ERR(5, 670, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":670
+  /* "cycurl/consts.pxi":671
  * CURL_SSLVERSION_MAX_DEFAULT = curl.CURL_SSLVERSION_MAX_DEFAULT
  * CURL_SSLVERSION_MAX_TLSv1_0 = curl.CURL_SSLVERSION_MAX_TLSv1_0
  * CURL_SSLVERSION_MAX_TLSv1_1 = curl.CURL_SSLVERSION_MAX_TLSv1_1             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_MAX_TLSv1_2 = curl.CURL_SSLVERSION_MAX_TLSv1_2
  * CURL_SSLVERSION_MAX_TLSv1_3 = curl.CURL_SSLVERSION_MAX_TLSv1_3
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_TLSv1_1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 670, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_TLSv1_1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 671, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_1, __pyx_t_4) < (0)) __PYX_ERR(5, 670, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_1, __pyx_t_4) < (0)) __PYX_ERR(5, 671, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":671
+  /* "cycurl/consts.pxi":672
  * CURL_SSLVERSION_MAX_TLSv1_0 = curl.CURL_SSLVERSION_MAX_TLSv1_0
  * CURL_SSLVERSION_MAX_TLSv1_1 = curl.CURL_SSLVERSION_MAX_TLSv1_1
  * CURL_SSLVERSION_MAX_TLSv1_2 = curl.CURL_SSLVERSION_MAX_TLSv1_2             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_MAX_TLSv1_3 = curl.CURL_SSLVERSION_MAX_TLSv1_3
  * CURL_SSLVERSION_MAX_LAST = curl.CURL_SSLVERSION_MAX_LAST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_TLSv1_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 671, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_TLSv1_2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 672, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_2, __pyx_t_4) < (0)) __PYX_ERR(5, 671, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_2, __pyx_t_4) < (0)) __PYX_ERR(5, 672, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":672
+  /* "cycurl/consts.pxi":673
  * CURL_SSLVERSION_MAX_TLSv1_1 = curl.CURL_SSLVERSION_MAX_TLSv1_1
  * CURL_SSLVERSION_MAX_TLSv1_2 = curl.CURL_SSLVERSION_MAX_TLSv1_2
  * CURL_SSLVERSION_MAX_TLSv1_3 = curl.CURL_SSLVERSION_MAX_TLSv1_3             # <<<<<<<<<<<<<<
  * CURL_SSLVERSION_MAX_LAST = curl.CURL_SSLVERSION_MAX_LAST
  * #CURLAUTH_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_TLSv1_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 672, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_TLSv1_3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 673, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_3, __pyx_t_4) < (0)) __PYX_ERR(5, 672, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_TLSv1_3, __pyx_t_4) < (0)) __PYX_ERR(5, 673, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":673
+  /* "cycurl/consts.pxi":674
  * CURL_SSLVERSION_MAX_TLSv1_2 = curl.CURL_SSLVERSION_MAX_TLSv1_2
  * CURL_SSLVERSION_MAX_TLSv1_3 = curl.CURL_SSLVERSION_MAX_TLSv1_3
  * CURL_SSLVERSION_MAX_LAST = curl.CURL_SSLVERSION_MAX_LAST             # <<<<<<<<<<<<<<
  * #CURLAUTH_
  * CURLAUTH_NONE = curl.CURLAUTH_NONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 673, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SSLVERSION_MAX_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 674, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 673, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SSLVERSION_MAX_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 674, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":675
+  /* "cycurl/consts.pxi":676
  * CURL_SSLVERSION_MAX_LAST = curl.CURL_SSLVERSION_MAX_LAST
  * #CURLAUTH_
  * CURLAUTH_NONE = curl.CURLAUTH_NONE             # <<<<<<<<<<<<<<
  * CURLAUTH_BASIC = curl.CURLAUTH_BASIC
  * CURLAUTH_DIGEST = curl.CURLAUTH_DIGEST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 675, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 676, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 675, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 676, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":676
+  /* "cycurl/consts.pxi":677
  * #CURLAUTH_
  * CURLAUTH_NONE = curl.CURLAUTH_NONE
  * CURLAUTH_BASIC = curl.CURLAUTH_BASIC             # <<<<<<<<<<<<<<
  * CURLAUTH_DIGEST = curl.CURLAUTH_DIGEST
  * CURLAUTH_NEGOTIATE = curl.CURLAUTH_NEGOTIATE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_BASIC); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 676, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_BASIC); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 677, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_BASIC, __pyx_t_4) < (0)) __PYX_ERR(5, 676, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_BASIC, __pyx_t_4) < (0)) __PYX_ERR(5, 677, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":677
+  /* "cycurl/consts.pxi":678
  * CURLAUTH_NONE = curl.CURLAUTH_NONE
  * CURLAUTH_BASIC = curl.CURLAUTH_BASIC
  * CURLAUTH_DIGEST = curl.CURLAUTH_DIGEST             # <<<<<<<<<<<<<<
  * CURLAUTH_NEGOTIATE = curl.CURLAUTH_NEGOTIATE
  * CURLAUTH_GSSNEGOTIATE = curl.CURLAUTH_GSSNEGOTIATE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_DIGEST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 677, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_DIGEST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 678, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_DIGEST, __pyx_t_4) < (0)) __PYX_ERR(5, 677, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_DIGEST, __pyx_t_4) < (0)) __PYX_ERR(5, 678, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":678
+  /* "cycurl/consts.pxi":679
  * CURLAUTH_BASIC = curl.CURLAUTH_BASIC
  * CURLAUTH_DIGEST = curl.CURLAUTH_DIGEST
  * CURLAUTH_NEGOTIATE = curl.CURLAUTH_NEGOTIATE             # <<<<<<<<<<<<<<
  * CURLAUTH_GSSNEGOTIATE = curl.CURLAUTH_GSSNEGOTIATE
  * CURLAUTH_GSSAPI = curl.CURLAUTH_GSSAPI
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_NEGOTIATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 678, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_NEGOTIATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 679, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_NEGOTIATE, __pyx_t_4) < (0)) __PYX_ERR(5, 678, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_NEGOTIATE, __pyx_t_4) < (0)) __PYX_ERR(5, 679, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":679
+  /* "cycurl/consts.pxi":680
  * CURLAUTH_DIGEST = curl.CURLAUTH_DIGEST
  * CURLAUTH_NEGOTIATE = curl.CURLAUTH_NEGOTIATE
  * CURLAUTH_GSSNEGOTIATE = curl.CURLAUTH_GSSNEGOTIATE             # <<<<<<<<<<<<<<
  * CURLAUTH_GSSAPI = curl.CURLAUTH_GSSAPI
  * CURLAUTH_NTLM = curl.CURLAUTH_NTLM
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_GSSNEGOTIATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 679, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_GSSNEGOTIATE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 680, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_GSSNEGOTIATE, __pyx_t_4) < (0)) __PYX_ERR(5, 679, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_GSSNEGOTIATE, __pyx_t_4) < (0)) __PYX_ERR(5, 680, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":680
+  /* "cycurl/consts.pxi":681
  * CURLAUTH_NEGOTIATE = curl.CURLAUTH_NEGOTIATE
  * CURLAUTH_GSSNEGOTIATE = curl.CURLAUTH_GSSNEGOTIATE
  * CURLAUTH_GSSAPI = curl.CURLAUTH_GSSAPI             # <<<<<<<<<<<<<<
  * CURLAUTH_NTLM = curl.CURLAUTH_NTLM
  * CURLAUTH_DIGEST_IE = curl.CURLAUTH_DIGEST_IE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_GSSAPI); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 680, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_GSSAPI); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 681, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_GSSAPI, __pyx_t_4) < (0)) __PYX_ERR(5, 680, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_GSSAPI, __pyx_t_4) < (0)) __PYX_ERR(5, 681, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":681
+  /* "cycurl/consts.pxi":682
  * CURLAUTH_GSSNEGOTIATE = curl.CURLAUTH_GSSNEGOTIATE
  * CURLAUTH_GSSAPI = curl.CURLAUTH_GSSAPI
  * CURLAUTH_NTLM = curl.CURLAUTH_NTLM             # <<<<<<<<<<<<<<
  * CURLAUTH_DIGEST_IE = curl.CURLAUTH_DIGEST_IE
  * CURLAUTH_NTLM_WB = curl.CURLAUTH_NTLM_WB
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_NTLM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 681, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_NTLM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 682, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_NTLM, __pyx_t_4) < (0)) __PYX_ERR(5, 681, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_NTLM, __pyx_t_4) < (0)) __PYX_ERR(5, 682, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":682
+  /* "cycurl/consts.pxi":683
  * CURLAUTH_GSSAPI = curl.CURLAUTH_GSSAPI
  * CURLAUTH_NTLM = curl.CURLAUTH_NTLM
  * CURLAUTH_DIGEST_IE = curl.CURLAUTH_DIGEST_IE             # <<<<<<<<<<<<<<
  * CURLAUTH_NTLM_WB = curl.CURLAUTH_NTLM_WB
  * CURLAUTH_BEARER = curl.CURLAUTH_BEARER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_DIGEST_IE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 682, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_DIGEST_IE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 683, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_DIGEST_IE, __pyx_t_4) < (0)) __PYX_ERR(5, 682, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_DIGEST_IE, __pyx_t_4) < (0)) __PYX_ERR(5, 683, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":683
+  /* "cycurl/consts.pxi":684
  * CURLAUTH_NTLM = curl.CURLAUTH_NTLM
  * CURLAUTH_DIGEST_IE = curl.CURLAUTH_DIGEST_IE
  * CURLAUTH_NTLM_WB = curl.CURLAUTH_NTLM_WB             # <<<<<<<<<<<<<<
  * CURLAUTH_BEARER = curl.CURLAUTH_BEARER
  * CURLAUTH_AWS_SIGV4 = curl.CURLAUTH_AWS_SIGV4
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_NTLM_WB); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 683, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_NTLM_WB); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 684, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_NTLM_WB, __pyx_t_4) < (0)) __PYX_ERR(5, 683, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_NTLM_WB, __pyx_t_4) < (0)) __PYX_ERR(5, 684, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":684
+  /* "cycurl/consts.pxi":685
  * CURLAUTH_DIGEST_IE = curl.CURLAUTH_DIGEST_IE
  * CURLAUTH_NTLM_WB = curl.CURLAUTH_NTLM_WB
  * CURLAUTH_BEARER = curl.CURLAUTH_BEARER             # <<<<<<<<<<<<<<
  * CURLAUTH_AWS_SIGV4 = curl.CURLAUTH_AWS_SIGV4
  * CURLAUTH_HTTPSIG = curl.CURLAUTH_HTTPSIG
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_BEARER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 684, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_BEARER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 685, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_BEARER, __pyx_t_4) < (0)) __PYX_ERR(5, 684, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_BEARER, __pyx_t_4) < (0)) __PYX_ERR(5, 685, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":685
+  /* "cycurl/consts.pxi":686
  * CURLAUTH_NTLM_WB = curl.CURLAUTH_NTLM_WB
  * CURLAUTH_BEARER = curl.CURLAUTH_BEARER
  * CURLAUTH_AWS_SIGV4 = curl.CURLAUTH_AWS_SIGV4             # <<<<<<<<<<<<<<
  * CURLAUTH_HTTPSIG = curl.CURLAUTH_HTTPSIG
  * CURLAUTH_ONLY = curl.CURLAUTH_ONLY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_AWS_SIGV4); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 685, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_AWS_SIGV4); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 686, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_AWS_SIGV4, __pyx_t_4) < (0)) __PYX_ERR(5, 685, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_AWS_SIGV4, __pyx_t_4) < (0)) __PYX_ERR(5, 686, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":686
+  /* "cycurl/consts.pxi":687
  * CURLAUTH_BEARER = curl.CURLAUTH_BEARER
  * CURLAUTH_AWS_SIGV4 = curl.CURLAUTH_AWS_SIGV4
  * CURLAUTH_HTTPSIG = curl.CURLAUTH_HTTPSIG             # <<<<<<<<<<<<<<
  * CURLAUTH_ONLY = curl.CURLAUTH_ONLY
  * CURLAUTH_ANY = curl.CURLAUTH_ANY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_HTTPSIG); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 686, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_HTTPSIG); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 687, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_HTTPSIG, __pyx_t_4) < (0)) __PYX_ERR(5, 686, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_HTTPSIG, __pyx_t_4) < (0)) __PYX_ERR(5, 687, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":687
+  /* "cycurl/consts.pxi":688
  * CURLAUTH_AWS_SIGV4 = curl.CURLAUTH_AWS_SIGV4
  * CURLAUTH_HTTPSIG = curl.CURLAUTH_HTTPSIG
  * CURLAUTH_ONLY = curl.CURLAUTH_ONLY             # <<<<<<<<<<<<<<
  * CURLAUTH_ANY = curl.CURLAUTH_ANY
  * CURLAUTH_ANYSAFE = curl.CURLAUTH_ANYSAFE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_ONLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 687, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_ONLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 688, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_ONLY, __pyx_t_4) < (0)) __PYX_ERR(5, 687, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_ONLY, __pyx_t_4) < (0)) __PYX_ERR(5, 688, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":688
+  /* "cycurl/consts.pxi":689
  * CURLAUTH_HTTPSIG = curl.CURLAUTH_HTTPSIG
  * CURLAUTH_ONLY = curl.CURLAUTH_ONLY
  * CURLAUTH_ANY = curl.CURLAUTH_ANY             # <<<<<<<<<<<<<<
  * CURLAUTH_ANYSAFE = curl.CURLAUTH_ANYSAFE
  * #CURLSSH_AUTH_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_ANY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 688, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_ANY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 689, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_ANY, __pyx_t_4) < (0)) __PYX_ERR(5, 688, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_ANY, __pyx_t_4) < (0)) __PYX_ERR(5, 689, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":689
+  /* "cycurl/consts.pxi":690
  * CURLAUTH_ONLY = curl.CURLAUTH_ONLY
  * CURLAUTH_ANY = curl.CURLAUTH_ANY
  * CURLAUTH_ANYSAFE = curl.CURLAUTH_ANYSAFE             # <<<<<<<<<<<<<<
  * #CURLSSH_AUTH_
  * CURLSSH_AUTH_ANY = curl.CURLSSH_AUTH_ANY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_ANYSAFE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 689, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLAUTH_ANYSAFE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 690, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_ANYSAFE, __pyx_t_4) < (0)) __PYX_ERR(5, 689, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLAUTH_ANYSAFE, __pyx_t_4) < (0)) __PYX_ERR(5, 690, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":691
+  /* "cycurl/consts.pxi":692
  * CURLAUTH_ANYSAFE = curl.CURLAUTH_ANYSAFE
  * #CURLSSH_AUTH_
  * CURLSSH_AUTH_ANY = curl.CURLSSH_AUTH_ANY             # <<<<<<<<<<<<<<
  * CURLSSH_AUTH_NONE = curl.CURLSSH_AUTH_NONE
  * CURLSSH_AUTH_PUBLICKEY = curl.CURLSSH_AUTH_PUBLICKEY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_ANY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 691, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_ANY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 692, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_ANY, __pyx_t_4) < (0)) __PYX_ERR(5, 691, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_ANY, __pyx_t_4) < (0)) __PYX_ERR(5, 692, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":692
+  /* "cycurl/consts.pxi":693
  * #CURLSSH_AUTH_
  * CURLSSH_AUTH_ANY = curl.CURLSSH_AUTH_ANY
  * CURLSSH_AUTH_NONE = curl.CURLSSH_AUTH_NONE             # <<<<<<<<<<<<<<
  * CURLSSH_AUTH_PUBLICKEY = curl.CURLSSH_AUTH_PUBLICKEY
  * CURLSSH_AUTH_PASSWORD = curl.CURLSSH_AUTH_PASSWORD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 692, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 693, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 692, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 693, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":693
+  /* "cycurl/consts.pxi":694
  * CURLSSH_AUTH_ANY = curl.CURLSSH_AUTH_ANY
  * CURLSSH_AUTH_NONE = curl.CURLSSH_AUTH_NONE
  * CURLSSH_AUTH_PUBLICKEY = curl.CURLSSH_AUTH_PUBLICKEY             # <<<<<<<<<<<<<<
  * CURLSSH_AUTH_PASSWORD = curl.CURLSSH_AUTH_PASSWORD
  * CURLSSH_AUTH_HOST = curl.CURLSSH_AUTH_HOST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_PUBLICKEY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 693, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_PUBLICKEY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 694, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_PUBLICKEY, __pyx_t_4) < (0)) __PYX_ERR(5, 693, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_PUBLICKEY, __pyx_t_4) < (0)) __PYX_ERR(5, 694, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":694
+  /* "cycurl/consts.pxi":695
  * CURLSSH_AUTH_NONE = curl.CURLSSH_AUTH_NONE
  * CURLSSH_AUTH_PUBLICKEY = curl.CURLSSH_AUTH_PUBLICKEY
  * CURLSSH_AUTH_PASSWORD = curl.CURLSSH_AUTH_PASSWORD             # <<<<<<<<<<<<<<
  * CURLSSH_AUTH_HOST = curl.CURLSSH_AUTH_HOST
  * CURLSSH_AUTH_KEYBOARD = curl.CURLSSH_AUTH_KEYBOARD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_PASSWORD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 694, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_PASSWORD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 695, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_PASSWORD, __pyx_t_4) < (0)) __PYX_ERR(5, 694, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_PASSWORD, __pyx_t_4) < (0)) __PYX_ERR(5, 695, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":695
+  /* "cycurl/consts.pxi":696
  * CURLSSH_AUTH_PUBLICKEY = curl.CURLSSH_AUTH_PUBLICKEY
  * CURLSSH_AUTH_PASSWORD = curl.CURLSSH_AUTH_PASSWORD
  * CURLSSH_AUTH_HOST = curl.CURLSSH_AUTH_HOST             # <<<<<<<<<<<<<<
  * CURLSSH_AUTH_KEYBOARD = curl.CURLSSH_AUTH_KEYBOARD
  * CURLSSH_AUTH_AGENT = curl.CURLSSH_AUTH_AGENT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_HOST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 695, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_HOST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 696, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_HOST, __pyx_t_4) < (0)) __PYX_ERR(5, 695, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_HOST, __pyx_t_4) < (0)) __PYX_ERR(5, 696, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":696
+  /* "cycurl/consts.pxi":697
  * CURLSSH_AUTH_PASSWORD = curl.CURLSSH_AUTH_PASSWORD
  * CURLSSH_AUTH_HOST = curl.CURLSSH_AUTH_HOST
  * CURLSSH_AUTH_KEYBOARD = curl.CURLSSH_AUTH_KEYBOARD             # <<<<<<<<<<<<<<
  * CURLSSH_AUTH_AGENT = curl.CURLSSH_AUTH_AGENT
  * CURLSSH_AUTH_GSSAPI = curl.CURLSSH_AUTH_GSSAPI
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_KEYBOARD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 696, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_KEYBOARD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 697, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_KEYBOARD, __pyx_t_4) < (0)) __PYX_ERR(5, 696, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_KEYBOARD, __pyx_t_4) < (0)) __PYX_ERR(5, 697, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":697
+  /* "cycurl/consts.pxi":698
  * CURLSSH_AUTH_HOST = curl.CURLSSH_AUTH_HOST
  * CURLSSH_AUTH_KEYBOARD = curl.CURLSSH_AUTH_KEYBOARD
  * CURLSSH_AUTH_AGENT = curl.CURLSSH_AUTH_AGENT             # <<<<<<<<<<<<<<
  * CURLSSH_AUTH_GSSAPI = curl.CURLSSH_AUTH_GSSAPI
  * CURLSSH_AUTH_DEFAULT = curl.CURLSSH_AUTH_DEFAULT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_AGENT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 697, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_AGENT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 698, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_AGENT, __pyx_t_4) < (0)) __PYX_ERR(5, 697, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_AGENT, __pyx_t_4) < (0)) __PYX_ERR(5, 698, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":698
+  /* "cycurl/consts.pxi":699
  * CURLSSH_AUTH_KEYBOARD = curl.CURLSSH_AUTH_KEYBOARD
  * CURLSSH_AUTH_AGENT = curl.CURLSSH_AUTH_AGENT
  * CURLSSH_AUTH_GSSAPI = curl.CURLSSH_AUTH_GSSAPI             # <<<<<<<<<<<<<<
  * CURLSSH_AUTH_DEFAULT = curl.CURLSSH_AUTH_DEFAULT
  * CURL_ERROR_SIZE = curl.CURL_ERROR_SIZE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_GSSAPI); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 698, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_GSSAPI); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 699, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_GSSAPI, __pyx_t_4) < (0)) __PYX_ERR(5, 698, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_GSSAPI, __pyx_t_4) < (0)) __PYX_ERR(5, 699, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":699
+  /* "cycurl/consts.pxi":700
  * CURLSSH_AUTH_AGENT = curl.CURLSSH_AUTH_AGENT
  * CURLSSH_AUTH_GSSAPI = curl.CURLSSH_AUTH_GSSAPI
  * CURLSSH_AUTH_DEFAULT = curl.CURLSSH_AUTH_DEFAULT             # <<<<<<<<<<<<<<
  * CURL_ERROR_SIZE = curl.CURL_ERROR_SIZE
  * #CURL_WRITEFUNC_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_DEFAULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 699, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSSH_AUTH_DEFAULT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 700, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_DEFAULT, __pyx_t_4) < (0)) __PYX_ERR(5, 699, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSSH_AUTH_DEFAULT, __pyx_t_4) < (0)) __PYX_ERR(5, 700, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":700
+  /* "cycurl/consts.pxi":701
  * CURLSSH_AUTH_GSSAPI = curl.CURLSSH_AUTH_GSSAPI
  * CURLSSH_AUTH_DEFAULT = curl.CURLSSH_AUTH_DEFAULT
  * CURL_ERROR_SIZE = curl.CURL_ERROR_SIZE             # <<<<<<<<<<<<<<
  * #CURL_WRITEFUNC_
  * CURL_WRITEFUNC_PAUSE = curl.CURL_WRITEFUNC_PAUSE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_ERROR_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 700, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_ERROR_SIZE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 701, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_ERROR_SIZE, __pyx_t_4) < (0)) __PYX_ERR(5, 700, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_ERROR_SIZE, __pyx_t_4) < (0)) __PYX_ERR(5, 701, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":702
+  /* "cycurl/consts.pxi":703
  * CURL_ERROR_SIZE = curl.CURL_ERROR_SIZE
  * #CURL_WRITEFUNC_
  * CURL_WRITEFUNC_PAUSE = curl.CURL_WRITEFUNC_PAUSE             # <<<<<<<<<<<<<<
  * CURL_WRITEFUNC_ERROR = curl.CURL_WRITEFUNC_ERROR
  * #CURL_POLL_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_WRITEFUNC_PAUSE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 702, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_WRITEFUNC_PAUSE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 703, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_WRITEFUNC_PAUSE, __pyx_t_4) < (0)) __PYX_ERR(5, 702, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_WRITEFUNC_PAUSE, __pyx_t_4) < (0)) __PYX_ERR(5, 703, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":703
+  /* "cycurl/consts.pxi":704
  * #CURL_WRITEFUNC_
  * CURL_WRITEFUNC_PAUSE = curl.CURL_WRITEFUNC_PAUSE
  * CURL_WRITEFUNC_ERROR = curl.CURL_WRITEFUNC_ERROR             # <<<<<<<<<<<<<<
  * #CURL_POLL_
  * CURL_POLL_NONE = curl.CURL_POLL_NONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_unsigned_int(CURL_WRITEFUNC_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 703, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_unsigned_int(CURL_WRITEFUNC_ERROR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 704, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_WRITEFUNC_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 703, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_WRITEFUNC_ERROR, __pyx_t_4) < (0)) __PYX_ERR(5, 704, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":705
+  /* "cycurl/consts.pxi":706
  * CURL_WRITEFUNC_ERROR = curl.CURL_WRITEFUNC_ERROR
  * #CURL_POLL_
  * CURL_POLL_NONE = curl.CURL_POLL_NONE             # <<<<<<<<<<<<<<
  * CURL_POLL_IN = curl.CURL_POLL_IN
  * CURL_POLL_OUT = curl.CURL_POLL_OUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 705, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 706, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 705, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 706, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":706
+  /* "cycurl/consts.pxi":707
  * #CURL_POLL_
  * CURL_POLL_NONE = curl.CURL_POLL_NONE
  * CURL_POLL_IN = curl.CURL_POLL_IN             # <<<<<<<<<<<<<<
  * CURL_POLL_OUT = curl.CURL_POLL_OUT
  * CURL_POLL_INOUT = curl.CURL_POLL_INOUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 706, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 707, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 706, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 707, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":707
+  /* "cycurl/consts.pxi":708
  * CURL_POLL_NONE = curl.CURL_POLL_NONE
  * CURL_POLL_IN = curl.CURL_POLL_IN
  * CURL_POLL_OUT = curl.CURL_POLL_OUT             # <<<<<<<<<<<<<<
  * CURL_POLL_INOUT = curl.CURL_POLL_INOUT
  * CURL_POLL_REMOVE = curl.CURL_POLL_REMOVE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 707, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 708, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 707, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 708, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":708
+  /* "cycurl/consts.pxi":709
  * CURL_POLL_IN = curl.CURL_POLL_IN
  * CURL_POLL_OUT = curl.CURL_POLL_OUT
  * CURL_POLL_INOUT = curl.CURL_POLL_INOUT             # <<<<<<<<<<<<<<
  * CURL_POLL_REMOVE = curl.CURL_POLL_REMOVE
  * CURL_CSELECT_IN = curl.CURL_CSELECT_IN
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_INOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 708, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_INOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 709, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_INOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 708, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_INOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 709, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":709
+  /* "cycurl/consts.pxi":710
  * CURL_POLL_OUT = curl.CURL_POLL_OUT
  * CURL_POLL_INOUT = curl.CURL_POLL_INOUT
  * CURL_POLL_REMOVE = curl.CURL_POLL_REMOVE             # <<<<<<<<<<<<<<
  * CURL_CSELECT_IN = curl.CURL_CSELECT_IN
  * CURL_CSELECT_OUT = curl.CURL_CSELECT_OUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_REMOVE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 709, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_POLL_REMOVE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 710, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_REMOVE, __pyx_t_4) < (0)) __PYX_ERR(5, 709, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_POLL_REMOVE, __pyx_t_4) < (0)) __PYX_ERR(5, 710, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":710
+  /* "cycurl/consts.pxi":711
  * CURL_POLL_INOUT = curl.CURL_POLL_INOUT
  * CURL_POLL_REMOVE = curl.CURL_POLL_REMOVE
  * CURL_CSELECT_IN = curl.CURL_CSELECT_IN             # <<<<<<<<<<<<<<
  * CURL_CSELECT_OUT = curl.CURL_CSELECT_OUT
  * CURL_CSELECT_ERR = curl.CURL_CSELECT_ERR
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_CSELECT_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 710, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_CSELECT_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 711, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_CSELECT_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 710, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_CSELECT_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 711, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":711
+  /* "cycurl/consts.pxi":712
  * CURL_POLL_REMOVE = curl.CURL_POLL_REMOVE
  * CURL_CSELECT_IN = curl.CURL_CSELECT_IN
  * CURL_CSELECT_OUT = curl.CURL_CSELECT_OUT             # <<<<<<<<<<<<<<
  * CURL_CSELECT_ERR = curl.CURL_CSELECT_ERR
  * CURL_SOCKET_TIMEOUT = curl.CURL_SOCKET_TIMEOUT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_CSELECT_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 711, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_CSELECT_OUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 712, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_CSELECT_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 711, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_CSELECT_OUT, __pyx_t_4) < (0)) __PYX_ERR(5, 712, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":712
+  /* "cycurl/consts.pxi":713
  * CURL_CSELECT_IN = curl.CURL_CSELECT_IN
  * CURL_CSELECT_OUT = curl.CURL_CSELECT_OUT
  * CURL_CSELECT_ERR = curl.CURL_CSELECT_ERR             # <<<<<<<<<<<<<<
  * CURL_SOCKET_TIMEOUT = curl.CURL_SOCKET_TIMEOUT
  * CURL_SOCKET_BAD = curl.CURL_SOCKET_BAD
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_CSELECT_ERR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 712, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_CSELECT_ERR); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 713, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_CSELECT_ERR, __pyx_t_4) < (0)) __PYX_ERR(5, 712, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_CSELECT_ERR, __pyx_t_4) < (0)) __PYX_ERR(5, 713, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":713
+  /* "cycurl/consts.pxi":714
  * CURL_CSELECT_OUT = curl.CURL_CSELECT_OUT
  * CURL_CSELECT_ERR = curl.CURL_CSELECT_ERR
  * CURL_SOCKET_TIMEOUT = curl.CURL_SOCKET_TIMEOUT             # <<<<<<<<<<<<<<
  * CURL_SOCKET_BAD = curl.CURL_SOCKET_BAD
  * CURL_READFUNC_ABORT = curl.CURL_READFUNC_ABORT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SOCKET_TIMEOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 713, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SOCKET_TIMEOUT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 714, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SOCKET_TIMEOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 713, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SOCKET_TIMEOUT, __pyx_t_4) < (0)) __PYX_ERR(5, 714, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":714
+  /* "cycurl/consts.pxi":715
  * CURL_CSELECT_ERR = curl.CURL_CSELECT_ERR
  * CURL_SOCKET_TIMEOUT = curl.CURL_SOCKET_TIMEOUT
  * CURL_SOCKET_BAD = curl.CURL_SOCKET_BAD             # <<<<<<<<<<<<<<
  * CURL_READFUNC_ABORT = curl.CURL_READFUNC_ABORT
  * CURL_READFUNC_PAUSE = curl.CURL_READFUNC_PAUSE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SOCKET_BAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 714, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SOCKET_BAD); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 715, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SOCKET_BAD, __pyx_t_4) < (0)) __PYX_ERR(5, 714, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SOCKET_BAD, __pyx_t_4) < (0)) __PYX_ERR(5, 715, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":715
+  /* "cycurl/consts.pxi":716
  * CURL_SOCKET_TIMEOUT = curl.CURL_SOCKET_TIMEOUT
  * CURL_SOCKET_BAD = curl.CURL_SOCKET_BAD
  * CURL_READFUNC_ABORT = curl.CURL_READFUNC_ABORT             # <<<<<<<<<<<<<<
  * CURL_READFUNC_PAUSE = curl.CURL_READFUNC_PAUSE
  * CURL_TRAILERFUNC_OK = curl.CURL_TRAILERFUNC_OK
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_READFUNC_ABORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 715, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_READFUNC_ABORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 716, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_READFUNC_ABORT, __pyx_t_4) < (0)) __PYX_ERR(5, 715, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_READFUNC_ABORT, __pyx_t_4) < (0)) __PYX_ERR(5, 716, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":716
+  /* "cycurl/consts.pxi":717
  * CURL_SOCKET_BAD = curl.CURL_SOCKET_BAD
  * CURL_READFUNC_ABORT = curl.CURL_READFUNC_ABORT
  * CURL_READFUNC_PAUSE = curl.CURL_READFUNC_PAUSE             # <<<<<<<<<<<<<<
  * CURL_TRAILERFUNC_OK = curl.CURL_TRAILERFUNC_OK
  * CURL_TRAILERFUNC_ABORT = curl.CURL_TRAILERFUNC_ABORT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_READFUNC_PAUSE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 716, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_READFUNC_PAUSE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 717, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_READFUNC_PAUSE, __pyx_t_4) < (0)) __PYX_ERR(5, 716, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_READFUNC_PAUSE, __pyx_t_4) < (0)) __PYX_ERR(5, 717, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":717
+  /* "cycurl/consts.pxi":718
  * CURL_READFUNC_ABORT = curl.CURL_READFUNC_ABORT
  * CURL_READFUNC_PAUSE = curl.CURL_READFUNC_PAUSE
  * CURL_TRAILERFUNC_OK = curl.CURL_TRAILERFUNC_OK             # <<<<<<<<<<<<<<
  * CURL_TRAILERFUNC_ABORT = curl.CURL_TRAILERFUNC_ABORT
  * CURL_PREREQFUNC_OK = curl.CURL_PREREQFUNC_OK
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_TRAILERFUNC_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 717, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_TRAILERFUNC_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 718, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_TRAILERFUNC_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 717, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_TRAILERFUNC_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 718, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":718
+  /* "cycurl/consts.pxi":719
  * CURL_READFUNC_PAUSE = curl.CURL_READFUNC_PAUSE
  * CURL_TRAILERFUNC_OK = curl.CURL_TRAILERFUNC_OK
  * CURL_TRAILERFUNC_ABORT = curl.CURL_TRAILERFUNC_ABORT             # <<<<<<<<<<<<<<
  * CURL_PREREQFUNC_OK = curl.CURL_PREREQFUNC_OK
  * CURL_PREREQFUNC_ABORT = curl.CURL_PREREQFUNC_ABORT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_TRAILERFUNC_ABORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 718, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_TRAILERFUNC_ABORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 719, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_TRAILERFUNC_ABORT, __pyx_t_4) < (0)) __PYX_ERR(5, 718, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_TRAILERFUNC_ABORT, __pyx_t_4) < (0)) __PYX_ERR(5, 719, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":719
+  /* "cycurl/consts.pxi":720
  * CURL_TRAILERFUNC_OK = curl.CURL_TRAILERFUNC_OK
  * CURL_TRAILERFUNC_ABORT = curl.CURL_TRAILERFUNC_ABORT
  * CURL_PREREQFUNC_OK = curl.CURL_PREREQFUNC_OK             # <<<<<<<<<<<<<<
  * CURL_PREREQFUNC_ABORT = curl.CURL_PREREQFUNC_ABORT
  * CURL_FNMATCHFUNC_MATCH = curl.CURL_FNMATCHFUNC_MATCH
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_PREREQFUNC_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 719, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_PREREQFUNC_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 720, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_PREREQFUNC_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 719, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_PREREQFUNC_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 720, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":720
+  /* "cycurl/consts.pxi":721
  * CURL_TRAILERFUNC_ABORT = curl.CURL_TRAILERFUNC_ABORT
  * CURL_PREREQFUNC_OK = curl.CURL_PREREQFUNC_OK
  * CURL_PREREQFUNC_ABORT = curl.CURL_PREREQFUNC_ABORT             # <<<<<<<<<<<<<<
  * CURL_FNMATCHFUNC_MATCH = curl.CURL_FNMATCHFUNC_MATCH
  * CURL_FNMATCHFUNC_NOMATCH = curl.CURL_FNMATCHFUNC_NOMATCH
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_PREREQFUNC_ABORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 720, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_PREREQFUNC_ABORT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 721, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_PREREQFUNC_ABORT, __pyx_t_4) < (0)) __PYX_ERR(5, 720, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_PREREQFUNC_ABORT, __pyx_t_4) < (0)) __PYX_ERR(5, 721, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":721
+  /* "cycurl/consts.pxi":722
  * CURL_PREREQFUNC_OK = curl.CURL_PREREQFUNC_OK
  * CURL_PREREQFUNC_ABORT = curl.CURL_PREREQFUNC_ABORT
  * CURL_FNMATCHFUNC_MATCH = curl.CURL_FNMATCHFUNC_MATCH             # <<<<<<<<<<<<<<
  * CURL_FNMATCHFUNC_NOMATCH = curl.CURL_FNMATCHFUNC_NOMATCH
  * CURL_FNMATCHFUNC_FAIL = curl.CURL_FNMATCHFUNC_FAIL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_FNMATCHFUNC_MATCH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 721, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_FNMATCHFUNC_MATCH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 722, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_FNMATCHFUNC_MATCH, __pyx_t_4) < (0)) __PYX_ERR(5, 721, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_FNMATCHFUNC_MATCH, __pyx_t_4) < (0)) __PYX_ERR(5, 722, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":722
+  /* "cycurl/consts.pxi":723
  * CURL_PREREQFUNC_ABORT = curl.CURL_PREREQFUNC_ABORT
  * CURL_FNMATCHFUNC_MATCH = curl.CURL_FNMATCHFUNC_MATCH
  * CURL_FNMATCHFUNC_NOMATCH = curl.CURL_FNMATCHFUNC_NOMATCH             # <<<<<<<<<<<<<<
  * CURL_FNMATCHFUNC_FAIL = curl.CURL_FNMATCHFUNC_FAIL
  * CURL_SEEKFUNC_OK = curl.CURL_SEEKFUNC_OK
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_FNMATCHFUNC_NOMATCH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 722, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_FNMATCHFUNC_NOMATCH); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 723, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_FNMATCHFUNC_NOMATCH, __pyx_t_4) < (0)) __PYX_ERR(5, 722, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_FNMATCHFUNC_NOMATCH, __pyx_t_4) < (0)) __PYX_ERR(5, 723, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":723
+  /* "cycurl/consts.pxi":724
  * CURL_FNMATCHFUNC_MATCH = curl.CURL_FNMATCHFUNC_MATCH
  * CURL_FNMATCHFUNC_NOMATCH = curl.CURL_FNMATCHFUNC_NOMATCH
  * CURL_FNMATCHFUNC_FAIL = curl.CURL_FNMATCHFUNC_FAIL             # <<<<<<<<<<<<<<
  * CURL_SEEKFUNC_OK = curl.CURL_SEEKFUNC_OK
  * CURL_SEEKFUNC_FAIL = curl.CURL_SEEKFUNC_FAIL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_FNMATCHFUNC_FAIL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 723, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_FNMATCHFUNC_FAIL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 724, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_FNMATCHFUNC_FAIL, __pyx_t_4) < (0)) __PYX_ERR(5, 723, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_FNMATCHFUNC_FAIL, __pyx_t_4) < (0)) __PYX_ERR(5, 724, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":724
+  /* "cycurl/consts.pxi":725
  * CURL_FNMATCHFUNC_NOMATCH = curl.CURL_FNMATCHFUNC_NOMATCH
  * CURL_FNMATCHFUNC_FAIL = curl.CURL_FNMATCHFUNC_FAIL
  * CURL_SEEKFUNC_OK = curl.CURL_SEEKFUNC_OK             # <<<<<<<<<<<<<<
  * CURL_SEEKFUNC_FAIL = curl.CURL_SEEKFUNC_FAIL
  * CURL_SEEKFUNC_CANTSEEK = curl.CURL_SEEKFUNC_CANTSEEK
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SEEKFUNC_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 724, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SEEKFUNC_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 725, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SEEKFUNC_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 724, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SEEKFUNC_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 725, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":725
+  /* "cycurl/consts.pxi":726
  * CURL_FNMATCHFUNC_FAIL = curl.CURL_FNMATCHFUNC_FAIL
  * CURL_SEEKFUNC_OK = curl.CURL_SEEKFUNC_OK
  * CURL_SEEKFUNC_FAIL = curl.CURL_SEEKFUNC_FAIL             # <<<<<<<<<<<<<<
  * CURL_SEEKFUNC_CANTSEEK = curl.CURL_SEEKFUNC_CANTSEEK
  * #CURLMSG_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SEEKFUNC_FAIL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 725, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SEEKFUNC_FAIL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 726, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SEEKFUNC_FAIL, __pyx_t_4) < (0)) __PYX_ERR(5, 725, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SEEKFUNC_FAIL, __pyx_t_4) < (0)) __PYX_ERR(5, 726, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":726
+  /* "cycurl/consts.pxi":727
  * CURL_SEEKFUNC_OK = curl.CURL_SEEKFUNC_OK
  * CURL_SEEKFUNC_FAIL = curl.CURL_SEEKFUNC_FAIL
  * CURL_SEEKFUNC_CANTSEEK = curl.CURL_SEEKFUNC_CANTSEEK             # <<<<<<<<<<<<<<
  * #CURLMSG_
  * CURLMSG_NONE = curl.CURLMSG_NONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SEEKFUNC_CANTSEEK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 726, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_SEEKFUNC_CANTSEEK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 727, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SEEKFUNC_CANTSEEK, __pyx_t_4) < (0)) __PYX_ERR(5, 726, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_SEEKFUNC_CANTSEEK, __pyx_t_4) < (0)) __PYX_ERR(5, 727, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":728
+  /* "cycurl/consts.pxi":729
  * CURL_SEEKFUNC_CANTSEEK = curl.CURL_SEEKFUNC_CANTSEEK
  * #CURLMSG_
  * CURLMSG_NONE = curl.CURLMSG_NONE             # <<<<<<<<<<<<<<
  * CURLMSG_DONE = curl.CURLMSG_DONE
  * CURLMSG_LAST = curl.CURLMSG_LAST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMSG_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 728, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMSG_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 729, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMSG_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 728, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMSG_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 729, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":729
+  /* "cycurl/consts.pxi":730
  * #CURLMSG_
  * CURLMSG_NONE = curl.CURLMSG_NONE
  * CURLMSG_DONE = curl.CURLMSG_DONE             # <<<<<<<<<<<<<<
  * CURLMSG_LAST = curl.CURLMSG_LAST
  * #CURL_IPRESOLVE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMSG_DONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 729, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMSG_DONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 730, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMSG_DONE, __pyx_t_4) < (0)) __PYX_ERR(5, 729, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMSG_DONE, __pyx_t_4) < (0)) __PYX_ERR(5, 730, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":730
+  /* "cycurl/consts.pxi":731
  * CURLMSG_NONE = curl.CURLMSG_NONE
  * CURLMSG_DONE = curl.CURLMSG_DONE
  * CURLMSG_LAST = curl.CURLMSG_LAST             # <<<<<<<<<<<<<<
  * #CURL_IPRESOLVE
  * CURL_IPRESOLVE_WHATEVER = curl.CURL_IPRESOLVE_WHATEVER
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMSG_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 730, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLMSG_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 731, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMSG_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 730, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLMSG_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 731, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":732
+  /* "cycurl/consts.pxi":733
  * CURLMSG_LAST = curl.CURLMSG_LAST
  * #CURL_IPRESOLVE
  * CURL_IPRESOLVE_WHATEVER = curl.CURL_IPRESOLVE_WHATEVER             # <<<<<<<<<<<<<<
  * CURL_IPRESOLVE_V4 = curl.CURL_IPRESOLVE_V4
  * CURL_IPRESOLVE_V6 = curl.CURL_IPRESOLVE_V6
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_IPRESOLVE_WHATEVER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 732, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_IPRESOLVE_WHATEVER); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 733, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_IPRESOLVE_WHATEVER, __pyx_t_4) < (0)) __PYX_ERR(5, 732, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_IPRESOLVE_WHATEVER, __pyx_t_4) < (0)) __PYX_ERR(5, 733, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":733
+  /* "cycurl/consts.pxi":734
  * #CURL_IPRESOLVE
  * CURL_IPRESOLVE_WHATEVER = curl.CURL_IPRESOLVE_WHATEVER
  * CURL_IPRESOLVE_V4 = curl.CURL_IPRESOLVE_V4             # <<<<<<<<<<<<<<
  * CURL_IPRESOLVE_V6 = curl.CURL_IPRESOLVE_V6
  * #CURLPIPE_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_IPRESOLVE_V4); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 733, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_IPRESOLVE_V4); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 734, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_IPRESOLVE_V4, __pyx_t_4) < (0)) __PYX_ERR(5, 733, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_IPRESOLVE_V4, __pyx_t_4) < (0)) __PYX_ERR(5, 734, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":734
+  /* "cycurl/consts.pxi":735
  * CURL_IPRESOLVE_WHATEVER = curl.CURL_IPRESOLVE_WHATEVER
  * CURL_IPRESOLVE_V4 = curl.CURL_IPRESOLVE_V4
  * CURL_IPRESOLVE_V6 = curl.CURL_IPRESOLVE_V6             # <<<<<<<<<<<<<<
  * #CURLPIPE_
  * CURLPIPE_NOTHING = curl.CURLPIPE_NOTHING
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_IPRESOLVE_V6); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 734, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_IPRESOLVE_V6); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 735, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_IPRESOLVE_V6, __pyx_t_4) < (0)) __PYX_ERR(5, 734, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_IPRESOLVE_V6, __pyx_t_4) < (0)) __PYX_ERR(5, 735, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":736
+  /* "cycurl/consts.pxi":737
  * CURL_IPRESOLVE_V6 = curl.CURL_IPRESOLVE_V6
  * #CURLPIPE_
  * CURLPIPE_NOTHING = curl.CURLPIPE_NOTHING             # <<<<<<<<<<<<<<
  * CURLPIPE_HTTP1 = curl.CURLPIPE_HTTP1
  * CURLPIPE_MULTIPLEX = curl.CURLPIPE_MULTIPLEX
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPIPE_NOTHING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 736, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPIPE_NOTHING); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 737, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPIPE_NOTHING, __pyx_t_4) < (0)) __PYX_ERR(5, 736, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPIPE_NOTHING, __pyx_t_4) < (0)) __PYX_ERR(5, 737, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":737
+  /* "cycurl/consts.pxi":738
  * #CURLPIPE_
  * CURLPIPE_NOTHING = curl.CURLPIPE_NOTHING
  * CURLPIPE_HTTP1 = curl.CURLPIPE_HTTP1             # <<<<<<<<<<<<<<
  * CURLPIPE_MULTIPLEX = curl.CURLPIPE_MULTIPLEX
  * #CURLFOLLOW_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPIPE_HTTP1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 737, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPIPE_HTTP1); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 738, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPIPE_HTTP1, __pyx_t_4) < (0)) __PYX_ERR(5, 737, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPIPE_HTTP1, __pyx_t_4) < (0)) __PYX_ERR(5, 738, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":738
+  /* "cycurl/consts.pxi":739
  * CURLPIPE_NOTHING = curl.CURLPIPE_NOTHING
  * CURLPIPE_HTTP1 = curl.CURLPIPE_HTTP1
  * CURLPIPE_MULTIPLEX = curl.CURLPIPE_MULTIPLEX             # <<<<<<<<<<<<<<
  * #CURLFOLLOW_
  * CURLFOLLOW_ALL = curl.CURLFOLLOW_ALL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPIPE_MULTIPLEX); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 738, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPIPE_MULTIPLEX); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 739, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPIPE_MULTIPLEX, __pyx_t_4) < (0)) __PYX_ERR(5, 738, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPIPE_MULTIPLEX, __pyx_t_4) < (0)) __PYX_ERR(5, 739, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":740
+  /* "cycurl/consts.pxi":741
  * CURLPIPE_MULTIPLEX = curl.CURLPIPE_MULTIPLEX
  * #CURLFOLLOW_
  * CURLFOLLOW_ALL = curl.CURLFOLLOW_ALL             # <<<<<<<<<<<<<<
  * CURLFOLLOW_OBEYCODE = curl.CURLFOLLOW_OBEYCODE
  * CURLFOLLOW_FIRSTONLY = curl.CURLFOLLOW_FIRSTONLY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLFOLLOW_ALL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 740, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLFOLLOW_ALL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 741, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLFOLLOW_ALL, __pyx_t_4) < (0)) __PYX_ERR(5, 740, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLFOLLOW_ALL, __pyx_t_4) < (0)) __PYX_ERR(5, 741, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":741
+  /* "cycurl/consts.pxi":742
  * #CURLFOLLOW_
  * CURLFOLLOW_ALL = curl.CURLFOLLOW_ALL
  * CURLFOLLOW_OBEYCODE = curl.CURLFOLLOW_OBEYCODE             # <<<<<<<<<<<<<<
  * CURLFOLLOW_FIRSTONLY = curl.CURLFOLLOW_FIRSTONLY
  * CURLFOLLOW_SAFE = curl.CURLFOLLOW_SAFE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLFOLLOW_OBEYCODE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 741, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLFOLLOW_OBEYCODE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 742, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLFOLLOW_OBEYCODE, __pyx_t_4) < (0)) __PYX_ERR(5, 741, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLFOLLOW_OBEYCODE, __pyx_t_4) < (0)) __PYX_ERR(5, 742, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":742
+  /* "cycurl/consts.pxi":743
  * CURLFOLLOW_ALL = curl.CURLFOLLOW_ALL
  * CURLFOLLOW_OBEYCODE = curl.CURLFOLLOW_OBEYCODE
  * CURLFOLLOW_FIRSTONLY = curl.CURLFOLLOW_FIRSTONLY             # <<<<<<<<<<<<<<
  * CURLFOLLOW_SAFE = curl.CURLFOLLOW_SAFE
  * #CURLPAUSE_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLFOLLOW_FIRSTONLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 742, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLFOLLOW_FIRSTONLY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 743, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLFOLLOW_FIRSTONLY, __pyx_t_4) < (0)) __PYX_ERR(5, 742, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLFOLLOW_FIRSTONLY, __pyx_t_4) < (0)) __PYX_ERR(5, 743, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":743
+  /* "cycurl/consts.pxi":744
  * CURLFOLLOW_OBEYCODE = curl.CURLFOLLOW_OBEYCODE
  * CURLFOLLOW_FIRSTONLY = curl.CURLFOLLOW_FIRSTONLY
  * CURLFOLLOW_SAFE = curl.CURLFOLLOW_SAFE             # <<<<<<<<<<<<<<
  * #CURLPAUSE_
  * CURLPAUSE_RECV = curl.CURLPAUSE_RECV
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLFOLLOW_SAFE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 743, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLFOLLOW_SAFE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 744, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLFOLLOW_SAFE, __pyx_t_4) < (0)) __PYX_ERR(5, 743, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLFOLLOW_SAFE, __pyx_t_4) < (0)) __PYX_ERR(5, 744, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":745
+  /* "cycurl/consts.pxi":746
  * CURLFOLLOW_SAFE = curl.CURLFOLLOW_SAFE
  * #CURLPAUSE_
  * CURLPAUSE_RECV = curl.CURLPAUSE_RECV             # <<<<<<<<<<<<<<
  * CURLPAUSE_RECV_CONT = curl.CURLPAUSE_RECV_CONT
  * CURLPAUSE_SEND = curl.CURLPAUSE_SEND
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_RECV); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 745, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_RECV); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 746, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_RECV, __pyx_t_4) < (0)) __PYX_ERR(5, 745, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_RECV, __pyx_t_4) < (0)) __PYX_ERR(5, 746, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":746
+  /* "cycurl/consts.pxi":747
  * #CURLPAUSE_
  * CURLPAUSE_RECV = curl.CURLPAUSE_RECV
  * CURLPAUSE_RECV_CONT = curl.CURLPAUSE_RECV_CONT             # <<<<<<<<<<<<<<
  * CURLPAUSE_SEND = curl.CURLPAUSE_SEND
  * CURLPAUSE_SEND_CONT = curl.CURLPAUSE_SEND_CONT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_RECV_CONT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 746, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_RECV_CONT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 747, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_RECV_CONT, __pyx_t_4) < (0)) __PYX_ERR(5, 746, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_RECV_CONT, __pyx_t_4) < (0)) __PYX_ERR(5, 747, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":747
+  /* "cycurl/consts.pxi":748
  * CURLPAUSE_RECV = curl.CURLPAUSE_RECV
  * CURLPAUSE_RECV_CONT = curl.CURLPAUSE_RECV_CONT
  * CURLPAUSE_SEND = curl.CURLPAUSE_SEND             # <<<<<<<<<<<<<<
  * CURLPAUSE_SEND_CONT = curl.CURLPAUSE_SEND_CONT
  * CURLPAUSE_ALL = curl.CURLPAUSE_ALL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_SEND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 747, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_SEND); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 748, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_SEND, __pyx_t_4) < (0)) __PYX_ERR(5, 747, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_SEND, __pyx_t_4) < (0)) __PYX_ERR(5, 748, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":748
+  /* "cycurl/consts.pxi":749
  * CURLPAUSE_RECV_CONT = curl.CURLPAUSE_RECV_CONT
  * CURLPAUSE_SEND = curl.CURLPAUSE_SEND
  * CURLPAUSE_SEND_CONT = curl.CURLPAUSE_SEND_CONT             # <<<<<<<<<<<<<<
  * CURLPAUSE_ALL = curl.CURLPAUSE_ALL
  * CURLPAUSE_CONT = curl.CURLPAUSE_CONT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_SEND_CONT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 748, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_SEND_CONT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 749, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_SEND_CONT, __pyx_t_4) < (0)) __PYX_ERR(5, 748, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_SEND_CONT, __pyx_t_4) < (0)) __PYX_ERR(5, 749, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":749
+  /* "cycurl/consts.pxi":750
  * CURLPAUSE_SEND = curl.CURLPAUSE_SEND
  * CURLPAUSE_SEND_CONT = curl.CURLPAUSE_SEND_CONT
  * CURLPAUSE_ALL = curl.CURLPAUSE_ALL             # <<<<<<<<<<<<<<
  * CURLPAUSE_CONT = curl.CURLPAUSE_CONT
  * #CURLSHOPT_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_ALL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 749, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_ALL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 750, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_ALL, __pyx_t_4) < (0)) __PYX_ERR(5, 749, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_ALL, __pyx_t_4) < (0)) __PYX_ERR(5, 750, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":750
+  /* "cycurl/consts.pxi":751
  * CURLPAUSE_SEND_CONT = curl.CURLPAUSE_SEND_CONT
  * CURLPAUSE_ALL = curl.CURLPAUSE_ALL
  * CURLPAUSE_CONT = curl.CURLPAUSE_CONT             # <<<<<<<<<<<<<<
  * #CURLSHOPT_
  * CURLSHOPT_NONE = curl.CURLSHOPT_NONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_CONT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 750, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPAUSE_CONT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 751, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_CONT, __pyx_t_4) < (0)) __PYX_ERR(5, 750, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPAUSE_CONT, __pyx_t_4) < (0)) __PYX_ERR(5, 751, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":752
+  /* "cycurl/consts.pxi":753
  * CURLPAUSE_CONT = curl.CURLPAUSE_CONT
  * #CURLSHOPT_
  * CURLSHOPT_NONE = curl.CURLSHOPT_NONE             # <<<<<<<<<<<<<<
  * CURLSHOPT_SHARE = curl.CURLSHOPT_SHARE
  * CURLSHOPT_UNSHARE = curl.CURLSHOPT_UNSHARE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 752, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 753, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 752, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 753, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":753
+  /* "cycurl/consts.pxi":754
  * #CURLSHOPT_
  * CURLSHOPT_NONE = curl.CURLSHOPT_NONE
  * CURLSHOPT_SHARE = curl.CURLSHOPT_SHARE             # <<<<<<<<<<<<<<
  * CURLSHOPT_UNSHARE = curl.CURLSHOPT_UNSHARE
  * CURLSHOPT_LOCKFUNC = curl.CURLSHOPT_LOCKFUNC
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_SHARE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 753, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_SHARE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 754, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_SHARE, __pyx_t_4) < (0)) __PYX_ERR(5, 753, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_SHARE, __pyx_t_4) < (0)) __PYX_ERR(5, 754, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":754
+  /* "cycurl/consts.pxi":755
  * CURLSHOPT_NONE = curl.CURLSHOPT_NONE
  * CURLSHOPT_SHARE = curl.CURLSHOPT_SHARE
  * CURLSHOPT_UNSHARE = curl.CURLSHOPT_UNSHARE             # <<<<<<<<<<<<<<
  * CURLSHOPT_LOCKFUNC = curl.CURLSHOPT_LOCKFUNC
  * CURLSHOPT_UNLOCKFUNC = curl.CURLSHOPT_UNLOCKFUNC
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_UNSHARE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 754, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_UNSHARE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 755, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_UNSHARE, __pyx_t_4) < (0)) __PYX_ERR(5, 754, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_UNSHARE, __pyx_t_4) < (0)) __PYX_ERR(5, 755, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":755
+  /* "cycurl/consts.pxi":756
  * CURLSHOPT_SHARE = curl.CURLSHOPT_SHARE
  * CURLSHOPT_UNSHARE = curl.CURLSHOPT_UNSHARE
  * CURLSHOPT_LOCKFUNC = curl.CURLSHOPT_LOCKFUNC             # <<<<<<<<<<<<<<
  * CURLSHOPT_UNLOCKFUNC = curl.CURLSHOPT_UNLOCKFUNC
  * CURLSHOPT_USERDATA = curl.CURLSHOPT_USERDATA
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_LOCKFUNC); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 755, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_LOCKFUNC); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 756, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_LOCKFUNC, __pyx_t_4) < (0)) __PYX_ERR(5, 755, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_LOCKFUNC, __pyx_t_4) < (0)) __PYX_ERR(5, 756, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":756
+  /* "cycurl/consts.pxi":757
  * CURLSHOPT_UNSHARE = curl.CURLSHOPT_UNSHARE
  * CURLSHOPT_LOCKFUNC = curl.CURLSHOPT_LOCKFUNC
  * CURLSHOPT_UNLOCKFUNC = curl.CURLSHOPT_UNLOCKFUNC             # <<<<<<<<<<<<<<
  * CURLSHOPT_USERDATA = curl.CURLSHOPT_USERDATA
  * CURLSHOPT_LAST = curl.CURLSHOPT_LAST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_UNLOCKFUNC); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 756, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_UNLOCKFUNC); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 757, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_UNLOCKFUNC, __pyx_t_4) < (0)) __PYX_ERR(5, 756, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_UNLOCKFUNC, __pyx_t_4) < (0)) __PYX_ERR(5, 757, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":757
+  /* "cycurl/consts.pxi":758
  * CURLSHOPT_LOCKFUNC = curl.CURLSHOPT_LOCKFUNC
  * CURLSHOPT_UNLOCKFUNC = curl.CURLSHOPT_UNLOCKFUNC
  * CURLSHOPT_USERDATA = curl.CURLSHOPT_USERDATA             # <<<<<<<<<<<<<<
  * CURLSHOPT_LAST = curl.CURLSHOPT_LAST
  * #CURL_LOCK_DATA_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_USERDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 757, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_USERDATA); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 758, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_USERDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 757, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_USERDATA, __pyx_t_4) < (0)) __PYX_ERR(5, 758, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":758
+  /* "cycurl/consts.pxi":759
  * CURLSHOPT_UNLOCKFUNC = curl.CURLSHOPT_UNLOCKFUNC
  * CURLSHOPT_USERDATA = curl.CURLSHOPT_USERDATA
  * CURLSHOPT_LAST = curl.CURLSHOPT_LAST             # <<<<<<<<<<<<<<
  * #CURL_LOCK_DATA_
  * CURL_LOCK_DATA_NONE = curl.CURL_LOCK_DATA_NONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 758, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHOPT_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 759, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 758, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHOPT_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 759, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":760
+  /* "cycurl/consts.pxi":761
  * CURLSHOPT_LAST = curl.CURLSHOPT_LAST
  * #CURL_LOCK_DATA_
  * CURL_LOCK_DATA_NONE = curl.CURL_LOCK_DATA_NONE             # <<<<<<<<<<<<<<
  * CURL_LOCK_DATA_SHARE = curl.CURL_LOCK_DATA_SHARE
  * CURL_LOCK_DATA_COOKIE = curl.CURL_LOCK_DATA_COOKIE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 760, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 761, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 760, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 761, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":761
+  /* "cycurl/consts.pxi":762
  * #CURL_LOCK_DATA_
  * CURL_LOCK_DATA_NONE = curl.CURL_LOCK_DATA_NONE
  * CURL_LOCK_DATA_SHARE = curl.CURL_LOCK_DATA_SHARE             # <<<<<<<<<<<<<<
  * CURL_LOCK_DATA_COOKIE = curl.CURL_LOCK_DATA_COOKIE
  * CURL_LOCK_DATA_DNS = curl.CURL_LOCK_DATA_DNS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_SHARE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 761, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_SHARE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 762, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_SHARE, __pyx_t_4) < (0)) __PYX_ERR(5, 761, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_SHARE, __pyx_t_4) < (0)) __PYX_ERR(5, 762, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":762
+  /* "cycurl/consts.pxi":763
  * CURL_LOCK_DATA_NONE = curl.CURL_LOCK_DATA_NONE
  * CURL_LOCK_DATA_SHARE = curl.CURL_LOCK_DATA_SHARE
  * CURL_LOCK_DATA_COOKIE = curl.CURL_LOCK_DATA_COOKIE             # <<<<<<<<<<<<<<
  * CURL_LOCK_DATA_DNS = curl.CURL_LOCK_DATA_DNS
  * CURL_LOCK_DATA_SSL_SESSION = curl.CURL_LOCK_DATA_SSL_SESSION
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_COOKIE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 762, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_COOKIE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 763, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_COOKIE, __pyx_t_4) < (0)) __PYX_ERR(5, 762, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_COOKIE, __pyx_t_4) < (0)) __PYX_ERR(5, 763, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":763
+  /* "cycurl/consts.pxi":764
  * CURL_LOCK_DATA_SHARE = curl.CURL_LOCK_DATA_SHARE
  * CURL_LOCK_DATA_COOKIE = curl.CURL_LOCK_DATA_COOKIE
  * CURL_LOCK_DATA_DNS = curl.CURL_LOCK_DATA_DNS             # <<<<<<<<<<<<<<
  * CURL_LOCK_DATA_SSL_SESSION = curl.CURL_LOCK_DATA_SSL_SESSION
  * CURL_LOCK_DATA_CONNECT = curl.CURL_LOCK_DATA_CONNECT
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_DNS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 763, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_DNS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 764, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_DNS, __pyx_t_4) < (0)) __PYX_ERR(5, 763, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_DNS, __pyx_t_4) < (0)) __PYX_ERR(5, 764, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":764
+  /* "cycurl/consts.pxi":765
  * CURL_LOCK_DATA_COOKIE = curl.CURL_LOCK_DATA_COOKIE
  * CURL_LOCK_DATA_DNS = curl.CURL_LOCK_DATA_DNS
  * CURL_LOCK_DATA_SSL_SESSION = curl.CURL_LOCK_DATA_SSL_SESSION             # <<<<<<<<<<<<<<
  * CURL_LOCK_DATA_CONNECT = curl.CURL_LOCK_DATA_CONNECT
  * CURL_LOCK_DATA_PSL = curl.CURL_LOCK_DATA_PSL
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_SSL_SESSION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 764, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_SSL_SESSION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 765, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_SSL_SESSION, __pyx_t_4) < (0)) __PYX_ERR(5, 764, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_SSL_SESSION, __pyx_t_4) < (0)) __PYX_ERR(5, 765, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":765
+  /* "cycurl/consts.pxi":766
  * CURL_LOCK_DATA_DNS = curl.CURL_LOCK_DATA_DNS
  * CURL_LOCK_DATA_SSL_SESSION = curl.CURL_LOCK_DATA_SSL_SESSION
  * CURL_LOCK_DATA_CONNECT = curl.CURL_LOCK_DATA_CONNECT             # <<<<<<<<<<<<<<
  * CURL_LOCK_DATA_PSL = curl.CURL_LOCK_DATA_PSL
  * CURL_LOCK_DATA_HSTS = curl.CURL_LOCK_DATA_HSTS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_CONNECT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 765, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_CONNECT); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 766, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_CONNECT, __pyx_t_4) < (0)) __PYX_ERR(5, 765, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_CONNECT, __pyx_t_4) < (0)) __PYX_ERR(5, 766, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":766
+  /* "cycurl/consts.pxi":767
  * CURL_LOCK_DATA_SSL_SESSION = curl.CURL_LOCK_DATA_SSL_SESSION
  * CURL_LOCK_DATA_CONNECT = curl.CURL_LOCK_DATA_CONNECT
  * CURL_LOCK_DATA_PSL = curl.CURL_LOCK_DATA_PSL             # <<<<<<<<<<<<<<
  * CURL_LOCK_DATA_HSTS = curl.CURL_LOCK_DATA_HSTS
  * CURL_LOCK_DATA_LAST = curl.CURL_LOCK_DATA_LAST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_PSL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 766, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_PSL); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 767, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_PSL, __pyx_t_4) < (0)) __PYX_ERR(5, 766, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_PSL, __pyx_t_4) < (0)) __PYX_ERR(5, 767, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":767
+  /* "cycurl/consts.pxi":768
  * CURL_LOCK_DATA_CONNECT = curl.CURL_LOCK_DATA_CONNECT
  * CURL_LOCK_DATA_PSL = curl.CURL_LOCK_DATA_PSL
  * CURL_LOCK_DATA_HSTS = curl.CURL_LOCK_DATA_HSTS             # <<<<<<<<<<<<<<
  * CURL_LOCK_DATA_LAST = curl.CURL_LOCK_DATA_LAST
  * #CURL_LOCK_ACCESS_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_HSTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 767, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_HSTS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 768, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_HSTS, __pyx_t_4) < (0)) __PYX_ERR(5, 767, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_HSTS, __pyx_t_4) < (0)) __PYX_ERR(5, 768, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":768
+  /* "cycurl/consts.pxi":769
  * CURL_LOCK_DATA_PSL = curl.CURL_LOCK_DATA_PSL
  * CURL_LOCK_DATA_HSTS = curl.CURL_LOCK_DATA_HSTS
  * CURL_LOCK_DATA_LAST = curl.CURL_LOCK_DATA_LAST             # <<<<<<<<<<<<<<
  * #CURL_LOCK_ACCESS_
  * CURL_LOCK_ACCESS_NONE = curl.CURL_LOCK_ACCESS_NONE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 768, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_DATA_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 769, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 768, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_DATA_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 769, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":770
+  /* "cycurl/consts.pxi":771
  * CURL_LOCK_DATA_LAST = curl.CURL_LOCK_DATA_LAST
  * #CURL_LOCK_ACCESS_
  * CURL_LOCK_ACCESS_NONE = curl.CURL_LOCK_ACCESS_NONE             # <<<<<<<<<<<<<<
  * CURL_LOCK_ACCESS_SHARED = curl.CURL_LOCK_ACCESS_SHARED
  * CURL_LOCK_ACCESS_SINGLE = curl.CURL_LOCK_ACCESS_SINGLE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_ACCESS_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 770, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_ACCESS_NONE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 771, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_ACCESS_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 770, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_ACCESS_NONE, __pyx_t_4) < (0)) __PYX_ERR(5, 771, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":771
+  /* "cycurl/consts.pxi":772
  * #CURL_LOCK_ACCESS_
  * CURL_LOCK_ACCESS_NONE = curl.CURL_LOCK_ACCESS_NONE
  * CURL_LOCK_ACCESS_SHARED = curl.CURL_LOCK_ACCESS_SHARED             # <<<<<<<<<<<<<<
  * CURL_LOCK_ACCESS_SINGLE = curl.CURL_LOCK_ACCESS_SINGLE
  * CURL_LOCK_ACCESS_LAST = curl.CURL_LOCK_ACCESS_LAST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_ACCESS_SHARED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 771, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_ACCESS_SHARED); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 772, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_ACCESS_SHARED, __pyx_t_4) < (0)) __PYX_ERR(5, 771, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_ACCESS_SHARED, __pyx_t_4) < (0)) __PYX_ERR(5, 772, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":772
+  /* "cycurl/consts.pxi":773
  * CURL_LOCK_ACCESS_NONE = curl.CURL_LOCK_ACCESS_NONE
  * CURL_LOCK_ACCESS_SHARED = curl.CURL_LOCK_ACCESS_SHARED
  * CURL_LOCK_ACCESS_SINGLE = curl.CURL_LOCK_ACCESS_SINGLE             # <<<<<<<<<<<<<<
  * CURL_LOCK_ACCESS_LAST = curl.CURL_LOCK_ACCESS_LAST
  * #CURLSHE_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_ACCESS_SINGLE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 772, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_ACCESS_SINGLE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 773, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_ACCESS_SINGLE, __pyx_t_4) < (0)) __PYX_ERR(5, 772, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_ACCESS_SINGLE, __pyx_t_4) < (0)) __PYX_ERR(5, 773, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":773
+  /* "cycurl/consts.pxi":774
  * CURL_LOCK_ACCESS_SHARED = curl.CURL_LOCK_ACCESS_SHARED
  * CURL_LOCK_ACCESS_SINGLE = curl.CURL_LOCK_ACCESS_SINGLE
  * CURL_LOCK_ACCESS_LAST = curl.CURL_LOCK_ACCESS_LAST             # <<<<<<<<<<<<<<
  * #CURLSHE_
  * CURLSHE_OK = curl.CURLSHE_OK
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_ACCESS_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 773, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_LOCK_ACCESS_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 774, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_ACCESS_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 773, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_LOCK_ACCESS_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 774, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":775
+  /* "cycurl/consts.pxi":776
  * CURL_LOCK_ACCESS_LAST = curl.CURL_LOCK_ACCESS_LAST
  * #CURLSHE_
  * CURLSHE_OK = curl.CURLSHE_OK             # <<<<<<<<<<<<<<
  * CURLSHE_BAD_OPTION = curl.CURLSHE_BAD_OPTION
  * CURLSHE_IN_USE = curl.CURLSHE_IN_USE
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 775, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_OK); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 776, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 775, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_OK, __pyx_t_4) < (0)) __PYX_ERR(5, 776, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":776
+  /* "cycurl/consts.pxi":777
  * #CURLSHE_
  * CURLSHE_OK = curl.CURLSHE_OK
  * CURLSHE_BAD_OPTION = curl.CURLSHE_BAD_OPTION             # <<<<<<<<<<<<<<
  * CURLSHE_IN_USE = curl.CURLSHE_IN_USE
  * CURLSHE_INVALID = curl.CURLSHE_INVALID
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_BAD_OPTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 776, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_BAD_OPTION); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 777, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_BAD_OPTION, __pyx_t_4) < (0)) __PYX_ERR(5, 776, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_BAD_OPTION, __pyx_t_4) < (0)) __PYX_ERR(5, 777, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":777
+  /* "cycurl/consts.pxi":778
  * CURLSHE_OK = curl.CURLSHE_OK
  * CURLSHE_BAD_OPTION = curl.CURLSHE_BAD_OPTION
  * CURLSHE_IN_USE = curl.CURLSHE_IN_USE             # <<<<<<<<<<<<<<
  * CURLSHE_INVALID = curl.CURLSHE_INVALID
  * CURLSHE_NOMEM = curl.CURLSHE_NOMEM
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_IN_USE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 777, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_IN_USE); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 778, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_IN_USE, __pyx_t_4) < (0)) __PYX_ERR(5, 777, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_IN_USE, __pyx_t_4) < (0)) __PYX_ERR(5, 778, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":778
+  /* "cycurl/consts.pxi":779
  * CURLSHE_BAD_OPTION = curl.CURLSHE_BAD_OPTION
  * CURLSHE_IN_USE = curl.CURLSHE_IN_USE
  * CURLSHE_INVALID = curl.CURLSHE_INVALID             # <<<<<<<<<<<<<<
  * CURLSHE_NOMEM = curl.CURLSHE_NOMEM
  * CURLSHE_NOT_BUILT_IN = curl.CURLSHE_NOT_BUILT_IN
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_INVALID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 778, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_INVALID); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 779, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_INVALID, __pyx_t_4) < (0)) __PYX_ERR(5, 778, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_INVALID, __pyx_t_4) < (0)) __PYX_ERR(5, 779, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":779
+  /* "cycurl/consts.pxi":780
  * CURLSHE_IN_USE = curl.CURLSHE_IN_USE
  * CURLSHE_INVALID = curl.CURLSHE_INVALID
  * CURLSHE_NOMEM = curl.CURLSHE_NOMEM             # <<<<<<<<<<<<<<
  * CURLSHE_NOT_BUILT_IN = curl.CURLSHE_NOT_BUILT_IN
  * CURLSHE_LAST = curl.CURLSHE_LAST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_NOMEM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 779, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_NOMEM); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 780, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_NOMEM, __pyx_t_4) < (0)) __PYX_ERR(5, 779, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_NOMEM, __pyx_t_4) < (0)) __PYX_ERR(5, 780, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":780
+  /* "cycurl/consts.pxi":781
  * CURLSHE_INVALID = curl.CURLSHE_INVALID
  * CURLSHE_NOMEM = curl.CURLSHE_NOMEM
  * CURLSHE_NOT_BUILT_IN = curl.CURLSHE_NOT_BUILT_IN             # <<<<<<<<<<<<<<
  * CURLSHE_LAST = curl.CURLSHE_LAST
  * #CURLPROXY_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_NOT_BUILT_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 780, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_NOT_BUILT_IN); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 781, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_NOT_BUILT_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 780, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_NOT_BUILT_IN, __pyx_t_4) < (0)) __PYX_ERR(5, 781, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":781
+  /* "cycurl/consts.pxi":782
  * CURLSHE_NOMEM = curl.CURLSHE_NOMEM
  * CURLSHE_NOT_BUILT_IN = curl.CURLSHE_NOT_BUILT_IN
  * CURLSHE_LAST = curl.CURLSHE_LAST             # <<<<<<<<<<<<<<
  * #CURLPROXY_
  * CURLPROXY_LAST = curl.CURLPROXY_LAST
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 781, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLSHE_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 782, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 781, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLSHE_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 782, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":783
+  /* "cycurl/consts.pxi":784
  * CURLSHE_LAST = curl.CURLSHE_LAST
  * #CURLPROXY_
  * CURLPROXY_LAST = curl.CURLPROXY_LAST             # <<<<<<<<<<<<<<
  * CURLPROXY_HTTP = curl.CURLPROXY_HTTP
  * CURLPROXY_HTTP_1_0 = curl.CURLPROXY_HTTP_1_0
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 783, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_LAST); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 784, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 783, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_LAST, __pyx_t_4) < (0)) __PYX_ERR(5, 784, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":784
+  /* "cycurl/consts.pxi":785
  * #CURLPROXY_
  * CURLPROXY_LAST = curl.CURLPROXY_LAST
  * CURLPROXY_HTTP = curl.CURLPROXY_HTTP             # <<<<<<<<<<<<<<
  * CURLPROXY_HTTP_1_0 = curl.CURLPROXY_HTTP_1_0
  * CURLPROXY_HTTPS = curl.CURLPROXY_HTTPS
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTP); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 784, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTP); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 785, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTP, __pyx_t_4) < (0)) __PYX_ERR(5, 784, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTP, __pyx_t_4) < (0)) __PYX_ERR(5, 785, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":785
+  /* "cycurl/consts.pxi":786
  * CURLPROXY_LAST = curl.CURLPROXY_LAST
  * CURLPROXY_HTTP = curl.CURLPROXY_HTTP
  * CURLPROXY_HTTP_1_0 = curl.CURLPROXY_HTTP_1_0             # <<<<<<<<<<<<<<
  * CURLPROXY_HTTPS = curl.CURLPROXY_HTTPS
  * CURLPROXY_HTTPS2 = curl.CURLPROXY_HTTPS2
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTP_1_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 785, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTP_1_0); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 786, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTP_1_0, __pyx_t_4) < (0)) __PYX_ERR(5, 785, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTP_1_0, __pyx_t_4) < (0)) __PYX_ERR(5, 786, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":786
+  /* "cycurl/consts.pxi":787
  * CURLPROXY_HTTP = curl.CURLPROXY_HTTP
  * CURLPROXY_HTTP_1_0 = curl.CURLPROXY_HTTP_1_0
  * CURLPROXY_HTTPS = curl.CURLPROXY_HTTPS             # <<<<<<<<<<<<<<
  * CURLPROXY_HTTPS2 = curl.CURLPROXY_HTTPS2
  * CURLPROXY_SOCKS4 = curl.CURLPROXY_SOCKS4
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTPS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 786, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTPS); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 787, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTPS, __pyx_t_4) < (0)) __PYX_ERR(5, 786, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTPS, __pyx_t_4) < (0)) __PYX_ERR(5, 787, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":787
+  /* "cycurl/consts.pxi":788
  * CURLPROXY_HTTP_1_0 = curl.CURLPROXY_HTTP_1_0
  * CURLPROXY_HTTPS = curl.CURLPROXY_HTTPS
  * CURLPROXY_HTTPS2 = curl.CURLPROXY_HTTPS2             # <<<<<<<<<<<<<<
  * CURLPROXY_SOCKS4 = curl.CURLPROXY_SOCKS4
  * CURLPROXY_SOCKS5 = curl.CURLPROXY_SOCKS5
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTPS2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 787, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTPS2); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 788, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTPS2, __pyx_t_4) < (0)) __PYX_ERR(5, 787, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTPS2, __pyx_t_4) < (0)) __PYX_ERR(5, 788, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":788
+  /* "cycurl/consts.pxi":789
  * CURLPROXY_HTTPS = curl.CURLPROXY_HTTPS
  * CURLPROXY_HTTPS2 = curl.CURLPROXY_HTTPS2
  * CURLPROXY_SOCKS4 = curl.CURLPROXY_SOCKS4             # <<<<<<<<<<<<<<
  * CURLPROXY_SOCKS5 = curl.CURLPROXY_SOCKS5
  * CURLPROXY_SOCKS4A = curl.CURLPROXY_SOCKS4A
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_SOCKS4); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 788, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_SOCKS4); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 789, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_SOCKS4, __pyx_t_4) < (0)) __PYX_ERR(5, 788, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_SOCKS4, __pyx_t_4) < (0)) __PYX_ERR(5, 789, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":789
+  /* "cycurl/consts.pxi":790
  * CURLPROXY_HTTPS2 = curl.CURLPROXY_HTTPS2
  * CURLPROXY_SOCKS4 = curl.CURLPROXY_SOCKS4
  * CURLPROXY_SOCKS5 = curl.CURLPROXY_SOCKS5             # <<<<<<<<<<<<<<
  * CURLPROXY_SOCKS4A = curl.CURLPROXY_SOCKS4A
  * CURLPROXY_SOCKS5_HOSTNAME = curl.CURLPROXY_SOCKS5_HOSTNAME
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_SOCKS5); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 789, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_SOCKS5); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 790, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_SOCKS5, __pyx_t_4) < (0)) __PYX_ERR(5, 789, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_SOCKS5, __pyx_t_4) < (0)) __PYX_ERR(5, 790, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":790
+  /* "cycurl/consts.pxi":791
  * CURLPROXY_SOCKS4 = curl.CURLPROXY_SOCKS4
  * CURLPROXY_SOCKS5 = curl.CURLPROXY_SOCKS5
  * CURLPROXY_SOCKS4A = curl.CURLPROXY_SOCKS4A             # <<<<<<<<<<<<<<
  * CURLPROXY_SOCKS5_HOSTNAME = curl.CURLPROXY_SOCKS5_HOSTNAME
  * CURLPROXY_HTTPS3 = curl.CURLPROXY_HTTPS3
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_SOCKS4A); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 790, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_SOCKS4A); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 791, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_SOCKS4A, __pyx_t_4) < (0)) __PYX_ERR(5, 790, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_SOCKS4A, __pyx_t_4) < (0)) __PYX_ERR(5, 791, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":791
+  /* "cycurl/consts.pxi":792
  * CURLPROXY_SOCKS5 = curl.CURLPROXY_SOCKS5
  * CURLPROXY_SOCKS4A = curl.CURLPROXY_SOCKS4A
  * CURLPROXY_SOCKS5_HOSTNAME = curl.CURLPROXY_SOCKS5_HOSTNAME             # <<<<<<<<<<<<<<
  * CURLPROXY_HTTPS3 = curl.CURLPROXY_HTTPS3
  * #CURL_BLOB_
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_SOCKS5_HOSTNAME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 791, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_SOCKS5_HOSTNAME); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 792, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_SOCKS5_HOSTNAME, __pyx_t_4) < (0)) __PYX_ERR(5, 791, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_SOCKS5_HOSTNAME, __pyx_t_4) < (0)) __PYX_ERR(5, 792, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":792
+  /* "cycurl/consts.pxi":793
  * CURLPROXY_SOCKS4A = curl.CURLPROXY_SOCKS4A
  * CURLPROXY_SOCKS5_HOSTNAME = curl.CURLPROXY_SOCKS5_HOSTNAME
  * CURLPROXY_HTTPS3 = curl.CURLPROXY_HTTPS3             # <<<<<<<<<<<<<<
  * #CURL_BLOB_
  * CURL_BLOB_COPY = curl.CURL_BLOB_COPY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTPS3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 792, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURLPROXY_HTTPS3); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 793, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTPS3, __pyx_t_4) < (0)) __PYX_ERR(5, 792, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURLPROXY_HTTPS3, __pyx_t_4) < (0)) __PYX_ERR(5, 793, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":794
+  /* "cycurl/consts.pxi":795
  * CURLPROXY_HTTPS3 = curl.CURLPROXY_HTTPS3
  * #CURL_BLOB_
  * CURL_BLOB_COPY = curl.CURL_BLOB_COPY             # <<<<<<<<<<<<<<
  * CURL_BLOB_NOCOPY = curl.CURL_BLOB_NOCOPY
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_BLOB_COPY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 794, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_BLOB_COPY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 795, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_BLOB_COPY, __pyx_t_4) < (0)) __PYX_ERR(5, 794, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_BLOB_COPY, __pyx_t_4) < (0)) __PYX_ERR(5, 795, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "cycurl/consts.pxi":795
+  /* "cycurl/consts.pxi":796
  * #CURL_BLOB_
  * CURL_BLOB_COPY = curl.CURL_BLOB_COPY
  * CURL_BLOB_NOCOPY = curl.CURL_BLOB_NOCOPY             # <<<<<<<<<<<<<<
 */
-  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_BLOB_NOCOPY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 795, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_PyLong_From_int(CURL_BLOB_NOCOPY); if (unlikely(!__pyx_t_4)) __PYX_ERR(5, 796, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_BLOB_NOCOPY, __pyx_t_4) < (0)) __PYX_ERR(5, 795, __pyx_L1_error)
+  if (PyDict_SetItem(__pyx_mstate_global->__pyx_d, __pyx_mstate_global->__pyx_n_u_CURL_BLOB_NOCOPY, __pyx_t_4) < (0)) __PYX_ERR(5, 796, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
   /* "cycurl/utils.pxi":1
@@ -82107,47 +82120,47 @@ static int __Pyx_InitConstants(__pyx_mstatetype *__pyx_mstate) {
   int __pyx_clineno = 0;
   CYTHON_UNUSED_VAR(__pyx_mstate);
   {
-    const struct { const unsigned int length: 10; } str_length_index[] = {{0},{1},{260},{1},{2},{6},{19},{17},{9},{8},{2},{21},{15},{2},{1},{9},{10},{1},{75},{132},{3},{2},{1},{6},{5},{15},{23},{25},{32},{20},{22},{1},{6},{5},{1},{16},{17},{33},{19},{49},{37},{31},{40},{47},{44},{37},{48},{369},{10},{10},{30},{60},{26},{27},{18},{45},{33},{22},{8},{4},{179},{22},{23},{36},{16},{76},{675},{30},{8},{25},{12},{15},{28},{16},{16},{35},{7},{6},{2},{8},{9},{25},{50},{63},{61},{62},{10},{16},{7},{33},{30},{37},{6},{6},{8},{5},{17},{26},{43},{35},{37},{37},{32},{40},{40},{3},{9},{27},{29},{22},{24},{20},{15},{22},{23},{16},{23},{12},{16},{18},{14},{15},{15},{18},{15},{21},{16},{18},{13},{13},{16},{13},{25},{11},{22},{16},{23},{26},{25},{27},{26},{18},{17},{15},{21},{26},{27},{18},{17},{23},{28},{23},{24},{23},{29},{23},{23},{24},{26},{27},{27},{28},{26},{27},{26},{22},{21},{21},{21},{20},{33},{26},{26},{26},{28},{26},{21},{24},{17},{11},{18},{11},{20},{22},{21},{22},{25},{22},{22},{22},{24},{23},{18},{20},{18},{29},{14},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{8},{24},{25},{19},{18},{30},{11},{24},{17},{17},{16},{24},{16},{26},{22},{24},{27},{21},{24},{16},{22},{26},{18},{9},{16},{24},{21},{16},{20},{23},{21},{27},{25},{26},{27},{22},{26},{30},{25},{26},{19},{17},{18},{21},{19},{15},{20},{15},{24},{20},{27},{24},{26},{19},{19},{24},{20},{24},{17},{14},{20},{19},{15},{21},{24},{26},{15},{15},{17},{24},{21},{23},{16},{32},{34},{30},{32},{21},{22},{19},{16},{17},{25},{25},{22},{12},{17},{19},{23},{18},{19},{20},{23},{22},{25},{21},{16},{19},{17},{19},{24},{26},{13},{21},{17},{28},{25},{27},{19},{21},{16},{17},{24},{23},{20},{31},{21},{23},{25},{22},{24},{21},{16},{21},{22},{20},{25},{23},{25},{24},{15},{23},{22},{24},{20},{22},{23},{25},{21},{23},{20},{21},{20},{25},{27},{29},{13},{20},{20},{19},{21},{19},{16},{34},{36},{20},{31},{29},{28},{30},{24},{19},{23},{19},{29},{27},{17},{21},{19},{28},{19},{23},{18},{22},{12},{12},{12},{28},{24},{23},{21},{14},{19},{14},{19},{17},{18},{14},{19},{14},{24},{16},{26},{18},{26},{19},{23},{27},{22},{25},{20},{18},{34},{31},{32},{14},{18},{17},{18},{21},{22},{12},{15},{13},{21},{17},{21},{24},{19},{32},{25},{21},{21},{21},{19},{29},{28},{26},{26},{28},{15},{11},{17},{16},{19},{29},{19},{12},{16},{20},{24},{22},{20},{21},{21},{17},{19},{15},{18},{19},{31},{31},{22},{28},{24},{15},{19},{20},{20},{20},{25},{33},{23},{25},{14},{18},{22},{17},{12},{20},{24},{21},{25},{17},{22},{22},{25},{34},{22},{21},{27},{24},{30},{34},{22},{27},{27},{36},{33},{16},{22},{15},{18},{24},{16},{23},{25},{23},{19},{21},{29},{30},{20},{29},{19},{14},{18},{24},{17},{22},{26},{17},{21},{17},{18},{23},{29},{17},{17},{16},{17},{22},{21},{23},{22},{17},{17},{17},{29},{28},{19},{19},{19},{25},{24},{17},{28},{28},{16},{20},{13},{18},{27},{22},{14},{18},{15},{16},{18},{18},{22},{26},{16},{18},{23},{16},{12},{12},{15},{18},{21},{27},{17},{17},{16},{18},{22},{17},{15},{20},{24},{17},{21},{13},{17},{19},{21},{17},{17},{21},{20},{20},{25},{20},{33},{21},{24},{29},{23},{29},{26},{21},{25},{26},{20},{24},{25},{24},{29},{25},{28},{28},{27},{30},{26},{30},{27},{11},{18},{23},{34},{33},{13},{19},{13},{16},{20},{23},{27},{15},{22},{15},{27},{31},{19},{25},{18},{24},{20},{24},{23},{23},{22},{20},{15},{16},{20},{31},{34},{20},{13},{19},{23},{19},{25},{29},{21},{22},{23},{23},{27},{31},{34},{19},{23},{22},{27},{26},{15},{21},{19},{20},{17},{25},{14},{20},{18},{19},{18},{28},{23},{20},{24},{21},{23},{23},{22},{25},{22},{19},{30},{27},{32},{25},{22},{22},{24},{14},{22},{24},{24},{21},{32},{20},{21},{19},{20},{21},{19},{21},{20},{23},{21},{15},{18},{17},{23},{21},{24},{20},{24},{33},{27},{18},{26},{28},{30},{29},{34},{26},{25},{34},{19},{23},{20},{25},{24},{25},{26},{14},{25},{20},{11},{17},{16},{15},{15},{15},{21},{17},{21},{19},{17},{21},{27},{18},{31},{29},{20},{24},{22},{13},{14},{14},{19},{14},{19},{14},{18},{16},{14},{15},{16},{16},{18},{14},{16},{17},{16},{25},{18},{15},{14},{12},{13},{20},{10},{14},{18},{14},{15},{20},{17},{18},{18},{16},{20},{19},{17},{21},{17},{21},{22},{13},{12},{11},{17},{13},{25},{11},{11},{15},{11},{14},{16},{14},{16},{15},{16},{15},{21},{22},{24},{21},{21},{19},{22},{21},{35},{19},{23},{22},{22},{17},{17},{23},{21},{21},{23},{23},{22},{21},{18},{19},{19},{19},{18},{20},{26},{12},{15},{14},{13},{16},{21},{18},{19},{19},{22},{18},{16},{15},{19},{23},{20},{27},{24},{24},{27},{27},{27},{27},{21},{21},{21},{23},{23},{23},{23},{22},{19},{20},{20},{8},{14},{9},{4},{22},{24},{28},{30},{10},{10},{14},{13},{22},{12},{16},{25},{22},{10},{12},{10},{11},{11},{12},{13},{12},{12},{12},{9},{18},{8},{26},{28},{16},{15},{14},{18},{9},{27},{29},{18},{17},{15},{24},{15},{17},{11},{14},{21},{5},{8},{4},{14},{13},{4},{8},{8},{16},{4},{17},{8},{16},{18},{13},{14},{14},{23},{41},{53},{29},{28},{29},{26},{28},{30},{29},{25},{25},{20},{28},{28},{8},{12},{6},{7},{5},{15},{11},{7},{25},{27},{7},{7},{17},{7},{1},{16},{34},{36},{19},{10},{17},{11},{29},{31},{17},{29},{17},{16},{17},{17},{2},{20},{9},{12},{9},{9},{17},{8},{7},{9},{8},{8},{16},{12},{10},{8},{8},{13},{10},{15},{8},{7},{11},{14},{12},{11},{10},{19},{31},{14},{12},{10},{17},{13},{12},{12},{19},{8},{16},{12},{8},{24},{7},{17},{14},{15},{5},{14},{23},{13},{14},{13},{5},{17},{8},{10},{11},{12},{12},{9},{15},{10},{7},{13},{7},{15},{22},{14},{8},{8},{8},{1},{3},{7},{6},{3},{10},{10},{10},{7},{15},{6},{4},{7},{18},{12},{6},{6},{16},{4},{4},{4},{5},{29},{1},{7},{6},{6},{10},{9},{20},{8},{6},{9},{8},{6},{7},{17},{5},{25},{5},{13},{13},{18},{5},{3},{4},{11},{15},{7},{15},{7},{12},{10},{6},{5},{13},{11},{4},{5},{12},{6},{4},{5},{22},{6},{7},{15},{5},{7},{3},{4},{15},{9},{1},{6},{9},{7},{7},{6},{5},{5},{6},{10},{9},{6},{2},{4},{8},{6},{5},{5},{4},{6},{7},{5},{9},{9},{6},{7},{3},{8},{14},{24},{17},{16},{12},{46},{7},{20},{5},{6},{6},{7},{7},{12},{12},{2},{6},{11},{5},{3},{6},{6},{5},{8},{4},{4},{6},{4},{10},{6},{7},{4},{10},{5},{1},{5},{10},{7},{7},{4},{3},{4},{4},{4},{6},{6},{3},{2},{14},{6},{2},{4},{20},{17},{7},{4},{7},{5},{7},{7},{8},{4},{3},{7},{7},{6},{5},{12},{1},{2},{4},{9},{6},{4},{8},{7},{13},{13},{13},{5},{6},{6},{2},{12},{4},{6},{13},{4},{4},{13},{10},{11},{10},{6},{5},{5},{12},{4},{5},{6},{13},{10},{6},{3},{11},{10},{5},{10},{5},{12},{11},{11},{6},{4},{4},{3},{6},{6},{5},{8},{3},{6},{4},{20},{9},{5},{10},{8},{7},{8},{9},{5},{5},{6},{6},{7},{6},{6},{12},{5},{10},{6},{7},{1},{4},{4},{8},{7},{5},{3},{5},{5},{2},{8},{7},{7},{7},{1},{2}};
+    const struct { const unsigned int length: 10; } str_length_index[] = {{0},{1},{260},{1},{2},{6},{19},{17},{9},{8},{2},{21},{15},{2},{1},{9},{10},{1},{75},{132},{3},{2},{1},{6},{5},{15},{23},{25},{32},{20},{22},{1},{6},{5},{1},{16},{17},{33},{19},{49},{37},{31},{40},{47},{44},{37},{48},{369},{10},{10},{30},{60},{26},{27},{18},{45},{33},{22},{8},{4},{179},{22},{23},{36},{16},{76},{675},{30},{8},{25},{12},{15},{28},{16},{16},{35},{7},{6},{2},{8},{9},{25},{50},{63},{61},{62},{10},{16},{7},{33},{30},{37},{6},{6},{8},{5},{17},{26},{43},{35},{37},{37},{32},{40},{40},{3},{9},{27},{29},{22},{24},{20},{15},{22},{23},{16},{23},{12},{16},{18},{14},{15},{15},{18},{15},{21},{16},{18},{13},{13},{16},{13},{25},{11},{22},{16},{23},{26},{25},{27},{26},{18},{17},{15},{21},{26},{27},{18},{17},{23},{28},{23},{24},{23},{29},{23},{23},{24},{26},{27},{27},{28},{26},{27},{26},{22},{21},{21},{21},{20},{33},{26},{26},{26},{28},{26},{21},{24},{17},{11},{18},{11},{20},{22},{21},{22},{25},{22},{22},{22},{24},{23},{18},{20},{18},{29},{14},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{16},{8},{24},{25},{19},{18},{30},{11},{24},{17},{17},{16},{24},{16},{26},{22},{24},{27},{21},{24},{16},{22},{26},{18},{9},{16},{24},{21},{16},{20},{23},{21},{27},{25},{26},{27},{22},{26},{30},{25},{26},{19},{17},{18},{21},{19},{15},{20},{15},{24},{20},{27},{24},{26},{19},{19},{24},{20},{24},{17},{14},{20},{19},{15},{21},{24},{26},{15},{15},{17},{24},{21},{23},{16},{32},{34},{30},{32},{21},{22},{19},{16},{17},{25},{25},{22},{12},{17},{19},{23},{18},{19},{20},{23},{22},{25},{21},{16},{19},{17},{19},{24},{26},{13},{21},{17},{28},{25},{27},{19},{21},{16},{17},{24},{23},{20},{31},{21},{23},{25},{22},{24},{21},{16},{21},{22},{20},{25},{23},{25},{24},{15},{23},{22},{24},{20},{22},{23},{25},{21},{23},{20},{21},{20},{25},{27},{29},{13},{20},{20},{19},{21},{19},{16},{34},{36},{20},{31},{29},{28},{30},{24},{19},{23},{19},{29},{27},{17},{21},{19},{28},{19},{23},{18},{22},{12},{12},{12},{28},{24},{23},{21},{14},{19},{14},{19},{17},{18},{14},{19},{14},{24},{16},{26},{18},{26},{19},{23},{27},{22},{25},{20},{18},{34},{31},{32},{14},{18},{17},{18},{21},{22},{12},{15},{13},{21},{17},{21},{24},{19},{32},{25},{21},{21},{21},{19},{29},{28},{26},{26},{28},{15},{11},{17},{16},{19},{29},{19},{12},{16},{20},{24},{22},{20},{21},{21},{17},{19},{15},{18},{19},{31},{31},{22},{28},{24},{15},{19},{20},{20},{20},{25},{33},{23},{25},{14},{18},{22},{17},{12},{20},{24},{21},{25},{17},{22},{22},{25},{34},{22},{21},{27},{24},{30},{34},{22},{27},{27},{36},{33},{16},{22},{15},{18},{24},{35},{16},{23},{25},{23},{19},{21},{29},{30},{20},{29},{19},{14},{18},{24},{17},{22},{26},{17},{21},{17},{18},{23},{29},{17},{17},{16},{17},{22},{21},{23},{22},{17},{17},{17},{29},{28},{19},{19},{19},{25},{24},{17},{28},{28},{16},{20},{13},{18},{27},{22},{14},{18},{15},{16},{18},{18},{22},{26},{16},{18},{23},{16},{12},{12},{15},{18},{21},{27},{17},{17},{16},{18},{22},{17},{15},{20},{24},{17},{21},{13},{17},{19},{21},{17},{17},{21},{20},{20},{25},{20},{33},{21},{24},{29},{23},{29},{26},{21},{25},{26},{20},{24},{25},{24},{29},{25},{28},{28},{27},{30},{26},{30},{27},{11},{18},{23},{34},{33},{13},{19},{13},{16},{20},{23},{27},{15},{22},{15},{27},{31},{19},{25},{18},{24},{20},{24},{23},{23},{22},{20},{15},{16},{20},{31},{34},{20},{13},{19},{23},{19},{25},{29},{21},{22},{23},{23},{27},{31},{34},{19},{23},{22},{27},{26},{15},{21},{19},{20},{17},{25},{14},{20},{18},{19},{18},{28},{23},{20},{24},{21},{23},{23},{22},{25},{22},{19},{30},{27},{32},{25},{22},{22},{24},{14},{22},{24},{24},{21},{32},{20},{21},{19},{20},{21},{19},{21},{20},{23},{21},{15},{18},{17},{23},{21},{24},{20},{24},{33},{27},{18},{26},{28},{30},{29},{34},{26},{25},{34},{19},{23},{20},{25},{24},{25},{26},{14},{25},{20},{11},{17},{16},{15},{15},{15},{21},{17},{21},{19},{17},{21},{27},{18},{31},{29},{20},{24},{22},{13},{14},{14},{19},{14},{19},{14},{18},{16},{14},{15},{16},{16},{18},{14},{16},{17},{16},{25},{18},{15},{14},{12},{13},{20},{10},{14},{18},{14},{15},{20},{17},{18},{18},{16},{20},{19},{17},{21},{17},{21},{22},{13},{12},{11},{17},{13},{25},{11},{11},{15},{11},{14},{16},{14},{16},{15},{16},{15},{21},{22},{24},{21},{21},{19},{22},{21},{35},{19},{23},{22},{22},{17},{17},{23},{21},{21},{23},{23},{22},{21},{18},{19},{19},{19},{18},{20},{26},{12},{15},{14},{13},{16},{21},{18},{19},{19},{22},{18},{16},{15},{19},{23},{20},{27},{24},{24},{27},{27},{27},{27},{21},{21},{21},{23},{23},{23},{23},{22},{19},{20},{20},{8},{14},{9},{4},{22},{24},{28},{30},{10},{10},{14},{13},{22},{12},{16},{25},{22},{10},{12},{10},{11},{11},{12},{13},{12},{12},{12},{9},{18},{8},{26},{28},{16},{15},{14},{18},{9},{27},{29},{18},{17},{15},{24},{15},{17},{11},{14},{21},{5},{8},{4},{14},{13},{4},{8},{8},{16},{4},{17},{8},{16},{18},{13},{14},{14},{23},{41},{53},{29},{28},{29},{26},{28},{30},{29},{25},{25},{20},{28},{28},{8},{12},{6},{7},{5},{15},{11},{7},{25},{27},{7},{7},{17},{7},{1},{16},{34},{36},{19},{10},{17},{11},{29},{31},{17},{29},{17},{16},{17},{17},{2},{20},{9},{12},{9},{9},{17},{8},{7},{9},{8},{8},{16},{12},{10},{8},{8},{13},{10},{15},{8},{7},{11},{14},{12},{11},{10},{19},{31},{14},{12},{10},{17},{13},{12},{12},{19},{8},{16},{12},{8},{24},{7},{17},{14},{15},{5},{14},{23},{13},{14},{13},{5},{17},{8},{10},{11},{12},{12},{9},{15},{10},{7},{13},{7},{15},{22},{14},{8},{8},{8},{1},{3},{7},{6},{3},{10},{10},{10},{7},{15},{6},{4},{7},{18},{12},{6},{6},{16},{4},{4},{4},{5},{29},{1},{7},{6},{6},{10},{9},{20},{8},{6},{9},{8},{6},{7},{17},{5},{25},{5},{13},{13},{18},{5},{3},{4},{11},{15},{7},{15},{7},{12},{10},{6},{5},{13},{11},{4},{5},{12},{6},{4},{5},{22},{6},{7},{15},{5},{7},{3},{4},{15},{9},{1},{6},{9},{7},{7},{6},{5},{5},{6},{10},{9},{6},{2},{4},{8},{6},{5},{5},{4},{6},{7},{5},{9},{9},{6},{7},{3},{8},{14},{24},{17},{16},{12},{46},{7},{20},{5},{6},{6},{7},{7},{12},{12},{2},{6},{11},{5},{3},{6},{6},{5},{8},{4},{4},{6},{4},{10},{6},{7},{4},{10},{5},{1},{5},{10},{7},{7},{4},{3},{4},{4},{4},{6},{6},{3},{2},{14},{6},{2},{4},{20},{17},{7},{4},{7},{5},{7},{7},{8},{4},{3},{7},{7},{6},{5},{12},{1},{2},{4},{9},{6},{4},{8},{7},{13},{13},{13},{5},{6},{6},{2},{12},{4},{6},{13},{4},{4},{13},{10},{11},{10},{6},{5},{5},{12},{4},{5},{6},{13},{10},{6},{3},{11},{10},{5},{10},{5},{12},{11},{11},{6},{4},{4},{3},{6},{6},{5},{8},{3},{6},{4},{20},{9},{5},{10},{8},{7},{8},{9},{5},{5},{6},{6},{7},{6},{6},{12},{5},{10},{6},{7},{1},{4},{4},{8},{7},{5},{3},{5},{5},{2},{8},{7},{7},{7},{1},{2}};
     const struct { const unsigned int length: 11; } bytes_length_index[] = {{0},{3},{3},{3},{29},{25},{1},{1},{12},{9},{11},{74},{11},{58},{116},{38},{7},{17},{11},{22},{57},{36},{32},{131},{210},{9},{26},{14},{14},{72},{11},{17},{367},{45},{34},{28},{120},{65},{99},{32},{20},{107},{387},{130},{94},{166},{58},{56},{112},{460},{29},{2},{15},{2},{38},{10},{81},{284},{118},{140},{109},{23},{10},{56},{13},{31},{219},{63},{33},{23},{42},{21},{40},{26},{164},{120},{46},{42},{54},{53},{58},{118},{1367},{240},{46},{110},{5},{5}};
     #ifndef CYTHON_COMPRESS_STRINGS
       #define CYTHON_COMPRESS_STRINGS 90
     #endif
-    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (11218 bytes) */
-static const char cstring[] = "BZh91AY&SY<\342\273\351\000\001=\177\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\300@@@@@@@@@@@@\000@\000`2\367\271\367\313\354iP>}\032=\367w\017\266\373\276\343\351\357p\273\332\343[\276\320\001n\336;\274T\253\2336WV\324\251m\212\245)%\t\025]i\3662\244\353\025m\356\344\340\240\222\256\204\343\242\352\324(\326\322\373\203\336\017wz\361\336\312\327wpP\2734\000\003\250E3zp\247i\252l\036\266\301\356>\255\240=;h\246\205\033\343\320\001(H \006\211\211\223!3I\351\246\214RmM1\223\0024\332\021\210\364\321M\031O\006\246\233Dbe7\2522\r\032zM2\003M\001\002\020\231\023B4\365\"zF\365O(4mCA\243M\250\320\323 4\000\000\000\0004\3204=M\000Jd\"\232*\206@\001\241\352d\031\250hh\360\024\375F\247\250z\233&\302iOdi@h\0006\246\236\241\2652\033(\362\002\t5\021\004\010\023@\047\251\245=OSM?R\017j\217DmOD\000\001\240\000\0004\017P\032\000\006\200\000bE1FQ\352\000\r\251\352\003&\217SF\233&\247\250\365\003O(\000\017B\017S4\200\032\001\345\007\250\320yA\352x\240$D&\200\200\200##@&M\023j)\247\206\221\036\210\320\032\000\000\000\000\032h\032\r\000\003\377\2518\307o\022=p8=\362;8tk,Y\230x\304K\374\202\226\354\256\253\"\360\303\002\371d1\344\356\2004\320\320\t\002\221\000$\002\027\356]\271y\315t\260\027\211\002\310\366\342\244^\322Y\300%b\273\304\004\314\323\315\r\020U\251\034\2163\016\036\03535^\333\305m\354\3227\024A\253&\317s\335P\221\t@\276\0145\003i\020\300\2750\3000[\031\234U\225\205j\326\236\257B\021\026V\265E@\244165\355\332NS\232\013\005\"\212\261E\026#\001T\210\202!\005\"\304I\026A@V\"\250\32016\206\306\3063\327\227\034\303\032\253j\204\273\252\265\324\303]\254\006\250jb\245\005I8\354\240\252\250\247s_\336\177\217\204~\n\276\374R\212Q\241u\007\250*\202 \257\314\370\274G\226yX\212!\026F0\026\022\002\311\005\002(E\001BE\007\214*\212\n\006\n\300VnO:N\000Cs\315P\r\rI\344*\231H\024\"\2052\014t\2054\3661\335%\257ib\211\032\206)k\235r\373G\221\216\350\242Z\253\253\0108\222,\021\200\244\0049t\273=\340\35159\260E\031$\212M\210\323K\022\013\030(=}\rvU\002#\002{\025w\2666""\325\331\246\27044\215\245#a\033\321\275\034C\310\212\337\307\013\n\374\215\r/p\330w\301\245YuE\000\344\253\320(\222\233f\200\245\r\310\304D\272R\224\244C\037%\246\334\2109\256\\\216\r\0032\217\271X\301\005\255Q\033\223O\246&T1\253\352kjXg\325\262\333D\227@\322cI\275B\031\r\211\255\257[\352t \030.@\266\342 \344\033\352\203\205~\206\246:\362\205\312o\2521\014\276z\264\203\227\035\020\216z\345\226\234\266D\320`\023\010\205\021\010\3247\353\303uK4\007\035\266^\275j\354\007\006\013V\250\342\220_Q\032\352k\325\216__%\325\274ox.\216\255\373\371\254\241\361{\371\354\203\361i\240/V\220\022\375\007<?\275t\033\327\t|2nl({\224\031$\210<\2732\362\315\307*\000E\224\235\223\277n=7KRW%\0357_\272\025\267\235\306\343\236\362\033P\016XF\016\360\222N\260\202.n0\326&%\267n\357\263@\277:\222C\354\314~ok\317j\334I\216D\"D\234\021\377\223?M5\246\025\334\177\333=m*\233&\014\005\n\275[\344\273\230\372\263\3659\177\237\373\340\177\257\035I?\251\231\336\021\267\277\324\2678^Zr\264\234x\361\326\377[\256}W\226\035\342\237\352\3707@7^\021\256\354\301\321\215\366\034(\300\267Z\265\204\247\350P\237\301Q7\316,\215|\367?\214(\344\r\362\025\372d\306j\034#~\204\027*\240y>\014\306\273^G\331z\212^&\335 \337#\201\275|7\234l\315\260\035\276\264n\nP\277p\240\241\223\276\355\266Wt\336\335\037\351Z\233\367\325\243o\206L\r\267\205Q[(\212\225\031\252\"!8\3570\303\201+>\007\274\3560 8\360\233\336\002\213(\273\022\007\212\206a\360K\266\010\n\264M\253P s4y\216IO\345\350\\[c(1\0375\n\331\232\327\264W_\2540\237,\231B\230\025\227\246Dj\003H\346G3k\021\213\327[+T*)\261\315\325S\272T8\222e\332P\r\321\262\261\006\341ZL\004\277[\363bJ\344\260E\227\352\252\254t\300\303O\316\261C\244\217\224\220\202\367\033\3603T0;n7\371\1776\207r\047\351t\345\306\372\346\203@o\360o\371\214J\221A\002\025(e\376\235\016\214\317\272\232f\021\002I\010\246\3544\331\263J\020UK2\202c7\235~Y0\240\250\205R\226\336+\323fu\266{6\233\313vy\200\267T\n\275\t\205\014\354l\262-\312\333\332\345i\311.\244\2636?\202t\347 @\304\370\240\316\320\267\\\304\257j""\202\374\205V2\353\365\351\327\305\356\237\207\324t5\013\027a\305\361c\357\342C\240)x]2U2\002\223\364G\0173\027\341\364|\353\247\270\366\353k\311\322YbV\334\253\377S\266\207\205y\314\316\357\025\227.\356\372f\342}\316J\313;\314\273\332\340\305\241CC\357\003\360\226\302\257\nE\301\t\225[\233\340\225K\221F-\344\356\034\201\032\262U\361\346\333\3626\245\215\243\025\244\206\251\260M\035k\243\321\322\225`\261c3\323\332\"\047D[\2067\0172\332\"\010\352\032<4\005\035\233K\215\027\267\001}B\217\"\t0\213\250\240\2204(\356p\266H98\231\203\001\370\363\323\361\037\204|S\336\341\303a\340P\314g\r\234\024\272s\241r#\010\274\030\373\265\225`\210\251\231\034!\031\250\021\217\022\246j\312\211\251\232M_wg\263\217>\215\005\360\3443\317\345}\276\314h\345E&/v;*\021\236\235\024\\\311\341\360\316\331Y\023%\023\026\310\"\317\037\003\367+M\022jM*z\313<3\335\356\211\017t\377\363Z\246k\247\276\337\306z\"\023\321\047\244\360I\346\037i\243b\"r\364>\371\250K\td\262U\355\002\323\344\212\364eQ\271JY\032\\\274C\352\321_\215\304\256\035%\322\356\343\303#\240\341\350\377VKz\3143\313\330\3732\335\221\346=\274\r\002I$\340\364{\365\246^\354\177\276\336\256\356\027\315\"\3519\002\244BJ\342\3367h\211\017\203%>\275(\377\326\273w|;(2N\235\307\021_\245\021\021\017Z~CgJ\237\337\250\n\016^\0229\350\245*~g\337\221R\311\236+\301J\220\217\3666\325\032@\0014W\001 9<W\332\213\004\020h\047\023\005\021\000D\022\242K\240\252j\230\201\302`\325\377k9\374\371\314\201\2403\351\301\377\036\250\177\3328Uf\023\323\212\343r\243kM\321#_\271\244,\313\226\343c\005H\"N6A\271\314\245z.c,\322\032\225\272\026\204\264\326\266_\254\242\377\363\350\275\221A\234\300\323\032s\234F\033f\365\331\366\236Ye\313\216\023\261N$\352\013p\216n\014vHF\251\031\2349\323|_\247i\3231\\\256\342\372>(\324\331+\201\317X\303\376\350Z\335\324\264UU\026v\024#\214Y\234\00718\3578\n G\226\216\021\"\275\371\257\2229\325:\352\357H\335\207\306\267\001m[\313\036\321\237oKi\207!\261q\345\037b2\035/?V0\326\250\365U-I\240\232hr\213eX\245M\210\254\233]K`}\242ZX\361""\242\240\242\232V\331\307\027\323\350\361{I\007\345\361\247\217 3\346\267\225\036\004rj\231\024ED\036E\320]q\252\010*\250\3260\253*u\377\245\006\363\221\352\260\005\204\322\372\256L\252\0174\212|4\323\336T\257\333p\237v\007A9(zA4 \242\227aE\311\312\355\250\241\357d\254\350\216S\223\302\230\r\030N\301\210\322\226Bh\023(\006\275<\361\241\242\304v\002\341l\024\232\2115T\222pr\347J\t\316\371M\311\200\t\026v\022P6\364\202\343\212\220&4\004?\345\353\037vy\347L\337\311\235~^\237\373\304\275\014\275>\030#-\251M7\010\327L\225F\024\224\0238\352l\337\241\364R\232\243I\221\324\215\310\321|^g`g\334\354\017\340\215\005\t\362\347\277-\246\004\325}\252\263\221kW\334]z\313\026\224\246iz\264\231{\032\214\t\017z\\+\255\010\047\323\222\254hI=\036\210\255J\3476\346\355\322\257\0314\263\252eRy3\256\243]\273\251\007\376}\243ND\222I99.CS5\345\204\246\213{6\363\3503_\22317rmM\354Z\372\361\216~\306\371mlxU}\336\035,1-?s\036Qy\337\005\347o\014\006|\264\354\374\342\014\214\344.k\222\255\315Z\033\266W\261\304\274Vbe\230\231\263\342\224eQ@97 \327|U\266\030\276\020e\211\\wj\332\017\031U\276\231\305\314\005U\014\275YF\304\333\323\347\336\372\252\302z[\t\271\265\251\231\241\343s{\330/\207)q\r\024\356]\225n\3677Z\224qh\207LS8\230\210\344\321\343&\376\246W\265\236\366\016\370\350\360\036\017\247\301\231\340[\013\271n\035\236DR\321%\202\210!t\244\260evc\326\360\306!X\033\250ZU\177IRM\351{\370\021{.e\235\226-lw\021v\274+\331\374\307\007\267\247lxx\372\274\376\213\361\341\335\317u\217C\366o\030\004\331\274\017\234\336\017\224\006~\205T\025`\276\031v\360\361\034\374;w\264\366\315\333\267\243g~EM\302\256\307p\312I\352U\\\313\240}o\276\344\253\026h\254\342\334\320\204\350\300\021\343$\305\3208\205>gO!\275?K\367\250\373\234\277P.\277_9h\204\270\353\243\217\342\260\272\252\224|\351.\242\256\274w\365\274P=7\014\023\010\377\315\316U$<\344U\235G[\260\232\031\211Y\362\326vVL\310\372\242}\336\203+}\337\n\341\354\256d\343\217\340\211H\243>\334\375\270-\032[\3066\332cHR\305\345\232\352\212T\r\311Ny\233\004&1\341""\342\250\273\203Xk\013\240\367\271\321\204\230\022\264\321X\212(\263,\00392M\256\322#\020\243d\326\300\343 \205\275\332P\033\343\3401;\rL\047uryW\035i\345U\232\241\0345j\305\273\230l\262\212.\346,\217#\3176UP\3315\261\203\030\323\r=SG\350\370=H\020\230d\240\202\200d\351\225\\\035g\323\321\334vu\340eC\313\025d\332?1\004#\3123\225\021\r\220\306\3351\3309\251?\n\330\207#\202\027\325\234XQ\263\335\211\242\356\250\241\304..>\357e\255`5j\271-:\244*\312b-*\310u\01761\276 [c\256.#o,\326w\205Rq\240Wm\361W\220\334-\216\256\254\211\260lAz\007\013b\020\271T,W\037Tx\262\254F\272,F\352EaM\341O\r\300P^\301B5K\t\300\335[\034\024\302N\206\037rB_`\227\233\207\002\221\306@`\266M\306O\030\215Q\250\\`\3331\030\302\035a\264\320]zq\013\031c\300\276\003\241a\261e\224S[\244\261\330\304e\321\027\256\007\000\261@\262\0237;\005\356\001\357\034\210m\033uy\010\033\276\031\210\013}\233\245^%\005\321\222\252\222R*T\320WDZ\007\262\021\271\254\047[DH\222\271z\033\222\226 M\321\004\354D\016\031j\341T\t\222QHd\034\365\001\371\351W\227\0106\017&\t>we\005\214a\245u\202\230\3068\347\256-%\001\337\243+\005\0323BC7r\213:=3\251BP\324\255\033\326\3604\342m\223cSM\251\212\342U\242\251\206<\230\020\320\024\243-\224-\315\034]]5\3220p\231\216\372!\3440rK\272\216J\212,\025\020$\234n\240\013\234\316V\330N\032R\213\224\274\337#6\263\323\035\020\210\024\215\024\023u\321@\300\240\"\324P\224\224\251\005\206H e419Y\2049-TF\336\375\337O\223\372\300\370\264?Q\352^\243\303\364J\352\346\263H\201\213\300k\316\226\355\307\200\345y\210:\0241y\374*u\007\276\206\201\232,[9\356p\375\003\234\342\"\004eyT0\003\240#\030lXI\n&9\324\206\022\n\254\033`6\221\342\261\357\247\n\220\327\235\316\272\032[\343\306\270g\\\311\307\036\022cz\306\202S(\373<\373\361\002F\371\263\322ef\334Ya\324\"J\351V\270[\275\245\331\317\306\241AE\256\013\302z\211`\331\325\026\035\217}x\225*;\332E\326:\310}]fe*\310\021\207\2223\3029\002<dlFAF\016\2452\222R\004)R3\014\303\265\337\313\225p\353\225\"}]^\001H2\261\345\361\276\363M\200\304\310T3%\n\254Q\204\2452Y0""\342\325-iK\331\366\177\"D\222\266\"v\030\301\220`\225DD(\021\214\202\265\347\227\005\014\036\263\276N\357fQ\336\316\330\356\372\215>j\305W\211n7\210\245\023M\362\331s\177e-^>\212}X2\251\233\201\224\006=tc\021\270\362;!b\300\314\362Gv`\020\000\330$\231\251\330$\334\341!=\364\212C\224\323\250td\255\317HeZ*\331\267\256%\224\215$#o\257\204\"8\360\246$V\324\032\311Y>\346(g!\206\323a \262,\024\024D\024DPX\200\211\"\202\014\036%\223 v\303\026\035\334k\241*N\326w!Fr\204l\226\377\231\301\327\214A\270\r\354\253\036$]\252A\2645\235\211\021\t\301\231pSE\261\320\262YL\214\312O\217\331\177k=,\347\327\310U$(\265\202%x\001\023\306>;\212{\211\210!\337\223P\332\005\340\361\314\2242i\222\021N\267\010\033\035\244\217\277\222\\\227A\365\177\207\221LOo~\344\201\316\211-\373\345)\205\342\3709\274\270\3429e\2420X{\246\267\274<\2278\362H\3040\032\220\315\202\361=p%\354fv-9\231\240\204\027{\002;\034/\325\302\232pr9\014\261BAb\323\002UT\010# vN\276tN9\234\032\225\332\036\272\255\317\021\t\027\225,d\350aM\311c\047\02385\230Y:A\030s\340\004w\236\216*\260b\253\335\304\2072w9d\234\3657\022\022F\360\324\n\216Pj\230\206\264\003\003Re\321$@)+\t\033\n\255\203,;I|\r\302\006\005\004g\271\r\021z\304Mj\240RTd\213(\251i\016\0061.P\311*\333*\240%\020\310\242\202\221\nP\304\024\031\002\031\367\007\340\371$\250u\256\376\322\027\207\024\031\234{g\206\364l\022\001\340\321\317\217\036\213{\361\047\r.1K\014$S9\316\010\032\2744\316\270\232\030\251\014F&\360\206I{\006W \356F,\30198<l\260M\332?\235\367~$\274\205\355\350\372>\217\177\020\361f\356\r\263\252\010\346p\213q8\\- \003,\230\333\022:\006%\346+\002\240\256`\024\212\\,\243L`\r\365$4\206\031*m\277~\230\311\247~ \214\242BK]\311\271,\030\014=\263\027/v\034Hd\007QzQ\020\002\242\214&\353\006\222\321\237\026/\263=dY|\321\tfd\221\346a\242\t\270\240\212%\211BO,g\004\330\207\002e\307y\274\205\325H\323%G\216L\314i\r\001\220\264\352\347\316\341/\025% B\303\374\027\343\222\371\367\013\322w\237.\363\247\254A\355\367q\224\033\2530\204J\rP\230\3044.\360)\300\356!\222\327""\221\330\276\302\260\226\231Y\342f\273C\317Du\244\\6B(]\r\022\022#+\216C\\h\253\262I\025V\263\263\001\347r\331\331\263}\320*$T A\000\252\322X\260R\203SR\234\203\271\303\300\304\230CB\007S\"\222\022u\242\300\246\014E\005\224\312\020\303*!\010\212\200,\002\350\240\000c\022!\266&\320\027[\\H\355E\300e/\227q\245U\321l\266K\2104k\222\276\221]CL.\232i\203Lm\266F\256\313\314\262\030\311\r\206\262\001\201\032$g\250\240\356\345\232\201<\034\000\361\317I\2254\200\225\315\205\274@\223p2\250\002\314\014\236$\0336e\030\233\000lB\207\367z\273\373\303\332y\216\027B:N30\275\0044\240{\212!\330L\006|\246\241~_ks\265\223\322\0038\032\202cc\022\017\026P]\230`\031\254XB+\251\214\003h\325Hk\215\260\275\004Y\005vQp\2312\001\033J\351\335\3341iX(\232\003\030$\257\311\036\344 \3246YH,\357\254\2436\"\0322\264\n\032\325\r60h\ru/z\300\301q\215}\t&qAbHJb\300\010\013\004-{\025R\216\322\213<Pf\315F!\215d\314\251(\224l\322\253)YD\203\336D4\221\346\345\371\276\357\277\345<*\237\356|tA\310LTI\346\341K\014)\330\251\210\332\022D\362^Hy3\201\306\306\202\030v!\235\022P\250^@yz\323\025kfv\274`\2164JJ\332\314.\251Zc~J\036Nt\306C\344\374\234\230\365\373M\326\224\032\346V\026\n\002\210\211\207\ti\007\323\213\212S\340\301q\212\n\014\260\034\320\202\372uY\277\252\215\200\366\217/\032\036\255rK@\242Z\313\233\030\324^\266\266}\215\030\264]\265\352\202\032\2462\234\004\374\"\004\323\r\217[\220\211\333\330@`\352\232m{4\2452\002\210t3r\030\021=d4\225\031\202\006Qr$\220\016\270\211$pi\000%y\200\020X*&\305\024\337tnEe$X\000Pi\245@\233*\026\222Ke\247\252&&j\242.\325)\032\030W(J\261\200\331T\323\305\201\260\314`L#Q L\300\330\027\030\241\244\356z\376\337w\277\300\310\374b\3557\036d\265\347\321\307\315\312\260\211.\047\220\371Y\234\233}\275c;:\253jK\265;e\221\205^E\246lgX\250\220\263ac\312C\3437\274\010[\3153\264<-\363\254&\336e%\004:\024\355P\005`UB\224\206Z\265)\263F=\260\226e\363`]\246\312\t\277l\3515\230C\031\336E\222\346\246$80*\367\343AH\307\035H\212\206\345@\250\220\241\222\367\252\203\261\327\335x\014LT\355]\202n""\310N(\000\260&\212vi\253|j\252\202c\302\020\301\014\257P*\350\026\034\211>HaM\310\032F\222#\334kA\010\224\2014\3147\220\304\026u\246C~\362\355\306\215V\215XSUUj\032)\tp\235lC\255v\201\021\205\017\tvaG7d\261\236aG\024\014\023\235\366\340\340J P\342\335\251\326\245[\243\016\354\260\020+\014\047:\201j\312u\210j\336\215i\213\252\262\322\201Kyw\037\010\036\t\327\364+\333\370\020P\270\263\227\345\260\200\364\210\350\022\2202\255!\226\031\246u\274\354_*\225\252VA\021\221\245\250\216\302\202M\240\366\320T\244\307\243\315\004\267i\271\035WmZ\2609\254\247\305nPC/\3078\265\244(%q{\302\277\221\226\024\354\245\200\"\032\031\334\341\235\227\333\264\320v\311\242\214\206\312\254\362\343\005E\301\246%\2450\255\016\002\r\014a\250\333\314\2468Q\320Z\254\303D\036\346-s\217^y_\047\246lm\324\202\244M\365\n\226A+k`{\034\020\310\210\207b\345\214(\212\2604\020\004A\020\343\300u\330\324\305\0256`\241\357$F\005\"\311\202\315\370\035a(d\2332\321\221\211e\364\301o18\233\201\367\314\220\345\224\n\250#\317\230\326\253\210r\204:\372PJ\022\220)H#$PDU\005\202\021&L\006\020\327\"\321]2S\003\016\246q\305\301\210\251o\r\241(y\224\031\335\340q\000\013U\354\316\021V\217R\316U\311\341\251\206\316\" \324\255\265\003Gty=(.\215J\tg-,\047$\3310&R\220\005-\315\024cf\205&\300\200V\205\001\2235 \032&\306(\014\240$HN\262$6M\266\243\032QkX\273a\rP\201\260\302l2#\024\221\211\213\250\004\261\205$\2444\211\206h\227\031\"\205\342\354\005:\014\266I\313\327=\311\047\272A\365_\263\334\254\353\343\342\222\361^\036\t6WV\r\047\313\210\341\037\024\242~\013\275\224\023\037ZG\230\350\271\322\037\026\246O\026E@\025\222\271\326\214\220\317\006\0243D\004\330\371Fo\321$H\204!\017\032I$\205\t\000\264*\243\324=\006\034\031\352Ae\214\021D\355;v\366\267:@\312M\336\256\343\034\204\221D\274O9\332v\366\350\272\314LWZ\344o\361]\\\233u\346P\337r\344oX\251\r\323A\001P\026J\221\022\312Q\031S\217\016\2612Y\216\037\207\351\376\365\361\\}\237?Wk\343\304\326\215>R\223\031G\t*%\2759j\211\333\230\330\370\210\302\212\240\272t\306\035D\221%TW\324K}"",N\017\243\371X\273R\240\231)>\376\336F\355\343C\361\346\244\220q\020\322\342\002\\\247\261\266\225\206\217\226f\332\236`[\002\370,~\207\315lz{\247\325\000\342\010\217T\222\360\267}\241\215o\274a\351/\361\241\rC0\205\007\220\324\344\202\211\305\234\227g\276K\014\351\313\337B\205Y\253X\264Y\205aC\306$\310\204\"\0373\277\221\326$|6:\355\327\327\213\211.\337\025\233\2664%\364\311d\364\226O\230j\364\210\337!\257*B\035=n\254A\254M\373\226\330\001\335-\251QS/(\260\256\024\024\\\344\261\002@\215\242\r\240\347\262Z\307U\230\270\317\304\2548\331\222\021\254\033%\357\356\375\036\025\322\305\022iQy\200DB`\024\201\317\211\367\017\256kw$nN\007\272\333\221\366C\233C\222U\363h\261#\354g\035\210\231\233\331\227hf\002\333\273\246\347\023\363\001L\214\346R\225\271\270\367\261\"\2368[\3176\032|\264\002w\367\372\263\306\261\223FU\013O\004\246}\203\215\030\222\235:X\360\n\354\\\232\314\010`}}\341\007w7\350\300qe\n\252\216\231\336\274-\017\256\312\260z\212\035\365\347\322\363\277fD\021O\325\025W\2246n\034:\200S\206\344\340V^\302\254n\301L\252\205\357\362\344\321\251\357\216\375\237\241\337\201v\033\213\372\256\047zL\033q\255\341\367\227}\225\3131\303\246\232\343\255h\331\356+i\220\374d\225\223\231aQ\031\007V\201\203\032b\333[\307\345{\255\325\\?\257\352;lP\351.O\201\020\273\006\r\354\207\243\211\2364_\235&U\212,\r\007\314\370<*\251.kAY\255 \341\362\021\373\035\334\316\347S\261\363{U\301v\251\227u6\255\031zL5$\255z\3440\022\256KH\r\307q\265\325\236\234Xj`r\260\320>\203\214,\361\216\027\273\002\301l\231\326\324\315\341\275J\022X\215\350U\200\"\034\356\242\253FM\215\010\007_of\006\376\226\t\207L\017g\244\047G\206\032>\327^\"\325\326\233\225\372\355\326S8*\244\021M\321\221\333\312\237\0025\345\322\020\007(\204\246\312\243\204\246\340\207\033/el\214\336E/SJLsS5b\2742\3453F\017(\033\013Z\302\265O\003N\266\216j\004\272\0100\364\n&\312\250\342\\;\252s+\2024\3126$\251\201G \245\2006\213v\356\313\022\250\377G\232\362\261kH\202#k\252\014\225\014\276\331R9r\262\t\004\270\025>\216hp\325[YB4P~b\002""\302\303\265\335L*\222\252\251\330\205\2750\224\226uMrn\3200,<xY\300\224\300\353\326R\210\315\232t\327b\251J\272\267\006\301wM\310\3332.\245E!C\003\235u\226g\233!\242*\357tZ*\256\300\026a\276U\233\250\232\017\263 gI,D\252\302\254\356\314G9UU6f\354\030p,\340\216jJ\315\2269\376F~_\177\207\317\277\321\212\\\016\222 P\014\214\343~\352J\033C[o\207\277m\261\240%}\376\330\300\033l]\326\336+US\306\223\212\263\207\231Un.M\016\311\241q\344\361\217>\224:\327(+r4\210\037lZxI\016b|\\R\325\2113\241Cj\246\340wx\335\231\216LrdWQ\025\005\302\304\006\213\247\2354\023\030\363\\P\344\324$\352\361\213\366\305\325\330R^.\211\024\021\010\035/\217\274\372\234\246\354f1)s\320O\220\307~\236\276o \217yy\032\273\242)D\367\302\214\215\222\305\275\366\374\235g\342\211\372\342\231\371\274\205\333:\374F!nl\361\200\373BA\314\000\004\001/\243\361\216\303\366Z\203\227\013s\371N\315\2766\210\301\234\304@,\353\202,\203A\331n\235\302\360\365\227k\205A\364\354\034V\266Y\210\036\275\307;\007\336x\t\253\243\222@/\271\310\"@\023\321\357\205\266TY\231\205\3318\276Z+$k*\310\220\350\0364\340\226\265\2430.\264\356\305\207\231\366k^QF\2449UW\026gg\261\261\226m\240K\222\212V\021\311[\206\220\362cPeEAI\302\245,\030\207Q\326\253\025y\255\253\326\026]\3107\265\021\t\304\324\333\251\364\250BF\355w8\031\305R\0146\254\316UH/a\302/\266\343C\2720F;\377t/\023C\317\307\270\330b\230\351\310\203\304\3310\345\372\362\276i\214\032R\263\254I\376\374d\220\332\n\206\"7\033\3705\2507\301\177\032\3715\265\2617\242\264{\213\001\330\027B\032\275\254\230p\373\362/c,T\004\375\325X\311T\330.\206\032i\327\322}\215a\\\001\026*\235\236\371\360\362:{mz\374\233v\342\\\340\223\211~\037y\346\355s\334\257q\006:\246\216:0\014@\0148g]\242\216w{\257\274@XK\333\311\264Bz\021(qU\350\316\205\374\336\315\246TdM\3043\202\372_7\307\337\317\350\365s\367\244\306\221%c\310U\037y\204;c\007\262\n\250D\323\264\n\346\324S\250k8\314\227s)\345\350!g\255\224\261D+Pb\273\256$\006z\024\310Pj\371B@\200\325c>\246\251\013\351!\035\356\243\321\235\315zm\323\232\372""\276\207\250\026\347\313k\344{xS\005\\=\030\025T\205\274\260G\317\204-\364\253^\310\372e\251\247RD\234MJ/\242$\350d\231\207\322N\006\2168\345&\tPX<\2066\241&\314\010i\204\275\341\325\017c\335\317!\236\341{\312A\000\211`\212\t\017\206\226\325\245u\020;PQ%\324n\337Df}\034\235:S\247^\233^\340\310`gH\213#\\\332\271IuD\213lIO<\016\214\307\237Y\004\216\224\353p\3713\025\211I\341=R\001\342\010\360\357=/\020\376\023\\Y\304q\346j\026\356\312V\201\014\251&\266)\024\033l\24002\235l*\014\221\266\2444 \340pc\005\027\n\201\021\013\210\360\246\360\331\262\037\232\376\006,CIf>\366jc\333\347\247upM[.F\025\237p\376\213\000\222BZho\353\177VU\346\2500$\217\245\226\321@\202+5\203\030\322\305J\227Ns&n\013\t\333Y\302\305P|{\027a\327\353=\245\035fu+!)\252M\306U\262\314\212\361\r\006\024\201\347\253X\030\200\220\370\345\217\324\204\206\234&\031\356\234\364\363y\267\270q\256H\250\305eK\364\325/\202R\364\336\215]R\220\005\340?\304\277+T\235*\255b\305\312\031\302\253\227\0262\035I$\222[m\272\221\033\031\031cx\242\300\313\021\265|M\367\266e\326G\3514\204Q\210\336\333`\305\370O\303\000\250!\254\332\314\322\246\360\256\270r\271\220i\215\367\2700\335\302\377\372N\221\010\2000\232\222\2504\204K\205\321\255\214V9S\025!q\271Y\301vP\307i,:<k\264\347 \276d\023g\216\027\347G<\232X\224\346\377<\314\307\343\2102\3021\244GA\037\374\322z)q-\311\r\2004\226\265.\335:\256@t\363|O\2269\350\001|\330?\200`\370\343=\353\016&\224|\033\013\000\321\033$\306 \316=\276\374\307z)\333\263(\233\361Dm\312\244\025\357\300\231n{w\322\215\220Km\310M3\360\322\230\343\257>+.8w\343\244\325\357\335\3569/w\330o\233\342\314\\3E:\222\372\n&\250\241\343\302\2078(Y\340\373\271\021\301\370\006\3050\264\371\236a\325\234\367di\245\025+\250\305\331\007BR\230\332\304\271\004I\2612\206\003\004\205\\30@n\004\230{\356\321\331\023\252r\003{\255\353\315&\224h\357z\260\2209\030\330fU\025V\374k9\302\031\245\333V+\"m\321N\204\324\025\023\022\254\270\303\331#ghu\337\215\272p\3709\332\013\035\021\356\333\025S\255\243\260\313\270\341\204e\370^\005""\261\205\031\362y\347\203\312\233\317\254\355\027i\332\037\"\333\007KM\266^g\240\3350\214\364(q\274\264/OUson\242<&w\332\343m\364[\257\237\312\342\341,\252\224\017d\000vN\335\013\236/\2334K\211\311\211\215o\027\245\003J\245\230\216\025[\235\021z\236\332aC\365*\014j\314B\243\310`Q!0%\256\243\031\300\300\335\363\364\335~\303=\343\357K\"5\223\323\010\237O\275\226\207c\350\327\217\274\240S\277\301\031\322?P\325\275(\353\317Y?@~TW\177\244\010$a\005c\313\332\247\355I\254{\274<u\363/c\014=\032\372/U\3647w\027m\265\317\2564\216c#|u\340\234Mt\026\357G|\235\332i\306\311B5y\260!\200\315l\035Z\200\373y\3604\357\016`\333\033\313q\236ET\036C\302M\277\000\321\235 f\333\270\351(8\232\037\203\216W\3530\342b{\222=\177\223\346f\213\217\353\257\303\036\321j\333\003\223\323\342\024<\303E\005J\301\314M\005\031\243\243+\362\337\247\313\343\307.\343\330t)h\022{@\212g\020\250\0472\241\033\270~B\273\220xV\300\261\343\213\354#\237Q\332\201\336$$\362-\024\026i[\357\306\343A\232`\221\020\322f\030=i\2014\337*\202\224\341gp\323\277\362\204\371X\336d\270ofKu\047W\005\223m\000\323\304\375\020)f\257\177\346\365c\267@h\034\215,\226\273\332*\345\233\304\217\320\351cXg4\302\217{\335n\224\255HD5\001Zx^\010,D\307O\237\317N\214q\206B\010\276E\017v\375\342\317\276\366\350\3106\033m\0142\031\216\370\320\366\273+z\365\331\342\034\253\256Kq\030\333,\\\r\"M\253\010\202\"\271\025\243PY8\342\2740\272\3123\"\304\326&\365X\032\214\311\234Y\322\353-2\002\231K\022\206\3322U\212\242\014\370\347lj\273Ac\024\272(\224\024R\223t$\200\210yCUp\205\0266\240\217\177\022\272\030\315\321\312\277#\006\307{\215%!\n7\334S\\\001\301r\t\241\017\213y\253\307Nmp\202\014S\247o\t\235\230zw\254\r?0K\262H\325s*D\247\302\273z\215f\223\006\372\336~w\310\371~N\220>bz^\327\352\236/k\005\224a\274Y\317&U\251\347/\274;\367\336\251\026\017\245\022\222\376\035\336t6@G\350A\256Z%\033}\237\237n\241f\376\036\304Js\276\250\335U\313D=\341\004j\321 \014\300\274\"\010\262\337\354\374\242\341\245\355\3124>\372p\246\214\tY\003\0248a\357\337S\024\272R\0304""\333K\252Bq;(\355T5&<*\274o][l*Z\254I\001a\004r/\024\242]\206\305\n<\223\251\201\344\364\001cj@\005\272 \217GW\047\2254~F\365\006\240ju\222{O\227\221^\200\\\230c\224\r\204\265\321\325\306\223\362}\323\033\207\253yw\035\033z*w\334\216\364\037 y\322\001:\276\335\205\355sA\223A\272\013\2452@\323\0074P8\313Y\003\266\345OL\240\232M\325\327\327*1\301\2165\255\211\341\314\251\037\272E\246\302\253S\206\304\252\271\346w\366y~\277\331aO\240\031\004\205\036W\223\214#\002%\006*\23609\245S2\270\234\241\217\006&\006V\224a\306\215\326q0\374\rd\251h\037+\031\272:\344\344\221\025\"D\001A\024\030\007\221\244DJ\242\252\250{*sL\364\237\2159?K\350\025\364\215z\337~K:5\003\020v\365`\206\304\227k\026\300\236.<\007\351\330D\032w,O\014\300\257\245\306\350\363\264\231\216\030\236\274w\375|m\227\036,l\214x\324\233V/\256\017G\202\212b\027\264\204\320C\047xr\021MD\220`\2133)\201\227\t\210\362\372\326H\352G,\020\272\253\36028\337.@\260\366(\201\221\212\026\025P\340\317%\034z\261\241\2425Q\007\016!2\t\342u?\177A\016\22600g\243\307\272\246\235\047t\271A\244\233\231jD\320\315\360\241S\3570\202j\3171r8\223\036\354I\n\033\313\367\177e\337\2772\021\207)t\n\214\030E\230x\345CX\317\177\030X\261\211\033q\020\003\260\337b;k\340b\346*\241\240\225E\337\003\025\0057\306<\2001\212\036$;\330\034\353\247\026\237`\256S<\354c\023\242\047\237\035<{\252\306\005\302\324\262!=5\021]\334\375\007q%/\235(\272\3467~\016\302\003\036\354\205\221\361\340v\267&n]=c\227>[\355\236\244\017\201\276IJ\200\333N\331\347=&\330\023#\350\301p\344n\324\214\367C\030\200:\233\354\341F\2648=y\364\025\232\367\321c6a\320e:\364\023\013x\355\036o\266\002\352K/j\366\257j\212.}Z\032\3125\355g\014)9\236\265+\360\335(\245\357j`\344\250\233GXx\307\264$%\352\014\034@\300\262\"X\026\001\331f\022\210r\345\314j\032D\2730b\202eC^\324\312\316\202\\\250\273D\345\022\017\306\356L>\023{\226\201\345z$\216\374\3650\t\256\274t\342gLgf\013\267:Q)\363\324\311\024W\036\013,m!.\224 \312\205\300\360\265X\331Dk\204\217\030\253\353B\301\212\n\"\340\214f\200m\341""\224&\373+\226\010\332G\273c~x\235\227\241\262\323\016K\213\326#X\231\206I\n\035\2377_\002u@rh\347\273\207\207\035\371\333ABA\2501\006\315\006\362\236/\204\232\\\320\374\202?>\034\353\200\305\177\305\005s1\301\272kZ4\212\221\252\236GG@P\355\342X$5\267\016o\265\025\025k\002&:&:%\220\320\270\226\257\020\225\377}\262\2415\020\246\303U\037E-\001\203\225\005:,\321\360D\020\372X\314R\374~\317%\211\336T\366u\226\370v\341S#\321\313\250\316\330\367q\231G\271\017\202\013\000Q\030\t\021d\006E\202\021BA\026[\014\244\332$\010\246\233\017\320*\031\t\217[G5\003\254E\2110\244\223\372\251\330\317Q\300\017\010\220?\002I\252\367>\334\226\035w\371x\327\257~3\037\213\254=\253\260\366\366\256\010\307/\256\005\351\337\032\365r\241\322y\253\225+\020\0357\003\365\356M\235\236\217\352\232\343\313\220\007$r\\\216_\017\207\243\370zv\267\275\220\301\241\372\310\226\227{\177(H\367q\351\343\305q8\360\360\366\274\362\327\242\202\226x\014\200\047\361n\365*y\343\004_\275 \247\237\362x\211\265\215vA\360\321d\001\234u\201\315\034\372\310B\216\217\211\350\376\355i\350\364r\375>\374\252#kl\361\266\366\030K\346.\366\315\323\361p\036\016O\316[Sw.\246\226.\232\377\226x\370\325y-\227\266?\047\376g\361\263j\376\375\277L\377\250\007\306D\001B+\021&\210\034\022O\364T\024\213\020\371l\377#\317\363j\177L\223\350\202\047\356U \024\323;\220\236\027\002\260\205\037\241E\010\214%\376ww\352\337\335\247\323\357\254G\322\310J\262\222\024\302\014\201\022\226\210t\374\300\202\242\341\342\201\006\264\230\220\201\035\327\013~\037>\3766\244Ab\027T\304fG\326\313\025EF\010\275|\240\242_\215\027e\271\356\025\363\234\034\221\000A\213\346\205\346$@\275\374y\316fy\003\356\333\341}\223\232\357%\233\224Qvf\215_\327\227\365\275\225?\336\243\047\230\010\3661\000\234\0237z6\246\224h\206qD)!\242R\037\037\302\373\023\353\241lO\241R\204\021\310\\\205\333Fi\215\335\224\327}\334\215wN\302\345b90\371\025\312\263\330X2>^0N\2329\263\032\264~\034ec\370pv\314#\243\351\3129\326`DB\200U\205\001\265;Fk\243\036\213\274ab\002\263\351y\334\366\274""\347\317\357\271;\335\016\357q\365#LgS\267\0175Z\\X\204w\264\251\356t>\367D\217_\364{^\377\246\275l\032wLk\234k\243\254\300\030\233$i\212+\032\266\362\261\207H\324J\032\353u\017\312m\317\212\375\017C\024\r\263q\177*\"\254j\241\211\022\315\271b\335\364\243\251\322\360\317\t\003\351\241\227>\035\021\231\317\263O\276T\357\227\2567\257$\027\204\347^\310\263M\3755{\217\253\277\033\275\243\301\232\361G\340_\021\201\014\034Lq><\340EXEH\177\\>\263\276\241\207\306a \027\211\271?\047\230\341\313v\350\327\244:\307b\344\323\032l\327\213\275\323\207\207\201\372\236\217\007\026e*Y\200\242\211\247\237\373}\235Zaq\014\323=\376\312\342\373}\216.\317\255\\Ivs\332\252$\203I\324 \355\024\310;\267s\342\324\301\025UBQN\25233\\\317\214\2437\320\310\354\345\246\251\3265#F\250\374\241\010\047\023\234\360\317\252\211\207\217\365\337\342\363\r\365.\003\215\260\374\360\302<x!\344!\216;H\343\345\374NJ\353 7e\357\365\270l\256\016\034\255\224\267\271\320|#qH\372\375R\375\332\353\357\272\365\364\360\025\017\363\343\340\353\004\356\036\034&\025\357w\343<\237\243\275\256a\r\357\212\000\273\370?\036/\313\210\343\2142\303\311\013\234B\350\360s\300V\341\353&\006\337?/\326\266\007\224@\207\334\376\036I\017\377}\203\330\277c{\035\311=\235\307\306\354**\240(\274m\360\377\334\r\207\213\274\347\207\273\316\036y\376,\"\300\247\271H\0055x}\234&\377\201\272\276\2517\177\333\267\235Y<\336\336\361\017s\267\332\353\247S\007\305\253\230\202V\356\367 <\375\326\304\340s\267\207\215\345/\371\3676\371\266\336W\227\273}\267\033\375\"l m\372\266\371\267\036\276\320\363\331\r{\354m\006\333\014szv|!\256v\021y\324\346g8\326\03315\027W\256\213\245\267\350\177\035<\264\006\3545\006\\\001/\047=\206@\235Y\010 $>z\206\304\241bl\321>\273\027!Z\264\274\234\372\023\213\353w2\327\246\335=\034g;F\277>\223\032*x.\334\331\235\304\327\231\346O\205\302\351\353]\335\200\320\365\356\r\236\207\245|\311yo\374\217!\365\2767\247y\320\036;\332\010]\275\365\216\351odh\037\261=N[\227.E\321\332\0246\271Y\356\253\356\333\277\346o%\375\334\362\367""\265t>\235\323z\352\235s\343\177\355u\263m{Vs9\354\365|\3570\326{]\246\355\372\363L~h\330\367\220\203\025E\340\331\365\025{{\353\342ZtimKS\275\363}\224\363r\227z\352\222\025\345\307\332\246)\321\223\231\0144\224I\372\000\016\302\000$\352\247\346H\022,\330\224&\021\344S\0219T\212\375\264D\242\242j\023p\332@]D\265\336\374=)\357*\237L\345\334\363^\347\t\274\267\234\242\345\2479\352\023\244;\361k\250\263*\374\322\265\366\251\373O\262\357\222\201\033ft\344O\251S\315\334\356Z\216\343_\343\214\277o-2\232kR\356\037\320\356\343`\3748=T^\277\273J\211\271\343\214m\035\351\373\346\376\177\234\375\267\002\217/\321c5\376\343\350y.{\213\245\343\363W\033\217z\265\276\035\231\215\225\346\342gf1z\244\330fl\247x\250\007\177C\r4o$\301\273=\236D*\373-c+I\211\203b!m.\370\232\252\2320\030\323\313LE\242\244\341\324M\325Y,D\226P\314]\231i-\205\371\366\030d\n#v\261\277\336\303K\210u\005\316aC;\354\200\036\027j\212JP]k\025\207j\047^\346\206\272R\033\tI\021\322\357UL\030\347~\246c\233\246\306\236\353pp\352H\220\037&Y\010\207faO\370\341\253p\313@xl}\031\2663M\266Y\000\326>/\007\232\373>\321\275\263\216m\241\276\315\272\3177\277\316\224K\014G\207U\t\301\321@\357\247\315Z\202\270\013N\364\277\337\357\255\315\253)d\302\213\323\260!\247\016U\022\311\005\3010\200U8\275Q\237\224D\313\226\372\031p\331\t\004\202\222p8)\251\264\214\336F4\201,\317\205\242\344\030\211\233\214\270?0^/\217\235dx\024\303%]\236\376c-\rwp66\304C\212h\205\000<9U\374e\033\237\356\266&\226\027\330\207\204\200F\025%\360\367\225e\n\033\347U\010\335\177\303\027\r\212\035\270\273\272\302\205fVK\226\253K\313\313\006={(\363YFL\374\377\260\326\240\177\370\273\222)\302\204\201\347\025\337H";
-    PyObject *data = __Pyx_DecompressString(cstring, 11218, 2);
+    #if (CYTHON_COMPRESS_STRINGS) == 2 /* compression: bz2 (11231 bytes) */
+static const char cstring[] = "BZh91AY&SY\213\233\256\212\000\001=\177\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\377\300@@@@@@@@@@@@\000@\000`3\027\273\337K\261\244\240\363\243G\337wp\355\275\357q\247}\302\357k\214\335\366\200\013{{]\274N\200\315\225\323T\251hj\222\024\002(\204\236\315\024\2752V\366\336\336\004\204UP\362\361E\320\304\232\315\267\275\303\200\267p=O=\333\231\351\321\353 \000/j\241&\333\331\272\010\252\353)\350Q<\372\373\266\rI\000\005\330\371\336\300\327\tB\0214\t\2111\246\231\023M\244\3644\032\223h4\320\301\032\236&\230\047\246\212i\211\350\023\002a\032=S\004z\231<\247\2414\032h\010#HL\212y52j\207\242\036\246\365@i\243j\001\243\324z\201\240\032\000\000\000\r\001\246\201\241\352h\003L$BT\236\221\231&\023F!\210\320\365\031\036&\246jy54\365\033\021<H\3657\212@\320\r=CM4f\243\324\033\324\217Q\220\022iD\021\241L\232C\023\022\217G\2456\247\250\032z\2324\364\206\201\240\000h\000\000\000\003@\000\320\000\t\025\nz\002\217SOS\324i\246@\r4\332\200\003G\352\236\243G\224\000\001\246@\000\000\017\324\203\324\003\312\017S\323P\022\"\023@@\232\001\031\032L\010i4\3654\241\370H\217\3254h\320\364\200\000\000\000\000\r\006\200\001\377\324\234c\267\211\036\364\016\017|\216\316\035\032\313\026f\0361\022\377fR\335\225\325d^\030N\274\240f\322\226\260\025\206v\306\304\332\001\260e\353\227nf\303\005\325\000f\244\026+\340\250\301\367\311\316\000&\301\273\305\000\333\2130\"(K,&\025m,\272\334\323l\347\377.\271\374.9O\303d7\330\343\377\177\371\212E\203\341+\n\322!\201za\200`\26638\253+\n\325\255=^\204\",\255j\212\201Hfnm\343\336N\223\252\013\005\"\212\261E\026#\001T\210\202!\005\"\304I\026A@V\"\250\32016\206\306\3063\346\313\216a\215U\265B]\325Z\352a\256\326\003TV\300T\332\241\245\201\203m3\225\221)k2w7\006\\\002\242\251Od\210\251\266\t\016\372i\344\362\036Y\345b(\204Y\030\300XH\013$\024\010\241\024\005\t\024\036!iB\203\005`+9\023\316\223\230\020\344y\254\003Sb{E\254\250\024E\n\3101\326\024\323\326\307t\226\275\245\212$j\030\245\256u\313\362\017#\035\321D\265WV\020pH\260F\002\220\020\351""\333\030=a\332lu`\2122I\024\233\221\255X\220X\301A\356\354m\272\250\021\030\023\353Uw\2666\325\331\246\27044\215\245#a\033\321\275\034C\310\212\337\307\013\r\277e\213N!q\343B\321$\304\020\003\251\023`\201(r\325\201\311W\002B\341\316s\234\332\217\204\351\333\300\247\222xx\035\354\004\347~\031\251\202\013Z\2427&\237LL\250cW\324\326\324\260\317\206\313m\022\\\306\223\032M\352\020\310lMmz\337S\232\001\202\344\013n\"\016A\276\2508W\344jc\257(\\\246\372\243\020\313\343\253H9q\321\010\350\327,\264\345\262&\203\000\230D(\210F\241\277^\033\252Y\2408\355\262\371\265\253\260\034\030-Z\243\212A}Dk\251\257V9}<\227V\361\275\340\271\365o\337\320\262\207\305\357\350\331\007\331\246\200\275Z@K\364\034\360\376\313\240\325p\227\303&\215\205\017\215A\222H\203\313\263/,\334r\240\004YI\335;\367\343\316\351jJ\344\243\246\227\345\212\337\311\306\207=Hm\240\034\260\211\372\364\222Z\004\"\346\253Z\3611-\303\256\275\004\021\277\315\372DVj\305\323\313\363Z\2675\300\266\323\n4\247\217\374\231\372\t\266\314+\270\377\266z\332U7L\030\n\025z\267\332\273\230\372S\364y\177\237\373\340\177\257\035I?\253\231\324#j\377F\334\341yl\345i8\361\343\255\376\237\\\372\257,;\305?\322\360n\200ixF\273\263\007F7\334p\243\002\335j\326\022\237\243B~\375D\3378\2625\363\334\3760\243\2207\310W\351\223\031\250p\215\372\020\\\252\201\344\3703\032\355y\037e\352)x\233t\203|\216\006\253\342\274\343vm\300\355\364\343@\245\013\367\n\n\031;\356\333\345t\232\267G\371\326\246\376\005h\337\342\223\003}B\250\255\324EJ\214\325\021\020\234w\230a\300\225\237\003\336t0 8\360\233\336\002\213(\273\022\007\212\206a\360K\266\010\n\264M\253h\0219\232I\356I\260\304\312\313[#(1&2\025qtmf\256\226p\302s\246M\024\266\254\274\322\253@\006\265\313\256_3\025\213\332n\232Q\202$\023\271\"\270`T\303j\312\200n\215\225\2107\n\322`%\372\337~$\256K\004Y~\365Uc\246\006\032~\205\212\035\222=\364\204\027\270\327\0035C\003\266\206\276\363\360(w\"~\237N\\knh6\003_\006\2775\211\262\356\320#R\357\023\343\207\313\237\366\337&)D\022`Q\272\323k\253\253\242\356*""\211bhOf\361/:dh*!P\275\326\246\373\251\371\332\235lv\360fR-\226j\001S\016yw\221\201\210Q\330\253\263\244U\240\223\257\347\030\322v\350Pr\004LR\243\026FU\232\307\"\266=\332\374\305F1+t\257\253S\332?/\254\303\352\225\363#\247\336\301\333\344G\224)h^\2316\370\210\275\205\340\341\354\306\274~O\241z{\017\3546\224\314\365\234%]\204\375\341\335 v]\370\272\356\370\254:m\276%\272#\237aY\2560\263\253&\010\310P\320\372\201\370+aW\205\"\340\204\312\255\315\360J\245\310\243\026\365\273\207 J\252\2258\261\254\367\333\253_T\246\323\003@\323.\207c\362\371y\363k\225\353\342\371\272\345\022\205\022\314r\267|\353\216\210\3509\222o\030I\244\203M}7\3319\375GB\214t\246\027Zcb\307\223W\205\202\310\\)*\024\017\342\256\377\274\375\203\357_6Y\\y\0205J\321\311\223d\303\255\211I\215\n\274\014}y\223`\021Q\266\025\020Fe\0021\334\306\345\211N7\nX;\255\326\301\245yv\275\334&|9^\257^\004\205\372\223\327jFT%>\205\032>t\356\367hj,\271\363I\353`\021i\020\003\372*\335\tt\227E\377\244\261\273I\336\332({i~\325o\361\235J\r\367\322DB\222%$\244\tH\271\3543k\321(.\037\341t\204\340\234N&\332\3121\340K\255y6\363.\366q*t\356A\360\321_\215\304\256\035%\322\356\343\303#\231\303\321\376\254\226\365\230g\227\255\366e\273#\314{8\032\004\302a\271\344\373\264g\332\352\177\337\237C\261r\006y\230P@\277\242$\335\375\223\261x$}\276Jys\344\375k6\327wQ\006J\0248(\225\271\224J$y\324\260\233\"m.\325\370(9wI\017%\354\332X\277\206\025\375\203$\226:\365\312\037em\311\\\003nJ\r\206F\372+Sg\210X\356\024\243\220\214bE\2111B\326\326 s\2316\177\333\007_\233:\2205\006}\030?\343\342\207\375\243\205Va=8\2567*6\264\335\0225\373zB\314\271n60T\202$\343d\033\234\312W\242\350\031f\220\324\255\320\264%\246\265\262\375e\027\377\237;\331\024\031\320\006\230\323\242q\030m\233\327g\332ye\227.8N\3058\223\250-\302:\034\030\354\220\215R38tS|_\247i\3231\\\256\342\372>(\324\331+\201\321\254a\377t0\270\305\230EUQgyDs\234\032d:\211\307)\314Q\002I\310\341\022\215\257\335{\362\035\023\244\256\363\r\324\200\326b,\253x$\3072l\347\352\260\3444\356\276h\362k"" z\037kLa\035+\372\030t(\200\342!2-\t`\262\354\022\350o\2130\300\373\024\302`x\245\202\212kw\323<>\217o\311\351H?\037\303~C\000!\341%\223_\350\216L\210T\025*\207\312\270\005\317\016P\241$\033\014*\312\235\177\350A\274\344z\254\001a4\276\027&U\007\232E=\372i\356*W\362\\\047\333\201\314\234\224= \232\020QK\260\242\344\345v\324P\3672VtG)\311\341L\006\214\047`\304iK!4\t\224\003^\236\214hh\261\035\300\3040\301I\260\223eI\0477GMhN\270\3519\023 \030\223\215I%\025\351M\306\350R#\000\257\344\365\277\017\034q\236\037\251O/\037_\363\334\336\243+^0\004e\"\312)Q\033D\031\203\005\210\003x\351\356\353B\010\245\362\243L\227\317\225\302\324~\017g[h9\326\341nTWt\247R\204\346\236\027K\006\250\316E\253_mu\353,ZR\231\245\352\322e\354j0$=\351p\256\264 \237<\225c@\222\265Z\22146\363i\335\250g\202Q9\321\263\n\310\316\322\266\265q\203\377>\341\247\"I$\234\234\227!\251\232\362\302Sb\336\233yl\031\257\311\230\233\2716\246\366\355}\274c\237\267\254\266\333\236\025_O\016\226\030\226\237\267\217\\^u\202\363\277\206\003>Zw~q\006Fr\0275\311V\346\255\r\333+\330\342^+12\314L\331\361J2\250\240\034\233\221+]\363h\334b\370A\226%q\335\265\266\017\031U\276\314\342\346\002\252\206^\254\243rm\347\345\253\355U\204\363l&\215\255L\315\017\0327\275\202\370r\227\020\321N\345\331V\357su\251G\026\210t\3053\211\210\216M\0362o\352e{Y\357`\357\216\217\001\340\371\3703<\013at[\207g\221\024\264I`\242\010]\224\226\014\256\314z\336\030\304+\003u\013J\257\346T\223z^\376\004^\313\231ge\213[\035\304]\257\n\366\177h\340\366\363\337\036\036>\257/E\370\360\356\347\245\217C\366o\030\004\331\274\017\221\274\037\\\006~\205T\025`\276\031v\360\361\034\374;w\264\366\315\333\267\243w~EM\302\256\347A\224\223\324\252\271\227@\373kZ%X\263Eg\026\346\204\047F\000\216\371\207W\000UE\371]\034\201\324~?\256k\316\362\375\300.~\1770\352A>A\350c\260pz\245\352@\346/UWJHh\367\242}\325\310\247\222~.r\251-\356EZ\027\232=D\312\305J\2601\3629\\\235\243\341\023\355\364\031[\362\373\353\207\256\271\223\216?\\JE\031\3713\366`\264io\030\333i\204\220Z""\007\2166\220C\000I\210\203\345\356\004\024\020XX\220]\320\3306\206(z\372\323)2%\327Ub(\242\315\022\025\003J\225\025\344\226&4\302\013\262\322\006i\014%\362\264\001\215?1E\336le</G\245\343j\364\267KDr\334+\027\030\231p`\245\034\344{\204z=\355\312\250\032\206\216\000`\0350\351\350\031\277O\271\367\240\204\363\222\"\n\001\343\367\035\262\035g\313\321\334vu\340eC\313\025d\330\332\373\310!\036Q\234\250\210lR\t/}\0075\047\342[\020\344pB\372\263\213\n6{\2614]\325\0248\205\305\307\334n\265\266\003V\325\311i\325!VS\021iVC\264<\330\306\261\002\333\235\270\270\215\375y\254\352\025I\306\300\256\372\305^Cp\266;]Y\023p\330\202\364\016\026\354N\216\021b\270\372\255>,\263H\327EQ\272\221XSxS\303p\024\027\254P\215R\311n6\211\313sY+heM\233\026:\213\033bP0T3\014\027y\330\341\361\333\326\035Cq\005NB!]*\306\006\363\335\344\0262\307\201|\007B\303b\313(\246\267Ic\261\210\313\242/\\\016\001b\201d&nw#\220S\032\357d\350\357\321K\010\236\232\314\260\214u\2368c[#\025+\0140VH\251SA]\021h\036\310F\346\260\235m\021\"J\345\350nJX\202\330\244[VT\3351\206$B,\355\rC%\0344\251N\032Do\334\215JX\240\227\341\302\002F\232-\033\301\262\224\246u\336\233\206@\034\354\324P\202\315XH\254\312\202M\236\325\300\201\2208Qg8M\007\016\212\365.`i\2651\\J\264U0\307\223\002\032\002\224e\262\205\271\240\350`\276\373-8L\307}\020\362\0309%\335G%E\026\n\210\022N4\240\013\234\316V\330N\032R\213\224\274\337#6\263\323\035\210D\nF\305\004\335va\201\202oJ%J\251\005\206\204\0204ML\316\2302\303F\342\023\033{\367|\276\207\364\201\363\264?Q\352^\243\303\361\225\325\320\263H\201\213\300k\316\226\355\307\200\345y\2109\250b\363\370T\352\017u\r\0034X\266s\334\341\375(\343\213m!\242\364\260\310\016\240\214a\271\200\222\024\231\353b(\3046\333\006\330\r\244x\254{\351\302\2445\347s\256\206\226\371\370\327\014\3530t\222Qq$\250J\212k)\006|!D\022WC%\047\325m\205\234\034\362\212VJ\225\202\315\257\267\361\371\373\271rc\363\002\360\236\242X6uE\207c\335^%J\216\366\221u\216\262\037\016\2632\225e\224\024W\240\245\0067Q\321\010d\007\331\324t\256""\220GOI\353=g\316\371\377\033\247\325\035\322\310\237\"\343 \244\031s\345\366_[\\\000\202h\020\212\245\003j\305\030JS%\223\016-R\326\224\275\177W\361\245$\225\261#\250\210$\030%\244D(#\031\005o\236b\n\024>\0074\271}uG{;c\273\340i\361V*\274Kq\274E(\232o\226\313\241\375T\265x\372)\360\301\225L\334\014\2401\353\243\030\215\307\221\331\013\026\006g\222;\270\000\240\n\t&\226w\2119\034\344\047\311H\244:M|C\252\224bw\205[tU\263o\\K)\032HF\337O\010Dq\341LH\255\2503\234\326>\332J\316\203\r\346\342AdX((\210(\210\240\261\001\022E\004\030<\030&\200x\341\234\007\207\021\260\240\016-raFr\204l\226\377\211\301\327\214A\270\r\354\253\036$]Q\354OeI\221\016\021\n\001\213\226)\232\330(X,&\026-\354\010X\206\256JX\311\255\204\254\311\217\2748:\0001\235#\351\224\331\350e\020\303\235L\002\350&\207J\251\003J\325!\024\353p\201\261\332H\3749%\311s>\037\337\344S\023\331\337\271 s\242K~\371Jax\276\016o.8\216Yh\214\026\036\331\255\357\017%\321\036I\030\206\003R\031\260^\047\315\002^\266gb\323\231\232\010Aw\260#\314\331\363\266\317N\367\003!\243\024$\026-`Kl\010# p[\365\201gU\223R\273C\346\252\334\361\020\221yR\306N\206\024\334\2262x\316)\327\026ss\004a\327\230\021\345=\276\025`\305W\303\202\035E\311\325\244\265\300\305$$\215\341\250\025\034\240\3251\rh\006\006\244\313\242H\200RV\0226\025[\006Xv\222\370\033\204\014\n\020\343\305\006\027},M\255\201R\306H\262\226a!\314\316f%\031%\303\202\332\030\205K\231L\3331\004\201\221)\004\370C\353\372\022T:\327\177i\013\303\212\014\316=\263\303z6\t\000\360h\350\343\307\235\275\330\223\206\227\030\245\206\t6V\265\240\203\007\225\253\205\025\212BE\023L\305\010\250\246\341V\352\016\344b\314\023\223\203\306\313\004\335\243\371\237\227\354K\310^\316\177\047\317\335\304<Y\273\203l\352\202:\016\021n\047\013\205\244\000e\223\033bG1$\364\232RdWH\005E1\014\024\3279\003\226\304\206\260\313J\025\361\347jT\267:!\215@\220\224\267\210\261\024\203@\321\340RT\342\321\230\212\200\352/J\"\000TQ\204\335`\322Z3\347b\372\263\326E\227\305\020\226fI\036f\032 \233\212\010\242X\224$""\362\306pM\210p&\\w\233\310LBN\032P\236u*\251dX\032D\263v\272\312\024\322\022\206\004,?\275~9/\217p\275\047y\364w\235=b\017g\267\214\240\335Y\204\"Pj\204\306!\241w\201N\007q\014\226\274\216\305\365\025\204\264\312\317\0235\332\036z#\255\"\341\262\021B\350h\220\221\031\\r\032\343E]\222H\252\265\235\230\017;\226\316\315\233\356\201Q\"\241\002\010\005VI\311\t\210\033\033\025\320\036G?Q\2312\206\244\017\023\"\311\t;\221`V\014E\005\225\224C,\261\010DT\001`\030\245\000\004I\n\251\026\001\274\355\271!\347\206\350\031K\345\334iUt[-\222\342\r\032\344\257\244WP\323\013\246\232`\322*\245\352\353=3\230\211\200\3543\230\010\027\244\207\035IOo\303\211H\354\320\036Zv\232)\254\004\275Xa\340\t9\001\242\240\01322y\020S\262e\"\200)\t_\207\343\372=\001\364\307\244\357\336\010\3518\314\302\364\020\341\260=\r\2148\n\201^\263\000\236\2776\047\026\227x\rd`\014\245\314H<YAva\200f\261h\204WS\030\006\321\252\220\327\033az\010\2720\347\006\"\315\330\031\255\243JR\224%\315\242\255-\003,\233q\366\036\272\243P\331e \263\276\262\214\330\210h\312\320(kT8\242\014\003\256\3069\\\214\0279\333\333I4\315\014\t!+\024\200@XBu\363M$\276s3\216P8N\242A\031\3159\346Q(\331\245VR\262\211\007\274\210i#\315\313\357\374\277\207\321<*\237\355\374\372 \344&*$\363p\246\016\377\315\356p\217:H\374\351Q\"\211~a}?M\260\303\260\211\27199\224\004\250q\023%\213\321\310(\314\020\210Z1\t\311\013\023^\212\036\327Z\306C\337\367\3643\360z\\]hm\244\271X(\n\"&\\\246\022\017\2438\212W\324\301s\232\0244H:Q\005\364`\332\307\306\013\201\346<\274hz\265\310\r\002\211k.lcT\276f\266}\215\030\260\335g\307\245fyb41\364\366\221\210v=n\002\343\267\274P\331\3221g\275\3239\346\005!\330\323\022\031\021>\002\032\313\031\222\006\210\272\t$\003\272$\222\035\350@$\337\024\010\032\206\204RZo\2727\"\262\222$\000 -h@\256\333\tbJZ\226x\304\314\322\330\213\275\225\0320\275!.\006\003\202\326\27407\031\234\211\224m\300\030\305\026\006\343%dw=\177\047\344{\376\341\314\370\205\332n<\311k\321\317\217\233\225a\022\\O!\362\26396\373z\306vuV\324\227jv\261\013Pp%""\232Fv\305D\205\233\013\036R\037\031\275\340B\336i\235\241\341o\236\231-z\341\264V\210\247j\200+\002\252\024\2442\325\251M\2321\355\204\263/\233\002\3556@,x\255\226\n\214)\\Rm)X\024H\311\240\270\345\305\n\214s\342DT9\026\005\211\n2c\225\260w;\2741\220\314\315\2365\334\047&Bp\200\013\002j\247~\2738\342\330\200T\363\241\024\021\225\352\005]\002\303\221\047\311\014)\271\003H\322D{Mh!\022\304\n\325F)\024Ck{*\030\363&],\342\352\334\005m\267\022\260\315\223\277\035u+\246\235\251\013\266Os\016\250e\233\262X\3170\243\212$\\1\327s\310\262D\024/\317\nF\026\211\343\047,\344\020+\014\047;@\265A\034\201\002\213IYvU`\304(\004\206;w\017|\014\025(n6\0279AC-h/:\272\003\345\310\2015\003\225\216\206 c\031\026r)\370\031\337\331\336\204\241F\254GaA&\320{(*Rc\321\346\202[\264\334\216\253\222\223\n\013C!\350\267(!\227\353N-i\n\t\\^\360\257\3532\302\235\224\260\010\267nC\263\215x\232c\"=\307&\235\035\022s\020lP\324\034\262\346\313(\232\320\021\240\306\032\215\274\312baGAj\263\r\020{X\265\342\372\370\347\2777\247\010\256\2054.7\352\032\032\300\304\355\256\307\274\322\245\266\272\233\232\233f\032 j \010\202!\3071\333sc4\263v\n\036\264\210\300\250\262d\301\313\231\334\022\214\223va\031\030\2301\333&\036\242pr\003\357\031!\323D\013`\217^\243v\\\303\244!\335\332\302Q*\005R\010\311\024\021\025A`\204I\241\220\312\033h-/m\n\300\313\261\246xrf*a\312\350P=H\n\342\3608\240\002\325{3\204U\243\324\263\225rxja\263\210\2105+m@\321\342\307\243\332\002`\300\200Rii\005\243.\312\t\242T\001L:R\231\335\242\223p@.\245\003CJ\0205M\314\3204@H\220\235\304Hn\233\357L\353L-\3160\302\033!\003q\204\334dF)#\0238\260\t\201\205IP\326&Y\252b2E\014g\030\001N\3030\311:|\027\241%\344!\370\317\327\350\254\353\343\342\222\361^\036\t6WV\r\047\313\210\341\037:Q>\365\336\312\t\217\255#\314s\271\322\037;S\047\213\"\240\n\311\\\353FHg\203\n\031\242\001\\\371\312\317rI\211\202\020\216\226\222I\"\211\000\302\026\307\304=\206\034\331\364\210,\300\301\024O\031\343\337\315\211\262\n\261b\367r1\310I\024K\304\363\235\247on\213\254\304""\305u\256F\377\025\325\340\256\236C\047v\346\345\345sd9&\242\002\240,\226DL\020\330\306\241g\226\361\231,\307\017\303\365?x\370\256>\277\217\253\265\361\342kF\237)I\214\313d\231\223\2728Y>\357\265\365y%\021A\373/h\246=\203\237\n:\"\370~N\217\323\374\357\365\372\276=\235\202\361S\356\355\344n\3364?\036\205$\203\210\206\227\020\022\345=\215\264\2544}\031\233jy\201l\013\336\261\371\037\025\261\351\356\237T\003\210\"=RK\302\335\366\2065\276\361\207\244\277\317B\032\206a\n\017!\251\311\005\023\2139.\317t\226\031\323\227\272\205\n\263V\261h\263\n\302\207\214I\221\010D>\202\255\331LD2\047\224\342\247N\237\"u\235\373\031\225\362\247sI\305$\234R\236hs\t_1\2456Z\034\335\036\215\020\321.\276\325\262\000m\026T\277T\304\345\025\325\302\202\213\220\225\342H\221\263A\262\234\377\030\365~\342 \372b\274\034\022\357*\252nNn\230\375\037\247tQ]\245l!G\000ea0\n@\347\304\374c\357Mi\311\032\047\003\3446\210\372\361\315\241\311*\371\264X\221\365\323\216\304L\315\354\313\2743\001m;\246\216\047\346\002\231\031\314\245+sq\354\304\212x\341o<\330l\371h\004\337\354x\214\253\300\222\212\240\2258!J}\201y(B+\266\322<\20287SL\352VG\360\351\021\313\2058\310n\274\021\020\250\263\333\016\253\303\355\331V\017QC\276\274\266^w\354\310\202)\372\242\252\362\206\315\303\207P\np\334\234\n\313\330U\215\330)\225P\275\376\276M\033O|w\356\375\016\270\027a\241\177U\304\352\223\006\334m\250}K\276\352\341\203\343SO\310\225\026=\301l\220\007\344\220\213\003p\300\204\306\220\360p\014\030\323\026\332\336>\347\272\335U\303\372\276\243\266\305\016\222\344\370\026\3170\202\366\203\253\231\247\024\307\235&\212\305\026\006\243\346}O;\020\324\254 \"\261d8|\204~\236\356\203\271\324\354}\017j\270.\3252\356\246\325\243/I\206\244\225\257\\\222\026\21276\t\335\311\337\030\232aB\346\226\251\276\346\203\356ye\026\335\226\350\345\221`\266L\353jf\360\336\245\t,F\364*\300\021\016wQU\243&\306\230=?5\344x\367\310\262\242\310\363\361\252\343J\311\243\361\350\335\026\256\264\334\257\327~\262\231\301U \212n\214\216\336\272|\010\333\327""\322\020\007(\204\246\352\243\204\246\340\207\033\257el\214\336E/SJH\216jf\254W\206\\\246h\301\345\003qkXV\324\3606u\264sP%\320A\207\240Q7UG\022\341\335W\007\0313I\203V\334\030\024r\nX\003h\267n\354\261*\217\363y\257+\026\264\210\"6\272\240\311\202c\322\341\233\367o\305\030\r\324/\207v\t\3458a\255\324#E\007\346 ,,;]\324\302\251*\252\235\210[\323\tIgT\333\223v\201\201a\343\302\316\004\246\007^\262\224Fl\323\263]\212\245*\355n\r\202\3514F\374jr\2556\214t;\366\3560i\325\220\325\025yb\230EU\334\000`\345\266XeB$>\354\201\235$\261\022\253\n\263\246b9\312\252\251\264\3172M\305\3503\2046\263e\216\217\265\237w\273\303\343\337\350\305.\007I\020(\006Fq\277u%\r\241\255\267\303\347{\322\300\310\375{\322\200^\344\314_\242[m\263\331I\302\263\237\231U[\271\214\236ld\334y\274\257\253\246O,\360\246\233\227\242\250>K-\315\202\226V\367\n\274\302\260\313\207\032\204%A\261\275\210\310,/\223\"\272\210\250.\026 ,\335\273Ya\224\247d\246\303G\010KwH\31744\330\010\207\032\014\032\025D\005\017}\324]>RV\020\306\031<\342\003\253\260\320\373\245\347\363\304\233\010\306g\275\021\225\023\24010\234\222\225\335\007oM\231\\\213\025Rg_\220\273go\303b\026\346\317\030\017\274$\034\300\000@\022\373\037\216w\037\264\324\034\270[\237\313vmcx\214\031\314D\002\316\270\"\3106\016\313t\356\027\207\254\273\\*\017\241`\342\266\335f {\332\034\354\037S\300M\256\216I\000\276\216A\022\000\236\217|-\262\242\314\314.\311\305\362\321Y#l\253\"C\240x\331\301-kF`]j\224\227\047]5\233\343e\006\231Km\365\355\370\375\377\273\362?~\203\\\323;\305+\277\366zJ.\356P\323C7\215t\377\037\240\352:\325b\2575\265z\302\313\271\006\366\242!8\232\233u>\225\010H\335\256\347\0038\252A\206\325\231\312\251\005\3548E\366\334hwF\010\307\177\347\027\211\241\347\343\334l1Lt\344A\342l\230r\375y_\024\306\r)Y\326$\377~2Hm\005C\021\033\215\374\032\324\033\340\277f\3715\265\2617\242\264{\213\001\330\027B\032\275\254\230p\3742/c,T\004\376Z\254d\252l\0276\032i\327\322}Ma\\\001\215\246\3338~C\355\320\333\301\307\303\252\374h\245d\304\310oO\301\343\320""\307q\047\270 \307T\330\343\243\000\304\000\303\206u\336(\347Ou\366\020h$\222\260\3355D\300D\214qQ\362\235\0341\272\330\354\250\310\233\010d\006\272k\233d!\223\342\362\276wKv\233n:\354H\270\201\n\320@-\324$\242\034V@6\354\324\212(x[\t+Y\227\030R\330E>\007OX\216\376Py\247\351V>tu\030\"<\336\221Y\004v\336\254\375\006\025R\021\336\352=\031\334\327\246\3359\257\207\310\365\002\334\371m|\217g\n`\253\207\243\002\252\220\267\226\010\370\360\205\276\225k\327\037,\2654\352H\223\211\251E\362D\234\331&a\362\223\201\243\2169I\202T\026\017!\215\250I\263\002\032a/xuC\330\366\364dg\310\307\033*\260e\244P6S)\264\351{F\225\251\317\002\013:A\264\376\222\253\373U6\332\035\267\332\363\2104\212\rl\230\332M\352\334J\230\264\221T\222c\311\261\354p<yJ`s\237+_\004\344\261)<\047\252@<A\036\035\347\245\342\037\260\327\026q\034y\232\205\273\262\225\240C40u\324\315\310\252P22\273`,\031#\206\310jA\310\344\316Jb\026\005\266x\307l\367\007e+\351\337\3349$\031\047\001\363#q\177/K\372\"\220\244\345\310\302\263\350?\242\300$\220\226\232\032\367\237\325\225y\252\014\t#\347e\266(\020,4(\272\355\"\004\013!l\206k\000\224\332\335\252\"\010\0317\351~S\305,\017u\212\027\266\002k_\335`*\330fEy\035\333\nD\367\325\256Ac*\222\361\37300\352\300\243^F\266\354\354\306Q\234h\306\330\323mB\236\370R}$):\272\2124J@\027\200\377S~V\251;*\255b\305\312\031\302\253\2717u3UUUWB\336\3073\237-\356f\307>B\315\371\035\333\353\301\274\346|\266B\031Hw*\202O\224|\252\023$\031\3038:ho\n\353\207+\231\006\230\337{\203\r\334/\377\244\351\020\210\003\t\251*\203HD\270\\\365\261\212\307*b\244.7+8.\312\030\355%\207G\215v\234\344\027\304 \360u\316\234X_vj\265\023\212~\263mr\322\033ek\022\343\005\360w\017\2154\025[\222\033\000i-jc<z#0\242\353\362\375C\206\200c\235\312u\022S-\331\364\305h[\010?[R\3415\256\3111\2103\217g\2731\336\212v\354\312&\374Q\033r\200\242<\3503\022\336\\\235\311\n\030\222X\006|\372\266{\337~\275\023\035+\316\3734=\373\275\247%\355\372\215\363|Y\213\206h\247R_2\211\252(x\360\241\321\005\013<\037w\"8?\000\330\246\026\2373""\314:\263\236\354\2154\242\245u\030\273 \346\224\2466\261.A\022lL\241\204\212\261\031L\310\207\210Y\326\230\3555\346\227B\336\023\344i#\247\022\306\304\325\237%H\310\234\214i\263*\212\253\257*\306@\2061\231\217^\252&\2675\350\334\206\227Gn\267)\3426v\207]\370\333\247\017{\235\240\261\316=\273b\252u\264v\014z\007:\\|\223Bn\250\271\3569\315\034?!\354\036A<\207\220\037 N\200\357(I\"\314\335\207\014\2503\260q\306\245\241zz\253\233}EDxL\353{\215\365\261n\276^\273\213\212\361\013\001\363@s\\\371\256\214_C4K\211\311\211\215o\027\245\003J\245\230\216\025[\235\021z\236\312aC\365j\014j\314B\243\310`Q!0%\256\243\031\300\300\335\361\364\335~\226{\207\336\226Dk\047\246\021>\237s-\016\307\311\257\037q@\247\177\2023\244~\251\253zQ\327\243Y?\020\373\221]\376\220 \221\204\025\217/b\237\310\223X\367xx\353\346^\266\030z5\364^\253\344n\356.\333k\243\2564\216\201\221\276:\360N&\272\013w\243\276N\3554\343d\241\032\274\330\020\300f\266\016\255@}\275\034\r;\303\240\033cyn3\310\252\203\310xI\267\3264gH\031\266\356:J\016&\207\327\307+\365\230q1=\251\0377\333\3613E\307\364\327\337\217h\265m\201\311\351\363\205\0170\321AR\260t\t\240\2434te~\215\372}\037?\034\273\217Y\315K@\223\332\004S8\205A9\225\010\335\303\355+\271\007\205l\013\0368\276\302::\216\324\016\361!\047\221h\240\263J\337\2067\032\014\323\004\210\206\2230\301\353L\t\246\371T\024\247\013;\206\235\377pO\225\215\346K\206\366d\267RupY6\320\r<O\306\005,\325\357\373\375X\355\3144\016F\226K]\355\025r\315\342G\342\351cXgBaG\275\356\267JV\244\"\032\200\255</\004\026\"c\247\317\347\247<q\206B\010\276E\017n\375\342\317\276\366\347\220l6\332\030d3\035\361\241\354r\223\356\357\243p;\243|\047\001o8\271PQ\003\rB\240P\253\030\020\345\024Lo\216{\233o9\336\013\251\213\231\312\334\215\214\320\3238;b\350\326@R\254\221\2209pT\213\025D\031\361\316\330\325v\202\306)tQ((\245E\311\202\205\257:\313\210B\230\034(#\354p^\306t\305:_\237B\3477K(`\2101\304l\302\200d\335A\226\021\367\342\260y\333W\034\340\203\024\355\343\3474\335\207\243\225\310\327\354\004\306""\t#oR\310\225\363\307\035\306\n\312\2068M\177\017g\331\325\262\017\316\316\367\305\372\336o\213Cj\n9\244\232\324\253n\027i<\303\2368\325\"\301\362\242R_\303\273\316\206\310\010\374Pk\226\211F\337W\350\333\250Y\277\177\255\022\234\357\2527Ur\321\017xA\032\264H\0030/\010\202,\267\372\376\341p\322\366\345\032\037\2058SF\004\254\201\212\0340\367o\251\312OfA\006+\047\212Bpw\323\306\250lL\372\255\366^\353\207\014,\302\254I\001aK\340os\231<\307c&^q\320\330\370\317@\0266\244\000[\234\021\350\352\344\362\246\217\310\336\240\324\rN\262Oa\364y\025\346\013\223\014r\201\260\226\271\365q\245\276\317\241\327b\230_\321\311\350\357\335\205\266\331\235(\374\247j\250\316\327\337\260\275\256h2l\033\240\272S$\r\2309\242\201\306Z\310\035\264T\364\3145\332v\271\277\006\264\347\342t\342\355\201=]K#\367(\265\300[\261\317rX\225\330\361\372\372\376?\\\204>\340\201\022\024=\376\353Y\226\031,-JE\254D\303\033g}2\020X\022\2404\260\2043\005\253\225\017\324*\302\246@>\243:b\235\322tH\212\221\"\000\240\212\014\003\332j\"%\245\266\217}\236H\236\351\361G\007\313\372\340\323\335\031\353}\034\347\031e\021\007oV\010lIv\261l\t\342\343\300~\235\204A\247r\304\360\314\n\372\\p\276\222\210E\352\343\335\277/gI\307N\204\022\026\375 4\302\333z;\032E{\201i\220\232\010d\357\016B)\250\222\014\021fe02\3411\036_J\311\035H\345\202\027U}\346G\033\345\2406\217\255\261\201Q\246\302B!\0315\325\006{\251b\314q\t\203\207\020\231\004\361:\237\273\231\016\22600g\243\307\272\246\235\047t\271A\244\233\231jD\320\315\360\241S\3600\202j\3171r8\223\036\334I\n\033\313\367\177]\337\2772\024\233\355DB\222J\336N\314\340\233\273t\356\312+w\0227\342 \007a\255\310\355^\220\354\216\252\202A\n\241\233\001\325\001\"\356\376\000\002\205\t\003\251\003\261\201\316\272qi\366\312\3453\316\3061;\021<\370\351\343\335V0.\026\245\221\t\351\264Ews\364\035\t)|\354\242\353\230\323\360w\020\030\367d,\217}Nw\3373\277\217\300\337\303~\332\347\251\003\340o\222R\2406\323\266y\317I\266\004\310=\2519\367\0167\013\236\024\206 \016\246\373\270Q\266\303\203\327""\237AY\257\224\213\031\263\016&k\243\211j\3065\347^\277\220.\244\262\366/b\366(\242\350\352\320\326Q\257k8aI\314\367Q\223\344\331\021^\326\227\242\305D\332:\303\306=\301!/P`\342\006\005\221\022\300\260#X\272\311\020\303\r\367\026\3601\033\014\320\306\020z\351\226\234\241\210T]\242r\211\007\343\367&\035\310\273#\020\007\264tB!\276\364\034\002*\2639+jV\355\r\337XlJ|\3652E\025\307\202\313\033HK\245\0102\241p<-V6Q\032\341#\306*\372\320\260b\202\210\270#\031\240\033xd\250O\214b\220i\201\343C\226n<l\343I\265w\047C\272\256\352\314\2440TS/\241\327\300\235P\034\232:7p\360\343\277;h(H5\006 \331\240\336S\305\360\223K\232\037h\217\321\207Ep\030\257\366A\\\314pn\232\326\215\"\244j\247\221\317\230<\251H\210\034\023\242\243\310\203^(\253T\0210Q0Q,\006VZc\332#+\177Z\307a\271#\252\010\355*\231\356\003\007*\ns\263G\275\020C\351c1K\367^\277%\211\336T\365\365\226\367\366\341S#\273M\305oO*UA\350G\346Ch\006\3064\014Lm i8\014\006\031\034<\240\206n\346Y3\356\202\274\216\303\301y\373\376^\324\037\2718tlt\256=T\354g\250\340\007\204H\037ZI\252\367>\334\226\035w\37290\247BG7>\230XK\362\305D\242\204\222\362\330NU\006\235}v\362\364\255\to\2030^\312\003\365\356M\235\236\217\3415\307\227 \016H\344\271\034\275\376\377G\360\264\355o{!\203C\371\210\226\227{\177D${x\364\361\342\270\234xx{\036yk\316\202\226x\014\200\047\354\335\352T\363\306\010\277zAO?\333\342&\3265\331\007\277E\220\006q\326\007B::\310Bk\314\223\017\313\007\341\341\335\350\325\227\001\016\256\321[ja\022\256\022\376\3237\016\357\001\361\350r\227\252\350A\314\367=b\203\331}\3601\"\225\010\3100\351O\267\362Ob\244\246\375ew\217\341\000\373\004P\005P\212\304I\252\0074\223\375\025\005\"\304>\275\237\344y\376+?\246I\373@\211\373v\240\025\254\360Bz\261\002\345\n~u(\210\302c.\237j\033\014\267R\010\223\302i$\354\266\313\003 b0\337\224\207u\2221\311\t\340\215/\371\266A!\372\030>\217\253\346\343\370\033\"\013\020\305\254Fh?\0030\t$\022A\240A=_8\035\017\017\256\376\343\214{?}\206M\0001\363?VehP?\237\223\323\274\314\364\017{e\013\232g\264# m\274y""\010\021\274\225\356\316\265\374+\270\336\221\237\010\047\374\353\001\260\3061\215\\)\2555CL\322\025!\252T;\037T\371$}\n\014\321\037mT\004\n\344\036A\366\010\314A+\261\021\341V\302=\221\352\036V+\223K\2219V?\331\300\310^^0\036\272\247c\032j\273x\311\307\353\353\373\003\004t=\226G\231c\000\212\243@\031\203@s\0370ft+\326W\214\034P\023?\273\233\316G\232\271\334)\217w\237\331\366\227N\265\306tV\251fMn\254\020G\273\254~\327?\317\350\n\377\037\223\337\370\235\023\332\300\327\2621\263\306\320zh\000\020)\006\021@\324\306\236\216N0\241\032\006B[}\223\210\332u\006\331\331\211\340\314\306\332\372\236#\3402\275\030U\034\306\323\230]\317bv}\016\333\373\302\202\350\220\205\276\336\244e\347\376E\302#\353\013\332\272\227\221B\360S\333uX\223\265$\257\374\333\335\244\334\356\037\030\337@\204K\336-\241o}\215\370\017p\"\254b\244\177+\236\223\264\241s\210\270D.\373p\373\336\307\014l\320g\222\344F|_D\034I\024\223%\305\010n\034<<\r\370\372\335}\374\262a\315\001\004\016,\373\327\275\246\270;\341\rs\303\274w\374\337S\177{\2657\311\336\317\004\201\212\032\275\001\003\200DC\336\355\373k\317\0248\017\247Th\276\001\367z\355K6\273I7\207}Z\336\352[\204-\277L\214\023}\316x\320U\022\347\007\313o\177\3027\326\266\316\006\271\364G\030\363\267\037\t\034\203\263\316\017\037\346p\276\332\201\270\346\355[\341\200\376\016\030\326c\327w\246\207 \333W\rsx\207\366\373\235\246\177\373\223\342=\033\367\340\334\316\n\033\273\267\013\213\275\332\224\364\370\273\330\346\020\331\370 \013\267o\363\337\367\357\234\022\206X\370cs\210\335$\\q\025ws\222\333m\236\377\225[oQ\002?l.p\313\207\372\323=k\3667\255\3344\231\334\034\016\270\242\252\002\213\300\336\357\357q\256o\3579\343\367\234=\360\337\270,J{T\210SCw\327\272m\366\331\237\r\341\320\207\341\355\216Tf\207\267tF\333\366\367.+=\310_>\016D\034\273\233\274\360\327\334f\023q\316\331\036l\251\257\342\330\326\363\353=^\273Z\355\260\337\361\023M\003[\321\255\347\330~\273G\307`4\265\330\325\rf\030\363\371\265;\241\244u\021x\324\363\263\234h\215\212\235U\320\351\"\347\353y""!\202\236\013\261\272\215\234\313h\302\347\375LsNw\022\221D\210?\240\261\373\253\036\354\334\323\241\36729N.,.\177\325\235\316G\361}8\213\315nnn\003\235\233[\217=\214\325;y\231z\2247\332\323=\223\335\226f\036\225\354i\206W\247`l\224<\313\341KK\257\363=\017,\006\363l\272#\212\326R\031\226\274\243\271\2338YG\362RS\307\227\227\227G\227\252(j\370\331\375\030;[_\302\335\375~\306Ik\330\271]\316\301\263\230\247H\370k\372\235d\326^\275\214^;\035\037\023\330k\035~\273|\376\234c\007\317+\006\322\021SQw5=\005O\237m{\313}y{\2538\216\257\047\261\361|\177\020\364\270\344la\372^\021T]\226\210\361I:\031\370\200\035b\000%\360/\222AF\316f\031U\036\047U.\373/\370\330\311*\214U\212Y8\250\035e\213\317\370\370\324\245C\271Av<6\270\302\353\307i\312.\"q\236\2019\203\2776\314E\237S\2417KV\373\330}\231\235\373\262V\245\n\010\237Z\247\207\263\331\307\221\306\227\303\001}^;\342\3714o{\047\350m`[\374\267=\027\217\327\354^\336\033\034R\215Sz\226\331\267\223\342?\235\200\274\361\3755\361\241\331mLvw\336\273\030\231\353\207f\022\245\267\014\310\322c\364\"s\246E\024%8dS@u\211t\001c\346\341\246\215\344\2307g\263\310\205_KX\312\322b`\330\210[K\276&\252\246\214\0064\362\323\021h\2518u\023uVK\021%\220l\306\326kM\227OA\263\240\205\361\036\207^e\274Aq\003\016\353A\311\360\240>+\327m6\233Q\315\271\271w\244\356\344jm\255Cq*Du\303Q$8}\333\334(\373\235\233\033=\326\340\341\324\221 >L\262\021\016\314\302\237\361\303V\203-\001\341\271\364f\330\3156\371d\003l}W\007\232\372}\303{g\034\333a\255\333K<\336\377\014\242Xb<:\250N\016\305\003\276\317\232\265\005p\026\235\351\177\277\345-\315\253)d\302\213\323\260!\247\016U\022\311\005\3010\200U8\275Q\237|\211\227-\363r\341\262\022\t\005$\340pSi\264\214\336F6@\226g\302\321r\014D\315\306\\\037\230/\027\307\303dx\024\303%]\236\376\321\226\206\273\270\033\233b!\305;\264\000\227\n]$8\207\333\323leZ\360n]X#eX\233Mp\232\0107\303T#K\376\030\270lP\355\305\335\326\024+2\262\\\265Z^^X1\353\331G\265)\211\213\027g\036l\330\037\374]\311\024\341BB.n\272(";
+    PyObject *data = __Pyx_DecompressString(cstring, 11231, 2);
     #define __Pyx_DecompressString_LZSS_UNUSED
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) == 1 /* compression: zlib (11733 bytes) */
-static const char cstring[] = "x\332\355|K{\032W\266\266\335\255tl\267/\222-\337rE\211\023\307iG1\226\035\307\316\245\273\004%\211\030\001\242@\2278\371*%(\311\304\0100\005\222\325\351>\047C\r\0312d\310\220\241\206\032jXC\r\365\023\362\023\316\273\326\336U\265\253@Nw\237\357y\276\311\227\307\021\265\337\265\257k\257\353.\330\347\316\305\360_\256Y\267J\255z3fo\333\265V\254Z\2577b\345\272\355\304j\365V\254\262\325\250\332[\204[\345\262\331\264\255\262\335\214mX[\225\352n\254\276\021\333\262[\317\353e\047\326\264_\266+M\273<\315=\346\355\315\212\323\262\233\225\332f\314\252Q\313J\253R\257Y\325\230cWm\036\253\365\234\372\212m\340Q\351\330i7\032\365fK\364R\250\307\254\355z\245\214\272\025\047\266c5k\324_\333\261\2370\231\376\263\234\335Z\251R\237v\354\226\311\2637i\366f\243^\255\224v?Y\251\324\312\365\035\307\220c\352T!\rzN\220\357\334\221\375<\213Y\255\330\275W\261\365\335\026Vm5\355\230U\255\326w\260\032\001\335\215\255\267[\261z\rK\026\300\217Ob\261\372\372\317\350\365\333\251\205\333\346\\\245j\047m\247\324\25440L\272\362\302\276\375I\253i\333\261\215\246\265I\274\273s\047\366\351\335X\251\335\254>\211}r7\266\325\256\266*x\232\236\216\031\250\365\274\325j8O>\377\234\350X\311\347\325\312:=~^\362\236>\263\233\315z\323\231~\336\332\252\3066*M\247\305|\333\252c\246e\273eU\252\316\377\315\256b\271\252m9v\254\336\260k\264}\025\307i\243T\213\315WZ\013\355\365X\253\036{nW!#\366z{Sl\016\367:\215\377\236\304\276\376:\226\324\n\332\3271\303H\177\275h\243\347\335\345\212\275C\302\362u\251^kU6\333\3656\270\\+\307\312\220\030\2600\nc\327$\301i5+e\273\254T\216a\262\257\243\2071\277\346\267\337\362\244\276\245I\375U+\243\266\325\262 \306\330\270\3624\2257*v\265\354\001\263\264z\373U\311n\220\3242\203J\273\304\275X\303*\275\2606\355\004\344\303Z\257\332\317\260\342\273\261L\275f\377\230\000\243H_ \236\320\240\222U5\033V\353\271\230\031\215\005\tk=\267c\216\265e\307Z\225-{\032\r\250\276\3458\225\315\032\361\224T\3403\026\262-\346\3326\270&+\225\333\rH\254\325\262c\245j\335\301\342\236\243\337\252\337G\303nb\216[""\254\204\266C\222:\272\036XaW\266\355\330\216\275\356\324K/\354\226\230\332I\325\035\033\223\377\335\272\3656\030\307+\251\322\272i\216\304)\226q\277\022\220-T\240%\356\312\016\246b\260\030\255\026\251\364F\263\276\025k4\353%\333qL\032&ioTjv\354\247\237\002\323\360\323O\276\255\001\257\3261\n\306\263i\213cVl\035\333\262\331\254\2671_a`\244y\231>\307\032\236\2529-\253\206\336I\010Y^KU\360=\006\264\211y\243\r$\260\354\231$\332\212v\215aa7\2445\242v\262\n\365P\047\303\330\262\261]\317+\34524\205WA{\014\021h~\305m0E\236\047\315O\030\026\352\031<\244j;M\253\321\300\n\002\253{\333\t\317\273\260\333\250P\363]\352\262\034\333\256X`\t\244\265\300\225\206\314\332O?\335\345fd\254J\020G0\311j\265\254\322s\233\027e\321\340lB\245\325\3441\305\342\346X\360\211\231\362\t\365\203\047\336\260\230\363\234\026 v\364\211J\305dZa\262\260u&Cf\245V!\321k\265\23354\310\024\323\351\240-\354\266\260\035\230\364\306\206\335\014SD\227u\241\205ddY\3166x\237\241O\251\332\266U\205{\330\252\2271\242\375\252\001v\240\361\355\322m\262\022\267\241\022\255\246U\273}7\266Y\017*\363\376y{\"\247\205\315,\333^\005\014\332\260Y\254^a\2333\331B,\231\315\350\244\343\231:\226\331z\216\221\023\273\220D2\214\260\2010\254v\323bA \323\203)\220s\003\373sz\356\263\007_>`\023\320\264\311Y@\342\332\353,zB\024\327\333\025(\t\244a\267a\303\354\2466b\273\365v\254f\013\0164XD\203\006\220\231\032\263\205\204\3476\253\250E\2341\321\034\273z[Z@Rp\336\275\252cOg\005\357\3325\351X\355\362\223\330GN~\004\0170\246\001\237em\261p\013\025\047\337,u\226U\005\246\261Po\326\254r\335\327\215b\315\347\273\242\366\250\335b\036\252J}7\326x\255_9\267\002\205 \\\tCHla\235\375 \204\027,\325\370\004\373 \203\223\377\207\252?\254\366\334\313\277\247\372\301T\361\300\352o\265[\365-0@X\204\365\335\230\334\013\214\327\020\356\201y\343<\367-2I\022\367\306\336e\203\004\263\036\2032\nA\tx\324\2421\034k\203\005gG\354\302\256\272\r;\025\270\262\200{w\261B\260\272\275\371\234z\023.\313z\001\036\303c8b\261\033\241p\322\021j\003\271\t\207\224#6q(\264""\024\013xnoaO\2661\306\047\225i{\032\255dp\347\005\257\212\025\274#\226\225\200\020\223\265\023\203\274\316lb9\216\264r\316\t\373#Y\265\322$\033 \342\304\251o<\207Z\026\3104-\004\013\264\275\250T[\207E\300\354\374\241D\303\177p\304P\252Wi\"\264g\323\326zI\004\030\237\233\262\255\351K`\343U\305\243qT\327\330}%\313\355\026Ek\240\227au\236\215\210B\357\306\274@\345\307r\305\241O\273F\1777K\2336\354\316\006\204\301\021H\271\212x}T\027?\326\352\260q\033\026\324:fb\227\312\355\222m\232\010HXVj\365\332g\260ypLUPKd\351M\232\371\306\264)\014AID\022\344\256\353\265m\233L\210pE9aAE\020\315\322\002W\367\242\212\375\342\346\034\316\374\307\215\233\024d\375G\255\311q\226P\227\236`\273^\355\006e\270\241\230\260\264\323\032\355\321\274]#\273_o>\243\335\224Q`\233\271\311\343x\321\220\325lZ\273\034<M\217\240\noC.B\304\255\316\364/O\356\335_\375\047\375}\365\317\257\253\326\326z\331\372V3\022\251\324\2204\235,\322\047S\246M\023{\217\260\240YA\230\200\255|mU\261\241\257\251\022\250\356\357T\332iVZ\257\255\304\332\367\032z\0231\361\266\375\373\203\311zr\274\332.\357\025\305\237\376\303\264/\307%\226\004,P!a\247\331{\215\"\"\222*\27509^QPH\020\372\242\230\276\336n\0058\255ZDC\001&\026\351\027U\357\030\240r\005\321\266B\004\2252G\345\246\305&$Q\314\247\265ba\301\3242k\352\263\241\315\351Ay\3050\215\324\374\362\003\037\231\325\214T\"(\351Z^\317\373\305dj^7\n\221\242\231\n\372\2337\014-\227R\213\031}>[Hi\205\240\316B\241\220\303\230~y\270F\006\321UP(\244\027C\005se\326/g3i^\234nj\263\331|AO\232\263kfBK\247g\265\304SI\230\327R\031\371\230\316\353Z\022\025\262\213\271\264.\006\004J\035\351\371|6/\312\263Z\222\273He\346\315l>\251\253p6S\3203\005S\317$\262I\320\003J2\273\222Ig\361\220\327\215\342\242\036\020\346\212\231D!\225\315\230Z~\036\204L! \3454\303X\301\010\350\256\240\347\365\244\240$\026\212\231\247\346\234\226J\373H6\263<\014\344\365%\277XL\0471+\300\340[!\014b>\331\364\262n.d\215\023(\271|vU2QO,P\277\305\224?\0331\254\231\312\244d\3539\224\215\324\367\250\273\232\320\365\244_/\025""\352\231\026\016D\322\n9SK$\364\\!\264\n\005.\244\026\365l\261\020\306\r\303L\352\231\224Z\375DN{D\236F:e(]%4\314h^/(\034\360\341\274\036\342\031\343r\r\324\202\3269L\311\353\205|du\036\311@#6\314\243I\263\251\214\226_\033M+\254\345FuX\310\2364V\321\320\211\005\312\324sZ\036z\224\216\324\317A/\206\370\236\303\"\206\300\245b\266\240\253\232@\240a\244\207*b\350| \275\320\256l>\037b\342\212\236\002\341\376\375G\346\\6\277\250\rQ\250-&\237K\257\215\240,\217\246`\314e\014;\222\306\023\212R\362\251\310j<MD\002\207y\0253rE\260>\004-\370\372L\006\352\276\362\210]\200D/\006\310L\360\030\355\214\261!\226K\024\266R\231\017\203y-3\257\017\243z\241\230\317@\357\024B\212\214\304\234\226\320C=\247\223\032\3132M\003\342\245\242\251\314\262\226N\2019\371\264\202\032\260\350\320\362P\037\251\331<\3442\272\224tv>\225\t\251\340\242\226\026\373\311\014\027\030\017\\L\245\013\246ge3Y\317\022\261\331[\306H\332\254\047\221\331Y\030\035\337\364z\245\370\275H\371~\244\374E\270|?R\377\376\203H\371q\270<\023\351o&R\377A\244\277\007\361H9Z?2\237\207\221\366\017#\355\037>\n\227\277\210\314\347\321\303H\331\353_\372\260lN\317k\314N\262\224I\337T\206q\300\336N\341\321\314\316\231\213\372b\32638\303\326!\247Ck\244\201\207j\245\346R\t\356LR\003\267\000\207\220\360\366T\025\311!\2031$\315\354\tBe|\032)x\035\204\t\354e}|9\\o\221\272\036\341\006$%\2312\340$\213A{F\331\374\353\253\260\377\3060\036\021\357|\301\200\346\030\372Rh\\\002\r\214I<UpC\317$\207\312\304:\214\260\342\253\035\354x\026\336\014\377Ssc-S\320V%e\001q\0244\204\024G\"\306\202\367\220\006#\022z\276\020-\223G\013v\213q\240\330\027h\323\242\002\246r\013\2366r9\235\2420#\334\341\360\3461\234O\017\017\242g\240\367:\273|\325J($pRa\244B\000\003\242M\244\025\242\351\030\005\255P4\024\222a\024!\201\2219\261TRu!\217\312\304r),\"\231+\316>\325\3270\005\362+\n\017\215\205b\201b\203\220i+\350\351\214>rG\n\344#H\212\002!bH\225\036\006R\351\264>\257\251U2Y\243\210(\3157\201\022Ty\302\020\224sQ)\"\254\313`~)\257J6k\246\021\024\352Aq\021\3419\004*\231""\"o*\347 [\311%\204\261\320\352<\022\3054\320f2\271p9\336\332\212\031\243\230\313\211\020\031\022T\310&\262\036%\307\321\224\3125\374\tl\375\010H1\377\024\205DC\204\223\374u\304#\317ar\331\025S\332\000Y\232K\345\021\363\310\250^b\331Y}\r\361\266\256@^\022\223\312\314ea%\n\260(F6\361T/\004`.\347\t=\331\306\223p3h\221\320\350C)\346\264\302BP$\211\014\321\263\231d\212\305\252\230YT\006\0369\352IC\0026\205@xe\316/\322\320\047\312\257d\250\373{\364p\217j\r\261\271\257\247\216h\355\005\243\022\314>E\212\267@\266\335\210\240^\250\315\020\275N\223Q@P\226\276\212\001\204\036\3515F\r\036% \314\315\351\274\211\360X\205\205lr\004AF1\002\315\0045\310v\205X\355\001J\367\254\327\231\002B\234\320\226.\3009AB\225\031KD\235\263\204\274T@`\210\321D\372L\301\3150\014\245H\206P?5\223R\034\020\240\"\206T^\006\323\032\211\277\036*G$;\235\205\3374S\271\010@\312\355C\031mQOc\207\212\271\260\034Fp\205G\031u\324Lq\321\233r\260\343Y\203t7\023h\000\005\264\005\270|c\016\014\212tG\t\206J:\221\020j\223Z\2448TY\232\007\205\026\007pY:\006Y\016\354\231\007\254\256\215\330\240\000\017\355\020\303\201]R0\262l\034\031\255Q\262\231\016\246\260T\324\213zt\376\236\345\246\024-3\002^HQ:\2676L\0101(\204\216\352]\325\204\274\016>\352y\245\214\231\031\205\260\270b\356\271l\306\240\374<\251\242\244\020\332\\Am\3161\021\307\017\034\032E\010\024,Q\244\026\206\245\241\037\256\357\305Q\212\2013\022\013\272\262V>HH\302\212,{\347\037\n\0345~!Ta\014\343\021C\247`jM\304\026\311\021\035\207\340\241\372\321\256\025P\255\013Q\211\032@\037S\rJ\020.\031!l\244\234!d\312\027F+\3220I\231MA_U\ni\303\333\2130F1U!\330\375B\266\000;\022\032$\200\224\316Iy\202\364\200\241U\232\203\330\347E\n\201\305!\226t39=\243\245\013k\276P\212\032aW4\262\316\"\2025\305\ny\030\265E9\257\363\001\t\245\346a2\035\364()h\230\230K\345 o\210U\305\300!\232X\355\250\226\010\263V\262\371\247\246\360\202\301:\021\365a\323h\217#\220w\330\340\303r\\y\310\020\201<\035\232M\217$R\330\244\222\212\306BhH\002\206\006\244\244\355)\205\263\005\037\362N\374\n\013""\224\227\031\314_\217&\234L\250[\001\ruL\322\220\017Ud$T\317\2307\223\322\241\3203y1\357\331s4\324P\233\305\376id\3232\251U3\360sL\343\243A\231\327\232b\213\003<t\004\313p2\231\247\\\321HdsA\377\351\202\261\234\010\227\314DA\030P\206r9\031Lp\251\010\373\034XT\206\324\003r\002f\213\010I\362\236\230\262$\373qcP\302veg\003\310\013;D\211\322\273\005]=\364d\\\t0\003\025\232\235\317\230*g\003\212\267\003\001\3029i\264n:k\350H\003R\211\265\020\024\336\356\010<\324\211\320\210\350\204C\250\262C^\260\353\205\361*V\310*\310\2629\227\317.\372\3125bXY\243X\230\373r4\271\220}Ms\216[C%/\323\r\220\357\264|\030\360B\332\000Ql\247\000sk\024\372\314\241n2X4r\023\365Y\035\010\237\305\240\200 `Q\372i\017L\352\263\305yu3\030\210.(\251\317ip\016\241x\207\361T\236&\255\262\033\211\255\306\211\022ej\024\364\361\331C \367\311\2141Z\n\211\340\2374\252\240\027u>\030\005~\241\202\302\226\031!h\001ZC\257Z\204\222\352!\"\245\220\363P\027--\246\344\323\262\013\212c\364N\357\207)t`0\232\022\0348x4\205\005z\302WI}>\031\266=Q\343\302\261\241\320|\037Z\315\221<\307\357\3353\2075\200\262a\2309/\242dH\021\0105g\341r\206\3172B*\355aQ!\020\t01>\214\346gS\364JD\236/Il\321\234\2453\t\371\322\201A\360\177A}S\304 \362\226\220!\004\020\225(@^\020.\213\3403\305\322\nB\266\331\013}}(] \t\344\034\256\220\365O\016<r\002\236\010\336m1\005\025\203\253\203(\033*\2318\025\244\204\036\352\007\264\021\341\345\367\025OS9\361\026A\244\021>n\244#E3\221H\250\020\311\241\236\013-Qb\306r\024\243,\306\303\304;O\nc\365\371\320\246,\200\251\310+\326t\2106\302\255a1A\005\212\242\242\372,a/\020\017\326!r\321pI\225\031\201D%F\240x\362\001y\300\345=S0\020\352FbC\035\001\3473\234he\006G\325\016\371Z\312w\357=6\331.\351I\025\275\177\357\236\226Ni\212]\020\357]2\234\353e\321\373Z\230\2203\364b\322\313\315\215\340-mP\303\320\341\2302\363\221\016\225h1\000\351\374\226,e.)\223J\2174\303\177#L\217\340\303c\317\374\356\354fF\316n\206\342\014\354=\324SK\017\221(iH\220\047Y\326G\220\350\244\261Hgk\253\210\251\r/r\r\352P\264\357\323\206\047""\244\2521\225g\261\025\303\313\236\017D~4_N\342HN1\335\\&\351.\024a\202B\262A\313\307\312i\273\027\026\243\004\311\314(\374T_\033\001\245B\322\345\247\032H~CV\235\211~\0065\222\252\034\317\020\226\232\317 @\214\344.>q\021\333`d3\212\024!\236S\314\276(\251\241c\200\004G\301\002\217x`\006\322\272\266\034\322\275\000\215*_*\233(\244CU\t\030\252\225\223\031\201\017\360\211\274\367\352 \214\204B\332\247\272\236\343\227 \374%\t\345U\211 \256\361\313a\177\027\236\346g\037\244\365\345`\273\001\204\312\034G\250\356\305\007\370\215R\200\322\033Iq\334m\004\340\212\314\311\323\251\305Ta\030V=\355\"\275\262Q\305\235\001\2121C@>\021XK\037 \313\205^\311\267\033#\211C\264Um\236\205%\243@jB+\241\250T(PX,@H\247\346\304\351f\244[>\035R;\025\257\324$c\"\235\210\327W\243h\350Y\325V*G\371\215p;\237\010\025B\261MF_1\305AU\226\316\355`\230\014\225\304o\342\302hv6\233\\\013J\260\016\363\024$\206\220U\245\002\224<\243\371\242\023~\205\253\"\217\356\373\010b\233\341\204\047@\243z\341}\265!(\323Q\"\002c\177R\376\253($V\212\r\242\244}E\013\204P\025i\225\257\364<s/\256\026\303\331D\200(r\021\002\303\033G$~\033\253\002,\023>@)\207Z\001I\256\276\244\362C C\274\310+\257\202\005\340\237\276\212\242\330\256pO\002\033\356K\004:\306\020@\236Y\001\325\321\344\221m\010\010\373\036\021DE\367\214A\225\377\354u\326rz\010\360\362\243!0\267\022\356*\222\346\253X\3102z\0045\345\227\030\366\003^\203\336\301g\262\341P\335\253\020J\033\0058l\222\243\370\210\341\207,\260\200O\222Zq\326\215\264-\225\320\315!np\350<4\276\004\207\030\352\021F\314\n\224\341Q\031\033\331\013\360\321\235D\234rpT/\336\204\233j\006\037\020#f,z\300\257\346\227Q\232\232a\n\032\002\252\370\214\034\317\030\"\361+\206\221\002\351S\207W\354QFJd\020\246,\3123|q\356\347O9|\332\347!\230a2\022\2450L\357\366I\016s\032\231?z\3353\033\254\220k\360x\374=\246\234\226\307l\n\312:Cv\004\365\222\331\305\220\013\010\371\354hr1*\261`C5l\035\"\260j#\"\247t\336k\217\002\331\304B\200\206\202\033Y\314\213\223s3<\251\020ix~\364M\303P\230\240@aKLo>\302\346i\324K""\025\037\217\034\004\215z\241\242\340\352\373\224\000\346\244\306,\346S!\330\337A\01754C\304>\337\007\0350\0268\tC\327\237\252|\241r\224\031\376{\375\3219\370\td%\353\035eh\370\3731~\001N\031\237\241\211\010hh.\200\215\207\241\200NB2)G\2505\232 \047\341\023s\351\224\177\334\347\203\224\212y\312\032B\351\013\304\371\360\251 \301dC`\265B\023\017\340\241\311K\222)\0142\031ms1\371\360ud\260\351\376\303/\324\032#\206;a(\376\312\010u\030Z\211\364\346\334HQa&\371\343\206)!g \213ao3\3027\214\362\n\300\304\213\260!\300;\352T\010\212\347\020\245\241!#~d\204\007\031\366\035\336\227\252F\357\350H\217\302pa\325\014\263]`\303|\037\221\266\213\027\200\374\375\034\3448\231\321\360\250\332\231\221\225\013)\365\344R|\027\047\rSA\226LE#\376\357\365\307\006\374\205*\301\216T2|,\313$\n\301\013\305\274\036$\354F\204>|\2221\332\327\216\366\262\047\235\341\032\005\030\326\240\226\260|I\235\316.\215\321\250\251Gp}5\221.\322W\020#\370\212\236\232_\010\246U\314\261<\370/.\"\007\020\205D\016|6\n\224D\250\030%\306ZZ\351\335\003\023\301\261\250\007\245\222\351\241jH\351\227\323*\230\201\277Ok\276\354\213\257|E\366\222\277^6\233~\252&\013\362Ki\321m\347d\330\373\346\222\n*&|\330d\023\262\254\245\213\372\020\020v~#\303\242\223\002\242Q\241\320IA\020\035`\311\003V\344\254A$\255\016r\322\t\027\221\220\216h\206>\214\220\244\2522J\024ih\261\373\341\023\005\217V4(\255\247o9C)\236\252T\372\352\035}\363\215\323\263hS\322\031\232;Y\033b\037\004{1\027\032X\210z4$ J!_\204#\3202\211\205l\210\257|\026Mi5Y\014\376zG.\233R\004-O\337\312\013\035\021K(j\250\274\360\322\373\336\200\212\r\275\rQ^\326\232j\232C\337=\2042\245\022\264G\252O.\346\370\274\210\217\253 5\212`\005\337\255\010J#^\261z\337QLk\301V)\257rHZ\260\047\301\302\243\342\023I\350\344\227\026\275\"\014\315l6\220\216\225T:\231\320\362I\377\373\245\014F\317\275G\236y3\030\216\376\030R3\307\025c\304\361i\010\014\213/H\021\035^1^\353\267$\231^\001\016\373\007\372\242\006\315F]\212\207EW\263\232\245M\274\257\374\010,\247\021\353\34476E\201\316B\203\222""\367\355\240\240\024\251`\310\267LA)\250\220\312\211\237?\304\375\322\"b\200T.\255\257\372\210\362C\r\221\030Q\203p\311\210\024\357G\3123\341\262\0317\357\005\210\367M\005\231\002R\314\370 Z\326\"\300\303h\231\3436O\376\214\005\361k\257\340[\272\204x_\213\366\213\3367\303\251\344M\202\2363\331E\361eoQ\010\377\330\2020\361\033\001c\201\017=\375\206\362\020\225\243\367\000\361\276{!J~\320-\212\305\314p\203b&Z\311\010\354\211\037\037\373\272\027 \3427\207~Y\211\347|,\370\255\240\017y\201\201\017\300\336\316f5\3413|\320_\205\007\250\236%\000\325c\016\350D\360\343+\024\370\313\016\336\263\224?<fH\342\263H\\\346%\220\235\2333t\217J\341\022T\215\254?\326\223\226\207`DH\371\r\224\266ym\305\317\326Q\364L+G\244\374%\202\240\224\311\372\345\204\206\035\316\310\310\200r\300\264\374\336~\250,\266\337/J\347-\216\341\375\357Py\357\220iK\371\225\364\020\350\233\270\020\n\221\363q\365-\210\247)Q0>\014\336\037\001\025\204\267\216\240\243\272\274/^\373q\312\222\326\223\"\276\010W\231\031\001y\257\253\303\260\247\023a\324\223\241\340\035\210)\276\343\243\002_D\200\225\005\354\371\2620\205\254]\336\017T\3741T\320\037B\005Y\235\222\3030$(\255\324\346o\r*o\351C\250\367\265\026\005L\n\357\240 \336K^\005\n\317\222\241\360\034\031\312\t\307\250 \276\tP\261 A`\n\375\322\300\223J\371\354\t%\027\375\201\270\024\"\321ot\226%\321?\202\026\277\347\215\202\302\326\371gHJ%\037b\307\302\220wx\301?\365\244B\030\365\025\302Gd\3572\262\231\025q\211WTbd%\217T\r\233\n\373\254V0z\361rBu\"\235\324\304\347\\\004\207:m{\n9\222\024?\231t\377d\322L\224\204\307\355\373\243\300\241\232\334\301Hpx\232\047L\361\204\351\251SS\"Xe\377UT\356\243\037\241\005o\047\025L\310\211\274\013#A\367\301\320\335Q:\375\220?Q\257\211\313\351\350G\365\243\257\0078\351f\000\201o\332-\323\273\354\305\364/\r\223?\367\267\255\232\374!\277c\342\303\024\267\0349\301e\000\374\304\027\251\211\247vCT\347\022w\355M\213\nM\333r0r\343y\323r\374*t\221\007?W\266\032\350\273^\303\034\305\365\002V\323\301l\353\365\027\025\333|\316\027\0478\n\201""\026\323v\314j\245\346Uo\313N\345}b\3626\002\254[\271\200\200\037\333\215\027\266\335\340\307mt\352\255w\3071\203E\241\260e\267,\357\271i\227\266\275g\272X\214\236\305\006x\017\376}\023\204,V\266l\357s\364\216H\312\310]a\232U.c\241\255\240\314wa\371E\177\246\\\242\033|L\272\004\205\020\203\356\235\362\037F\017\357\221F\216/\211\274\377\355\206\202\004<\024\200?\tQ\3646\\\334\234\025\340\221b\273\346\003+\342VD\357\333\202\342\267\204\341\022e\257zfY\247\337\376\351\325j\245\341T\234t\275\364\202\337\r/dW\314\331\265\202n,\256\231Z\001\371\334l\021\005\272\313D\\\035eUa\221\347R\253\272\201\230W\243\367\274\346\212\226\247o*\347\254\326\363\241\313w\000\264\352\245z\225\362m\250rn!\257qj \323\\#\210x\374\244\206\337~\213d\230\277\252\r\377+/\365\010_\361!J\276\220\234\000O\177\315\227\3579\337N{w\247\374nEq\357\222\271e\325\254M\273\t5\265_\265\242\215J\365\232\323\336\262\315\035\353\205\335\214\022\205\306\212\373\047O\240\211\333|\242\304f\273v\002\205\257\247:\201\026\236o\224J3\364/\017\212\020\203\333ZF\020\304\215)\021\002\313g\004\013\335\3042\232\346\365\365\262m\303\326\032|\341S\202\355\220\250W\330m\330\313V\263X\203\204\321\345\220\323\301=\221+\206\246#\363!G\274b\314\321M>\362cX\r\003\302\220\022\256\360\371\3142e\307\310:Wl\353\305S{7Y\341\273R\254\346.\001\206M\246F\032nx\201\026\266=Z\036\036sD\215\241\301G\\\243d.X\016\241\265z\3604\275!\000q\355\332l\275\274\253<\216\0309D\034\036T%7\352\325\3520P\301\214\233\333V\325\334rT\"\357\261\n\260x)e!\214\n\300\333k\026L3\267\373\n\377\023_\315\014\230\221\2677L\241?\230\217)o\250\263\371y\307\2520\310\367\207\005\017\344\276Z\366\026\001t\211\025\177\326K\364a\323d\371\341\225h\271\321\2561!|}\021\227\035o\030\010Z\275\311\265\205\222\233\320\222J\215?\321\312\037{\253^nW\271\301V\263N#5+6\023j\020\047\376\264w\350\243\321\264\033t\203!=b\245|\375\017\314\200(\3011\266\253-\361,\047@\217t\227\237xj\327\370^)\333\324k^\033\037\032\022<&o\267(>\241\341^\266\255\2527\031\357\322\255a\211\360\000\373\025""\025\350\016\\\257\215\2430eXT\314\226\355\020w\000\022s\375\350E\271\337\310\363]\302\241\373\006\205\203\030\276bW\\\021\310\037\360?A\205\220\2454\345\325a\246\270EK\354q\350\276\244\023\302\247\220M\r\033Q\263\202(\243\336D[\004.B\260\207\244[\330&\376\254\212\351\006\246\326\373\260\232\233\216\367Lw\000\006K\360\037\370\352:\277\350H\357\0352\316\2365\2168\221HQ. d\233%\207\274\317\035i4\035\313Z\007\267\3706eq\267\023\214sp\227T`\302\003\233-\003\035\357N1\031d\322\rv\2652\255R^)\347\335J\3473\317#\360:\205,\210\030\211\357-\204\262`\021\215*vn\035\321\346z\275^\245\353\353\370\n;\376c\266\352\210*_\005\216t\323\246\313 \233\245\222\211mh\333b\317K\026\2319\332a\263\2121\232\374\344\324\3535\377A2\213\356\037\364\004\241\304!z\311\013\324iU\233\360\017\245up\264A\275V6*BX\371\2329!\262\245\347\355\332\213\023Cn\"4\371\217\027\n\213\002\324\270^\335\266K\024\006C\206L\272b\315\3469\220\200\227\252\016\335\r\252\334\325\027\275\266\257\276\325\240\365\325k\033\225MS\336Q\215J\265\032*\321\275\306$\277d\023JB\321\351\032fv\204\245z\273\326\022W\247\302\264\265\332\210\217E\241e9/(\006\3448P\334\3647\315Aa\331\202\223\254\321]a\234/\360\037\266\212\2540R\323h\256e\333/\010\355\223\013.\223?.W\234\222\325,\227kN\031A^\231\315\0254J\334\206\347\247\0376\3746\372\261a\271\370rS\273\266]i\242~\263\311p\263\271\345@\256\233\265:s^\334)mo\233\353\225\326\026\246\357\2531D\312i9\033e\022\001\366v0O\302\353\321_g\243jm:\224i\320\377VK^\330\312\327\367\371\3618/\020\262\347\010&I\031\203\325\360b\345p\314L%o\331HM*\033\273|\017\2633\224=1 \356\303e\371\247\262\247\232\352s \336\047\231B\231\202\341\243\301\227l\302(3\367\3203\335I,9*\366@\356\004\324\006V\244I\267uO\013qp\350\331\224\311T\245\\\331\254\201\255JBW\251\225\301\314\032Fj\3215\265\016|S\235<\247#\376\374\335\376\271^\251\275\260w\235\027;\244\362\325\272U\016n\241\346\047\273Z\257mn\223\221\2507\002\013N\327\2347\267\300\374\322\363-\213\\\034t\310\331\262\267\350\362\351-\333q`\276\350z]l7\355\035R\345-r""\357p\354\340,\204c\243\354@r\3525\272\322\325q \257\254\355\342\306\336\272C\267e\217JB\207\362O2_\025\253Js\345\371V\3269\031mX\273\264\020\231\216\302\024\265\370\023\032\330\2507\360\017B\325j\324!#\225W\304z\372\013\376\250\267\352a3\310\266\370~@\210\000\345\242MyE}\323\346KiC\227\356\205\"\334PH\313\331\260\360\374\342\332\334\246C\236e\035\034~\301\027H\332/\204|\204}\210]\335\240\234\227o\251\367t\303a\211\244\236\360\024t\340)\255\3605|=$\013\266\303A4\270K>\002\373\355@I\033\342\016\300\320M\200\242\320\260*Mz\302\3768U\332\030\007\034!*\314;\342\217m\273\312NL\374\241\333]9B\240?\225\222\274wU\354\016\251\273\262QN\2138\002\2765\034L\017\",\256<\306\3376\376\266I\\\333\rp\331q\234]\352\034JAVoT\212%0\254\031\017\365\035/\034\330B\277\302\234\343\223*\340\203Y\217\021\020\263\300\016\265\332t\371.\231-q\033\047b*\254I\246\304\355\006v\335\026\307\023mVV\021\373\260C\342?l\214\371\311\221\332\266C\261)Yn\317z\357 ;\2008\355<\207 \354Tj\3707s\237\347\260\343x\047\034\362pC\236k\310#\215W\257\234\370\364\275\370t\374\376\364=:\177\376\374\223\037\312?L\377P\276\023\373\344\331\275\317\036\377\370\313\314?\3618\375\351\035&\nZ\314\2430!\013Il}&\224\345I\354\327\323Gc\347\366\376\322Y\242\207\351\276\325\337\036\340\361x\354\315__\355\355t\254\2433g\217\306\256w\376\341~\370h\360r\377\334\301\355\303\211\243\261\013{F\347\215\316R\307\3528\335\251\356L\267\334\373\250\367\222\272\271\323\211\037\235\231\354h\356\325\217{V\357\227\301\024\365\364\347\275\257:[\2758=\276\337}\351\306\356\r\376\274\377\325\301\013w)\1774v\305\275\362a\357\313~\274\257\035a\304\177t\036u\247\216\316\334\037L\2713s\0075\267P<Bk\264\374\355\314\251so\023i\2423\331y\326\033\353iGg\306;ov^v\377\324\255\366\201\377y\357\213\316\365\356\033\335Bo\342\350\3745L\373\374\333\335\3701\376<\350\376\275\177}\360\306\300\330\037\333\177z\260sh\3218/\217\316\\r/\305\007\223\203\245\301\346\376\263\3037\017_\036\207\221\323\277j\324\351\003\260\240\324E\227W:\361\343\013\027\321\265{\355v\357e""\177\014\363=si\357%\325\272\270g\375\312\245\177v5\214\177\243\177\255\317\370\315\356D\367\323\236F\2173\203o\016N\037L\036,\035\235\271\326\251t_\366\250\373\313\361\301\304\321\331sGg\316\357\351\035\0141\336\271\330\265\272N\357V\317:\t\313t\247\302\rS\330\204\215n\252\267\332_\352\277\330\237 (\333\215\243\316\275\370\361\231\363\356\371w\272s\275\251^\234\347\332\371\023\366k\273\273\302S\272\027\377\355\334\251\263\027\320\343\307\275\323\340\031\257\365%\326\351^\371\264\377a\177\211\200\370\336\\g\2523#\030\000v\036]\270\270\267\321\321:F\367\217(\214F\216\031\306*\321\010\242\361Eo\242\307\2736\321\371\270{\272;\001.\357\375W\367\307>\226q\314C\266 0\347\047;:\206\030O\036,\272K?\270?\374x|\376\302\261Xm\367\313^\374\267\213\247\260\330\363\027\216\306\337w\337\1770\320\006\205\375\233\007S\007\361\343\361+\235\307\335D\367\345\321\344\325#<\177\331}\330{\023b8I\213\276\325{1\230\030\374e\177\025<\237|\257\373\274g\367\343G\223w\372W\335\351\271\003\353h\362\272{\375\323\376m\360\361\306;\335L\177\252\377h0uts\252w\005\202\005\344)\266\370\364\261O\372h\360\013\006||\250\035O\322\246N\035]\231<\032\277\001iC\337W\2171\372$\344\232Vt~o\276\023\367\036\036\2727>%\321\224\317\367\006\247\005e\241\243\2737\377\322\217+\245\317\372K\\\242\r\203\270x\237bO&.\037M\336\352i\275B\237\004\302\035\377\2407%H\177\357^A\255\361\200\3269\337\325\250\237K{\277t?\353\275\024\217B*\337c\265\006@\n\304\273\373\250s\233\366\365\006\315\362\343\301\351\243\363\227\320\341\365\336\351\243\361\353\235\227\377\277\336\377\266\036\033\207\3433\357\202\367\357@9-\321\344V\247\014\205{\243g\300\202$\007\177\032\374|\200\206\227\251\047T&\021\027\212}\366\350\374u\250\352R\327:\2724N\242\017cwZ\324\270|\345\230j\\\202\346<\351>\353\237\356O\366\237\3553\r\"s\314v\360\232{\375\223\376\037\373_\014\256\r\240\321W;EH,l\342&\365wL\026\354S!\360l\320X\021\246\372\017\372\377\305\272\202\016\036\222]\245v?\270S\017a\0167\366\347\017\3424\313;\335\270\373\316\343\375\211\375;\007\361\203""\357\016m\327(`\\\352\204f\363\240\263\013\273\234\354\203\001o\273o\223#i\r\342\244\227\017\273o\222\216\222]\030\237\354<\3053>\262d\224\256\260\262\\\230 Kw\211M\001\361N\n2s\341fw\322}\367\363>+\301\370\273\356\273P\224~ypg\377\213\203+\007i7\267D>\204l\363o\177:u\371\032\366\005=\247i\013\256`:\030\363\006\334\003\2143\250g\337\353\032 \260\302i4\302\0316Yb\233@\277\360N7\336M\3725\004\366\036\024\374\374\273\260\230\263\275\215\376l\337\242~\316\303\231\261A\274\006\303\253\371|=\272pC\330\300\253\2355\224\002x\212-\240\302u,\333\275B\336\261\325\177<X\330\027C\275\363\356\321\365\033G\370{\355\372o\327N\235\375\314\275\373\355\276\265\337\202\221;\363~\267\325{Dv\344r\347s\364\365q\377\342\300\022\372\357t\246\344\266t58HL\355\033f\365\371X\357|\177\036\314\307,\352\275%\314=\263?%8<\003\3178.]\020\t\313W\230f\021\306\322\346\231\371\235\311un\322\372I\254\047\272w\341\200\306\331>\366\226\216&\260\227\3354\355\364T\357-\226$<L\034K1x\331\275\324\333\351\3238\354+\335O\276\336\327\366\227\230\005w\372\023\375\217\335{\177\2033\234\030\236\220\030\366qg\236\370\370\273\265\217\003Q\025\312\260\324\335\200\365\206\004QL\"\\\201\302\200\217\335\277\345<\201\211v\365\253d\237\357\355%\037X\266!u\360\267\203[\202\353r\363/\220\234$;\247a\014\276\307\376<\356/B-n\037\274s\270\014\245\020\236\355Ug\207\004\341\302\336\nY\370;\375w\007\326\240\265\377\350`\332\315-\273\313+D\371\276\323\nd\0203\270\270g\312A\337r\337\202\277@4\262\266oC\3710\330\";\0366?\305\3564x\217\270\343E\367j\327\362\210\037\300\316?\353\277\331o\017\310\203\354=\305>\2200\310\336\331\331\243\332Q\240m\344;[\210\275f\372\001\047H3\336\350\230=V\221\213\356{PcQ\371KDy\\\355\205\220\347\233\356M\250\345`l\220\332/\034\\=\340Z\202y\223^|\004]\374\256\313R3\321\373D8B\304\023G\322\355?\206\266\215\365\026\204\234^\206a$==\177\352\342e\305\030\260O\3733I\003\351\353\237\272r.\361\343I\241?\010\001&;s\024\023Q\2140\316\275j\277o\302H\036\277?h\037\222\352M\216\332\367\337\306O]\274D\302\203\250\225-""\332\255O\374?\037\261\257\275\245\035L\034\334:`\221\340\351]\200\370\331=\262C\230\307N\247\354\276\365i\377\203~\322\275\367\335\341\035\210\204[XuW\3270\336\375S\027\256\222\001\"\377\016\353\2061\247(b}\2274\r\375\037\303&>\242\255\014\005\237\227\366v\331\270\260u\234x\253\373aw\255W\352\337\034|\010\361(\035\334<\374\360pI\241\r?\223@>\356$\210%P\253O\330i\254\016V\367\227\366\255`\356O\330Ka\254W\244@\322\022_\341\200\374\3025i\362~\257\361\225\316_9\334\374\327\033\270W>\202\202Z\377z\213\020/0\3407\034\276*\315\205\336\254\2227;\030\325\274\r\027\264C\326\354z\347\277{\353\330R\232\004\271\253\227\377\316:\343{d\256.\334\354\236\025\tG\0316\347[\n\302nv\257u_\356M\301\211$\273\177\356}\335\177\351\336K\036h]\313=5\t\344\264\314>D\177/\260\207S\307\262\360s\377\354`\302=u\203\352@\250\334So\201\363cg\366\316tNK\245E\354\007f\211\311 \212?\202$-uxrg\311\020\220\262\223\320\354\222\336C\341\321\350\014\307\250cW:_t\321\365\007\275\277\364\277GH0\366\306\321y\356\350u\177\216\307\320;ez\253\235\002\254\313\355\336\004\326\373\306\231_\267\367V\334IJ\021\226\007\217\366\331+\335\305\320\255\336}\264C\341c\332\034\304\337\037\272\037=\336\237\020A\017E\376\227\201\246\260\323%\330\364\317a+?\341\010\236\\<\271\352\035\236=\233\0208\325n\036\246\350l\237\005\177\273\263\322\315\":\331\036\254\270_\303\200C\223\276w\277\267\\k\235\234\374#\231\275\\\032G\\\323\251B\366\036\364\232}\351\234\221\031\364\376\324+\271w\276\331_\032\352\233r\234~\035\233\373\374\300:x\351\236B<~,\266\206M\247{\343\216{\347\253\3758M\357~g\225\322\312\336\224\220\236d\367\017\335\217H\202\340_H\010\211-\343{\216{\031]\010~=\353]\352\277\">\277\371\353\316^\271\363\001\262\233\353\"\311\202-\246\352\347\005S\3341$\252(\207l\336u\317\241\361s\013\t\020\262c/\302\332A\246M\251\240\210\243\310\372\351\020\267vO\363\214\353p,5\324\225\352\234\330\356\362\264\3341\252\355e\201\027N\2208\221^*b&,3\t\331\231\353\235W\354Ad\342\366\240\373R$\250\313\335x\350\201\270+\006;\277\367\035\307P\014""\"\332u\307H\370\305l\336\356>\201\014b\240\231=\213\275\273\301I\277\347\017d\373\005\212\025\272\234|#\030\352\304\321\316}\233\345\216;y\247\253\367\256a\233\316\\\330\313c\276\247\301\253W=\331Ps\307\310\350B\002\047H\320\307I\205\247\0215?\204OK\356\217\355k\024=^\350\025\341\270\274h\362\252`\343\267\375\353\010\367\307ov\337\026\321\356\244K\351\331o\227O]\270\010\307\201\336\222`\3102\305l\010\360\276\203\365\030\277\212\004\371\017\024\204_\351|\325\265~\273qjb\262\023\307\324g\272\233P\211\315\276\271\257#\302\231\244\010\362Aw\273\267\322\327d\230\373\350\340\243\203\326\341\203C\014N+\276\201\031\037\337\270\211\214\223s\005\010\201L\210\335\307\337\035\336:\264\220\227\302\021N^u\351\234\005\001\205\020,\232\375\177!\3438\315\3739\325\233\304\230\345\376\235\301\303\3757\340\273\311\215U\016\333t\324\342m\263;\026\243}\014d!jgD\205Q\260\033\373r\3774G\356\343\235\261N\312\317`\256t\342\276\360\360\326\240\346\0232\037\"t\373?t\000\344\216}\340~\200\346\340\317\331+\320\21778\242\233\203\033\325D\275/\261\327\331~\234\353!(\224\222&\342\237\367(c\217PdB\235\352}\337\347M\347\374\2110r\271\36493\210\363\347\307\275\262\373)\246s|\361n\237\234?B\245\247\235\277\223a\277@\016\375\202{\236L\010\325\304\047\005jDou\277\356mS\356%\244\373\007q\322\241<\222\254\304\273~06\326}J!\213;\366\241\373!\242\007\310\013\007\354\2344\\\341\360\325:\226i\375\004$\361MDWg\335\307\231\303\262\2337\020A\210#\2503\024\236-\221{\2720xv\200p\341F\367\\o\312\375p\306\235Y<\\:\344\014\345\032M\000\246\225b\242\253\264\007\222\345\037\321)\221\210\216\376\350^A&E]>\354\376\301}\353/|\376v\206L\244\205I\177C\234$\203\310\207U$\217\337\r\312\264Yg\367\256w\336p\257\322\340K@n\037\\\203\351\2443\303\343\023\216\312D\230\366\345\300\217`?\222\021\251;\366\271\373\371\323\303x$\376b1y\013F\235\202w\312\223(\005\270\325\177>\250\035\314\035N\271c\020v\342\333\345\316;\264*\262\037\226p\022\313\335\373\234\014O\220\"\333\354\201\310\027P\032\"\206\373\322\375\022\\$\277qB\310G\373L\362I""\366\370\222\022\002\260\211\200\304L\272\037\t?\342^\372\240w[\014\244\004\006q/\r\2750\341\216S\246\367\327}\314\027\236\377\267O\243+<\026\301\237\232W\236\363\362\312k]\007N\332\030\234>\036J$\047E^D*\354NQF\"\223z:\361\3443!\312}I\377\336\334\177y\254\324\206J\334\037L\211lp\250\366\343\375\353\220\"\245v\214\216gO\017&F\326~4\330\331\267\216\177w&`\374?\334\231\247\207\217 \271\"\310\375\335\351\210&\351\303y\226t\265\t\355\256\001\2670N\276\341?\034s\364\242D\223\357\016osN\370\3577\371\337\r\000+\000\3633\320F5Y<\\a{\374\032\326U\020r\305C\254K\271\305\345\241&\267\334[\344 \226F5\311\034V\334\225\325\327N\354\265M\344\201\207\277A\210W\351H\226,\031\334\032\035\303\352\275\353}\n\223\047n 6\2201\367N\267\304\346\021\217\377\244t\375-\n-Q\016\272\373\273\0147\317\234\242\223\317\253\377\342?\032z\006\023\376\205OYn\r6\367\rH\366$\214\211\033\243\024\320\242C\332vo\036\246N\037\\\337\007I\026i\nwz\177E \316\307\032\363\264`:\310\346\231\275\017O?!2\224q\344\344\224&\354\014\254c\216&\351tD:\377\343\363\227\335\313\250\346~\374\327\375\346\301\304qp<8\3369G\311\024Uso}\301G\000_\035l\261\224\207\262\0148\342`\023\3746\237\272\237R\262Zp\265\274\2337]\363\247\177\251\325m\3676\235\322\335\332\257\035.\272k\337\277\256\rD\267w\372?\030\212\2020\271\327\025:r\177\017[\276\3029\177h\241\326p\047\307\221\354J9\312\362l\351c\304?\253\264e*\037y\246\307\302\230\317\271sl\311\205o\3460\016\276\371=>\013\t\312\241\243t\345\363}\216L\203\372\034\354x8\247\363\227d\304y\372h\322s\002\362`\361w\350|\004Fo\264f 0\n\315\245\003\013q>\366M\357\217\2200\265]\266\027\177m;w\014\256\035.\202\334\022d\220\2243\271\177\366\340\306\341;\320x:I\nN\207\230;\317\334g?P\0145\302\311\235\017\235k\234\031\\\334\267\366w\220\000\265\016\277t\r\344U?\271?\201\261\266ko\270\033?\273?\377\303\375\307\177\377v\352\324\337\376\240\375!z\320!\"\262\270{\216N\370(l\372\037;\031\215\017";
-    PyObject *data = __Pyx_DecompressString(cstring, 11733, 1);
+    #elif (CYTHON_COMPRESS_STRINGS) == 1 /* compression: zlib (11739 bytes) */
+static const char cstring[] = "x\332\355|K{\032W\266\266\335\255tl\267/\222-\337rE\211\023\307iG1\226\035\307\316\245\273\004%\211\030\001\242@\2278\371*%(\311\304\0100\005\222\325\351>\047C\r\0312d\310\220\241\206\032jXC\r\365\023\362\023\316\273\326\336U\265\253@Nw\237\357y\276\311\227\307\201\332\357\332\327\265\327u\027\332\347\316\305\360_\256Y\267J\255z3fo\333\265V\254Z\2577b\345\272\355\304j\365V\254\262\325\250\332[\204[\345\262\331\264\255\262\335\214mX[\225\352n\254\276\021\333\262[\317\353e\047\326\264_\266+M\273<\315=\346\355\315\212\323\262\233\225\332f\314\252Q\313J\253R\257Y\325\230cWm\036\253\365\234\372\212m\340Q\351\330i7\032\365fK\364R\250\307\254\355z\245\214\272\025\047\266c5k\324_\333\261\2370\231\376\263\234\335Z\251R\237v\354\226\311\2637i\366f\243^\255\224v?Y\251\324\312\365\035\307\220c\352T!\rzN\220\357\334\221\375<\213Y\255\330\275W\261\365\335\026Vm5\355\230U\255\326w\260\032\001\335\215\255\267[\261z\rK\026\300\217Ob\261\372\372\317\350\365\333\251\205\333\346\\\245j\047m\247\324\25440L\272\362\302\276\375I\253i\333\261\215\246\265I\274\273s\047\366\351\335X\251\335\254>\211}r7\266\325\256\266*x\232\236\216\031\250\365\274\325j8O>\377\234\350X\311\347\325\312:=~^\362\236>\263\233\315z\323\231~\336\332\252\3066*M\247\305|\333\252c\246e\273eU\252\316\377\315\256b\271\252m9v\254\336\260k\264}\025\307i\243T\213\315WZ\013\355\365X\253\036{nW!#\366z{Sl\016\367:\215\377\236\304\276\376:\226\324\n\332\3271\303H\177\275h\243\347\335\345\212\275C\302\362u\251^kU6\333\3656\270\\+\307\312\220\030\2600\nc\327$\301i5+e\273\254T\216a\262\257\243\2071\277\346\267\337\362\244\276\245I\375U+\243\266\325\262 \306\330\270\3624\2257*v\265\354\001\263\264z\373U\311n\220\3242\203J\273\304\275X\303*\275\2606\355\004\344\303Z\257\332\317\260\342\273\261L\275f\377\230\000\243H_ \236\320\240\222U5\033V\353\271\230\031\215\005\tk=\267c\216\265e\307Z\225-{\032\r\250\276\3458\225\315\032\361\224T\3403\026\262-\346\3326\270&+\225\333\rH\254\325\262c\245j\335\301\342\236\243\337\252\337G\303nb\216[""\254\204\266C\222:\272\036XaW\266\355\330\216\275\356\324K/\354\226\230\332I\325\035\033\223\377\335\272\3656\030\307+\251\322\272i\216\304)\226q\277\022\220-T\240%\356\312\016\246b\260\030\255\026\251\364F\263\276\025k4\353%\333qL\032&ioTjv\354\247\237\002\323\360\323O\276\255\001\257\3261\n\306\263i\213cVl\035\333\262\331\254\2671_a`\244y\231>\307\032\236\2529-\253\206\336I\010Y^KU\360=\006\264\211y\243\r$\260\354\231$\332\212v\215aa7\2445\242v\262\n\365P\047\303\330\262\261]\317+\34524\205WA{\014\021h~\305m0E\236\047\315O\030\026\352\031<\244j;M\253\321\300\n\002\253{\333\t\317\273\260\333\250P\363]\352\262\034\333\256X`\t\244\265\300\225\206\314\332O?\335\345fd\254J\020G0\311j\265\254\322s\233\027e\321\340lB\245\325\3441\305\342\346X\360\211\231\362\t\365\203\047\336\260\230\363\234\026 v\364\211J\305dZa\262\260u&Cf\245V!\321k\265\23354\310\024\323\351\240-\354\266\260\035\230\364\306\206\335\014SD\227u\241\205ddY\3166x\237\241O\251\332\266U\205{\330\252\2271\242\375\252\001v\240\361\355\322m\262\022\267\241\022\255\246U\273}7\266Y\017*\363\376y{\"\247\205\315,\333^\005\014\332\260Y\254^a\2333\331B,\231\315\350\244\343\231:\226\331z\216\221\023\273\220D2\214\260\2010\254v\323bA \323\203)\220s\003\373sz\356\263\007_>`\023\320\264\311Y@\342\332\353,zB\024\327\333\025(\t\244a\267a\303\354\2466b\273\365v\254f\013\0164XD\203\006\220\231\032\263\205\204\3476\253\250E\2341\321\034\273z[Z@Rp\336\275\252cOg\005\357\3325\351X\355\362\223\330GN~\004\0170\246\001\237em\261p\013\025\047\337,u\226U\005\246\261Po\326\254r\335\327\215b\315\347\273\242\366\250\335b\036\252J}7\326x\255_9\267\002\205 \\\tCHla\235\375 \204\027,\325\370\004\373 \203\223\377\207\252?\254\366\334\313\277\247\372\301T\361\300\352o\265[\365-0@X\204\365\335\230\334\013\214\327\020\356\201y\343<\367-2I\022\367\306\336e\203\004\263\036\2032\nA\tx\324\2421\034k\203\005gG\354\302\256\272\r;\025\270\262\200{w\261B\260\272\275\371\234z\023.\313z\001\036\303c8b\261\033\241p\322\021j\003\271\t\207\224#6q(\264""\024\013xnoaO\2661\306\047\225i{\032\255dp\347\005\257\212\025\274#\226\225\200\020\223\265\023\203\274\316lb9\216\264r\316\t\373#Y\265\322$\033 \342\304\251o<\207Z\026\3104-\004\013\264\275\250T[\207E\300\354\374\241D\303\177p\304P\252Wi\"\264g\323\326zI\004\030\237\233\262\255\351K`\343U\305\243qT\327\330}%\313\355\026Ek\240\227au\236\215\210B\357\306\274@\345\307r\305\241o\273F\237\233\245M\033vg\003\302\340\010\244\\E\274>\252\213\037ku\330\270\r\013j\0353\261K\345v\3116M\004$,+\265z\3553\330<8\246*\250%\262\364&\315|c\332\024\206\240$\"\tr\327\365\332\266M&D\270\242\234\260\240\"\210fi\201\253{Q\305~qs\016g\376\343\306M\n\262\376\243\326\3448K\250KO\260]\257v\2032\334PLX\332i\215\366h\336\256\221\335\2577\237\321n\312(\260\315\334\344q\274h\310j6\255]\016\236\246GP\205\267!\027!\342Vg\372\227\047\367\356\257\376\223>_\375\363\353\252\265\265^\266\276\325\214D*5$M\047\213\364\311\224i\323\304\336#,hV\020&`+_[Ul\350k\252\004\252\373;\225v\232\225\326k+\261\366\275\206\336DL\274m\377\376`\262\236\034\257\266\313{E\361\247\3770\355\313q\211%\001\013TH\330i\366^\243\210\210\244J/L\216W\024\024\022\204\276(\246\257\267[\001N\253\026\321P\200\211E\372E\325;\006\250\\A\264\255\020A\245\314Q\271i\261\tI\024\363i\255XX0\265\314\232\372lhszP^1L#5\277\374\300Gf5#\225\010J\272\226\327\363~1\231\232\327\215B\244h\246\202\376\346\rC\313\245\324bF\237\317\026RZ!\250\263P(\3440\246_\036\256\221At\025\024\n\351\305P\301\\\231\365\313\331L\232\027\247\233\332l6_\320\223\346\354\232\231\320\322\351Y-\361T\022\346\265TF>\246\363\272\226D\205\354b.\255\213\001\201RGz>\237\315\213\362\254\226\344.R\231y3\233O\352*\234\315\024\364L\301\3243\211l\022\364\200\222\314\256d\322Y<\344u\243\270\250\007\204\271b&QHe3\246\226\237\007!S\010H9\3150V0\002\272+\350y=)(\211\205b\346\2519\247\245\322>\222\315,\017\003y}\311/\026\323I\314\n0\370V\010\203\230O6\275\254\233\013Y\343\004J.\237]\225L\324\023\013\324o1\345\317F\014k\2462)\331z\016e#\365=\352\256&t=\351\327K\205z\246\205\003\221\264B\316""\324\022\t=W\010\255B\201\013\251E=[,\204q\3030\223z&\245V?\221\323\036\221\247\221N\031JW\t\r3\232\327\013\n\007|8\257\207x\306\270\\\003\265\240u\016S\362z!\037Y\235G2\320\210\r\363h\322l*\243\345\327F\323\nk\271Q\035\026\262\047\215U4tb\2012\365\234\226\207\036\245#\365s\320\213!\276\347\260\210!p\251\230-\350\252&\020h\030\351\241\212\030:\037H/\264+\233\317\207\230\270\242\247@\270\177\377\2219\227\315/jC\024j\213\311\347\322k#(\313\243)\030s\031\303\216\244\361\204\242\224|*\262\032O\023\221\300a^\305\214\\\021\254\017A\013\276>\223\201\272\257<b\027 \321\213\0012\023<F;cl\210\345\022\205\255T\346\303`^\313\314\353\303\250^(\3463\320;\205\220\"#1\247%\364P\317\351\244\306\262L\323\200x\251h*\263\254\245S`N>\255\240\006,:\264<\324Gj6\017\271\214.%\235\235OeB*\270\250\245\305~2\303\005\306\003\027S\351\202\351Y\331L\326\263Dl\366\2261\2226\353Idv\026F\3077\275^)~/R\276\037)\177\021.\337\217\324\277\377 R~\034.\317D\372\233\211\324\177\020\351\357A<R\216\326\217\314\347a\244\375\303H\373\207\217\302\345/\"\363y\3640R\366\372\227>,\233\323\363\032\263\223,e\3227\225a\034\260\267Sx4\263s\346\242\276\230\365\014\316\260u\310\351\320\032i\340\241Z\251\271T\202;\223\324\300-\300!$\274=UEr\310`\014I3{\202P\031\337F\n^\007a\002{Y\037_\016\327[\244\256G\270\001II\246\0148\311b\320\236Q6\377\372*\354\2771\214G\304;_0\2409\206\276\024\032\227@\003c\022O\025\334\3203\311\2412\261\016#\254\370j\007;\236\2057\303\377\324\334X\313\024\264UIY@\034\005\r!\305\221\210\261\340=\244\301\210\204\236/D\313\344\321\202\335b\034(\366\005\332\264\250\200\251\334\202\247\215\\N\247(\314\010w8\274y\014\347\323\303\203\350\031\350\275\316._\265\022\n\t\234T\030\251\020\300\200h\023i\205h:FA+\024\r\205d\030EH`dN,\225T]\310\2432\261\\\n\213H\346\212\263O\3655L\201\374\212\302Cc\241X\240\330 d\332\nz:\243\217\334\221\002\371\010\222\242@\210\030R\245\207\201T:\255\317kj\225L\326(\"J\363M\240\004U\2360\004\345\\T\212\010\3532\230_\312\253\222\315\232i\004\205zP\\Dx\016\201J\246\310\233\3129""\310Vr\ta,\264:\217D1\r\264\231L.\\\216\267\266b\306(\346r\"D\206\004\025\262\211\254G\311q4\245r\r\037\201\255\037\001)\346\237\242\220h\210p\222\277\216x\3449L.\273bJ\033 Ks\251<b\036\031\325K,;\253\257!\336\326\025\310KbR\231\271,\254D\001\026\305\310&\236\352\205\000\314\345<\241\047\333x\022n\006-\022\032})\305\234VX\010\212$\221!z6\223L\261X\0253\213\312\300#G=iH\300\246\020\010\257\314\371E\032\372D\371\225\014u\177\217\036\356Q\255!6\367\365\324\021\255\275`T\202\331\247H\361\026\310\266\033\021\324\013\265\031\242\327i2\n\010\312\322W1\200\320#\275\306\250\301\243\004\204\2719\2357\021\036\253\260\220M\216 \310(F\240\231\240\006\331\256\020\253=@\351\236\365:S@\210\023\332\322\0058\047H\2502c\211\250s\226\220\227\n\010\0141\232H\237)\270\031\206\241\024\311\020\352\247fR\212\003\002T\304\220\312\313`Z#\361\327C\345\210d\247\263\360\233f*\027\001H\271}(\243-\352i\354P1\027\226\303\010\256\360(\243\216\232).zS\016v<k\220\356f\002\r\240\200\266\000\227o\314\201A\221\356(\301PI\047\022BmR\213\024\207*K\363\240\320\342\000.K\307 \313\201=\363\200\325\265\021\033\024\340\241\035b8\260K\nF\226\215#\2435J6\323\301\024\226\212zQ\217\316\337\263\334\224\242eF\300\013)J\347\326\206\t!\006\205\320Q\275\253\232\220\327\301G=\257\22413\243\020\026W\314=\227\315\030\224\237\047U\224\024B\233+\250\3159&\342\370\201C\243\010\201\202%\212\324\302\2604\364\303\365\2758J1pFbAW\326\312\007\tIX\221e\357\374C\201\243\306/\204*\214a<b\350\024L\255\211\330\"9\242\343\020<T?\332\265\002\252u!*Q\003\350c\252A\t\302%#\204\215\2243\204L\371\302hE\032&)\263)\350\253J!mx{\021\306(\246*\004\273_\310\026`GB\203\004\220\3229)O\220\0360\264Js\020\373\274H!\2608\304\222n&\247g\264ta\315\027JQ#\354\212F\326YD\260\246X!\017\243\266(\347u> \241\324<L\246\203\036%\005\r\023s\251\034\344\r\261\252\0308D\023\253\035\325\022a\326J6\377\324\024^0X\047\242>l\032\355q\004\362\016\033|X\216+\017\031\"\220\247C\263\351\221D\n\233TR\321X\010\rI\300\320\200\224\264=\245p\266\340C\336\211_a\201\3622\203""\371\353\321\204\223\tu+\240\241\216I\032\362\241\212\214\204\352\031\363fR:\024z&/\346={\216\206\032j\263\330?\215lZ&\265j\006~\216i|4(\363ZSlq\200\207\216`\031N&\363\224+\032\211l.\350?]0\226\023\341\222\231(\010\003\312P.\047\203\t.\025a\237\003\213\312\220z@N\300l\021!I\336\023S\226d?n\014J\330\256\354l\000ya\207(Qz\267\240\253\207\236\214+\001f\240B\263\363\031S\345l@\361v @8\047\215\326Mg\r\035i@*\261\026\202\302\333\035\201\207:\021\032\021\235p\010Uv\310\013v\2750^\305\nY\005Y6\347\362\331E_\271F\014+k\024\013s_\216&\027\262\257i\316qk\250\344e\272\001\362\235\226\017\003^H\033 \212\355\024`n\215B\2379\324M\006\213Fn\242>\253\003\341\273\030\024\020\004,J?\355\201I}\2668\257n\006\003\321\005%\3659\r\316!\024\3570\236\312\323\244Uv#\261\3258Q\242L\215\202>>{\010\344>\2311FK!\021\374\223F\025\364\242\316\007\243\300/TP\3302#\004-@k\350U\213PR=D\244\024r\036\352\242\245\305\224|ZvAq\214\336\351\3750\205\016\014FS\202\003\007\217\246\260@O\370*\251\317\047\303\266\047j\\86\024\232\357C\2539\222\347\370\275{\346\260\006P6\0143\347E\224\014)\002\241\346,\\\316\360YFH\245=,*\004\"\001&\306\207\321\374l\212^\211\310\363%\211-\232\263t&!_:0\010\376/\250o\212\030D\336\0222\204\000\242\022\005\310\013\302e\021|\246XZA\3106{\241\257\017\245\013$\201\234\303\025\262\376\311\201GN\300\023\301\273-\246\240bpu\020eC%\023\247\202\224\320C\375\2006\"\274\374\276\342i*\047\336\"\2104\302\307\215t\244h&\022\t\025\"9\324s\241%J\314X\216b\224\305x\230x\347Ia\254>\037\332\224\0050\025y\305\232\016\321F\2705,&\250@QTT\237%\354\005\342\301:D.\032.\2512#\220\250\304\010\024O> \017\270\274g\n\006B\335Hl\250#\340|\206\023\255\314\340\250\332!_K\371\356\275\307&\333%=\251\242\367\357\335\323\322)M\261\013\342\275K\206s\275,z_\013\023r\206^Lz\271\271\021\274\245\rj\030:\034Sf>\322\241\022-\006 \235\337\222\245\314%eR\351\221f\3703\302\364\010><\366\314\357\316nf\344\354f(\316\300\336C=\265\364\020\211\222\206\004y\222e}\004\211N\032\213t\266\266\212\230\332\360\"\327\240\016E\373>mxB""\252\032Sy\026[1\274\354\371@\344G\363\345$\216\250\270\237\306\206% \247Xw.\223\002\024\212\260R!\361!\016\2019$\021\013\213Q\202\344w\024~\252\257\215\200R\241\341\375l\004\371q\310\3603\321O\262FR\225\023\034\302R\363\031\304\220\221\364\306\047.b\247\214lF\0214\204|\212g\020%5\272\014\220\340\264X\340\021\047\315@Z\327\226C\352\031\240Q\375Le\023\205t\250*\001C\265r2i\360\001>\264\367\336.\204\221P\324\373T\327s\374\236\204\177G\241\274M\021\3045~\177\354\357\302\323\374\354\203\264\276\034l7\200P\231C\r\325\003\371\000\277t\nPzi)N\304\215\000\\\221i{:\265\230*\014\303\2523^\244\267:\252F0@ah\010\310\047\002\203\352\003d\334\320+\271\177c$q\210\266\252\315\263\260d\024H\315y%\024\225\n\005\n\213\005\010\351\324\2348\000\215t\313\232\247v*\336\272I\306D:\021o\270F\321\320\263\252\255T\216\362\033\021y>\021*\204\302\237\214\276b\n#\220\245\243=\330.C%\361\313\2720\232\235\315&\327\202\022\254\303<\305\221!dU\251\000%\317h\276\350\204\337\362\252\310\243\373>\202\360g8\047\n\320\250^x\277~\010\312t\332\210\330\331\237\224\377\266\n\271\227b\203(\257_\321\002!TEZ\345+=\317\334\213\253\305p\302\021 \212\\\204\300\360\306\021\211_\330\252\000\313\204\017PV\242V@\036\254/\251\374\020\310\020/\362\312\333b\001\370\007\264\242(\266+\334\223\300\206\373\022\261\2201\004\220\363V@u4y\252\033\002\302\356I\304Y\321=cP\345?{\235\265\234\036\002\274\024j\010\314\255\204\273\212\234\004\250X\3102z\004\365T@b\330\017x\rzM\237\311\206\243y\257B(\263\024\340\260I\216\342#\206\037\262\300\002>Ij\305q82\273TB7\207\270\301\321\365\320\370\022\034b\250G\0301+P\206Geld/\300Gw\022q\312\301i\276xYn\252I~@\214\230\261\350;\0005\005\215\322\324$T\320\020s\305g\344x\306\020\211\337B\214\024H\237:\274b\2172R\"\2030eQ\036\363\213\243A\177\312\341\003A\017\301\014\223\221(\205az\375Or\230\323\310\374\321\033\241\331`\205\\\203\307\343\237:\345\264<fSP\326\031\262#\250\227\314.\206\\@\310gG\363\217Q\271\007\033\252a\353\020\201U\033\0219\310\363\336\214\024\310&\026\0024\024\334\310b^\034\256""\233\341I\205H\303\363\243\037#\206\302\004\005\n[bz9\0226O\243\336\273\370x\344\254h\324;\027\005W_\271\0040\347=f1\237\n\301\376\016z\250\241\031\"\366\371>\350\200\261\300I\030\272\376T\345\013\225\243\314\360_\375\217N\323O +\211\361(C\303?\241\361\013p\312\370\016MD@Cs\001l<\014\005t\022\222y;B\255\321\0049\t\237\230K\247\374\023A\037\244l\315S\326\020J\2771\316\207\017\016\t&\033\002\253\025\232x\000\017M^\222La\220\311h\233\213\311\207\257#\203M\367\037~\241\326\0301\334\tC\361\257J\250\303\320J\2447\347F\212\n3\311\0377L\t9\003Y\014{\233\021\276a\224W\000&\336\225\r\001\336i\250BP<\207(\r\r\031\361##<\310\260\357\360~w5zGGz\024\206\013\253f\230\355\002\033\346\373\210\314^\274#\344\237\360 \307\311\214\206G\325\316\214\254\\H\251\207\233\342\347:i\230\n\262d*\032\361\177\257?Y\340\337\\\tv\244\222\341\223[&Q\010^(\346\365 a7\"\364\341\303\216\321\276v\264\227=\351\230\327(\300\260\006\265\204\345K\352t\274i\214FM=\202\353\253\211t\221~\245\030\301W\364\324\374B0\255b\216\345\301\177\267\0219\200($r\340\263Q\240$B\305(1\326\322J\357\036\230\010NN=(\225L\017UCJ\277\234V\301\014\374}Z\363e_\374*,\262\227\374\013\264\331\364S5Y\220\277[\213n;\047\303\336\217\233TP1\341\303&\233\220e-]\324\207\200\260\363\033\031\026\235\024\020\215\n\205N\n\202\350\214K\236\301\"g\r\"iu\220\223\016\301\210\204tD3\364a\204$U\225Q\242HC\213\335\017\237(x\264\242Ai=\375\020\032J\361T\245\322\257\363\350\307q\234\236E\233\222\316\320\334\311\332\020\373 \330\213\271\320\300B\324\243!\001Q\n\371\"\034\201\226I,dC|\345\343jJ\253\311b\360/@r\331\224\"hy\372\341^\350\024YBQC\345\205\227\336O\013Tl\350\205\211\362>\327T\323\034\372y\"\224)E\347\177!\237\\\314\361y\021\037WAj\024\301\n~~\021\224F\274\205\365~\306\230\326\202\255R\336\366\220\264`O\202\205G\305\047\222\320\311\3375zE\030\232\331l \035+\251t2\241\345\223\376OP\031\214\036\215\217<\026g0\034\3751\244f\216+\306\210\023\326\020\030\026_\220\":\274b\274\326oI2\275%\034\366\017\364[\016\232\215\272\024\017\213\256f5K\233x_\371;""\261\234F\254\223?\352\024\005:\013\rJ\336\017\210\202R\244\202!_D\005\245\240B*\047\376B\"\356\227\026\021\003\244ri}\325G\224\277\345\020\211\0215\010\227\214H\361~\244<\023.\233q\363^\200x?f\220) \305\214\017\242e-\002<\214\2269n\363\344\317X\020\177\020\026\374\220\227\020\357\227\323~\321\373\3618\225\274I\320s&\273(~\017.\n\341\277\307 L\374\031\201\261\300\207\236~Cy\210\312\321{\200x?\317\020%?\350\026\305bf\270A1\023\255d\004\366\304\217\217}\335\013\020\361g\211~Y\211\347|,\370sB\037\362\002\003\037\200\275\235\315j\302g\370\240\277\n\017P=K\000\252\307\034\320\211\340\357\263P\340\337Cx\317R\376\360\230!\211\317\"q\231\227@vn\316\320=*\205KP5\262\376XOZ\036\202\021!\3457P\332\346\265\025?[G\3213\255\034\221\362\357\014\202R&\353\227\023\032v8##\003\312\001\323\362\247\375\241\262\330~\277(\235\2678\206\367\177f\345\275f\246-\345\267\326C\240o\342B(D\316\307\325\267 \236\246D\301\3700x\177\004T\020\336:\202\216\352\362\276x3\310)KZO\212\370\"\\ef\004\344\275\321\016\303\236N\204QO\206\202w \246\370\031\220\n|\021\001V\026\260\347\313\302\024\262vy\177\303\342\217\241\202\376\020*\310\352\224\034\206!Ai\2456\377\260Py\221\037B\275_\276(`Rx\007\005\361\336\003+Px\226\014\205\347\310PN8F\005\361M\200\212\005\t\002S\350\217\021<\251\224\317\236Pr\321\037\210K!\022\375\031\317\262$\372G\320\342O~\243\240\260u\376\031\222R\311\207\330\2610\344\035^\360_\203R!\214\372\n\341#\262w\031\331\314\212\270\304+*1\262\222G\252\206M\205}V+\030\275x9\241:\221Nj\342s.\202C\235\266=\205\034I\212\237L\272\1772i&J\302\343\366\375Q\340PM\356`$8<\315\023\246x\302\364\324\251)\021\254\262\377**\367\321\217\320\202\267\223\n&\344D^\227\221\240+c\350z)\235\376\326?Q\257\211\373\353\350\357\356G\337 p\322\345\001\002\337\264[\246w\037\214\351\337+&o\004\260\255\232\374[\177\307\304\227).Br\202\373\002\370\211\357Z\023O\355\206\250\316%\356\332\233\026\025\232\266\345`\344\306\363\246\345\370U\350\256\017~\256l5\320w\275\2069\212\033\010\254\246\203\331\326\353/*\266\371\234\357Vp""\024\002-\246\355\230\325J\315\253\336\226\235\312+\307\344\205\005X\267rG\001?\266\033/l\273\301\217\333\350\324[\357\216c\006\213Ba\313nY\336s\323.m{\317t\367\030=\213\r\360\036\374+)\010Y\254l\331\336\367\350\035\221\224\221\273\3024\253\\\306B[A\231\257\313\362\213\376L\271D\227\374\230tO\n!\006]M\345?\214\036\336#\215\034_\022y\377\333\r\005\tx(\000\177\022\242\350m\270\270\\+\300#\305v\315\007V\304\305\211\336\017\n\305\237\033\206K\224\275\352\231e\235\376<P\257V+\r\247\342\244\353\245\027\374nx!\273b\316\256\025tcq\315\324\n\310\347f\213(\320u\047\342v)\253\n\213<\227Z\325\r\304\274\032\275\3475W\264<\375\2309g\265\236\017\335\317\003\240U/\325\253\224oC\225s\013y\215S\003\231\346\032A\304\343\0475\374\366[$\303\374kn\370_y\357G\370\026\020Q\362\205\344\004x\372k\276\237\317\371v\332\273^\345w+\212\253\231\314-\253fm\332M\250\251\375\252\025mT\252\327\234\366\226m\356X/\354f\224(4V\\Qy\002M\\\370\023%6\333\265\023(|\203\325\t\264\360|\243T\232\241\177\277P\204\030\\\3502\202 .U\211\020X>#X\350\262\226\3214\257\257\227m\033\266\326\340;\241\022l\207D\275\302n\303^\266\232\305\032$\214\356\217\234\016\256\222\\14\035\231\0179\342\025c\216.\373\221_\303j\030\020\206\224p\205\317g\226);F\326\271b[/\236\332\273\311\n_\247b5w\t0l25\322p\303\013\264\260\355\321\362\360\230#j\014\r>\342\246%s\301r\010\255\325\203\247\351\r\001\210\233\331f\353\345]\345q\304\310!\342\360\240*\271Q\257V\207\201\nf\334\334\266\252\346\226\243\022y\217U\200\305K)\013aT\000\336^\263`\232\271\335W\370\237\370jf\300\214\274\275a\n\375\301|Ly\211\235\315\317;V\205A\276b,x \367\325\262\267\010\240{\256\370\273^\242/\233&\313\017\257D\313\215v\215\t\341\033\216\270\354x\303@\320\352M\256-\224\334\204\226Tj\374\215V\376\330[\365r\273\312\r\266\232u\032\251Y\261\231P\2038\361\267\275C_\215\246\335\240K\016\351\021+\345\033\202`\006D\t\216\261]m\211g9\001z\244\353\376\304S\273\306WO\331\246^\363\332\370\320\220\3401y\273E\361\t\r\367\262mU\275\311x\367r\rK\204\007\330\257\250@\327\344zm\034\205)""\303\242b\266l\207\270\003\220\230\353G/\312\025H\236\357\022\016\3357(\034\304\360-\274\342\026A\376\202\377\t*\204,\245)o\0273\305E[b\217CW*\235\020>\205lj\330\210\232\025D\031\365&\332\"p\021\202=$\335\3026\361wUL70\265\336\227\325\334t\274g\272&0X\202\377\300\267\333\371EGz\357\220q\366\254q\304\211D\212r\001!\333,9\344}\357H\243\351X\326:\270\305\027.\213\353\237`\234\203\353\246\002\023\036\330l\031\350x\327\216\311 \223.\271\253\225i\225\362\3269\357\342:\237y\036\201\327)dA\304H|\265!\224\005\213hT\261s\353\2106\327\353\365*\335p\307\267\334\361\207\331\252#\252|\0258\322M\233\356\213l\226J&\266\241m\213=/Yd\346h\207\315*\306h\362\223S\257\327\374\007\311,\272\242\320\023\204\022\207\350%/P\247Um\302?\224\326\301\321\006\365Z\331\250\010a\345\233\350\204\310\226\236\267k/N\014\271\211\320\344\017/\024\026\005\250q\275\272m\227(\014\206\014\231t\013\233\315s \001/U\035\272>T\271\316/z\263_}\253A\353\253\3276*\233\246\274\306\032\225j5T\242\253\217I~\311&\224\204\242\323M\315\354\010K\365v\255%nW\205ik\265\021\037\213B\313r^P\014\310q\240\270\014p\232\203\302\262\005\047Y\243\353\3048_\340\017\266\212\2540R\323h\256e\333/\010\355\223\013.\223?.W\234\222\325,\227kN\031A^\231\315\0254J\\\230\347\247\0376\3746\372\261a\271\370\376S\273\266]i\242~\263\311p\263\271\345@\256\233\265:s^\\;mo\233\353\225\326\026\246\357\2531D\312i9\033e\022\001\366v0O\302\353\321\247\263Q\2656\035\3124\350\177\253%\357t\345\033\376\374x\234\027\010\331s\004\223\244\214\301jx\261r8f\246\222\267l\244&\225\215]\276\252\331\031\312\236\030\020W\346\262\374S\331SM\3659\020\357\223L\241L\301\360\325\340{8a\224\231{\350\231\256-\226\034\025{ w\002j\003+\322\244\013\275\247\20588\364l\312d\252R\256l\326\300V%\241\253\324\312`f\r#\265\350&[\007\276\251N\236\323\021\037\177\267\177\256Wj/\354]\347\305\016\251|\265n\225\203\213\252\371\311\256\326k\233\333d$\352\215\300\202\323M\350\315-0\277\364|\313\"\027\007\035r\266\354-\272\237z\313v\034\230/\272\201\027\333M{\207Ty\213\334;\034;8\013\341""\330(;\220\234z\215n}u\034\310+k\273\270\324\267\356\320\205\332\243\222\320\241\374\223\314W\305\252\322\\y\276\225uNF\033\326.-D\246\2430E-\376\206\0066\352\r\374\203P\265\032u\310H\345\025\261\236>\301\037\365\342=l\006\331\026\337\017\010\021\240\\\264)o\261o\332|om\350^\276P\204\033\ni9\033\026\236_\334\254\333t\310\263\254\203\303/\370\216I\373\205\220\217\260\017\261\253\033\224\363\362E\366\236n8,\221\324\023\236\202\016<\245\025\276\206o\220d\301v8\210\006w\311G`\277\035(iC\\\023\030\272,P\024\032V\245IO\330\037\247J\033\343\200#D\205yG\374\261mW\331\211\211\017\272\000\226#\004\372\250\224\344\325\254bwH\335\225\215rZ\304\021\360\255\341`z\020aq+2>\333\370l\223\270\266\033\340\262\3438\273\3249\224\202\254\336\250\024K`X3\036\352;^8\260\205~\2059\3077U\300\027\263\036# f\201\035j\265\351~^2[\342\302N\304TX\223L\211\333\r\354\272-\216\047\332\254\254\"\366a\207\304\037l\214\371\311\221\332\266C\261)Yn\317z\357 ;\2008\355<\207 \354Tj\3707s\237\347\260\343x\047\034\362pC\236k\310#\215W\257\234\370\364\275\370t\374\376\364=:\177\376\374\223\037\312?L\377P\276\023\373\344\331\275\317\036\377\370\313\314?\3618\375\351\035&\nZ\314\2430!\013Il}&\224\345I\354\327\323Gc\347\366\376\322Y\242\207\351\276\325\337\036\340\361x\354\315__\355\355t\254\2433g\217\306\256w\376\341~\370h\360r\377\334\301\355\303\211\243\261\013{F\347\215\316R\307\3528\335\251\356L\267\334\373\250\367\222\272\271\323\211\037\235\231\354h\356\325\217{V\357\227\301\024\365\364\347\275\257:[\2758=\276\337}\351\306\356\r\376\274\377\325\301\013w)\1774v\305\275\362a\357\313~\274\257\035a\304\177t\036u\247\216\316\334\037L\2713s\0075\267P<Bk\264\374\355\314\251so\023i\2423\331y\326\033\353iGg\306;ov^v\377\324\255\366\201\377y\357\213\316\365\356\033\335Bo\342\350\3745L\373\374\333\335\3701>\036t\377\336\277>xc`\354\217\355?=\3309\264h\234\227Gg.\271\227\342\203\311\301\322`s\377\331\341\233\207/\217\303\310\351_5\352\364\001XP\352\242\313+\235\370\361\205\213\350\332\275v\273\367\262?\206\371\236""\271\264\367\222j]\334\263~\345\322?\273\032\306\277\321\277\326g\374fw\242\373iO\243\307\231\3017\007\247\017&\017\226\216\316\\\353T\272/{\324\375\345\370`\342\350\354\271\2433\347\367\364\016\206\030\357\\\354Z]\247w\253g\235\204e\272S\341\206)l\302F7\325[\355/\365_\354O\020\224\355\306Q\347^\374\370\314y\367\374;\335\271\336T/\316s\355\374\t\373\265\335]\341)\335\213\377v\356\324\331\013\350\361\343\336i\360\214\327\372\022\353t\257|\332\377\260\277D@|o\2563\325\231\021\014\000;\217.\\\334\333\350h\035\243\373G\024F#\307\014c\225h\004\321\370\2427\321\343]\233\350|\334=\335\235\000\227\367\376\253\373c\037\3138\346![\020\230\363\223\035\035C\214\047\017\026\335\245\037\334\037~<>\177\341X\254\266\373e/\376\333\305SX\354\371\013G\343\357\273\357?\030h\203\302\376\315\203\251\203\370\361\370\225\316\343n\242\373\362h\362\352\021\236\277\354>\354\275\t1\234\244E\337\352\275\030L\014\376\262\277\n\236O\276\327}\336\263\373\361\243\311;\375\253\356\364\334\201u4y\335\275\376i\3776\370x\343\235n\246?\325\1774\230:\2729\325\273\002\301\002\362\024[|\372\330\047}4\370\005\003>>\324\216\047iS\247\216\256L\036\215\337\200\264\241\357\253\307\030}\022rM+:\2777\337\211{\017\017\335\033\237\222h\312\347{\203\323\202\262\320\321\335\233\177\351\307\225\322g\375%.\321\206A\\\274o\261\047\023\227\217&o\365\264^\241O\002\341\216\177\320\233\022\244\277w\257\240\326x@\353\234\357j\324\317\245\275_\272\237\365^\212G!\225\357\261Z\003 \005\342\335}\324\271M\373z\203f\371\361\340\364\321\371K\350\360z\357\364\321\370\365\316\313\377_\357\177[\217\215\303\361\231w\301\373w\240\234\226hr\253S\206\302\275\3213`A\222\203?\r~>@\303\313\324\023*\223\210\013\305>{t\376:Tu\251k\035]\032\047\321\207\261;-j\\\276rL5.As\236t\237\365O\367\047\373\317\366\231\006\2219f;x\315\275\376I\377\217\375/\006\327\006\320\350\253\235\"$\0266q\223\372;&\013\366\251\020x6h\254\010S\375\007\375\377b]A\007\017\311\256R\273\037\334\251\2070\207\033\373\363\007q\232\345\235n\334}\347\361\376\304\376\235\203""\370\301w\207\266k\0240.uB\263y\320\331\205]N\366\301\200\267\335\267\311\221\264\006q\322\313\207\3357IG\311.\214Ov\236\342\031_Y2JWXY.L\220\245\273\304\246\200x\047\005\231\271p\263;\351\276\373y\237\225`\374]\367](J\277<\270\263\377\305\301\225\203\264\233[\"\037B\266\371\267?\235\272|\r\373\202\236\323\264\005W0\035\214y\003\356\001\306\031\324\263\357u\r\020X\3414\032\341\014\233,\261M\240_x\247\033\357&\375\032\002{\017\n~\376]X\314\331\336F\177\266oQ?\347\341\314\330 ^\203\341\325|\276\036]\270!l\340\325\316\032J\001<\305\026P\341:\226\355^!\357\330\352?\036,\354\213\241\336y\367\350\372\215#|^\273\376\333\265Sg?s\357~\273o\355\267`\344\316\274\337m\365\036\221\035\271\334\371\034}}\334\2778\260\204\376;\235)\271-]\r\016\022S\373\206Y}>\326;\337\237\007\3631\213zo\ts\317\354O\t\016\317\3003\216K\027D\302\362\025\246Y\204\261\264yf~gr\235\233\264~\022\353\211\356]8\240q\266\217\275\245\243\t\354e7M;=\325{\213%\t\017\023\307R\014^v/\365v\3724\016\373J\367\223\257\367\265\375%f\301\235\376D\377c\367\336\337\340\014\047\206\047$\206}\334\231\047>\376n\355\343@T\2052,u7`\275!A\024\223\010W\2400\340c\367o9O`\242]\375*\331\347{{\311\007\226mH\035\374\355\340\226\340\272\334\374\013$\047\311\316i\030\203\357\261?\217\373\213P\213\333\007\357\034.C)\204g{\325\331!A\270\260\267B\026\376N\377\335\2015h\355?:\230vs\313\356\362\nQ\276\357\264\002\031\304\014.\356\231r\320\267\334\267\340/\020\215\254\355\333P>\014\266\310\216\207\315O\261;\r\336#\356x\321\275\332\265<\342\007\260\363\317\372o\366\333\003\362 {O\261\017$\014\262wv\366\250v\024h\033\371\316\026b\257\231~\300\t\322\2147:f\217U\344\242\373\036\324XT\376\022Q\036W{!\344\371\246{\023j9\030\033\244\366\013\007W\017\270\226`\336\244\027\037A\027\277\353\262\324L\364>\021\216\020\361\304\221t\373\217\241mc\275\005!\247\227a\030IO\317\237\272xY1\006\354\323\376L\322@\372\372\247\256\234K\374xR\350\017B\200\311\316\034\305D\024#\214s\257\332\357\2330\222\307\357\017\332\207\244z\223\243\366\375\267\361S\027/\221""\360 je\213v\353\023\377\343#\366\265\267\264\203\211\203[\007,\022<\275\013\020?\273Gv\010\363\330\351\224\335\267>\355\177\320O\272\367\276;\274\003\221p\013\253\356\352\032\306\273\177\352\302U2@\344\337a\3350\346\024E\254\357\222\246\241\377c\330\304G\264\225\241\340\363\322\336.\033\027\266\216\023ou?\354\256\365J\375\233\203\017!\036\245\203\233\207\037\036.)\264\341g\022\310\307\235\004\261\004j\365\t;\215\325\301\352\376\322\276\025\314\375\t{)\214\365\212\024HZ\342+\034\220_\270&M\336\3575\276\322\371+\207\233\377z\003\367\312GPP\353_o\021\342\005\006\374\206\303W\245\271\320\233U\362f\007\243\232\267\341\202v\310\232]\357\374wo\035[J\223 w\365\362\337Yg|\217\314\325\205\233\335\263\"\341(\303\346|KA\330\315\356\265\356\313\275)8\221d\367\317\275\257\373/\335{\311\003\255k\271\247&\201\234\226\331\207\350\357\005\366p\352X\026~\356\237\035L\270\247nP\035\010\225{\352-p~\354\314\336\231\316i\251\264\210\375\300,1\031D\361G\220\244\245\016O\356,\031\002Rv\022\232]\322{(<\032\235\341\030u\354J\347\213.\272\376\240\367\227\376\367\010\t\306\3368:\317\035\275\356\343x\014\275S\246\267\332)\300\272\334\356M`\275o\234\371u{o\305\235\244\024ay\360h\237\275\322]\014\335\352\335G;\024>\246\315A\374\375\241\373\321\343\375\t\021\364P\344\177\031h\n;]\202M\377\034\266\362\023\216\340\311\305\223\253\336\341\331\263\t\201S\355\346a\212\316\366Y\360\267;+\335,\242\223\355\301\212\3735\01484\351{\367{\313\265\326\311\311?\222\331\313\245q\3045\235*d\357A\257\331\227\316\031\231A\357O\275\222{\347\233\375\245\241\276)\307\351\327\261\271\317\017\254\203\227\356)\304\343\307bk\330t\2727\356\270w\276\332\217\323\364\356wV)\255\354M\t\351Iv\377\320\375\210$\010\376\205\204\220\3302\276\347\270\227\321\205\340\327\263\336\245\376+\342\363\233\277\356\354\225;\037 \273\271.\222,\330b\252~^0\305\035C\242\212r\310\346]\367\034\032?\267\220\000!;\366\"\254\035d\332\224\n\2128\212\254\237\016qk\3674\317\270\016\307RC]\251\316\211\355.O\313\035\243\332^\026x\341\004\211\023\351\245""\"f\3022\223\220\235\271\336y\305\036D&n\017\272/E\202\272\334\215\207\036\210\273b\260\363{\337q\014\305 \242]w\214\204_\314\346\355\356\023\310 \006\232\331\263\330\273\033\234\364{\376@\266_\240X\241\313\3117\202\241N\034\355\334\267Y\356\270\223w\272z\357\032\266\351\314\205\275<\346{\032\274z\325\223\r5w\214\214.$p\202\004}\234Tx\032Q\363C\370\264\344\376\330\276F\321\343\205^\021\216\313\213&\257\n6~\333\277\216p\177\374f\367m\021\355N\272\224\236\375v\371\324\205\213p\034\350-\t\206,S\314\206\000\357;X\217\361\253H\220\377@A\370\225\316W]\353\267\033\247&&;qL}\246\273\t\225\330\354\233\373:\"\234I\212 \037t\267{+}M\206\271\217\016>:h\035>8\304\340\264\342\033\230\361\361\215\233\31089W\200\020\310\204\330}\374\335\341\255C\013y)\034\341\344U\227\316Y\020P\010\301\242\331\377\0272\216\323\274\237S\275I\214Y\356\337\031<\334\177\003\276\233\334X\345\260MG-\3366\273c1\332\307@\026\242vFT\030\005\273\261/\367Os\344>\336\031\353\244\374\014\346J\047\356\013\017o\rj>!\363!B\267\377C\007@\356\330\007\356\007h\016\376\234\275\002\375x\203#\2729\270QM\324\373\022{\235\355\307\271\036\202B)i\"\376y\2172\366\010E&\324\251\336\367}\336t\316\237\010#\227K\3373\2038\177\177\334+\273\237b:\307\027\357\366\311\371#Tz\332\371;\031\366\013\344\320/\270\347\311\204PM|S\240F\364V\367\353\3366\345^B\272\177\020\047\035\312#\311J\274\353\007cc\335\247\024\262\270c\037\272\037\"z\200\274p\300\316I\303\025\016_\255c\231\326O@\022\337Dtu\326}\2349,\273y\003\021\2048\202:C\341\331\022\271\247\013\203g\007\010\027nt\317\365\246\334\017g\334\231\305\303\245C\316P\256\321\004`Z)&\272J{ Y\376\021\235\022\211\350\350\217\356\025dR\324\345\303\356\037\334\267\376\302\347og\310DZ\230\3647\304I2\210|XE\362\370\335\240L\233uv\357z\347\r\367*\r\276\004\344\366\3015\230N:3<>\341\250L\204i_\016\374\010\366#\031\221\272c\237\273\237?=\214G\342/\026\223\267`\324)x\247<\211R\200[\375\347\203\332\301\334\341\224;\006a\047\276]\356\274C\253\"\373a\t\047\261\334\275\317\311\360\004)\262\315\036\210|""\001\245!b\270/\335/\301E\362\033\047\204|\264\317$\237d\217/)!\000\233\010H\314\244\373\221\360#\356\245\017z\267\305@J`\020\367\322\320\013\023\3568ez\177\335\307|\341\371\177\3734\272\302c\021\374\251y\3459/\257\274\326u\340\244\215\301\351\343\241DrR\344E\244\302\356\024e$2\251\247\023O>\023\242\334\227\364\357\315\375\227\307Jm\250\304\375\301\224\310\006\207j?\336\277\016)Rj\307\350x\366\364`bd\355G\203\235}\353\370wg\002\306\377\303\235yz\370\010\222+\202\334\337\235\216h\222>\234gIW\233\320\356\032p\013\343\344\033\376\3031G/J4\371\356\3606\347\204\377~\223\377\335\000\260\0020?\003mT\223\305\303\025\266\307\257a]\005!W<\304\272\224[\\\036jr\313\275E\016biT\223\314a\305]Y}\355\304^\333D\036x\370\033\204x\225\216d\311\222\301\255\3211\254\336\273\336\2470y\342\006b\003\031s\357tKl\036\361\370OJ\327\337\242\320\022\345\240\273\277\313p\363\314):\371\274\372/\376\243\241g0\341_\370\224\345\326`s\337\200dO\302\230\2701J\001-:\244m\367\346a\352\364\301\365}\220d\221\246p\247\367W\004\342|\2541O\013\246\203l\236\331\373\360\364\023\"C\031GNNi\302\316\300:\346h\222NG\244\363?>\177\331\275\214j\356\307\177\335o\036L\034\007\307\203\343\235s\224LQ5\367\326\027|\004\360\325\301\026Ky(\313\200#\0166\301o\363\251\373)%\253\005W\313\273y\3235\177\372\227Z\335vo\323)\335\255\375\332\341\242\273\366\375\353\332@t{\247\377\203\241(\010\223{]\241#\367\367\260\345+\234\363\207\026j\rwr\034\311\256\224\243,\317\226>F\374\263J[\246\362\221gz,\214\371\234;\307\226\\\370f\016\343\340\233\337\343\263\220\240\034:JW\276\337\347\3104\250\317\301\216\207s:\177IF\234\247\217&=\047 \017\026\177\207\316G`\364Fk\006\002\243\320\\:\260\020\347c\337\364\376\010\tS\333e{\361\327\266s\307\340\332\341\"\310-A\006I9\223\373g\017n\034\276\003\215\247\223\244\340t\210\271\363\314}\366\003\305P#\234\334\371\320\271\306\231\301\305}k\177\007\tP\353\360K\327@^\365\223\373\023\030k\273\366\206\273\361\263\373\363?\334\177\374\367o\247N\375\355\017\332\037\242\007\035\"\"\213\273\347\350\204\217\302""\246\377\001\025\303\227\225";
+    PyObject *data = __Pyx_DecompressString(cstring, 11739, 1);
     #define __Pyx_DecompressString_LZSS_UNUSED
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #elif (CYTHON_COMPRESS_STRINGS) > 0 && (CYTHON_COMPRESS_STRINGS) <= 90 /* compression: lzss (16656 bytes) */
-static const char cstring[] = "\377\n\n    Pr\377oactor e\377vent loo\377p does n\377ot imple\375m\024\001add_re\377ader fam\377ily of m\377ethods r\377equired.\376M\002Registe\377ring an \3767\000itional\337 seleg\002th\346H\001 ft\000N\010sup\357port@\003To \377avoid th\177is warnL\001\317use:\262\002\267\001as\377yncio.se\353t_\271\002_\272\001_po\377licy(Win_dowsSm\004E\333\001\265L\333\000P\031\003))A\004[\377 at 0x b\373yt\363\000are a\317llow\313\000\r\003, ?but on\360\000\036\003\177]:  obj\307\000\377>!H\047_Fil\377eDescrip\376\304 Like\047(t\377ree frag\376\270!)) *, c\377url: (, \337multi\007\000..\373 S#\000https\347://\034\001\307\000/li\355b\047\001/c\002\005-er\377rors.htm\177l first\263\"\373mo\247\000detai\373ls\000H. Ple\177ase ope\271@\277n issu\013\000n\377 GitHub \277to hel\241`e\347bug\227C\234\002...\377.: << DA\377TA< SSL<\373Me\242\000yView\376\251a<contig\357uous\224`d d\216\257`ct>\007\r\263@\022\004s\277trided\"\010 7or \004\031><(\tA\006\353>>\220\002>\221\001?Ad\276x\000ata f\267 e\373d.\014\001field\372\t\005B\372\001excep\354\262\204\001\237\204\002cy\272A pa\277ckageC\235`a\357ble[\360\000, N\177one]Can\253\205\002\375u\266 local_\217path\341\003h\001\337`t\377he same \237time..\000\334\205\001a\237ssign\320!\330\205\001-\312\340bm\261\"v\263 \036\004du\377plicate \357clos\216 han\373dl;\006perfokrm\200\206\002e\232`on\022\023\377receive \377websocke\347t d\203!\027\025senMd\n\037ou\266 \305\002l\364\001\256\240\001url\336\204\003 \240\005u\277rlm al\273\207\001y\376\275\004! quitt\376\237\207\001from pr\277ocess_\217\001D\377efine ``\246\352\207\007``\343\207\006\375`b\207 a\373ll\230`in a =b\224@grou\255\000\333\207\003\365 \331\207\003.\333\210\003Instcan[\000\256\210\001\310\207\002cl\365 \355 \023\000rt<\000sec\371o\350\000\214\210\004to ru\340R\001\244\210\005\207\210\004\201\210\001\257\210\004is \373co\225\211\001tely \177hidden \301\002\276\340Auser;\325\211\002a\327ll \210`l\234\001s \360\325\207\001V\001\234@\207awrap\267ped\353\211\010\047s\252\013T""\373yp\363@lly u\356\361Avia\220 Add9T\267\211\002\306\210\016``,\313\212\002\251\210\001\357can \242 att_ached\260\206\001a\323\001P\276\211\002\257\211\004\345\212\002\253\212\003F\205\205\002 \312 \316\003\004to \000\007\360b sih\226\211\001\364c:\022\tre\226\204\001\364\023\t\346\210\003_-\002_ini\377t return\177ed NULLZ\007\357set \330\210\002 buOffer\014\013l\003o\200\206\003\364\341\211\001\215\214\002f\343Bat I\377nvalid m\377ode, exp\377ected \047c\375\047\242\207\001\047fortr\177an\047, go#\0070\361\213\002\214E\220\004\312@deF\005\344\000\373pe\206!axis \377NOT DONE\376\340\206\001Note th\377at Cytho\376\225\211\001 delibe\243ra\204b\253\210\001\200\000r!\001n\377 PEP-484\366\345\210\002re\251\213\001s su\355b\366bes\271\215\001bui\377ltin typ\377es. If y_ou ne\252Cp\236\204\002>\047\007then \255!\304\207\001\177\047annota\322\215\001=_<\000ing\047\310\211\004\335\206\001\276\271Blse.O\274\210\003u\375n\322\215\004ed: %s\337Read \365\014ed\377 Stream \340\331\204\001\340\207\003\230\216\001\255\206\004\246\205\002ed.\177Tornado\277\216\006+Un\357&c\355\206\007s\227\000\277\"\356\311\206\t, p\273\213\032\nWr3ap\253\217\001\374\217\010to\271\217\001\373\217\007@\354\002\267\"\311\211\001\213\207\022\226\220\004\200\206x \346\206\016\260\342\221\002\315\206+\357\220\001\240\210\003is\371\206\003a\317utom\357@\315\207\001y \367by \205D; ap.\231\213\003ion\340`h\211\212\006\306a\274\335\222\002\317\210\001efer\267\216\001i\255t\361\215\004ly\227\211\005t\360AsWafe\327\216\001w\200Cy\202\223\t\337with \257\211\007, \367altd\000gh i\376\221\221\004makes s\257ense\317\223\002f\302\223\ns\300\261\205\003\265`\305\223\013\262P\312\223\016\273\003he\377mselves \377(i.e. ``\270\326\222\004\265\224\005\324\222\006``)\321\224\003C\307los\375\223\001\244c\233\211\031 aglso\325\215\003\376\211\001e \211\212\017\346\303\213\004Wr\200\207\001\242\223\003!= \352\312\215\004d\264\223\003.\236\225\001not\375e\216\224\005Abstra\323ct\360\223\006\333\223\003|\255\217\002coyl""\207\225\001\260A.abc\333\217\003\353/_\313\224\004_\364\213\006pxi\334\024\005\234\223\002pyx%\004ut|\365\222\001\035\000dict[\363\223\020{, \241\220\005]dis\255\220\001\373en\263\220\001gcget\177info is\014\003\357dlis.\022]no\377 default\377 __reduc\277e__ du\247bn\377on-trivi\253al\033\000c\346\212\001_\266\001f\233._\337\224\002 c\242\210\002\206\214\001c\277onvert\203\214\005P\370\274\211\003\277\225\003\201\227\002pickl\377ingself.\344\312\220\002\0046r\341\221\001F2t c\363ac\244\000\224\214\001prox\275y\006\007opt \344\211\003.\335A\362\227\001Gen\364\212\001or\211[\374\222\001\377\222\004u\333\"\351\215\002\206\221\005a/rray\344\221\002.\013\020\350\213\003\371a\265\220\001\347\224\002s.{:0\3672X}\002\001x}<l\377ambda>AS\307CII\275n\360\216\027\212\217\027._\375_\371@attrib\003ut\310@\016\032\313C3\030\212\233\007\006\034?writer}\030\324\224\002~\235\030remove\372\233\004\354\006\037i\004ny\247BCur\325l\000\006.\277\204\006c\302\216\002__\256\017\tset\271\214\002_\n\020c\237heck_\210\232\002C\010f\337orce_\320\226\001ou\001t\\\007\253\235\001\241\226\003p\007\337\003\260\234\001\216\001\341.\347\224\t\225\007\343\004,\rsetsopU\010\274\226\003_ac\326\235\001\377CURLAUTH\357_ANY\000\tSAF\375E\022\007WS_SIG\373V4%\006BASIC\276\004\007EARERB\006D\337IGEST\000\014_I~F\007GSSAPIr\006\376\014\000NEGOTIA=Tj\007HTTPq\000\227\006\356\020\017NON\231\007NTL\271M\"\007\n\000_WB\323\006O\373NL\330\002E_ABO\377RTED_BY_\377CALLBACK\274\376\001\026\000GAIN\004\004L\357READ\036\000OMP\343LE\215\0037\000\241!ERR}O\343\002E_BAD>\002\377ING_ORDE\376\013\tONTENT_\037ENCOD\035\000\\\003-\001\277DOWNLO7\000R\337ESUME\017\007FU\377NCTION_A\333RG\026\000NT*\007PA\347SSW_\000L\000TER\373ED\252\003CHUNK\337_FAIL\t\006ON\275V\000\016_REQ*\005OwULD\223\000CON\265 \362Z\004C\016\004\215\000OLVE\357_HOS\003\024PRO\335X\276$ECHT\001UI\274\205\006\202\003_INI\262\004F\376\225\000SIZE_EXOCEED\256\005\023\001_j\007\370\300 %\001\374#FTP_A\237CCEPT\312\n\014\010T\277IMEOUT!\013S?S_DENIY\006C""\000r\3216F\026\004\202\002LIS@\010;CA\256@GET\367\010\215\001\006\022\002RE\247*\023\002\306$.\001\344\001\234\271\007\310\047TR_\320\013\345%S\360d\000\224\212\002$\017\027\001BINA{RY\006\023TYPE#\020;TOT\025USE\201`\336\t\177PARTIAL\215\014wPOR\346/PRE\373/\217QUOT\325@\200\205\007\265AS\263SL\245Nx\000R_\265\204\006I\317NCOR\307 \264HWE\377IRD_227_\237FORMA\t\016\366\204\001_\317REPL\202(.\003PA\373SV\004\023SERVE1R \023\214\002@\rRI\277\014\202\206\005\267NOT\225\000UN\352\205\004G\236\014\000NOTH\307\206\006\235\210\0012\374\267\207\003\006\002_STREA\225M\010\0073\023\007_>\014\331\210\001_\234\342.\017\004ST_\335\207\010&\002R\357ANGE\004\017ETU\357RNED#\tINT\277ERFACE\217\207\nL\177DAP_CAN\320\001\370\334`\275\207\004\021\002INVAL?ID_URL\204\211\003\047\002\277SEARCH6\013I\337BRARY\273\rLOwGIN\366\205\nMAL\312C\361_\376A\331\211\003t\002UILT\235_\336\211\005NO_\203\210\004\362\210\002V\277AILABL\214\211\004OgBSO\361\211\007\006\00510\246\212\003\252\007\0062\001\0146\022\0132!\0142U4\021\0149B\0133A\0143!\014-4q\01441\202\0134 \r\201\014\2655\261\01451\01457\322\0136\226\321\01475\362\0137\350\005\275\214\004OOPERA\301\213\002\246\211\001D\242\211\006\356\n\013OUT\275\213\005OUT\377_OF_MEMO\274\351\207\005\214\207\017PEER\342\213\004_\177VERIFIC`\002<\262\215\003\214\213\010QUIC\314E\266\204\t\320\240\207\016\275\204\016\354\215\001\350\204\tR\367\217\001SI?VE_API\244\216\002\237\216\003/RECV\032\013M\210\210\001\262\213\001\366\370\212\014RE\025\002DISK\217_FUL\324\204\004\017\004\201\214\002E\037XISTSP\005C\002\231\214\002\376\350\206\014RTSP_CS\363EQ\223\n\021\001SESS\034\256\216\001\211\217\010SEN\200\206\n\013\002\240\216\001\337_REWI\302\207\005SE\327TOP\366 P\354\216\002SY\357NTAX\377\217\003SHA\237RE_IN\265\205\001\013\004S\375H\001\005L_CACE\203RT\000\r\206\220\001\274\215\007\205\212\001\"\001P\277ROBLEM2\010I\363PH\235\220\005 \002LIENaTB\014\225\217\003\363\207\tK\002RLS\017\337ENGIN\251\001IT\370\372\217\t\205\213\001\024\004NOTFO\214\267\211""\006\016\010SE\"\016\377\207\004\334\001S\337TATUS\354\007IS\017SUER\204\r\221\204\002\213!\212\204\003\375E\234\047PINNED\377PUBKEYNOyT\324\213\001\271(SHUT\202\222\001\276\256\221\nTELNE\3752T\300\222\220\001\302a\273g\016\002\262i\037\002IL\317LEGA\274\211\0041\002NO\017SUCH\371\210\007\016\004\210)Y\002\347PER\256\213\004h\002UNK\337NOWNI\341\222\004TO?O_LARG\245\223\004\013\001\377MANY_RED1I\312\215\001\273\204\004/\004_O\320b\315\224\003p\014\005\321\n\023\005\320\220\001VER\357\211\001\367_PO\231\205\005UNSU\373PP\235\225\003PROTO\233CO\217\213\004UP\263\224\002\345\223\tU\000\224`\343\212\006l\004\007\t\364\212\010\202\220\001\223\217\r\370\216\003\352\236\216\017W\204\216\013F\232\000OW_\371A\276\206\003\007\004FIRST\374\316\226\005\033\004OBEYCO\361D\261\230\002.\004\275\230\005INFO\377_ACTIVES\317OCKE\227\230\002\017\003PP\242\211\225\004_\332\223\001\212\231\001\004\021_(\007C\371AJ\001 \006CAPAT\335H\005\007ERT\022\013ON;DI\325\226\002UNMn\010a\022<\177\tg\tONN_\213c\305\002\375C\331\227\004LENGTH\001_\315\227\005\212\007\n\023D\013\235\230\002;\004\327C\304(\025\364DTO\016\205\224\005\216\004OK/IECH\246\220\001S\200\010\022\001\200\343\225\005\203B\340\266\001\377\216\004\006\007\320\226\004\244BE/ARLY!\002S\302\231\001\243G\257EFFE\300B_\307 HCOD\245F\017\007\277\220\004B\003N\030\007\340\214\230\001\324J\t\005\317H\375\227\001ENT\367RY_\306JHEAD\003ER\246\t\013\004\250\t\036\004\203\227\005\354b\340\276\234\001\325\235\003\331\220\001\322f\016\006USE\001D\t\n\211\221\005\276\204\005=\006\364\215\001\350\213\001\226\204\006\313LA\373\204\001E\003\n\313\204\014LO?CAL_IP*\007\014\002\374\344\226\001\335\204\006NAMELO\017OKUP\360\204\013\t\014\363\204\010\354\235\005\316\315\205\002NUM\274\222\005\350GOS\366\272\224\001NO\302\205\006POST\377TRANSFER`\340\205\002\302\205\010\335\227\001\017\t+\007RE\032\0273IM\204\224\001\320\010PR\r\003\320\n\302\022\000V\312\237\004\373\206\002\304\210\t\t\005XY\200\216P\345\234\002\217\241\002\225J\374\234\002\220\226""\0079\007_\324\371\230\001\225\221\002Y\323\236\001L\324\207\007QUGEUE\344\r\262\212\005\204\235\001N\200\210\007\036\016\006HIST\210\222\004\263\210\002\047\006d\224\210\n\t\n_4\020\376\204\tRE\371 \270\233\242\003L\004\227\000ST_\242\204\nR\377ESPONSE_|\362j\204AY_AFT3\t\000\217\221\002\273\217\002\226\221\002\255\211\006\243\221\007\246\222\001\t\013\222\232\004\360\307\221\001\t\r\302\221\003\326\210\010SCHE\371M\324\204\007\304\237\002DELIV\000\370\240\005\314\212\002\021\003\313\241\004\261\212\006\t\n\255\212\010\211\240\002x\332\210\014\t\010\036\tPEED\304\211\017\001S\n\n\037\016K\r@\002\252\211\016\244\235\001\361\210\r\340\013\006\371\210\t\276\221\007\303\211\007\317vSTA\341R\326\205\013\205\047\n\016\301\214\010TEX\036\201\215\007TLS_\315\224\004\376\214\006\017\002\277SL_PTR\n\007O\027TAL\240\215\013T\n\006\236\215\010\333\210\001I_\255\243\006\376\215\002X\377\206\001\324\220\003M\377\224\001\374\277\244\003\300\214\004PENALT\341Y\214\204\006\034\003\335\214\013\017\022MAX\340\315\244\004\312\226\002U\002\021\000\333\233\001CUR\201R\206\246\001\225\236\003\021\013\347\244\001\370\233\010.\013P;IP\355`NE_\336\215\003\242\251\001\360O\006\350\003\263\234\007l\007NETW\257ORK_\200\215\003D-\006N\017OTIF\316\214\002\004\014\357\246\005W\006\320q\004\256\247\004\240\"\t\007_\326\240\004BL\346\035\020_S\305\240\001\017\tUSH\340\314\305\001R\007\016\000`\016\261\232\001K_E\261X\263\246\003\221B\204\247\005TH\204\251\001S\003_M\231\230\003\255B\271\221\003J\n\314\221\003\271\016\342\251\246\001Rs\n\r\002\345\nSG_\005D\276\252\004M\t\000\322\214\001\345\"\025\000\325\252\005\376\246\231\001ABSTRAC\177T_UNIX_\270\222\007\030\027\002\255\247\002\223\247\004_M\314\232\002\016\007\366\251\n\376F\002DDRESS_\347SCO\303\245\003[\002LTS9V\311\254\002\004\007_CT\213\241\003|\002\347PPE\202\243\003\212\002UTO\360\307\211\010\235\002\225\255\t\331\232\001BUFF\303ER\222\247\005\347\204\002\257\223\006\004\007_B\203LO\241\254\002\033\003\302\223\005)\003\353\232\001H\340""\270\213\003\356\250\004\256\205\002\326\223\010\271\205\007BGN\201_\300i\323\205\007\372E\345\205\007\240\234\001\033\016L\377OSEPOLIC\000\200\257\002\227\206\002\017\001\341K\010\014`\016\323\253\003\233\252\010\300\337\206\002\t\n\227H\360\225\005\225\256\005\"\010_T\374\272\217\0028\004V_FROM\361_\325\205\005d\020\033\004UTF8\315_\n\022TO$\030\263\224\002URaL\250\003\302\224\001\215\254\005\010\007JA\332\260\002`\031\007\266\253\005+\007\261\211\010\362\003PY\367\220\001\337FIELD\216\204\006CR\047LFCd\005\t\000I\354\244\003\210\211\002\357URLU\023\006UST\317OMRE\243\216\002)\005DE\307BUG\305I\014\002\350MDE?FAULT_\264\232\t\354\237\001\347DIR\357\254\001\343)DIS\037ALLOW\244\246\002\211\223\001\367\237\002\016\356\204\007DNS\360s\025\001\341\247\006\226\006\224+\000\356\223\0054\001\0216\036\t\243\252\003S\376\006\nHUFFLE_\345A\237\206\003E\020\n\305\254\001GLO\333BA\203\241\002HE\214&OH\000\366\221\010\270\260\005\354\002\r\n\303\244\001\036\023\347\237\007.\005\335U\361\206\007ECH\250EEG\201D\356\207\013\324\262\t\316\242\001\231\263\002\364\206\003+\006X\377PECT_100\031_\222\210\017\272\262\001ON\313\263\006\221\243\001\356iT\250\230\t\027\002N\307\240\002_\307\206\tF\r\004\340\355\206\r\260\235\003\200\227\001\322\263\001\352eFOR\377BID_REUS\035E\t\010M_B\244\242\001\356\257\004\202\002\237RESH_\237\263\010\227\002T\273PA\374\210\nFTP\302mF3TP\332\227\005,\004SS\333\267\002z\006\346\340\262\003OU\335\264\003Q\004_AL\337TERNA\236\236\001_T\371O\260\253\006\027\005CREAT\277E_MISS\354\265\001D\007IRSE\t\352\263\001\211\233\007L\005\310\224\006\\\203\210\014\253\260\002KIP\230\260\001V\233\231\004\316\200\005SSL\236\t\311\245\002CC\214\261\t\315\261\001EP\201\246\003\266\005\016\003S\341V\030\r\274\261\001\346\206\005\356\270\003_DE\364\244\243\001\211IH\322 Y_EY?EBALLS\224p\036\000\030\370\265\001\300\206\r\020\004_C\203\226\003\344\232\003\325\247\001\200\253\234\003\336\207\005\271\234\003\373\212\t\313\234\003\237\213\r\341\234\003O\343PT0\006\230\251\004N""\002STSp\221\271\001:\n\r\0048\016STS\277\242\002`\035\r\324\242\002\032\021\337\215\n\364\272\00109\354\242\001\363OW\347\270\003\317\002TTP2\17700ALIAS\216\207\007\376\362\261\003NO_PRIO\347RIT\264\214\006\213\262\003PSE/UDO_\273\236\003S\234\272\007H\006\377_SETTING`\255\217\006\275\262\t\006\014\274\252\001\246\211\001PD\237\274\004\346\217\0053_\247\274\001\346,TTP,\014\tj\0173_~\0353\211\022\023\000\377IG_HASH_\353AL\253\0133\204\234\002EC_\217CURV\227+\025\003\346\247\001U\236\270\266\001XTEN\270\254\001\353\n3\205_\376\226\001E\024\005\235/\243\277\001\315fT\347TPB\210@\345\017GET \031\t\206/\266\241\005\254\275\005\327EP\364\273\004\007\006~\355\273\001TUNNELj\t1S\374\000\367\000\353AHM\t\r\344D\216 \rKEY\000\020\335\251\003\326e_\206\316\245\005DE\254\276\007\024\006\270\240\006\t\022V\366\347\222\001ON\321\216\005IGNO\347RE_\231\246\013\024\006MPEoRSON\273hIN\345\217\t\200\010\003\257\223\t\010\007\201\253\007\276\257\001\361\215\016\370\266\002L\217EAVE\353\222\t\014\007\223\223\rI\217OCTL\036\n\r\001\025\016P\200\227\277\004\327\006\215\256\002\204\260\005\205\002\t\006\306\224\nK\317EEP_\221\261\001\240\301\002N_\256\336\214\nKEY\326\300\002D\210\221\005K?RB4LEV\345G\016\000\000\003\n\316\244\002\323\213\t\010\006\233\271\002\320\221\005\214\270\003\204\255\003x\207\227\006\342\220\001\274\236\003LIMI\334\210\006\370\r\007\367\252\005\227\262\001MAIL_`\343\204\t\014\002\202\224\001\264\222\005\035\002RC\244\211\007\\\010\006\246\254\001LOW\226\302\001S\035\016\034\321\210\003\r\014XAG\250b\267f\302\234\014\302\214\003X\313\301\005y\007\n\006\211kMA\037XLIFE\252\301\001\336\271\002&\010\014\261\257\002\214\010X_\316\265\002\222$\337\257\005j\004\272\265B_\010\021IME\242\206\tM\357IME_\341,NET\351R\312\231\006\010\002_\312\225\tNEW5_\273\260\003O\354\251\001ER\260\232\007\027\001z\243\303\002P\t\nOBOD\224\230\006?NOPROG\306\232\001\305\225\005\372\r\002X\026\010SIGNA`\304\216\006\311\273\005\275\272\003\372\265\002\334\273\00472\210\226\005\017OPEN\337""\230\017\014\007\321\231\r\221\306\005|\310\226\005\205\257\001_AS_I\374\233\006\316\202\264\006LIC\371\207\010\331\237\001WAp\373g\246\221\t\372\210\t\266\251\001301W\006\347OST\300\227\013\326\227\007IZE\004\025\017\374\305\001L\311I\207\252\001\272\302\002G\t\305\263\002l\273\006\357\227\001OTC\007RE\276\307\001wATA\027\010REQ\373\016\003RE\342\242\007\332\270\001\363\251\010\t\003\251C\203\234\t \273E:\017\363\263\003\275\047\203\264\004S\337\301\001\240\007\001O\345G\252\252\006\021\n\373\220\013\274\310\002\243N\325\221\002aO\305\222\007\342\310\002\336\305\005\263\004XY\307\304\001\270\251\255\001p\n\334\304\001PWD\204\n_\001C\332\236\n\256\253\003\255\263\003\340\236\n\021\005\347\236\t&\004\337REDEN\235\306\002NO$\235\226\013\031\005L\224\234\t\221\254\003I\202\212\016\010\r\300l\020\361\211\016\335\254\003\236\204\025\375\312\001\376\243\002IC\203E_\375\016\202\255\001\207\213\t\251\255\003\314\225\001E\343RT\300.&\005\2020SSLp\240\205\tp\003\017\0021\022KEY/\023,\206\216\014\207\006_C\205\275\002_\266\236\t\023\007\200\250\213\014,\007\333\256\003\324\233\t\014\r\326\233\t\247\257\003T\257LS13i\004S\232kT\023LS\362\321\002\374r_\026\005\246/0\005J\375r_\337\261\006M\202\271\004\206\206\002U\313\226\006\030\340\246\013\202\300\001\257\302\003ID\336\250\010\016\006\313\316\001\366\246\313\001PA\260\271\001_NUM\303BE\376\240\006\351\302\002\323\262\002\266\313\002PA?RAMETE\217\232\007\334\207\n?RANDOM\366\212\n\247\216\n\000\315\227\r\376\321\001\301\244\r\356\274\002\316\240\006\341\246\006\010\014\230\207\t\014\227\246\014\310\241\004_T\314\275\001\337\230\006\316\220\014\203\321\004\203R_\320\255\002\340\235\n\014\014\216\017\320\322\001_@\233\217\t\341\322\003\272\244\003\375\211\n\323\303\001\232\232\013R\302\261\020\000\243\303\001\374\303\002\372\242\014\220\304\002\302\261\014#\006\220\304\005\325\224\007<)\003\231\314\002_URI\370\243\005\326\304\002\\\271F\216\244\005SAS\366\220\003Z\226\225\007z\017\002I\371\244\006SEEK\314\247\t\000\014\001\356""\247\r\377\315\006\316\263\004\207\247\014\010\024\266\252\010\305\316\001\370\331\207\r\233\305\002\240\006OCKOP\361T|\n\r\003{\016OCKS\3455\304\222\nS\r\003\216\236\004NEC\340J\t)\000\247\236\004~\004\223&PLIOT_CO\346\274\001\341\253\006S\207\232\0018\276\331\001\230\322\001\t\nCOM\267\225\001\262\272\005\270\361\306\001)\001\340\325\001KEY\265*S\343H_\020\004\270.\024\004_PU\337BLIC_\354\210\001MD\3715\246F\014\020SHA2596\026\t\\\020KEYW\021\370\303\002\000\202\327\001\323\n\305\271\004y\001\220\251\t\367\001\215\007\014\013\201L\224\227\t\200\213\004\342\226\013\211\213\020\250\213\004\213\255\nS#SL\346\307\003\351\007\n\004_\344\250\004\016\0108\337\232\010\302\213\003b\016KEY\323\216\t\350\213\003(a\r\302\232\014\315\311\005_\275RL\276\213\021\203\312\002cTX\240\246\n\014\005\321OL_\246\236\016\274\303\311\003\233\306\002ALPN\362\010_\253EN\017\005S\004\020N\030\022TqI\360\304\005\201\204\003\253\326\001LSE\265\267\002\300P\t\250\231\014\324\326\001\235\237\027\362\326\001\200\315\004ID\370\252\260\003\234\t\376\225\002TURE_\002\250\236\006S\021\014\270\240\017\303\275\007\300\252\t\331\275\007\274\252\t|\357\275\007\266\252\013STDER\245\210\007F\364\210\003DE\301\262\001\255\206\007\t\n_\307\253\006\214\300\326\003\264\334\001LU\377\317\001\217\211\006\272\211\003W\017EIGH\233\245\006\252\311\001\313\263\002\275\307\005\276\362\237\014TCP_F\250\302\001P\021E\225\237\006\020\001\225\235\001A\314\274\001\204\257\005\r\005\231C\215\251\007 \005ID\232\257\007\013\006N\367TVL0\tNODE\303LA\264\262\006\313\314\003\364\234\014\307\314\002BL\001K\212\264\t\243\314\004\256\232\r\207\311\002\262\310\005\233\006\365\335\007\370\274\320\001\342\265\017\234\336\001VALUE\000&\t\014\002\252\240\013\202\221\022\371\220\025\367\220\021\355\220\025\277\274\001\036\332\251\004ED_C\301\225\006\215\267\006\307\244\030\036\373\274\001GREA\220\255\007\010\007\371\344\0010\342\245\t\247\275\001\364\223\001\253\322\002S_\305\237\n\024\0053US\323\236\001\342\330\001HE\337\343\003\260""\"\003LS\357\235\001\313\342\001\232\341\002*\016\263\234\001\270\001\367ERT\215\314\002STAM\311P\263\n\232\321\003_\215\263\014\272\276\001TR\377UST_ANCH\343OR\346\n\201\337\001\356\235\001ALP]S\332\302\002POI\336hR\302\343\001\005R\236\267\tT\r\003\303\267\r\277\306\005\260\277\005\202b\350\323\306\005\376\260\r\242\272\010_\316\270\tUNR?ESTRIC\204\346\001\310\247\tsUP\253\243\002\275\334\002VAL\302\272\010`\226\314\007\265\325\001\204\320\004\321\271\017\234\320\005LA\310\252\007\034\300\262\010\214\340\001AGE\357\257\007\306\232\r\302\232\014|\256\320\004\247\266\005VERBO\256\261\007\377WILDCARD\000\327\323\006\320\326\001\347\254\016\337\254\022\335\320\002\230\256\013\360\320\002\321\317\005\312E\002S\304\253\020W\t\t\302\254\013WS\034\362\241\r\260\352\001SL_\257\327\001\244\214\021\030\004\006\377\266\001BL\241\310\001\224\213\t\245\302\001\261\321\001\262\273\t\354\014\005\330\273\rXO\274\353\0012_B\006\374\352\006PA\362\343\001\253\322\004\007\003\257\320\001\347\353\001(\025\003\226\307\005\004\007_\023\013S\350\275\004D\003\034\322\331\0029\006IPE\355\255\002\370\335\002\244\302\001\377_MULTIPL\001E\301\331\002\r\002\236\342\010\261\312\003\312\353\001{\002\300\234\002\324\327\353\002\000\0142\020\0143!\013_1C_07\007\242\300\005\336\234\004\334\223\0014U\007\026\330\223\0024A\002\0145\000\r\350\351\002\316\237\005\303SH\315\353\003\267\326\007\016\001\217\331\005UR\301L\t\003\222\333\005+\001\247\301\0057\001NO9M\347\332\003\007\003T_B\342\341\010X\001\215O\343\354\002SH\366\333\001/\007\t\002O\003CK\373\353\001\206\357\001\032\003\321\355\005(\003\354\225\006n7\003UNL \016UN\025\r\003SE\363\302\006\227\225\006\363\205\006\010\007\356\357\003\271\225\006\300\305\222\010\315\225\006\242\357\007\340\225\006\235\354\005\361\225\006KE\037YBOAR\226\355\002\206\226\006\275\006\340\230\226\005\244\246\t\254\226\006\320\225\003\232\257\004WS_>\363\351\007WS_CL\352\206\004\010\001\275O\217\356\003WS_N\356\204\001O\317PONG\272\361\001\366\205\001FF\335S\317\327""\003WS_\314\332\001ES\236\371\212\002DEFL\315\360\004\025\001I\274(\0061\010RAW_\246\236\005W\363S_\213\312\005\226\303\002_COPl\221\362\002\010\003NO\007\006CA\337@\tN\223\217\004\234\340\001L\343\273\001\356\220\004\007\006\314\360\003\020\026\006\265\355\004\330\347\003\364\316\006_\275\273\004\377\357\001\314\357\002`\217\363\001\010\n\272\335\006\036\n\360`AT\230\275\003\000\375\264\002\235\324\005\242\205\005\005\r\250\345\002\034\013\272\351\002\004\014\203TL\220\342\002\032\014\367\205\003\005\r\362\266\002_\016\254\335\001LED\235\335\003}\013\376\351\002\004\014`\205\363\005\247\013\364\307\005\275\013\333\363\005_I\374\260\005\341_\377\364\003\005\t\361\347\002\027\010WHAWTEV\212\365\003_\251\205\001_\232\344\004\000[\006\t\tZ\006\036\t\204\343\002\345\362\0024\n\371\274\001\200\235\351\003R\003\306\331\002\305\362\010\t\n\317\304\005 \010D\021N\326#\220\002\203\332\002H\375\344\004E\010\230\013\010\251\332\002\226\013\274\332\002P\243\275\003}\010\224\236\006\010\t\003SL\310\317\t\345\337\002\373\352\004\004\005\215\204\005\201\340\001\241_\347&\t\002\016\n\316\346\001V\216\370\002_\201P\220\254\002\253\204\002\313\366\002\254\204\002\n\010\346\210\003_\002\274\243\005_\033\007\n\006\236\214\002\344\204\002\265\240\005\233\355\001\001T\326\240\001\010\013\336\365\001\032\013W\004\303\337\003\203\367\001\004A\003\323\337\002_\230\364\010\223\327\001\222\267\004\235\234\t\013\t\216\354fSSL#\005\266\320\001\315\234\010_\360\014\014\033\025\241\204\006<\014TLSv\002\264\214\004_\006\022\221\206\003!\022\231\206\003<\022\323\205\003\036\254\010SSLv\037\016\021\001\031\016\240\215\002\365#\354\007\220\024\270\0031\030\0232\000/\023\356\206\003\267\224\010\365H\n\t\237d\215\300\006\353\361\007\371_\n\007\242callab\377leCancel\377ledError\337Condi\276\375\002ur\301l\221\376\002\216\377\016\017\004\211\377\016(\003ge\267t_cX\000ba\230\377\001x\367cepF\005.cle\367an_\377\376\003s_an\377d_buffer\361s\371\376\002\210\377\002\203\377\002debu\rg\004\003up\256\377\003""\233\377\002V\002\217\005\376d\001reason_\277phrase\033\005iwnfo\312\377\002impY\000\357onat\026\003par\377se_cooki?e_headr\005\023\003\377status_l\313in\047\005uN\004D\000fo\373rm\211\"reset\370\223\"\373\377\003\236\"upkeeup\251\"v\314\000ion\265\"\347ws_\313\007\n\000met\275a\021\005recv\035\005s\207end\347!\373#\365 \205B.\377__init__^\202AMime\000\005.\3752p\036\0010\000\201R\027\002add\377\000\375t=\006attachxL\006\366&D\002from\210 =s\346\002Shar\332\"\004\002 i\023\023\005\201r1\004\373Bu\243\"C\004`\272\047U\003\373Fd\003\351E_st\013\366\000\014un\027\006Warn\307ing\246\317\005\326\357\003\000\013_N\377O_ENVEBA\377DFEllips\277isLock\331\331\001S\377HOW_BYTE\377SMY_ATTR\367IBU\n\000None\375O\303\204\002alPREF\377IXESPROA\375C\236\374\001WARNIN\377GPathPro\377actorEve\277ntLoop\016\000t\357ocol\376\235\001ON_\017PHRA\265\374\002\374\320\004\204\320\001\353\220\004\330\204\246\006\337\377\002\250\357\002_L\207\360\001RE\357SeleR\001Thr\307ead\000\013\234f\000\024.<\177locals>\006\000\277ambda>\010\036t\376b\002_manage\177r_anexte\r\377consume_\237waker\202\r\333\206\003_\311e\201!\005\024s\316\002\273\rru\373n_\004\023start\240\005\024\242\013\217-\236\001N\004o\232\ra\327dd_\317!e\005\021wr\343it\313\016\237\210\002\363,rem\307ove3\023\025\004D\005qu\377enceSimp\347leC\203\210\002\316CTyp\377eVarUnio\177nView.MQ\000\373ry\007\001WSAEN\373OT\335\356\001WSFraCme\000\004\364\206\017\017\007\212\212\016W\233\242\002\375V\314\332\001ENDWea\177kKeyDic\345\212\0017ary\r\001Se\347\207\001\262\212\004oCont\364@_C\002\013\370\350\207\017\017\020\207\213\016_File\377Descript\377orLike_H\333as\022\001no\000\007.f\374$\000\016\000Stream\037Body_\001\007g\020\020\n|c\0170\tpoll_\000\016\375i\341\000rval_m\001s^\t\203\214\002o\t\362\205\001\177\t\207\204\003\221\010\376\246b_T__Pyx\374\001\000\324!_NextR\267ef_\272\205\003__\005\001n\337otate\007\002wa\376\326\212\001__class\\\032\001\003\003get\363`m+\001Yd\233@\003\002oc:\001e\251\001\272\004\002x4\003fun\024\002g\377etat""trib\275uU\003gets_\005i\237mporty\001\304\213\003_\037_main\211\001\207\214\001s\006\337modul\223\002mr\257o_enK\000e\220\002n\334\354`\267\001new\276\001pr\257epar\274\002p\347\000c?hecksu\253\000\n\001\377result__x\026\001z\004!\001type\017\003\277unpicke\000Ean,\005\n\006\331mA\003vt\234\220\001\336\270!qual\205\005re\347duc\301\"\003\004cyt\263ho\321\002\024\004ex\354!s\227et_\271\005s\212(\216\204\017_wtes\242!ate\331!,\265\220\006\334\002_e\223\221\001_\265\214\004\313\216\003\274\310\207\006\300\220\002loop\343\216\003d\316\353\216\002ing\027\007\235\211\n_d\367efa\242!cacewrt_\337Bfor\314\000\377timeout_\342\251\221\023_\310\211\t\005\005\277\211\003_is\357_cor9\000ine\241_\345\204\002\352\204\002\322\204\t\337\210\003s\351\210\001l\361_\252\002\341\211\007\353\211\004_arg=s\004\005cond\332\007\247\212\003\263or5\002\034\005or*\001t/opt_\221\212\t_\267\213\004\266\213\014\260\305\213\014\233\213\004\217\212\n\306\213\003_r\001\004w\275_\373\211\003saab\253 q\337uirea\252\210\003dd\300\265\212\001\301\223\003\271\212\007\311\212\001\256\212\003\342\220\004al\366\367\214\001te\336\223\004appe\373nd\342\001async+io\000\004.\264&s\022\004\235\"\370\206c\236\221\003\307\224\001slash\357repl\267@bas\377eboolbyt\365e\000\001s\000\002_to_\367hex\350\215\007gene\377xprcc_va7lue\356Cca\343\210\001\235\225\001\277_later\005\002s\347oon\000\006\274$saf\325e\300\225\005c\236\226\002c\241\226\005ca\377tegorycb\357_map\306aifi\276\247\204\003multi\255\204\003cOhunk\332\225\026\210\226\001r\000\002\374\203\225\005\007\003resolv\373ec\203\225\001_in_t\355r\354\002ck\232\226\002cls\177codecol\217\220\001\257ions\000\010.\247@c\337ompil\036\000nf\317ig_w\210\222\0031\000nn\357ectc\322\213\001nt_|\220\207\001\007\002xtlib\213\226\003\377countcre~\235\211\001future\006\004\377taskcurln\000\001_cy\007\001._\r\001\337daemo\317@ta\204\253\227\002\260\227\002_\222\211\001\272\230\001\342\205\005\250\001d\361e\360\205\004\366\205\005\365\226\004dequ\377ediscard\377dnsdoned\376\252""\210\002is_objewctd\367\227\005een\364\001\377enumerat\376\014\000vironer\375r\022\002rrmsge\317rrno\250\207\002\255\207\002se\277v_bitm\274\000e\376\376\230\005existsf9d\346\214\001\351\214\002ame\360\214\003\370\214\001?sflags\346\227\001\352\227\001\337atfor\373 nf\220\361\216\001\207\226\006\334\002\371`s\237#\335dg\303et\225\231\005\246\225\013\212\232\001\355\207\005ve\377rify_pat3hs\255\231\016\312\231\002un\271\225\001\235\207\002\300\303\232\001\361\206\005\000\t\307\223\007\363\210\025\300\214\001nf\377ogetpref\347err\374 \272!ing\307gro\311\232\005\372\231\003\377\231\004he\377x_strhtt\253p.\232\232\003s\010\001_\306\231\004i\177dignore\306\232\010\377indexint\377intvalis\257_pro\266\215\001s\000\002i\377zejoinke\357yskw\325\210\001loa\361d\204\225\002\371\002\216\225\002elon\333gv\241\207\001op\270\212\007lo\377wermmatc\337hmax_\277\205\002sm\377emviewme\377ssagemodye\354@\230\215\001ndim\233\225\001\367not\327 numf\373ds\267`onope_nssl_\350\206\003o\376\234\002?ospack\361\233\021\357\233\016\316\244\232\001ial\246A\252Ali\377bpausepaYy\305\001\210\234\004pl\236bm\331\220\001\367pop\000\000left\177postfix\367!\266\002\001in\203@oc\267\000_\317data\212@\300\227\001re\361a\202\213\003\273\235\003\210\234\001regi\373st\252Alease\300\316\224\004\246\236\003\325\224\n\306\224\n\211\235\002\364\216\003re\277turnrs\301\226\001b\377lockings\347eek\345\226\003\266\213\013elf\340\360\234\001\236\216\001\223\205\006\253\216\001\276\217\003set\3627\007t\254\215\004\350\235\003shap\365e\210\233\002s\300\225\002filt\376\355\235\001zesleep\277socket\000\003_<\250\213\003\r\003pair\031\001\235@\313sl\225As\311@\273\210\001ta\316\217\220\001vel\335\227\002\342\227\002sw\347ith\276\221\002\216\237\001icm\037ethod\227\237\004\372\210\001\236\237\010\355s\234\000rr\265 pst\371o\001\000\010\000ricts\327tru\003\000u\374\237\001up\333pr\266`sy\300\230\001ge\361t\324\225\001\317\231\021\361\231\003ingt/hrow\207\217\005mU\000\374\217\003\233to\247\230\002to\223\215\003_\000s""\377t_envtup\373le\341\221\002typinggun\343a\214\235\004up\363@=e\231\240\003use_\254\242\005\214\214\002(\221\214\002\210\212\002\233\214\002s\264\240\004w\230\224\001\266\212\001\376\266\212\005weakref\273wh\223`win\000\0003M2\231\231\002ws\332\240\005\326\240\004w\337\217\001\367cvw\305\217\001ndxx\377s1.01.12\373.0\374\344\001/(\\d\\\377.\\d) ([0\277-9]{3}\010\000.\323*)\030\002\026\003 \022\005 (~\026\000Oaset-\254\242\003\377: \200\001\330\004\n\210\367+\220Q\005\001.\250a\250\373v\260\010\000\340\004\007\200x\377\210w\220a\330\010\t\330\377\004\027\220|\320#7\260\377q\270\n\300\047\310\021\330\377\004\r\210S\220\005\220Q\377\220a\220s\230!\2303\277\230d\240%\240qC\001)\377\2201\330\010\024\220A\320\377\025&\240a\240{\260!\377\200\001\340\004\013\210;\220\367m\2401\007\001\037\230q\320\377 0\260\013\270;\300k\377\320QR\330\004\023\320\023\377#\2408\2501\250A\330\376o\000|\2207\230!\330\010\3772\260!\3203F\300n\317\320TU\330;\0007\000\360\010\367\000\n\033\027\001\021\220\024\220\377[\240\004\240A\330\010\020\377\220\007\220q\230\006\230l\375\2500\000\013\2106\220\027\230\377\005\230T\240\021\330\014\026\276\264\000\014\033\2301\340\002\0004\377\230z\250\027\260\005\260S\377\270\004\270K\300w\310a\376d\001q\330\010\017\320\0171\377\260\024\260Q\260g\270[\337\310\007\310q\340\004\013\001\200n_\000\013\2104\200 c\230P\000\277\023\2201\340\r\016X\000\320\277\026\047\240q\250\004\255\000\010w\017\210q\"\001\016\210a)\001\337\017\210}\230A}\000\030\250\373\026\250\023\002\031\230\021\230*\373\240AE\0013\260=\300\001\377\300\024\300Q\330\010\026\220\357i\230q\240[\001\0221\260\377\021\330\t\n\330\010\014\210\373E\220\263\000\020\220\016\230a?\230s\240$\240a\000\021$\001\247N\230!\225\000.\010I\202@f\377\230I\240X\250Q\250k\273\270\021H\001O\2301\271\0000\3771\340\010\014\320\014\034\230\317F\240!\240\221@\251\000\220\006\356\255@v\230W\216\00201\360\377\n\000\t\r\210N\230&\353\240\001\261 \010\350\001q\330\014\336\215@*\250#\250\246\000\013\210\3771\210F\220!\2203""\220\374\374\002\314 \330\r\016\210f\220\377A\220S\230\003\2301\330\221\014\000\017\354$\200`\0261\001\230`6\367\240\021\240\316@\021\220\021\220\337&\230\001\230\021\343 \210~W\230]\250\304\000\340n\002t\256`\357\014\024\220E\341 \020D\300\377M\320Q\\\320\\]\340\363\014\r\273\000\231\000!\2308\240\3571\360\016\000\243 \014\r\330\377\020\037\320\0374\260A\260\377T\270\031\300!\3001\340\377\020\023\2209\230C\230q\357\330\024\025\330\t\0008\2305\347\240\007\240\013\000\361\001$\240k\277\260\021\260+\270X\361 \024\377\036\230h\240e\2501\330\377\024)\250\025\320.F\300\377a\330\024\027\320\027*\250\375\047\376 \030\034\230N\250!\377\2507\260!\330\031!\240i\023\326`\017\000K\340@\001\340\022\006\367%\260{n\0009\310A\340\375\024\321A!\330\023\024\330\020\325\030\353`Qx\000\340{\000\024\037\231\230\210`\260\001G\220\373 \003\0035\367\320\030*\227\204\001\014\210G\220\346\t\0000\260\321`\323\001H\220E\317\320\031+\250!\004\t\002-\2507Q\200A\252DA\330\263C\371d\377q\330\021\022\330\024$\240\357A\240T\250\241a\320\020\"\374\316!\227\204\001z\230\023\230A\330\235\020\022\007\220\014\230\354`\340!{\047\230-\240\215\002\216\204\005\036\322\206\002a\000\\\275\205\001\331B7\220\047\325\204\001\030\242\001\377&\260\001\330\014\017\210z\377\230\027\240\001\330\020\027\220\007q\340\010\000%\000M\000\235\230\201%\230\207\002\377\340\010\035\230T\240\034\250\377Q\250a\330\010\013\2107\377\220$\220d\230&\240\005\377\240S\250\004\250D\260\006\027\260j\300\366 \022\206A\375@\337\204\001\376\214\207\003\t\330\014\027\220v\230\377Q\230a\330\017\020\330\014u\r\351\210\001\001\034\003\022\023\340\260\207\001\377\017\210t\220:\230[\250\277\001\250\024\250[\270\027\002\034\371\230\300`\204\211\001\026\320\027(\250\377\003\2506\260\026\260q\330\277\014\025\220U\230!\220\211\001g~L\001\340\014\026\320\026*\353\204\003|\314\210\002\204\205\002!\2504\250~\247\205\002\317\010\013\2105\324\211\0014\001\\\320\377!5\260Q\260f\270G\377\3001\330\014\022\220)\230\3771\320\0349\270\021\270)\377\3001\300J""\310e\320S\347T\200A\221\211\002\212\0014\220y\337\240\004\240D\250\276`\033\320\335\033\305\213\001t\2601\224\206\0015\230\371\007\240\206\001\275\207\001\020\024\220K\230\253q\330\004\000O\221\210\001\023\250\205\002\r\351\021\372\210\001\315\0011\367b\330\014\020\374\305\204\001\365\213\001\014\031\230\024\320\035\373/\250\200\205\002\020\035\320\035-\377\250Q\250d\260)\2706\177\300\023\300L\320PQ\300\213\001\377\014\023\2201\360\006\000\022\327\026\220QV\001L\277\204\001\023\220\3774\220q\330\024\030\230\006\357\230a\200A\033\000\t\036\230wS\240\001\350\211\001H\220A^\001\361\010\300\210\002\276\212\003;\000\r\034\2301\363\230D\031\006/\002\r\036\230Q\377\330\014\035\230W\240B\240\337f\250B\250aD\001\014\210};\213\211\003\026\220f\230A\317&w\330\r\030\220\211\003\025\220Y\263@w\014\026\220\352\"\330\r!\375\210\002\276\353(\330\010\023\320\023\232\215\001t\277\2509\260H\270A\232\002\034\337\035\330\027\030\330\003\000\026\027\377\360\026\000\t-\320,>\377\270a\270t\3001\340\010\337\037\230t\2407\337\214\001\022\220\377/\240\021\240&\250\016\260\276\310b4\210s\220!\220D\230\377A\360\010\000\t\014\210=~\346\"\014 \240\014\250G\372 \277\014\026\220o\240Q\271\000N\371\270\377@\257a3\220a\330\020\364\374\213\004\375\211\001;\244\000U\240$\240\031e\374\210\002\336C\230A\340\005\257`\221\207\003\317\021\230,\2406\000\233\211\002\240Q\327\330\021\033\252 L\346A!\240m\032\267\211\001\340\020\344\000\340\014\201c?q\230\017\240w\250d\001\247\215\002\177\320(<\270A\270Q\266\215\002\377)\250\021\250&\3200@o\300\001\300\021\355\207\001t\220\205\t\356\331#9\220G\332\213\001\026\320\026\362\020\033\340\241\204\007\207\205\003Q\230f\240\341A\272\210\001\220\220\001\205\213\003\366\010&\320@\211P\251e\372\r\200\270$\345\216\006\347\204\002\230|\326\204\003\363`1\260\021\260$\360#\372\366D\r\262\216\001D\220\001\220\024\373\220Z\235@9\250M\270\021\377\270\047\300\034\310V\320S\335T\324\214\003x\220w\205a\r\210\375W\354\212\001)\250\035\260a\260\377t\2707\300.\320PV\377\320VW\330""\014\r\210Z\347\220t\230\226\216\003|\003\016\210_\376n\004\032\320\0320\260\001\260\177\024\260Y\270e\3001\237\217\001\367M\230\021\370\220\005U\230.\250\377\001\330\010\016\210k\230\025\373\230a\025\005\"\230A\230[\337\250\007\250u\260\276\213\001\210KC\220q\363\205\002\333\204\004\350\216\002A\000\330\344\205\007~\270\215\001t\2408\2503\250\212g\336\370\205\001\005\220_\240\236\205\002\016\320\357\036.\250a\242C8\2303\365\230\266bk\312\204\003\031\320\031/\377\250q\260\004\260I\270TW\300\025\300!\002w\245\217\002\024\230\221\005O\020\024\220J0\001\376\204\001(\203\215\003\373F\220\246\222\0024\210t\2209\277\230D\240\004\240H\242\204\003\022\367\220$\220\244\206\001\014\000\016\022t\202\207\010\220\221\002\013\350\217\001\020\220\010\307\206\001\356\256c1\340\024\272\205\0031\340\020\047\024\220F\220\221\001\240\217\001\020Q\002\262\222\002\274\245\210\033\214\204\001Z\300u\310\367\205\001\024|\263\205\001\350M\360\020\000\016\017\303\223\001\367m\2401\315\210\002$(\250\001\355\330\000\002$%\203\216\002$A\300\257\021\300$\300\321\212\0021\255\210\001\r\337\230Q\230e\240\204\210\001\t\020\377\210w\220d\320\032*\250\377\"\250D\3200J\310)\377\320ST\320TX\320X\377Y\200A\3602\000\r\025\252\375\207\001\034\270\207\001\031\326\223\001!\256\224\001\035\374\346\207\001b\000\340\010\023\2207\2308\310@\253\213\001\364\223\006\017\210y\356\221\002\226\216\001\377\330\021\032\230#\230Y\240\337c\250\031\260#\234`c\300?\031\310#\310Q\330\022\007\000\t|\022\003\347\221\0019\220C\220q\273\224\002\375(\260\213\002X\260X\270Q\270\365a\262\007:\241\214\002\014\017\210xx\321\226\001\203\212\004\212\001!\330\r\026\354\210\004;\320\026\037\033\023\220?\352\223\002\007\047\177\320\023%\240Q\240a9\047\036\377\n\014\023\220=\272\224\002\227\010\262\205\003\365X\366\222\001\300\313\021u\220K\230\375w\312\210\001\027\220\177\240b\250\351\001\357\224\002\364\230\001q\274\200)1\210\001\356\262\213\001\031\230\t\353\227\003d\230!\373\230>\235\222\001\031\230\026\230q\377\210!\210H\220D\230\013""\377\240<\250q\3200D\300\277A\230a\320\000\024\017\000\001\326\367\227\004\020\220\255ak\301@!\340\375\010\007\003j\250\t\260\021\320\357\000\030\230\001\357\230\002\320\000\032\377\230!\330\004\010\210\010\220\235\001\256\206\004\020\320\020\252 \350cW\327\240A\330\307`Q\346\230\001\020\220\255\t\205\207\001\230q\257cy\354\215\001\360\277\n\000\r\021\220\010\237\224\002\004\357\023\2206\230X\000\"\240+\377\250Z\260q\330\004\005\330\341\014D\002I\002\000\007\007\n\340\004\025\373\220Q\346\232\001X\220T\230\021\377\230\047\240\021\360\006\000\005\177\010\200v\210W\320\024\237\227\001\377V\2607\270!\330\010\022\377\220,\230a\230t\2402\353\240Q\t\001&\230\227\001\230F\240\217#\320%9\214\230\001\361\220\001\366\226\001\022\377\2301\230I\240Q\240c\377\250\021\250/\270\021\270(\336\275\226\002\010\t\330\014\247\216\001w\230\327a\230q\376\223\001w\321\215\001\230R\357\230q\240\t\352\224\001\017\210v\377\220W\230O\2504\250v\377\260W\320<P\320PT\377\320TZ\320Za\320a\365b\357\226\0017\267\230\004\017\020\340\014\377\026\220l\240!\2404\240\371r\243\225\001\231\216\001C\230q\240\006\337\240c\320)=\372\213\001\017\210\374O\n\340\230\001\250o\270Q\270h\377\300a\300q\320\000+\250\3651\357\234\001q\212\232\001K\220q\320\177\030)\320);\2701\233\001W2\220X\323\233\001\240\276\215\002u\324@7\002\230%\276a\240q\246\225\002\223!\377\020\210s\320\022+\2501\276\252#[\240\017\250x\344!\007\377\200w\210d\220\"\220E\334\324\225\001\341\231\001\017\210q\302!\014\210=7\213\231\001\320\004\026\220\320\217\001\347\210\n9\027\242\206\001\204\221\006t\2308\232\235\001\246\215\003\0374\220w\230d\232\233\002\302\221\003\372\210\001UE\354`u\212\235\001\014\251\232\001\330\272\221\017\320:\016\345\232\002\226\214\004\363\211\002\330\305\234\001\320\004\364u\001\376\232\005\r\333t\010\014\210O\360\256\214\001\225\235\001\342b\304\221\003\005\230Q\330\317\010\027\220x\325\234\001\240\234\004\2304>\213\204\001\014\210I\220V\337\214\001\000\006\271\014\225\214\001f\004\014\210J\277\221\002\010>\021\001v""\230Q\320\004\371\204\001\210\003\337\033\230:\240Q\237\233\0013\210ua\346\224\002S\360\236\002\014\020\220\213\213\002n\250\002\014\210H\250\217\001\230A\276\001\377s\220!\2201\320\004\033\373\320\033\363b\017\210q\320\004\377\034\230E\240\026\240q\330\377\010\r\210R\210y\230\001\317\230\026\230x\013\0015\001A\320\275\004\361\211\001\010\t\330\021\345\204\001\020\377\026\220d\230.\250\003\250\3775\260\004\260D\270\004\270}A\272\223\001\r\240U\250!\330\233\001\372\311\223\002\025\227\231\001t\230>\250\027\177\260\001\330\020\031\230\033\350\224\003\373\024\320\233\232\001\360\022\000\r\016\367\360\020\000K\000D\230\005\230\375V\260\222\001\2509\260J\270a\177\330\020\025\220S\230\002\201\226\001\377\023\220;\230a\360\030\000\377\021\024\2201\220G\2303\377\230g\240Q\240g\250_\257\270E\300\021\252\224\001\003\264 v\357\240W\250A\340\224\0047\300%\377\300t\3104\310q\330\024\376\224a\030\035\230Q\340\030\031\357\340\024\025\340\213\235\001\024\220K\376\212\235\004\3209J\310$\310a\377\330\023\024\360\016\000\024\025\177\320\004\037\230q\360\010\306\215\004\356\210\225\001~\240S\346\210\001\020\320\020\377!\240\024\240Q\240d\250\177)\2605\270\005\270T\302\214\002\327i\310u\347\241\001\014\222\210\001W\240\322\227  \247\225\001\213\237\004\r\326\207\017\320\004\370\035\001\356\207\016\024\000\320 8\270\001\276\265\226\002\020\220\004\220I\271\230\006\023x\224\243\001\266d\226B \320 :\273\207\001\372\302\230\003^\375\242\001\320\004\"\320\"\274<\000\235 \t\023\220&\333\235\001\230\337f\240F\250\"\346\241\003t\220\1778\2301\230O\2501#\002\047@\300\001\212\241\004\227\221\003\036\256\236\001\013\014^\373\240\004I\240Z\250\323\206\002A\262!\330\222\241\001\357\215\001\232\241\0013\260\327\221\001\320\014\337&\240d\320*\214\000\340\016\337,\250A\360\020\224\241\001K\220uz\306\243\001\r\267\227\001\r\320\014\277\207\001\356\314\241\001=\270Q\346\225\001\r\210K?\220t\230<\240v\370\231\001\275\242\001GI\220\\\344\240\003\356\204\001\004\004\027\332\222\001}\230\204\222\006\004\230K""\240t\272\001?#\320#A\300\021\255`\254\226\002\316\306\241\002\023\220:\230\232\002\201\242\002z\230\377\021\230.\250\007\250q\260\377\t\3209N\310d\320R\257S\320ST\245\211\0011\250\213\001\005\373\220Q\203\216\001\r\260[\300\001\377\340\010\030\230\n\240!\320\377#3\3203M\310Q\310\272\235\230\002\026\210\001\340\010\t\264\241\001\025\344\200A\332\206\004%\242\243\001\203\234\0015\220\003\337\320\023-\250Q\370\211\0015\230\257\002\320\032+\373\245\002\010\237\211\001a\377\220t\230=\250\001\320\004\270\215\211\001\250\244\002\214\204\001J\260d\350\212\001\t\377\210\027\220\005\320\025(\250\367\r\260Q\017\000\047\300\026\300?q\320\004.\250a\306\242\003\372\222\003Y\014\240\245\010\341\230\0038\260\271\224\006%\241\214\001\376\227\206\002/\320/K\3101\360\034\362\221\013\242b\032\230&\303\242\002\244\231\001\255\227\001\377$\250h\260n\300F\310\277!\320\0044\260A\264!\022\343\220\034\356\207\001\274\207\001\232\224\002v\220V\353\2302\210\235\002\021\332\230\001e\2301r\362\244\0024\202\230\002\330\210\0038\3208\303 j\264\213\001\360\335\222\023\006\212\245\001O\230\306\233\001\364\367\222\002\343\220\005Q\203\234\002!\240\024\320\375%\302\213\003\320\017\"\240\047\250\360d\002\263\221\010\245\213\002\203\234\001\r\021\320\020\366\334\235\001?\270\255\000D\300A\360I*\325\223\n\304\247\001\014\370\222\002\314\233\t\n\271\232\001\376\324\233\001\026\230s\240+\250S/\260\001\340\014\271\233\r\024\222\231\003\277\206\001\303\320!\216\230\001\316\236\004\356\250\001\217\243\002\020\024\373\220L\374\205\001\007\270q\340\r~$\007\"\320\"2\260!\210\233\003;g\230\037\0149\270\027\303`#\010\315 \233\252\001\001\260\300\251\002\035\0167\260\327w\270aP\t!u\022\2404\377\240|\3203K\3107\320\217RS\330\014\341\224\001n\036-\003L\343\310G\345\204\002\047\t\377\216\001S\230\001\016\354\245\001\001\330\014\345\026W\032\277\023\241\003\007J\310\047\300\237\002\230\014\020 \225>D\032\177#\320#3\2601\260\273\237\004\234\275E\265#M\310W\213\212\002\2408i\237\230t\2401\330\210\247\001\263%Iw\320UV""\335.$\320$\256\251\001\372\372\235\001\220#\rN\310i\320W\301X\220N\215\t\026\032\352\240\004\230F\032\230\371!\217\252\001\306\210\001g\240Q\330\024\366\372\215\001\027\250\243\225\001\021\030\220x\356\354\225\005w\230c\217\253\002\020\027\2205}\253\236\001\032\327\223\001\240!\267\241\006\202\250\001\026\351\223\003\010\000\366\250\001\025\332\252\001\337\251\001\000\006\370\000\017 \001\212\253\0013\220i\230{\376\310\252\002$\260g\270S\300\001\177\340\024\032\230&\320 \302\244\001\377a\330\024\037\230u\240G\177\2501\250E\260\027\270\030\000\376\010\004\330\020\032\230)\240?\027\260!\340\322\240\002G\323!\270\257\001\024\000\177\047\240\037\260\001\330\021\234\230\003\357\020\032\320\032\233\261\001w\260a\332\346\240\001w\335\242\001\330\020\367\216\003\340\014\377\022\320\022%\240Q\320&\237?\270r\300\021\327\254\001\330\251\004\020\357\220\n\230!!\003\320$6\256\376\236\002;\300m\313\212\002\026\302\231\tT\347\300\021\330\254\206\006+\006*\320*\376\271\241\001T\320AR\320R_\347\320_`\262\232\014 \023\047\320\047\376\242\246\001$\270n\310M\320Y\rZ\030\031\320\020\347\216\001\302\001=+\221\236\001u\020\260\214\003i\357\255\001\036\230g\263\220\001\002\331\ra\236\017\374\247\002\370\233\010\343\234\003\306\244\002\217\231\003\377e\2409\250A\250X\260\247Q\260a\274)\245\002\340\245\224\003F\263\320F\305\212\002\260\212\001\320\014\302\222\002\014\007\320\014\036\207\241\002\006\007\337\235\001\302\255\006\207\261\002\342\325\255\003\037\225\224\002&\007\350\220\002\014\320\014\256\023\002\013\2101\223\244\003:\253\247\002\024\304\247\235\003\320\247\006\010\002\033\376\244\002\316\264\0013\240\313a\3301\010\320\255\240\001\232\245\003=\240\367\003\2401\020\t\220O\2401\376\033\032\320\004M\310Q\360\n\356\216\240\002\032\320\032\262\207\001D\270\t\277\300\030\310\034\320U\305\243\002\010\363\014\210\227\243\004\361\224\002[\320[\\\326\300\221\001\014\210\307\240\016\014\313\240\n\010\260\377\016\270a\270w\300a\300\377t\3108\320SZ\320Z\377`\320`a\320ae\320\377ef\320fj\320j""|\377\320|\177\360\000\000@\002\307A\002\330\364\003\233E\315\263\002t\220\1771\320\n\047\240q\320\263\221\001";
-    PyObject *data = __Pyx_DecompressString_LZSS(cstring, 16656, 32229);
+    #elif (CYTHON_COMPRESS_STRINGS) > 0 && (CYTHON_COMPRESS_STRINGS) <= 90 /* compression: lzss (16666 bytes) */
+static const char cstring[] = "\377\n\n    Pr\377oactor e\377vent loo\377p does n\377ot imple\375m\024\001add_re\377ader fam\377ily of m\377ethods r\377equired.\376M\002Registe\377ring an \3767\000itional\337 seleg\002th\346H\001 ft\000N\010sup\357port@\003To \377avoid th\177is warnL\001\317use:\262\002\267\001as\377yncio.se\353t_\271\002_\272\001_po\377licy(Win_dowsSm\004E\333\001\265L\333\000P\031\003))A\004[\377 at 0x b\373yt\363\000are a\317llow\313\000\r\003, ?but on\360\000\036\003\177]:  obj\307\000\377>!H\047_Fil\377eDescrip\376\304 Like\047(t\377ree frag\376\270!)) *, c\377url: (, \337multi\007\000..\373 S#\000https\347://\034\001\307\000/li\355b\047\001/c\002\005-er\377rors.htm\177l first\263\"\373mo\247\000detai\373ls\000H. Ple\177ase ope\271@\277n issu\013\000n\377 GitHub \277to hel\241`e\347bug\227C\234\002...\377.: << DA\377TA< SSL<\373Me\242\000yView\376\251a<contig\357uous\224`d d\216\257`ct>\007\r\263@\022\004s\277trided\"\010 7or \004\031><(\tA\006\353>>\220\002>\221\001?Ad\276x\000ata f\267 e\373d.\014\001field\372\t\005B\372\001excep\354\262\204\001\237\204\002cy\272A pa\277ckageC\235`a\357ble[\360\000, N\177one]Can\253\205\002\375u\266 local_\217path\341\003h\001\337`t\377he same \237time..\000\334\205\001a\237ssign\320!\330\205\001-\312\340bm\261\"v\263 \036\004du\377plicate \357clos\216 han\373dl;\006perfokrm\200\206\002e\232`on\022\023\377receive \377websocke\347t d\203!\027\025senMd\n\037ou\266 \305\002l\364\001\256\240\001url\336\204\003 \240\005u\277rlm al\273\207\001y\376\275\004! quitt\376\237\207\001from pr\277ocess_\217\001D\377efine ``\246\352\207\007``\343\207\006\375`b\207 a\373ll\230`in a =b\224@grou\255\000\333\207\003\365 \331\207\003.\333\210\003Instcan[\000\256\210\001\310\207\002cl\365 \355 \023\000rt<\000sec\371o\350\000\214\210\004to ru\340R\001\244\210\005\207\210\004\201\210\001\257\210\004is \373co\225\211\001tely \177hidden \301\002\276\340Auser;\325\211\002a\327ll \210`l\234\001s \360\325\207\001V\001\234@\207awrap\267ped\353\211\010\047s\252\013T""\373yp\363@lly u\356\361Avia\220 Add9T\267\211\002\306\210\016``,\313\212\002\251\210\001\357can \242 att_ached\260\206\001a\323\001P\276\211\002\257\211\004\345\212\002\253\212\003F\205\205\002 \312 \316\003\004to \000\007\360b sih\226\211\001\364c:\022\tre\226\204\001\364\023\t\346\210\003_-\002_ini\377t return\177ed NULLZ\007\357set \330\210\002 buOffer\014\013l\003o\200\206\003\364\341\211\001\215\214\002f\343Bat I\377nvalid m\377ode, exp\377ected \047c\375\047\242\207\001\047fortr\177an\047, go#\0070\361\213\002\214E\220\004\312@deF\005\344\000\373pe\206!axis \377NOT DONE\376\340\206\001Note th\377at Cytho\376\225\211\001 delibe\243ra\204b\253\210\001\200\000r!\001n\377 PEP-484\366\345\210\002re\251\213\001s su\355b\366bes\271\215\001bui\377ltin typ\377es. If y_ou ne\252Cp\236\204\002>\047\007then \255!\304\207\001\177\047annota\322\215\001=_<\000ing\047\310\211\004\335\206\001\276\271Blse.O\274\210\003u\375n\322\215\004ed: %s\337Read \365\014ed\377 Stream \340\331\204\001\340\207\003\230\216\001\255\206\004\246\205\002ed.\177Tornado\277\216\006+Un\357&c\355\206\007s\227\000\277\"\356\311\206\t, p\273\213\032\nWr3ap\253\217\001\374\217\010to\271\217\001\373\217\007@\354\002\267\"\311\211\001\213\207\022\226\220\004\200\206x \346\206\016\260\342\221\002\315\206+\357\220\001\240\210\003is\371\206\003a\317utom\357@\315\207\001y \367by \205D; ap.\231\213\003ion\340`h\211\212\006\306a\274\335\222\002\317\210\001efer\267\216\001i\255t\361\215\004ly\227\211\005t\360AsWafe\327\216\001w\200Cy\202\223\t\337with \257\211\007, \367altd\000gh i\376\221\221\004makes s\257ense\317\223\002f\302\223\ns\300\261\205\003\265`\305\223\013\262P\312\223\016\273\003he\377mselves \377(i.e. ``\270\326\222\004\265\224\005\324\222\006``)\321\224\003C\307los\375\223\001\244c\233\211\031 aglso\325\215\003\376\211\001e \211\212\017\346\303\213\004Wr\200\207\001\242\223\003!= \352\312\215\004d\264\223\003.\236\225\001not\375e\216\224\005Abstra\323ct\360\223\006\333\223\003|\255\217\002coyl""\207\225\001\260A.abc\333\217\003\353/_\313\224\004_\364\213\006pxi\334\024\005\234\223\002pyx%\004ut|\365\222\001\035\000dict[\363\223\020{, \241\220\005]dis\255\220\001\373en\263\220\001gcget\177info is\014\003\357dlis.\022]no\377 default\377 __reduc\277e__ du\247bn\377on-trivi\253al\033\000c\346\212\001_\266\001f\233._\337\224\002 c\242\210\002\206\214\001c\277onvert\203\214\005P\370\274\211\003\277\225\003\201\227\002pickl\377ingself.\344\312\220\002\0046r\341\221\001F2t c\363ac\244\000\224\214\001prox\275y\006\007opt \344\211\003.\335A\362\227\001Gen\364\212\001or\211[\374\222\001\377\222\004u\333\"\351\215\002\206\221\005a/rray\344\221\002.\013\020\350\213\003\371a\265\220\001\347\224\002s.{:0\3672X}\002\001x}<l\377ambda>AS\307CII\275n\360\216\027\212\217\027._\375_\371@attrib\003ut\310@\016\032\313C3\030\212\233\007\006\034?writer}\030\324\224\002~\235\030remove\372\233\004\354\006\037i\004ny\247BCur\325l\000\006.\277\204\006c\302\216\002__\256\017\tset\271\214\002_\n\020c\237heck_\210\232\002C\010f\337orce_\320\226\001ou\001t\\\007\253\235\001\241\226\003p\007\337\003\260\234\001\216\001\341.\347\224\t\225\007\343\004,\rsetsopU\010\274\226\003_ac\326\235\001\377CURLAUTH\357_ANY\000\tSAF\375E\022\007WS_SIG\373V4%\006BASIC\276\004\007EARERB\006D\337IGEST\000\014_I~F\007GSSAPIr\006\376\014\000NEGOTIA=Tj\007HTTPq\000\227\006\356\020\017NON\231\007NTL\271M\"\007\n\000_WB\323\006O\373NL\330\002E_ABO\377RTED_BY_\377CALLBACK\274\376\001\026\000GAIN\004\004L\357READ\036\000OMP\343LE\215\0037\000\241!ERR}O\343\002E_BAD>\002\377ING_ORDE\376\013\tONTENT_\037ENCOD\035\000\\\003-\001\277DOWNLO7\000R\337ESUME\017\007FU\377NCTION_A\333RG\026\000NT*\007PA\347SSW_\000L\000TER\373ED\252\003CHUNK\337_FAIL\t\006ON\275V\000\016_REQ*\005OwULD\223\000CON\265 \362Z\004C\016\004\215\000OLVE\357_HOS\003\024PRO\335X\276$ECHT\001UI\274\205\006\202\003_INI\262\004F\376\225\000SIZE_EXOCEED\256\005\023\001_j\007\370\300 %\001\374#FTP_A\237CCEPT\312\n\014\010T\277IMEOUT!\013S?S_DENIY\006C""\000r\3216F\026\004\202\002LIS@\010;CA\256@GET\367\010\215\001\006\022\002RE\247*\023\002\306$.\001\344\001\234\271\007\310\047TR_\320\013\345%S\360d\000\224\212\002$\017\027\001BINA{RY\006\023TYPE#\020;TOT\025USE\201`\336\t\177PARTIAL\215\014wPOR\346/PRE\373/\217QUOT\325@\200\205\007\265AS\263SL\245Nx\000R_\265\204\006I\317NCOR\307 \264HWE\377IRD_227_\237FORMA\t\016\366\204\001_\317REPL\202(.\003PA\373SV\004\023SERVE1R \023\214\002@\rRI\277\014\202\206\005\267NOT\225\000UN\352\205\004G\236\014\000NOTH\307\206\006\235\210\0012\374\267\207\003\006\002_STREA\225M\010\0073\023\007_>\014\331\210\001_\234\342.\017\004ST_\335\207\010&\002R\357ANGE\004\017ETU\357RNED#\tINT\277ERFACE\217\207\nL\177DAP_CAN\320\001\370\334`\275\207\004\021\002INVAL?ID_URL\204\211\003\047\002\277SEARCH6\013I\337BRARY\273\rLOwGIN\366\205\nMAL\312C\361_\376A\331\211\003t\002UILT\235_\336\211\005NO_\203\210\004\362\210\002V\277AILABL\214\211\004OgBSO\361\211\007\006\00510\246\212\003\252\007\0062\001\0146\022\0132!\0142U4\021\0149B\0133A\0143!\014-4q\01441\202\0134 \r\201\014\2655\261\01451\01457\322\0136\226\321\01475\362\0137\350\005\275\214\004OOPERA\301\213\002\246\211\001D\242\211\006\356\n\013OUT\275\213\005OUT\377_OF_MEMO\274\351\207\005\214\207\017PEER\342\213\004_\177VERIFIC`\002<\262\215\003\214\213\010QUIC\314E\266\204\t\320\240\207\016\275\204\016\354\215\001\350\204\tR\367\217\001SI?VE_API\244\216\002\237\216\003/RECV\032\013M\210\210\001\262\213\001\366\370\212\014RE\025\002DISK\217_FUL\324\204\004\017\004\201\214\002E\037XISTSP\005C\002\231\214\002\376\350\206\014RTSP_CS\363EQ\223\n\021\001SESS\034\256\216\001\211\217\010SEN\200\206\n\013\002\240\216\001\337_REWI\302\207\005SE\327TOP\366 P\354\216\002SY\357NTAX\377\217\003SHA\237RE_IN\265\205\001\013\004S\375H\001\005L_CACE\203RT\000\r\206\220\001\274\215\007\205\212\001\"\001P\277ROBLEM2\010I\363PH\235\220\005 \002LIENaTB\014\225\217\003\363\207\tK\002RLS\017\337ENGIN\251\001IT\370\372\217\t\205\213\001\024\004NOTFO\214\267\211""\006\016\010SE\"\016\377\207\004\334\001S\337TATUS\354\007IS\017SUER\204\r\221\204\002\213!\212\204\003\375E\234\047PINNED\377PUBKEYNOyT\324\213\001\271(SHUT\202\222\001\276\256\221\nTELNE\3752T\300\222\220\001\302a\273g\016\002\262i\037\002IL\317LEGA\274\211\0041\002NO\017SUCH\371\210\007\016\004\210)Y\002\347PER\256\213\004h\002UNK\337NOWNI\341\222\004TO?O_LARG\245\223\004\013\001\377MANY_RED1I\312\215\001\273\204\004/\004_O\320b\315\224\003p\014\005\321\n\023\005\320\220\001VER\357\211\001\367_PO\231\205\005UNSU\373PP\235\225\003PROTO\233CO\217\213\004UP\263\224\002\345\223\tU\000\224`\343\212\006l\004\007\t\364\212\010\202\220\001\223\217\r\370\216\003\352\236\216\017W\204\216\013F\232\000OW_\371A\276\206\003\007\004FIRST\374\316\226\005\033\004OBEYCO\361D\261\230\002.\004\275\230\005INFO\377_ACTIVES\317OCKE\227\230\002\017\003PP\242\211\225\004_\332\223\001\212\231\001\004\021_(\007C\371AJ\001 \006CAPAT\335H\005\007ERT\022\013ON;DI\325\226\002UNMn\010a\022<\177\tg\tONN_\213c\305\002\375C\331\227\004LENGTH\001_\315\227\005\212\007\n\023D\013\235\230\002;\004\327C\304(\025\364DTO\016\205\224\005\216\004OK/IECH\246\220\001S\200\010\022\001\200\343\225\005\203B\340\266\001\377\216\004\006\007\320\226\004\244BE/ARLY!\002S\302\231\001\243G\257EFFE\300B_\307 HCOD\245F\017\007\277\220\004B\003N\030\007\340\214\230\001\324J\t\005\317H\375\227\001ENT\367RY_\306JHEAD\003ER\246\t\013\004\250\t\036\004\203\227\005\354b\340\276\234\001\325\235\003\331\220\001\322f\016\006USE\001D\t\n\211\221\005\276\204\005=\006\364\215\001\350\213\001\226\204\006\313LA\373\204\001E\003\n\313\204\014LO?CAL_IP*\007\014\002\374\344\226\001\335\204\006NAMELO\017OKUP\360\204\013\t\014\363\204\010\354\235\005\316\315\205\002NUM\274\222\005\350GOS\366\272\224\001NO\302\205\006POST\377TRANSFER`\340\205\002\302\205\010\335\227\001\017\t+\007RE\032\0273IM\204\224\001\320\010PR\r\003\320\n\302\022\000V\312\237\004\373\206\002\304\210\t\t\005XY\200\216P\345\234\002\217\241\002\225J\374\234\002\220\226""\0079\007_\324\371\230\001\225\221\002Y\323\236\001L\324\207\007QUGEUE\344\r\262\212\005\204\235\001N\200\210\007\036\016\006HIST\210\222\004\263\210\002\047\006d\224\210\n\t\n_4\020\376\204\tRE\371 \270\233\242\003L\004\227\000ST_\242\204\nR\377ESPONSE_|\362j\204AY_AFT3\t\000\217\221\002\273\217\002\226\221\002\255\211\006\243\221\007\246\222\001\t\013\222\232\004\360\307\221\001\t\r\302\221\003\326\210\010SCHE\371M\324\204\007\304\237\002DELIV\000\370\240\005\314\212\002\021\003\313\241\004\261\212\006\t\n\255\212\010\211\240\002x\332\210\014\t\010\036\tPEED\304\211\017\001S\n\n\037\016K\r@\002\252\211\016\244\235\001\361\210\r\340\013\006\371\210\t\276\221\007\303\211\007\317vSTA\341R\326\205\013\205\047\n\016\301\214\010TEX\036\201\215\007TLS_\315\224\004\376\214\006\017\002\277SL_PTR\n\007O\027TAL\240\215\013T\n\006\236\215\010\333\210\001I_\255\243\006\376\215\002X\377\206\001\324\220\003M\377\224\001\374\277\244\003\300\214\004PENALT\341Y\214\204\006\034\003\335\214\013\017\022MAX\340\315\244\004\312\226\002U\002\021\000\333\233\001CUR\201R\206\246\001\225\236\003\021\013\347\244\001\370\233\010.\013P;IP\355`NE_\336\215\003\242\251\001\360O\006\350\003\263\234\007l\007NETW\257ORK_\200\215\003D-\006N\017OTIF\316\214\002\004\014\357\246\005W\006\320q\004\256\247\004\240\"\t\007_\326\240\004BL\346\035\020_S\305\240\001\017\tUSH\340\314\305\001R\007\016\000`\016\261\232\001K_E\261X\263\246\003\221B\204\247\005TH\204\251\001S\003_M\231\230\003\255B\271\221\003J\n\314\221\003\271\016\342\251\246\001Rs\n\r\002\345\nSG_\005D\276\252\004M\t\000\322\214\001\345\"\025\000\325\252\005\376\246\231\001ABSTRAC\177T_UNIX_\270\222\007\030\027\002\255\247\002\223\247\004_M\314\232\002\016\007\366\251\n\376F\002DDRESS_\347SCO\303\245\003[\002LTS9V\311\254\002\004\007_CT\213\241\003|\002\347PPE\202\243\003\212\002UTO\360\307\211\010\235\002\225\255\t\331\232\001BUFF\303ER\222\247\005\347\204\002\257\223\006\004\007_B\203LO\241\254\002\033\003\302\223\005)\003\353\232\001H\340""\270\213\003\356\250\004\256\205\002\326\223\010\271\205\007BGN\201_\300i\323\205\007\372E\345\205\007\240\234\001\033\016L\377OSEPOLIC\000\200\257\002\227\206\002\017\001\341K\010\014`\016\323\253\003\233\252\010\300\337\206\002\t\n\227H\360\225\005\225\256\005\"\010_T\374\272\217\0028\004V_FROM\361_\325\205\005d\020\033\004UTF8\315_\n\022TO$\030\263\224\002URaL\250\003\302\224\001\215\254\005\010\007JA\332\260\002`\031\007\266\253\005+\007\261\211\010\362\003PY\367\220\001\337FIELD\216\204\006CR\047LFCd\005\t\000I\354\244\003\210\211\002\357URLU\023\006UST\317OMRE\243\216\002)\005DE\307BUG\305I\014\002\350MDE?FAULT_\264\232\t\354\237\001\347DIR\357\254\001\343)DIS\037ALLOW\244\246\002\211\223\001\367\237\002\016\356\204\007DNS\360s\025\001\341\247\006\226\006\224+\000\356\223\0054\001\0216\036\t\243\252\003S\376\006\nHUFFLE_\345A\237\206\003E\020\n\305\254\001GLO\333BA\203\241\002HE\214&OH\000\366\221\010\270\260\005\354\002\r\n\303\244\001\036\023\347\237\007.\005\335U\361\206\007ECH\250EEG\201D\356\207\013\324\262\t\316\242\001\231\263\002\364\206\003+\006X\377PECT_100\031_\222\210\017\272\262\001ON\313\263\006\221\243\001\356iT\250\230\t\027\002N\307\240\002_\307\206\tF\r\004\340\355\206\r\260\235\003\200\227\001\322\263\001\352eFOR\377BID_REUS\035E\t\010M_B\244\242\001\356\257\004\202\002\237RESH_\237\263\010\227\002T\273PA\374\210\nFTP\302mF3TP\332\227\005,\004SS\333\267\002z\006\346\340\262\003OU\335\264\003Q\004_AL\337TERNA\236\236\001_T\371O\260\253\006\027\005CREAT\277E_MISS\354\265\001D\007IRSE\t\352\263\001\211\233\007L\005\310\224\006\\\203\210\014\253\260\002KIP\230\260\001V\233\231\004\316\200\005SSL\236\t\311\245\002CC\214\261\t\315\261\001EP\201\246\003\266\005\016\003S\341V\030\r\274\261\001\346\206\005\356\270\003_DE\364\244\243\001\211IH\322 Y_EY?EBALLS\224p\036\000\030\370\265\001\300\206\r\020\004_C\203\226\003\344\232\003\325\247\001\200\253\234\003\336\207\005\271\234\003\373\212\t\313\234\003\237\213\r\341\234\003O\343PT0\006\230\251\004N""\002STSp\221\271\001:\n\r\0048\016STS\277\242\002`\035\r\324\242\002\032\021\337\215\n\364\272\00109\354\242\001\363OW\347\270\003\317\002TTP2\17700ALIAS\216\207\007\376\362\261\003NO_PRIO\347RIT\264\214\006\213\262\003PSE/UDO_\273\236\003S\234\272\007H\006\377_SETTING`\255\217\006\275\262\t\006\014\274\252\001\246\211\001PD\237\274\004\346\217\0053_\247\274\001\346,TTP,\014\tj\0173_~\0353\211\022\023\000\377IG_HASH_\353AL\253\0133\204\234\002EC_\217CURV\227+\025\003\346\247\001U\236\270\266\001XTEN\270\254\001\353\n3\205_\376\226\001E\024\005\235/\243\277\001\315fT\347TPB\210@\345\017GET\000\031\t\206/\266\241\005\254\275\005\327E\014\t\326\250\006\364K\361P\227\274\004\212e\217\274\002TUNN\213EL\215\tS\237 \232 \216aHqM\t\r\207d \rKEY\000\0204\200\252\003\371e_\361\245\005DE\317\276\007\024\006\264\333\240\006\t\022V\212\223\001ON\364\216\005I?GNORE_\274\246\013\024\006\177MPERSON\336h\003IN\210\220\t\010\003\322\223\t\010\007\244\253\007\341\257\001|\224\216\016\233\267\002LEAVE\216\223\t|\014\007\266\223\rIOCTL\036\n\004\r\001\025\016P\272\277\004\327\006\260\256\002\247\260\005\205\002|\t\006\351\224\nKEEP_\264\261\001v\303\301\002N_\201\215\nKEY\371\300\002\375D\253\221\005KRB4LE\001V\345G\016\000\003\n\361\244\002\366\213\t\010\006\276\271\002\300\363\221\005\257\270\003\247\255\003\252\227\006\205\221\001\337\236\003LI\303MI\377\210\006\r\007\232\253\005\272\262\001MA\007IL_\206\205\t\014\002\245\224\001\327\222\005\035\002\343RC\307\211\007\010\006\311\254\001LOW\342\271\302\001S\035\016\364\210\003\r\014XAG\020\250b\267f\345\234\014\214\003X\356\301\005y\007\n\006\376\211kMAXLIFE`\315\301\001\201\272\002&\010\324\257\002\214\010X_\361\265\002\320\222$\202\260\005j\004\265B_\010\021IM}E\242\206\tMIME_\341,ONETR\355\231\006\010\002_\355\225\t\257NEW_\336\260\003O\217\252\001E\321R\323\232\007\027\001\306\303\002P\t\nOB\373OD\267\230\006NOPRO\321G\351\232\001\350\225\005\r\002X\026\010SI\007GNA\347\216\006\354\273\005\340\272\003\235\266\002\377\273\004{72""\253\226\005OPEN\202\231\017\340\014\007\364\231\r\264\306\005\353\226\005\250\257\001_ASs_I\237\234\006\245\264\006LIC\371\207\010\206\374\237\001WA\373g\311\221\t\372\210\t\331\251\0013;01W\006OST\343\227\013\371\227\007\047IZE\025\017\237\306\001L\311I\252\252\001`\335\302\002G\t\350\263\002\273\006\222\230\001OTC\007\273RE\341\307\001ATA\027\010R\033EQ\373\016RE\205\243\007\375\270\001\226\252\010\000\t\003\251C\246\234\t\273E:\017\226\264\003\275\047\246\264\004\tS\202\302\001\240\007O\345G\315\252\006\021\n\236\221\013H\337\310\002\243N\370\221\002O\350\222\007\360\213\003Y\266\237\007\340\226\311\002\352\304\001\314\255\001p\n\377\304\001PWD\006\204\n_C\375\236\n\321\253\003\320\263\003\203\237\n\021\005|\212\237\t&\004REDEN\300\306\002\223NO\300\226\013\031\005L\267\234\t\264\254\003I\000\202\212\016\010\rl\020\361\211\016\200\255\003\236\204\025\240\313\001\241\244\002\017ICE_\375\016\245\255\001\207\213\t\314\255\003\036\357\225\001ERTT\301-&\005\2020\207SSL\240\205\tp\003\017\0021\022KcEY/\023\206\216\014\207\006_C\250\275\002\001_\331\236\t\023\007\250\213\014,\007\376\256\003\367\233\t\014\r|\371\233\t\312\257\003TLS13i\004\235S\232kTLS\225\322\002\374r_P\026\005\246/0\005\375r_\202\262\006M\245\271\004\302\206\206\002U\356\226\006\203\247\013\245\300\001\322\302\003ID\260\201\251\010\016\006\356\316\001\311\313\001PA\323\271\001_\037NUMBE\241\241\006\214\303\002\366\262\002\376\331\313\002PARAMET\371E\262\232\007\334\207\nRANDO\001M\366\212\n\247\216\n\360\227\r\241\322\001\344\244\r\221\275\002\361\240\006`\204\247\006\010\014\230\207\t\272\246\014\353\241\004_T\357\275\001\030\202\231\006\316\220\014\246\321\004R_\363\255\002\203\236\n\014\014\004\216\017\363\322\001_\233\217\t\204\323\003\335\244\003\375\211\n\366\303\001\002\275\232\013R\345\261\020\306\303\001\237\304\002\235\243\014\263\304\002\345\261\014\340#\006\263\304\005\325\224\007)\003\274\314\002_UR\341I\233\244\005\371\304\002\271F\261\244\005SAS\322\366\220\003Z\226\225\007\017\002I""\234\245\006SE\003EK\357\247\t\014\001\221\250\r\242\316\006\361\263\004\252\247\014\300\010\024\331\252\010\350\316\001\331\207\r\276\305\002\240\006OC\217KOPT|\n\r\003{\016O/CKS5\304\222\nS\r\003\261\236\004\007NECJ\t)\000\312\236\004~\004\223&\177PLIT_CO\211\275\001\302\204\254\006S\252\232\001\341\331\001\273\322\001\t\nCO\301M\267\225\001\325\272\005\224\307\001)\001\203\326\001KE\035Y\265*SH_\020\004\270.\024\004\377_PUBLIC_\316\354\210\001MD5\246F\014\020SH\317A256\026\t\\\020KE\001YW\021\233\304\002\245\327\001\323\n\350\271\004y\001\263\251\t\010\367\001\215\007\014\013L\224\227\t\200\213\004\342\226\013\211\213\020\034\250\213\004\256\255\nSSL\211\310\003\351\007\n\004\301_\207\251\004\016\010\337\232\010\302\213\003b\016KEAY\202\214\t\350\213\003a\r\302\232\014\360\311\005_\275R\031L\276\213\021\246\312\002TX\303\246\n\014\005\321O\343L_\311\236\016\346\311\003\276\306\002ALP]N\362\010_EN\017\005S\004\020\215N\030\022TI\223\305\005\201\204\003\316\326\001L\003SE\330\267\002P\t\250\231\014\367\326\001\300\237\027\225\327\001\306\243\315\004ID\315\260\003\234\t\376\225\002TU\027RE_\250\236\006S\021\014\333\240\017\346\275\007\340\343\252\t\374\275\007\337\252\t\222\276\007\331\252\013STD3ER\245\210\007\364\210\003DE\344\262\001\255\206\007b\t\n_\352\253\006\343\326\003\327\334\001LU\242\320\001|\217\211\006\272\211\003WEIGH\276\245\006\360\315\311\001\356\263\002\340\307\005\362\237\014TCP_\215F\313\302\001PE\225\237\006\020\001\225\235\001A\310\357\274\001\247\257\005\r\005C\260\251\007 \005ID\274\275\257\007\013\006NTVL0\tN\037ODELA\327\262\006\356\314\003\364\234\014\016\352\314\002BLK\255\264\t\306\314\004\256\232\r\252\311\002\300\325\310\005\233\006\230\336\007\337\320\001\205\266\017\277\336\001VA\007LUE&\t\014\002\252\240\013\202\221\022\371\220\025\360\367\220\021\355\220\025\342\274\001\375\251\004ED_C\360\301\225\006\260\267\006\352\244\030\236\275\001GREA\200\263\255\007\010\007\234\345\001\205\246\t\312\275\001\364\223\001\316\322\002S\231_""\305\237\n\024\005US\323\236\001\205\331\001H\031E\202\344\003\260\"LS\357\235\001\356\342\001\275\341\002\270*\016\263\234\001\270\001ERT\260\314\002SOTAMP\263\n\275\321\003_\260\263\014\376\335\276\001TRUST_A\037NCHOR\346\n\244\337\001\356\235\001\357ALPS\375\302\002POI*\336hR\345\343\001R\301\267\tT\r\003\346\267\r@\342\306\005\323\277\005\202b\366\306\005\241\261\r\305\272\010_\361\270\t\377UNRESTRI\231C\247\346\001\353\247\tUP\253\243\002\340\334\002V\003AL\345\272\010\271\314\007\330\325\001\247\320\004\364\271\017\277\320\005\343LA\353\252\007\343\262\010\257\340\001AGE\340\222\260\007\306\232\r\302\232\014\321\320\004\312\266\005VER\373BO\321\261\007WILDC\007ARD\372\323\006\363\326\001\212\255\016\202\255\022\200\321\002P\273\256\013\223\321\002\364\317\005E\002S\347\253\020W\t\t\346\345\254\013WS\362\241\r\323\352\001SL_0\322\327\001\244\214\021\030\004\242\267\001BL\304\310\001\224\213\t`\310\302\001\324\321\001\325\273\t\014\005\373\273\rXO\337\353\00172_B\237\353\006PA\225\344\001\316\322\004@\007\003\322\320\001\212\354\001\025\003\271\307\005\004\007_\023\013\341S\213\276\004D\003\365\331\0029\006IPE\370\220\256\002\233\336\002\307\302\001_MULT\017IPLE\344\331\002\r\002\301\342\010\324\312\003\240\355\353\001{\002\300\234\002\372\353\002\000\0142\020\0143\036!\013_1_07\007\305\300\005\336\234\004\262\334\223\0014U\007\330\223\0024A\002\0145\030\000\r\213\352\002\316\237\005SH\360\353\003\332\326\007\016\001\016\262\331\005URL\t\003\265\333\005+\001\312\301\005\3167\001NOM\212\333\003\007\003T_iB\205\342\010X\001O\206\355\002SH\231\334\001\034/\007\t\002OCK\236\354\001\251\357\001\032\003p\364\355\005(\003\354\225\0067\003UNL \016\033UN\025\rSE\226\303\006\227\225\006\363\205\006\000\010\007\221\360\003\271\225\006\305\222\010\315\225\006\305\357\007\340\225\006\300\354\005\376\361\225\006KEYBOAR\000\271\355\002\206\226\006\275\006\230\226\005\244\246\t\254\226\006\320\225\003\232\257\004\367WS_\226\352\007WS_C\351L\352\206\004\010\001O\262\356\003WS_}N""\356\204\001OPONG\335\361\001\356\366\205\001FFS\362\327\003WS_\366\357\332\001ES\371\212\002DEFL\344\360\360\004\025\001I(\0061\010RAW\235_\246\236\005WS_\256\312\005\271\303\002_gCOP\264\362\002\010\003NO\007\006KCA\337@N\223\217\004\277\340\001L\206\274\001\200\356\220\004\007\006\357\360\003\026\006\330\355\004\373\347\003\227\317\006_\000\340\273\004\242\360\001\357\357\002\262\363\001\010\n\335\335\006\036\n\360`\003AT\273\275\003\240\265\002\300\324\005\242\205\005\005\r\313\345\002\030\034\013\335\351\002\004\014TL\263\342\002\032\014\367\205\003t\005\r\225\267\002_\317\335\001LED\300\335\003\000}\013\241\352\002\004\014\250\363\005\247\013\227\310\005\275\013\376\363\005\013_I\374\260\005_\242\365\003\005\t\224\350\002\027\010\277WHATEV\255\365\003_\002\251\205\001_\275\344\004[\006\t\tZ\006\036\t\247\343\002\000\210\363\0024\n\234\275\001\300\351\003R\003\351\331\002\350\362\010\t\n\214\362\304\005 \010DN\326#\220\002\246\332\002H@\240\345\004E\010\230\013\314\332\002\226\013\337\332\002P\306\275\003\030}\010\224\236\006\010\tSL\353\317\t\210\340\002\236\353\004\010\004\005\215\204\005\244\340\001_\347&\t\002\016\n\361\346\001\rV\261\370\002_P\220\254\002\253\204\002\356\366\002\254\204\002\024\n\010\346\210\003_\274\243\005_\033\007\n\006\236\214\002\010\344\204\002\265\240\005\276\355\001T\326\240\001\010\013\201\366\001\032\013 W\004\346\337\003\246\367\001A\003\366\337\002_\273\364\010\266\327\001p\222\267\004\235\234\t\013\t\354fSSL#\005\204\331\320\001\315\234\010_\014\014\033\025\241\204\006<\014T\027LSv\264\214\004_\006\022\221\206\003!\022\360\231\206\003<\022\323\205\003\254\010SSLv\000\037\016\021\001\031\016\215\002\365#\354\007\220\024\270\003\0051\030\0232/\023\356\206\003\267\224\010\365H\n\t\310\237d\260\300\006\216\362\007_\n\007\242cal\377lableCan\377celledEr\377rorCondi\016\341\375\002url\264\376\002\261\377\016\017\004\254\377\016\276(\003get_cX\000b\275a\273\377\001xcepF\005.\277clean_\242\377\003s\377_and_buf\217fers\234\377\002\253""\377\002\246\377\002doebug\004\003up\321\377\003\360\276\377\002V\002\217\005d\001reas\377on_phras\275e\033\005info\355\377\002i{mpY\000onat\026\003\377parse_co\377okie_hea\371dr\005\023\003statu_s_lin\047\005uN\004\336D\000form\211\"re\270\365\000\223\"\375\000opt\236\"u_pkeep\251\"v\314\000wion\265\"ws_\313\007\336\n\000meta\021\005re{cv\035\005send\347!\370\373#\365 \205B.__in\357it__\202AMim\005e\000\005.\3752\036\0010\000\201R\027\002\327add\377\000t=\006at\217tachL\006\366&D\002f\327rom\210 s\333\002Sh\003ar\332\"\004\002i\023\023\005\201r1\004\002\373Bu\243\"C\004\272\047U\003\373Fd\003f\351E_st\013\000\014un\027\006\177Warning\311\317\005\374\371\357\003\000\013_NO_EN\377VEBADFEl\377lipsisLo\373ck\374\331\001SHOW_\377BYTESMY_\177ATTRIBU\n\000\337NoneO\303\204\002al\377PREFIXES\337PROAC\301\374\001WA\377RNINGPat\377hProacto\377rEventLo\373op\016\000tocol\376\376\235\001ON_PHRA\200\330\374\002\237\321\004\247\320\001\353\220\004\204\246\006\214\275\002\313\357\002_\375L\252\360\001RESele~R\001Thread\000\013\374\234f\000\024.<loca\367ls>\006\000ambd\353a>\010\036tb\002_ma\377nager_an\367exte\rcons\377ume_wake\231r\202\r\333\206\003_e\201!\005\024s\274\316\002\273\rrun_\004\023s\017tart\005\024\242\013\217-\236\001zN\004o\232\radd_\317!=e\005\021writ\313\016\237\210\002~\363,remove3\023\374\025\004D\005quence\177SimpleC\203\210\002\376\316CTypeVar\377UnionVie\267w.MQ\000ry\007\001W\277SAENOT\200\357\001W?SFrame\000\004\364\206\017\324\017\007\212\212\016W\233\242\002V\357\332\001EN\377DWeakKeywDic\345\212\001ary\r\001\363Se\347\207\001\262\212\004Cont\206\364@_C\002\013\350\207\017\017\020\207\213\016_\377FileDesc\377riptorLi\277ke_Has\022\001n\315o\000\007.f$\000\016\000St\377reamBody\301_\001\007g\020\020\nc\0170\tpo\327ll_\000\016i\341\000rv\037al_ms^\t\203\214\002o\t\340\362\205\001\177\t\207\204\003\221\010\246b_T_\317_Pyx\001\000\324!_N\177extRef_\272\205\003\373__\005\001notat\355e\007\002wa\326\212\001__c\317lass\032\001\003\003ge\225t\363`m+\001d\233@""\003\002o\245c:\001e\251\001\004\002x4\003f\373un\024\002getat\337tribuU\003ge\373ts_\005impor\371ty\001\304\213\003__mai\361n\211\001\207\214\001s\006modu\375l\223\002mro_en\312K\000e\220\002n\354`\267\001ne\375w\276\001prepar\372\274\002p\347\000check\363su\253\000\n\001resu\217lt__\026\001z\004!\001t\367ype\017\003unpi\033cke\000En,\005\n\006\331m\346A\003vt\234\220\001\270!qua}l\205\005reduc\301\">\003\004cytho\321\002\024\004{ex\354!set_\271\005ys\212(\216\204\017_tes\242!\307ate\331!\265\220\006\334\002_e\302\223\221\001_\265\214\004\313\216\003\310\207\006\300\220\002lo\353op\343\216\003d\353\216\002ing|\027\007\235\211\n_defa\242!\177cacert_\337B\367for\314\000time/out_\251\221\023_\310\211\t\005\005\376\277\211\003_is_cor\0369\000ine_\345\204\002\352\204\002\322\204\t\032\337\210\003s\351\210\001l_\252\002\341\211\007\353\211\004\337_args\004\005co3nd\332\007\247\212\003or5\002\034\005\373or*\001topt_\002\221\212\t_\267\213\004\266\213\014\305\213\014\233\213\004\217\212\n\306\213\003\333_r\001\004w_\373\211\003sa\373ab\253 quire\ra\252\210\003dd\265\212\001\301\223\003\271\212\007\311\212\001l\256\212\003\342\220\004al\367\214\001te\336\223\004\277append\342\001a\277syncio\000\004.\202\264&s\022\004\235\"\206c\236\221\003\307\224\001s\377lashrepl\376\267@baseboo_lbyte\000\001s\000\002\177_to_hex\350\215\007\377genexprc\177c_value\356C\363ca\343\210\001\235\225\001_lat{er\005\002soon\000\006^\274$safe\300\225\005c\236\226\002\375c\241\226\005catego\377rycb_map\356\306aifi\247\204\003mul\373ti\255\204\003chunk\304\332\225\026\210\226\001r\000\002\203\225\005\007\003re\277solvec\203\225\001_\337in_tr\354\002ck\376\232\226\002clscode\367col\217\220\001ions\372\000\010.\247@compi\375l\036\000nfig_w\374\210\222\0031\000nnectc\316\322\213\001nt_\220\207\001\007\002xt\367lib\213\226\003coun\357tcre\235\211\001fut\367ure\006\004task\357curl\000\001_cy\366\007\001._\r\001daemMo\317@ta\253\227\002\260\227\002_\222\211\001\030\272\230\001\342\205\005\250\001de\360""\205\004\366\205\005\365\226\004\377dequedis\377carddnsd\357oned\252\210\002is_\177objectd\367\227\005\367een\364\001enum\357erat\014\000vir\337onerr\022\002rr\377msgerrno\374\250\207\002\255\207\002sev_bi\353tm\274\000e\376\230\005exi\237stsfd\346\214\001\351\214\002a\363me\360\214\003\370\214\001sfla\363gs\346\227\001\352\227\001atfo\rr\373 nf\361\216\001\207\226\006\334\002\371`9s\237#\335dget\225\231\005\246\225\013\374\212\232\001\355\207\005verify?_paths\255\231\016\312\231\002\003un\271\225\001\235\207\002\303\232\001\361\206\005\000\t\307\223\007\374\363\210\025\300\214\001nfoget\177preferr\374 ~\272!inggro\311\232\005\374\372\231\003\377\231\004hex_st\277rhttp.\232\232\003s\372\010\001_\306\231\004idign\367ore\306\232\010inde\377xintintv\377alis_pro\372\266\215\001s\000\002izejo\377inkeyskw\036\325\210\001load\204\225\002\371\002\216\225\002\277elongv\241\207\001o\375p\270\212\007lowerm\377matchmax\375_\277\205\002smemvi\377ewmessag\237emode\354@\230\215\001nwdim\233\225\001not\327 \277numfds\267`o\377nopenssl\365_\350\206\003o\376\234\002ospa\343ck\361\233\021\357\233\016\244\232\001ial\374\246A\252Alibpau\237sepay\305\001\210\234\004pul\236bm\331\220\001pop\000\000\377leftpostgfix\367!\002\001in\203@\373oc\267\000_data\034\212@\300\227\001rea\202\213\003\273\235\003\210\234\001\277regist\252Al\017ease\316\224\004\246\236\003\325\224\n\306\224\n\374\211\235\002\364\216\003return\373rs\301\226\001block\177ingseek\345\226\003\016\266\213\013elf\360\234\001\236\216\001\223\205\006\253\216\001.\276\217\003set7\007t\254\215\004\350\235\003_shape\210\233\002s\300\225\002\357filt\355\235\001zes\377leepsock\313et\000\003_\250\213\003\r\003pa\263ir\031\001\235@sl\225As\354\311@\273\210\001ta\217\220\001vel|\335\227\002\342\227\002swith\276\221\002\376\216\237\001icmetho\321d\227\237\004\372\210\001\236\237\010s\234\000rr\236\265 psto\001\000\010\000r\177ictstru\003\000\275u\374\237\001uppr\266`s\035y\300\230\001get\324\225\001\317\231\021\361\231\003\377ingthrow""\262\207\217\005mU\000\374\217\003to\247\230\002t\371o\223\215\003_\000st_en\277vtuple\341\221\002t\177ypingun\343a\326\214\235\004up\363@e\231\240\003us\203e_\254\242\005\214\214\002\221\214\002\210\212\002\233\214\002s\342\264\240\004w\230\224\001\266\212\001\266\212\005wea\277krefwh\223`w\333in\000\00032\231\231\002wst\332\240\005\326\240\004w\337\217\001cvw\305\217\001\377ndxxs1.0\2771.12.0\237\345\001/\377(\\d\\.\\d)\377 ([0-9]{;3}\010\000.*)\030\002\026\003\355 \022\005 (\026\000Oas\367et-\254\242\003: \200\001\177\330\004\n\210+\220Q\005\001\277.\250a\250v\260\010\000\340\377\004\007\200x\210w\220a\377\330\010\t\330\004\027\220|\377\320#7\260q\270\n\300\377\047\310\021\330\004\r\210S\377\220\005\220Q\220a\220s\377\230!\2303\230d\240%\373\240qC\001)\2201\330\010\377\024\220A\320\025&\240a\377\240{\260!\200\001\340\004\177\013\210;\220m\2401\007\001\377\037\230q\320 0\260\013\377\270;\300k\320QR\330\377\004\023\320\023#\2408\250\3571\250A\330o\000|\2207\377\230!\330\0102\260!\320\3773F\300n\320TU\330|;\0007\000\360\010\000\n\033\027\001\377\021\220\024\220[\240\004\240\377A\330\010\020\220\007\220q\337\230\006\230l\2500\000\013\210\3776\220\027\230\005\230T\240\357\021\330\014\026\264\000\014\033\230\3731\340\002\0004\230z\250\027\377\260\005\260S\270\004\270K\357\300w\310ad\001q\330\010\377\017\320\0171\260\024\260Q\377\260g\270[\310\007\310q\355\340\004\013\001\200_\000\013\2104\366\200 c\230P\000\023\2201\340\373\r\016X\000\320\026\047\240q{\250\004\255\000\010\017\210q\"\001\367\016\210a)\001\017\210}\230\275A}\000\030\250\026\250\023\002\031\277\230\021\230*\240AE\0013\377\260=\300\001\300\024\300Q\377\330\010\026\220i\230q\240\376[\001\0221\260\021\330\t\n\277\330\010\014\210E\220\263\000\020\377\220\016\230a\230s\240$s\240a\000\021$\001N\230!\225\000\372.\010I\202@f\230I\240X\277\250Q\250k\270\021H\001O\373\2301\271\00001\340\010\014\377\320\014\034\230F\240!\240\354\221@\251\000\220\006\255@v\230W\376\216\00201\360\n\000\t\r\277\210N\230&\240\001\261 ""\010\356\350\001q\330\014\215@*\250#\375\250\246\000\013\2101\210F\220\317!\2203\220\374\002\314 \330\r\377\016\210f\220A\220S\230\037\003\2301\330\014\000\017\354$\200`y\0261\001\230`6\240\021\240\316@\377\021\220\021\220&\230\001\230}\021\343 \210~\230]\250\304\000\365\340n\002t\256`\014\024\220E\376\341 \020D\300M\320Q\\?\320\\]\340\014\r\273\000\231\000\377!\2308\2401\360\016\000\376\243 \014\r\330\020\037\320\037\3774\260A\260T\270\031\300\377!\3001\340\020\023\2209\377\230C\230q\330\024\025\330~\t\0008\2305\240\007\240\013\000\376\361\001$\240k\260\021\260+\373\270X\361 \024\036\230h\240\377e\2501\330\024)\250\025\377\320.F\300a\330\024\027\337\320\027*\250\047\376 \030\034\377\230N\250!\2507\260!\237\330\031!\240\023\326`\017\000Kv\340@\001\340\022\006%\260{n\000\3379\310A\340\024\321A!\330_\023\024\330\020\030\353`Qx\000\235\340{\000\024\037\230\210`\260\001Gy\220\373 \003\0035\320\030*\227\204\001o\014\210G\220\t\0000\260\321`\376\323\001H\220E\320\031+\250|!\004\t\002-\250Q\200A\252D\363A\330\263C\371dq\330\021\022\377\330\024$\240A\240T\250\316\241a\320\020\"\316!\227\204\001z\230\337\023\230A\330\020\022\007\220\014y\230\354`\340!{\230-\240\215\002\302\216\204\005\036\322\206\002a\000\275\205\001\331B7\220\365\047\325\204\001\030\242\001&\260\001\330\377\014\017\210z\230\027\240\001\177\330\020\027\220q\340\010\000%\360\000M\000\235\230\201%\230\207\002\340\010\035\230\377T\240\034\250Q\250a\330\377\010\013\2107\220$\220d\377\230&\240\005\240S\250\004\177\250D\260\006\260j\300\366 \341\022\206A\375@\337\204\001\214\207\003\t\330\014\377\027\220v\230Q\230a\330_\017\020\330\014\r\351\210\001\001\034\003\367\022\023\340\260\207\001\017\210t\220\377:\230[\250\001\250\024\250\233[\270\027\002\034\230\300`\204\211\001\026\377\320\027(\250\003\2506\260\377\026\260q\330\014\025\220U\353\230!\220\211\001gL\001\340\014\026\307\320\026*\353\204\003\314\210\002\204\205\002!\250\3674\250~\247\205\002\010\013\2105\374\324\211\0014\001\\\320!5\260Q\377\260f\270G\3001""\330\014\377\022\220)\2301\320\0349\377\270\021\270)\3001\300J\177\310e\320ST\200A\221\211\002\376\212\0014\220y\240\004\240D\335\250\276`\033\320\033\305\213\001t\260\2351\224\206\0015\230\007\240\206\001\275\207\001\020\277\024\220K\230q\330\004\000O\232\221\210\001\023\250\205\002\r\021\372\210\001\315\0011\316\367b\330\014\020\305\204\001\365\213\001\014\031\277\230\024\320\035/\250\200\205\002\020\377\035\320\035-\250Q\250d\377\260)\2706\300\023\300L\367\320PQ\300\213\001\014\023\2201\177\360\006\000\022\026\220QV\001\375L\277\204\001\023\2204\220q\330\377\024\030\230\006\230a\200A~\033\000\t\036\230S\240\001\350\211\001\027H\220A^\001\010\300\210\002\276\212\003;\000?\r\034\2301\230D\031\006/\002\377\r\036\230Q\330\014\035\230\377W\240B\240f\250B\250\335aD\001\014\210;\213\211\003\026\220wf\230A\317&\330\r\030\220\211\003w\025\220Y\263@\014\026\220\352\"\347\330\r!\375\210\002\353(\330\010\023\373\320\023\232\215\001t\2509\260H\373\270A\232\002\034\035\330\027\030\375\330\003\000\026\027\360\026\000\t\377-\320,>\270a\270t\377\3001\340\010\037\230t\240\3757\337\214\001\022\220/\240\021\240\357&\250\016\260\310b4\210s\373\220!\220D\230A\360\010\000\357\t\014\210=\346\"\014 \240\367\014\250G\372 \014\026\220o\233\240Q\271\000N\270\377@\257a3O\220a\330\020\374\213\004\375\211\001;\244\000\237U\240$\240e\374\210\002\336C\230\361A\340\005\257`\221\207\003\021\230,\240|6\000\233\211\002\240Q\330\021\033\252 \335L\346A!\240\032\267\211\001\340\020\366\344\000\340\014\201cq\230\017\240\363w\250d\001\247\215\002\320(<\270\367A\270Q\266\215\002)\250\021\250\377&\3200@\300\001\300\021\346\355\207\001t\220\205\t\331#9\220G.\332\213\001\026\320\026\020\033\340\241\204\007\207\205\003\037Q\230f\240A\272\210\001\220\220\001\205\213\003\236\366\010&\320@P\251e\372\r\200\310\270$\345\216\006\347\204\002\230\326\204\003\363`1\260\247\021\260$\360#\366D\r\262\216\001D\277\220\001\220\024\220Z\235@9\377\250M\270\021\270\047\300\034\337\310V\320ST\324\214\003x\220\335w\205a\r\210W""\354\212\001)\250\377\035\260a\260t\2707\300\377.\320PV\320VW\330\177\014\r\210Z\220t\230\226\216\003\356|\003\016\210_n\004\032\320\032\3770\260\001\260\024\260Y\270we\3001\237\217\001M\230\021\370\220\005\377U\230.\250\001\330\010\016\277\210k\230\025\230a\025\005\"\377\230A\230[\250\007\250u=\260\276\213\001\210K\220q\363\205\002\333\204\004\344\350\216\002A\000\330\344\205\007\270\215\001t\2408\347\2503\250\212g\370\205\001\005\220_\375\240\236\205\002\016\320\036.\250a^\242C8\2303\230\266bk\312\204\003\377\031\320\031/\250q\260\004\177\260I\270T\300\025\300!\002\365w\245\217\002\024\230\221\005\020\024\220J\2640\001\376\204\001(\203\215\003F\220\246\222\0024\377\210t\2209\230D\240\004{\240H\242\204\003\022\220$\220\244\206\001O\014\000\016\022\202\207\010\220\221\002\013\350\217\001\347\020\220\010\307\206\001\256c1\340\024~\272\205\0031\340\020\024\220F\220\221\001\302\240\217\001\020Q\002\262\222\002\245\210\033\214\204\001Z\300\313u\310\367\205\001\024\263\205\001\350M\360\020w\000\016\017\303\223\001m\2401\315\210\002\337$(\250\001\330\000\002$%\376\203\216\002$A\300\021\300$\300\372\321\212\0021\255\210\001\r\230Q\230e\375\240\204\210\001\t\020\210w\220d\377\320\032*\250\"\250D\320\3770J\310)\320ST\320\377TX\320XY\200A\360\2572\000\r\025\375\207\001\034\270\207\001\031\312\326\223\001!\256\224\001\035\346\207\001b\000\340\010\217\023\2207\230\310@\253\213\001\364\223\006\017\363\210y\356\221\002\226\216\001\330\021\032\230\377#\230Y\240c\250\031\260\375#\234`c\300\031\310#\310\303Q\330\022\007\000\t\022\003\347\221\0019\220\327C\220q\273\224\002(\260\213\002X\260_X\270Q\270a\262\007:\241\214\002\217\014\017\210x\321\226\001\203\212\004\212\001!\267\330\r\026\354\210\004\320\026\037\033\023\363\220?\352\223\002\007\047\320\023%\240\347Q\240a9\047\377\n\014\023\220Q=\272\224\002\227\010\262\205\003X\366\222\001\300\313\021\337u\220K\230w\312\210\001\027\220\237\177\240b\250\001\357\224\002\364\230\001q\356\274\200)1\210\001\262\213\001\031\230\t\276\353\227""\003d\230!\230>\235\222\001\031\377\230\026\230q\210!\210H\377\220D\230\013\240<\250q\377\3200D\300A\230a\320k\000\024\017\000\001\367\227\004\020\220\255a\335k\301@!\340\010\007\003j\250\377\t\260\021\320\000\030\230\001\376\357\230\002\320\000\032\230!\330\004\337\010\210\010\220\001\256\206\004\020\320y\020\252 \350cW\240A\330\307`\335Q\346\230\001\020\220\t\205\207\001\230q\372\257cy\354\215\001\360\n\000\r\021\373\220\010\237\224\002\004\023\2206\230\376X\000\"\240+\250Z\260q\037\330\004\005\330\014D\002I\002\000\007\276\007\n\340\004\025\220Q\346\232\001X\377\220T\230\021\230\047\240\021\377\360\006\000\005\010\200v\210\367W\320\024\237\227\001V\2607\270\377!\330\010\022\220,\230a\277\230t\2402\240Q\t\001&\376\230\227\001\230F\240#\320%9\370\214\230\001\361\220\001\366\226\001\022\2301\230I\377\240Q\240c\250\021\250/\357\270\021\270(\275\226\002\010\t\330}\014\247\216\001w\230a\230q\376\223\001\375w\321\215\001\230R\230q\240\t\376\352\224\001\017\210v\220W\230O\377\2504\250v\260W\320<\377P\320PT\320TZ\320_Za\320ab\357\226\0017\267\230\004\377\017\020\340\014\026\220l\240\237!\2404\240r\243\225\001\231\216\001C\377\230q\240\006\240c\320)\315=\372\213\001\017\210O\n\340\230\001\250o\377\270Q\270h\300a\300q_\320\000+\2501\357\234\001q\212\232\001\377K\220q\320\030)\320)w;\2701\233\0012\220X\323\233\001u\240\276\215\002u\324@\002\230%\276a\363\240q\246\225\002\223!\020\210s\320\357\022+\2501\252#[\240\017\373\250x\344!\007\200w\210d\317\220\"\220E\324\225\001\341\231\001\017\210\335q\302!\014\2107\213\231\001\320\004\223\026\220\320\217\001\347\210\n\027\242\206\001\204\221\006t\363\2308\232\235\001\246\215\0034\220w\230Qd\232\233\002\302\221\003\372\210\001E\354`u\212\235\001\005\014\251\232\001\330\272\221\017:\016\345\232\002\226\214\004\363\211\002M\330\305\234\001\320\004u\001\376\232\005\r\333t\017\010\014\210O\256\214\001\225\235\001\342b\304\221\003\377\005\230Q\330\010\027\220x\354\325\234\001\240\234\004\2304\213\204\001\014\210I\223\220V\337\214\001""\000\006\014\225\214\001f\004\014\353\210J\277\221\002\010\021\001v\230Q\363\320\004\371\204\001\210\003\033\230:\240]Q\237\233\0013\210a\346\224\002S\360\236\002\347\014\020\220\213\213\002\250\002\014\210H\366\250\217\001\230A\276\001s\220!\220\2771\320\004\033\320\033\363b\017\377\210q\320\004\034\230E\240\377\026\240q\330\010\r\210R\377\210y\230\001\230\026\230x\334\013\0015\001A\320\004\361\211\001\010\t\373\330\021\345\204\001\020\026\220d\230\377.\250\003\2505\260\004\260\337D\270\004\270A\272\223\001\r\240\247U\250!\330\233\001\311\223\002\025\227\231\001t\377\230>\250\027\260\001\330\020\267\031\230\033\350\224\003\024\320\233\232\001\360\177\022\000\r\016\360\020\000K\000\337D\230\005\230V\260\222\001\2509\377\260J\270a\330\020\025\220\367S\230\002\201\226\001\023\220;\230\377a\360\030\000\021\024\2201\377\220G\2303\230g\240Q\377\240g\250_\270E\300\021\372\252\224\001\003\264 v\240W\250A\376\340\224\0047\300%\300t\3104\357\310q\330\024\224a\030\035\230\377Q\340\030\031\340\024\025\340\356\213\235\001\024\220K\212\235\004\3209J\377\310$\310a\330\023\024\360\377\016\000\024\025\320\004\037\230\347q\360\010\306\215\004\210\225\001~\240S\376\346\210\001\020\320\020!\240\024\240\377Q\240d\250)\2605\270w\005\270T\302\214\002i\310u\347\241\001-\014\222\210\001W\240\227  \247\225\001\213\237\004\215\r\326\207\017\320\004\035\001\356\207\016\024\000\320\357 8\270\001\265\226\002\020\220\004\213\220I\271\230\006\023\224\243\001\266d\226B \247\320 :\273\207\001\302\230\003^\375\242\001\320\317\004\"\320\"<\000\235 \t\023\373\220&\333\235\001\230f\240F\250\375\"\346\241\003t\2208\2301\230wO\2501#\002@\300\001\212\241\004\342\227\221\003\036\256\236\001\013\014\373\240\004I\240Z\205\250\323\206\002A\262!\222\241\001\357\215\001\232\241\0013\375\260\327\221\001\320\014&\240d\320\375*\214\000\340\016,\250A\360]\020\224\241\001K\220z\306\243\001\r\267\227\001\347\r\320\014\277\207\001\314\241\001=\270Q\376\346\225\001\r\210K\220t\230<s\240v\370\231\001\275\242\001I\220""\\\344\240\003\324\356\204\001\004\004\027\332\222\001\230\204\222\006\004\230\367K\240t\272\001#\320#A\343\300\021\255`\254\226\002\306\241\002\023\220:\374\230\232\002\201\242\002z\230\021\230.\250\377\007\250q\260\t\3209N\377\310d\320RS\320ST\272\245\211\0011\250\213\001\005\220Q\203\216\001\r\377\260[\300\001\340\010\030\230\377\n\240!\320#3\3203\257M\310Q\310\235\230\002\026\210\001\340K\010\t\264\241\001\025\200A\332\206\004%\242\243\001\376\203\234\0015\220\003\320\023-\250\375Q\370\211\0015\230\002\320\032+\372\373\245\002\010\237\211\001a\220t\230=\217\250\001\320\004\215\211\001\250\244\002\214\204\001J\373\260d\350\212\001\t\210\027\220\005\177\320\025(\250\r\260Q\017\000\377\047\300\026\300q\320\004.\223\250a\306\242\003\372\222\003\014\240\245\010\341\230\0038\345\260\271\224\006%\241\214\001\227\206\002/\320/\317K\3101\360\362\221\013\242b\032\230\361&\303\242\002\244\231\001\255\227\001$\250h\260\377n\300F\310!\320\0044;\260A\264!\022\220\034\356\207\001\274\207\001\276\232\224\002v\220V\2302\210\235\002\021.\332\230\001e\2301\362\244\0024\202\230\002\330\210\003\2478\3208\303 \264\213\001\360\335\222\023\006F\212\245\001O\230\306\233\001\367\222\002\343\220\005Q\203\234\002\337!\240\024\320%\302\213\003\320\017\017\"\240\047\250d\002\263\221\010\245\213\002\203\234\001o\r\021\320\020\334\235\001?\270\255\000\237D\300A\360*\325\223\n\304\247\001\014\344\370\222\002\314\233\t\n\271\232\001\324\233\001\026\230s\377\240+\250S\260\001\340\0142\271\233\r\024\222\231\003\277\206\001\320!\216\230\001\316\236\004\274\356\250\001\217\243\002\020\024\220L\374\205\001\007\357\270q\340\r$\007\"\320\"\2672\260!\210\233\003g\230\037\0149\323\270\027\303`#\010 \233\252\001\001\260|\300\251\002\035\0167\260w\270aP\t\375!u\022\2404\240|\3203\377K\3107\320RS\330\0148\341\224\001n\036-\003L\310G\345\204\002\047\t\356\377\216\001S\230\001\354\245\001\001\330\014p\345\026W\032\277\023\241\003J\310\047\300\237\002\360\230\014\020 \225>D\032#\320#3\307\2601\260\273\237\004""\275E\265#M\310\371W\213\212\002\2408i\230t\2401y\330\210\247\001\263%I\320UV\335.\247$\320$\256\251\001\372\235\001\220#\rN\037\310i\320WX\220N\215\t\026\032\234\352\240\004\230F\032\230!\217\252\001\306\210\001go\240Q\330\024\372\215\001\027\250\243\225\001\357\021\030\220x\354\225\005w\230c^\217\253\002\020\027\220}\253\236\001\032\327\223\001c\240!\267\241\006\202\250\001\351\223\003\010\000\366\250\001\201\025\332\252\001\337\251\001\000\006\000\017 \001\212\253\0013\357\220i\230{\310\252\002$\260g\377\270S\300\001\340\024\032\230\367&\320 \302\244\001a\330\024\037\377\230u\240G\2501\250E\347\260\027\270\030\000\010\004\330\020\032\177\230)\240?\260!\340\322\240\002\361G\323!\270\257\001\024\000\047\240\037\260\367\001\330\021\234\230\003\020\032\320\032\256\233\261\001w\260a\346\240\001w\335\242\001\330\375\020\367\216\003\340\014\022\320\022%\377\240Q\320&?\270r\300\371\021\327\254\001\330\251\004\020\220\n\230!\356!\003\320$6\376\236\002;\300mz\313\212\002\026\302\231\tT\300\021\330\254\206\006\356+\006*\320*\271\241\001T\320A\177R\320R_\320_`\262\232\014\356 \023\047\320\047\242\246\001$\270n\337\310M\320YZ\030\031\320\020P\347\216\001\302\001=+\221\236\001\020\260\214\003i\357\255\001\047\036\230g\263\220\001\331\ra\236\017\374\247\002\360\370\233\010\343\234\003\306\244\002\217\231\003e\2409\250\177A\250X\260Q\260a\274):\245\002\340\245\224\003F\320F\305\212\002\260\212\001{\320\014\302\222\002\014\320\014\036\207\241\002 \006\007\337\235\001\302\255\006\207\261\002\325\255\003\037\225\224\002&\007\356\350\220\002\014\320\014\023\002\013\2101J\223\244\003:\253\247\002\024\247\235\003\320\247\006\010\002\033\274\376\244\002\316\264\0013\240a\3301\010\320|\255\240\001\232\245\003=\240\003\2401\020\t\357\220O\2401\033\032\320\004M\357\310Q\360\n\216\240\002\032\320\032\376\262\207\001D\270\t\300\030\310\034;\320U\305\243\002\010\014\210\227\243\004\361\224\002o[\320[\\\300\221\001\014\210\307\240\016\375\014\313\240\n\010\260\016\270a\270\377w\300a\300t\3108""\320\377SZ\320Z`\320`a\377\320ae\320ef\320f\377j\320j|\320|\177\360\177\000\000@\002A\002\330\364\003\374\233E\315\263\002t\2201\320\n\047\007\240q\320\263\221\001";
+    PyObject *data = __Pyx_DecompressString_LZSS(cstring, 16666, 32264);
     #define __Pyx_DecompressString_UNUSED
     if (unlikely(!data)) __PYX_ERR(0, 1, __pyx_L1_error)
     const char* const bytes = __Pyx_PyBytes_AsString(data);
     #if !CYTHON_ASSUME_SAFE_MACROS
     if (likely(bytes)); else { Py_DECREF(data); __PYX_ERR(0, 1, __pyx_L1_error) }
     #endif
-    #else /* compression: none (32229 bytes) */
-static const char bytes[] = "\n\n    Proactor event loop does not implement add_reader family of methods required.\n    Registering an additional selector thread for add_reader support.\n    To avoid this warning use:\n        asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())\n      [ at 0x bytes are allowed. bytes, but only  bytes]:  object>!H\047_FileDescriptorLike\047(tree fragment)) *, curl: (, multi: (.. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. Please open an issue on GitHub to help debug this error....: << DATA< SSL<MemoryView of <contiguous and direct><contiguous and indirect><strided and direct or indirect><strided and direct><strided and indirect>>> DATA> SSL?Add data failed.Add field failed.Base exception for cycurl packageCallable[..., None]Can not use local_path and data at the same time.Cannot assign to read-only memoryviewCannot duplicate closed handle.Cannot perform request on closed handle.Cannot receive websocket data on closed handle.Cannot send websocket data on closed handle.Could not allocate curl multi handle.Curlm already closed! quitting from process_dataDefine ``add_reader`` methods to be called in a background select thread.\n\n    Instances of this class start a second thread to run a selector.\n    This thread is completely hidden from the user;\n    all callbacks are run on the wrapped event loop\047s thread.\n\n    Typically used via ``AddThreadSelectorEventLoop``,\n    but can be attached to a running asyncio loop.\n    Failed in Failed to Failed to close share handle: Failed to create share handle, curl_share_init returned NULLFailed to set error bufferFailed to set share option File not found at Invalid mode, expected \047c\047 or \047fortran\047, got Invalid read callback return codeInvalid shape in axis NOT DONENoneNote that Cython is deliberately stricter than PEP-484 and rejects subclasses of builtin types. If you need to pass subclasses ""then set the \047annotation_typing\047 directive to False.Option unsupported: %sRead callback returned Stream is closed or already started.Tornado selectorUnexpected curl multi state in process_data, please open an issue on GitHub\nWrap an event loop to add implementations of the ``add_reader`` method family.\n\n    Instances of this class start a second thread to run a selector.\n    This thread is completely hidden from the user; all callbacks are\n    run on the wrapped event loop\047s thread.\n\n    This class is used automatically by Tornado; applications should not need\n    to refer to it directly.\n\n    It is safe to wrap any event loop with this class, although it only makes sense\n    for event loops that do not implement the ``add_reader`` family of methods\n    themselves (i.e. ``WindowsProactorEventLoop``)\n\n    Closing the ``AddThreadSelectorEventLoop`` also closes the wrapped event loop.\n\n    Wrote bytes != received bytes.add_noteasyncio.AbstractEventLoopbytes | Nonecollections.abccycurl/_asyncio_selector.pxicycurl/_curl.pyxcycurl/utils.pxidict[_FileDescriptorLike, Callable]disableenablegcgetinfo isenabledlist[_FileDescriptorLike]no default __reduce__ due to non-trivial __cinit__self._multi cannot be converted to a Python object for picklingself.form cannot be converted to a Python object for picklingself.frame cannot be converted to a Python object for picklingset cacertset proxy cacertsetopt typing.AsyncGenerator[None, None]unable to allocate array data.unable to allocate shape and strides.{:02X}{:02x}<lambda>ASCIIAbstractEventLoopAddThreadSelectorEventLoopAddThreadSelectorEventLoop.__getattribute__AddThreadSelectorEventLoop.__init__AddThreadSelectorEventLoop.add_readerAddThreadSelectorEventLoop.add_writerAddThreadSelectorEventLoop.closeAddThreadSelectorEventLoop.remove_readerAddThreadSelectorEventLoop.remove_writerAnyAsyncCurlAsyncCurl.__reduce_cython__AsyncCurl.__setstate_cython__AsyncCurl._check_errorAsyncCurl._force_timeoutAsyncCurl.add_hand""leAsyncCurl.closeAsyncCurl.process_dataAsyncCurl.remove_handleAsyncCurl.setoptAsyncCurl.socket_actionCURLAUTH_ANYCURLAUTH_ANYSAFECURLAUTH_AWS_SIGV4CURLAUTH_BASICCURLAUTH_BEARERCURLAUTH_DIGESTCURLAUTH_DIGEST_IECURLAUTH_GSSAPICURLAUTH_GSSNEGOTIATECURLAUTH_HTTPSIGCURLAUTH_NEGOTIATECURLAUTH_NONECURLAUTH_NTLMCURLAUTH_NTLM_WBCURLAUTH_ONLYCURLE_ABORTED_BY_CALLBACKCURLE_AGAINCURLE_ALREADY_COMPLETECURLE_AUTH_ERRORCURLE_BAD_CALLING_ORDERCURLE_BAD_CONTENT_ENCODINGCURLE_BAD_DOWNLOAD_RESUMECURLE_BAD_FUNCTION_ARGUMENTCURLE_BAD_PASSWORD_ENTEREDCURLE_CHUNK_FAILEDCURLE_CONV_FAILEDCURLE_CONV_REQDCURLE_COULDNT_CONNECTCURLE_COULDNT_RESOLVE_HOSTCURLE_COULDNT_RESOLVE_PROXYCURLE_ECH_REQUIREDCURLE_FAILED_INITCURLE_FILESIZE_EXCEEDEDCURLE_FILE_COULDNT_READ_FILECURLE_FTP_ACCEPT_FAILEDCURLE_FTP_ACCEPT_TIMEOUTCURLE_FTP_ACCESS_DENIEDCURLE_FTP_BAD_DOWNLOAD_RESUMECURLE_FTP_BAD_FILE_LISTCURLE_FTP_CANT_GET_HOSTCURLE_FTP_CANT_RECONNECTCURLE_FTP_COULDNT_GET_SIZECURLE_FTP_COULDNT_RETR_FILECURLE_FTP_COULDNT_SET_ASCIICURLE_FTP_COULDNT_SET_BINARYCURLE_FTP_COULDNT_SET_TYPECURLE_FTP_COULDNT_STOR_FILECURLE_FTP_COULDNT_USE_RESTCURLE_FTP_PARTIAL_FILECURLE_FTP_PORT_FAILEDCURLE_FTP_PRET_FAILEDCURLE_FTP_QUOTE_ERRORCURLE_FTP_SSL_FAILEDCURLE_FTP_USER_PASSWORD_INCORRECTCURLE_FTP_WEIRD_227_FORMATCURLE_FTP_WEIRD_PASS_REPLYCURLE_FTP_WEIRD_PASV_REPLYCURLE_FTP_WEIRD_SERVER_REPLYCURLE_FTP_WEIRD_USER_REPLYCURLE_FTP_WRITE_ERRORCURLE_FUNCTION_NOT_FOUNDCURLE_GOT_NOTHINGCURLE_HTTP2CURLE_HTTP2_STREAMCURLE_HTTP3CURLE_HTTP_NOT_FOUNDCURLE_HTTP_PORT_FAILEDCURLE_HTTP_POST_ERRORCURLE_HTTP_RANGE_ERRORCURLE_HTTP_RETURNED_ERRORCURLE_INTERFACE_FAILEDCURLE_LDAP_CANNOT_BINDCURLE_LDAP_INVALID_URLCURLE_LDAP_SEARCH_FAILEDCURLE_LIBRARY_NOT_FOUNDCURLE_LOGIN_DENIEDCURLE_MALFORMAT_USERCURLE_NOT_BUILT_INCURLE_NO_CONNECTION_AVAILABLECURLE_OBSOLETECURLE_OBSOLETE10CURLE_OBSOLETE12CURLE_OBSOLETE16CURLE_OBSOLETE20CURLE_OBSOLETE24CURLE_OBSOLETE29CURLE_OBSOLETE32CURLE_OBSOLETE34CURLE_OBSOLETE40CURLE_OBSOLETE41CURLE_OBSOLETE44CURLE_OBSOLETE46CURLE_OBSOLET""E50CURLE_OBSOLETE51CURLE_OBSOLETE57CURLE_OBSOLETE62CURLE_OBSOLETE75CURLE_OBSOLETE76CURLE_OKCURLE_OPERATION_TIMEDOUTCURLE_OPERATION_TIMEOUTEDCURLE_OUT_OF_MEMORYCURLE_PARTIAL_FILECURLE_PEER_FAILED_VERIFICATIONCURLE_PROXYCURLE_QUIC_CONNECT_ERRORCURLE_QUOTE_ERRORCURLE_RANGE_ERRORCURLE_READ_ERRORCURLE_RECURSIVE_API_CALLCURLE_RECV_ERRORCURLE_REMOTE_ACCESS_DENIEDCURLE_REMOTE_DISK_FULLCURLE_REMOTE_FILE_EXISTSCURLE_REMOTE_FILE_NOT_FOUNDCURLE_RTSP_CSEQ_ERRORCURLE_RTSP_SESSION_ERRORCURLE_SEND_ERRORCURLE_SEND_FAIL_REWINDCURLE_SETOPT_OPTION_SYNTAXCURLE_SHARE_IN_USECURLE_SSHCURLE_SSL_CACERTCURLE_SSL_CACERT_BADFILECURLE_SSL_CERTPROBLEMCURLE_SSL_CIPHERCURLE_SSL_CLIENTCERTCURLE_SSL_CONNECT_ERRORCURLE_SSL_CRL_BADFILECURLE_SSL_ENGINE_INITFAILEDCURLE_SSL_ENGINE_NOTFOUNDCURLE_SSL_ENGINE_SETFAILEDCURLE_SSL_INVALIDCERTSTATUSCURLE_SSL_ISSUER_ERRORCURLE_SSL_PEER_CERTIFICATECURLE_SSL_PINNEDPUBKEYNOTMATCHCURLE_SSL_SHUTDOWN_FAILEDCURLE_TELNET_OPTION_SYNTAXCURLE_TFTP_DISKFULLCURLE_TFTP_EXISTSCURLE_TFTP_ILLEGALCURLE_TFTP_NOSUCHUSERCURLE_TFTP_NOTFOUNDCURLE_TFTP_PERMCURLE_TFTP_UNKNOWNIDCURLE_TOO_LARGECURLE_TOO_MANY_REDIRECTSCURLE_UNKNOWN_OPTIONCURLE_UNKNOWN_TELNET_OPTIONCURLE_UNRECOVERABLE_POLLCURLE_UNSUPPORTED_PROTOCOLCURLE_UPLOAD_FAILEDCURLE_URL_MALFORMATCURLE_URL_MALFORMAT_USERCURLE_USE_SSL_FAILEDCURLE_WEIRD_SERVER_REPLYCURLE_WRITE_ERRORCURLFOLLOW_ALLCURLFOLLOW_FIRSTONLYCURLFOLLOW_OBEYCODECURLFOLLOW_SAFECURLINFO_ACTIVESOCKETCURLINFO_APPCONNECT_TIMECURLINFO_APPCONNECT_TIME_TCURLINFO_CAINFOCURLINFO_CAPATHCURLINFO_CERTINFOCURLINFO_CONDITION_UNMETCURLINFO_CONNECT_TIMECURLINFO_CONNECT_TIME_TCURLINFO_CONN_IDCURLINFO_CONTENT_LENGTH_DOWNLOADCURLINFO_CONTENT_LENGTH_DOWNLOAD_TCURLINFO_CONTENT_LENGTH_UPLOADCURLINFO_CONTENT_LENGTH_UPLOAD_TCURLINFO_CONTENT_TYPECURLINFO_COOKIECHANGESCURLINFO_COOKIELISTCURLINFO_DATA_INCURLINFO_DATA_OUTCURLINFO_EARLYDATA_SENT_TCURLINFO_EFFECTIVE_METHODCURLINFO_EFFECTIVE_URLCURLINFO_ENDCURLINFO_FILETIMECURLINFO_FILETIME_TCURLINFO_FTP_ENTRY_PATHCURLINFO_HEADER_INCURLINFO_HEADER_""OUTCURLINFO_HEADER_SIZECURLINFO_HTTPAUTH_AVAILCURLINFO_HTTPAUTH_USEDCURLINFO_HTTP_CONNECTCODECURLINFO_HTTP_VERSIONCURLINFO_LASTONECURLINFO_LASTSOCKETCURLINFO_LOCAL_IPCURLINFO_LOCAL_PORTCURLINFO_NAMELOOKUP_TIMECURLINFO_NAMELOOKUP_TIME_TCURLINFO_NONECURLINFO_NUM_CONNECTSCURLINFO_OS_ERRNOCURLINFO_POSTTRANSFER_TIME_TCURLINFO_PRETRANSFER_TIMECURLINFO_PRETRANSFER_TIME_TCURLINFO_PRIMARY_IPCURLINFO_PRIMARY_PORTCURLINFO_PRIVATECURLINFO_PROTOCOLCURLINFO_PROXYAUTH_AVAILCURLINFO_PROXYAUTH_USEDCURLINFO_PROXY_ERRORCURLINFO_PROXY_SSL_VERIFYRESULTCURLINFO_QUEUE_TIME_TCURLINFO_REDIRECT_COUNTCURLINFO_REDIRECT_HISTORYCURLINFO_REDIRECT_TIMECURLINFO_REDIRECT_TIME_TCURLINFO_REDIRECT_URLCURLINFO_REFERERCURLINFO_REQUEST_SIZECURLINFO_RESPONSE_CODECURLINFO_RETRY_AFTERCURLINFO_RTSP_CLIENT_CSEQCURLINFO_RTSP_CSEQ_RECVCURLINFO_RTSP_SERVER_CSEQCURLINFO_RTSP_SESSION_IDCURLINFO_SCHEMECURLINFO_SIZE_DELIVEREDCURLINFO_SIZE_DOWNLOADCURLINFO_SIZE_DOWNLOAD_TCURLINFO_SIZE_UPLOADCURLINFO_SIZE_UPLOAD_TCURLINFO_SPEED_DOWNLOADCURLINFO_SPEED_DOWNLOAD_TCURLINFO_SPEED_UPLOADCURLINFO_SPEED_UPLOAD_TCURLINFO_SSL_DATA_INCURLINFO_SSL_DATA_OUTCURLINFO_SSL_ENGINESCURLINFO_SSL_VERIFYRESULTCURLINFO_STARTTRANSFER_TIMECURLINFO_STARTTRANSFER_TIME_TCURLINFO_TEXTCURLINFO_TLS_SESSIONCURLINFO_TLS_SSL_PTRCURLINFO_TOTAL_TIMECURLINFO_TOTAL_TIME_TCURLINFO_USED_PROXYCURLINFO_XFER_IDCURLMOPT_CHUNK_LENGTH_PENALTY_SIZECURLMOPT_CONTENT_LENGTH_PENALTY_SIZECURLMOPT_MAXCONNECTSCURLMOPT_MAX_CONCURRENT_STREAMSCURLMOPT_MAX_HOST_CONNECTIONSCURLMOPT_MAX_PIPELINE_LENGTHCURLMOPT_MAX_TOTAL_CONNECTIONSCURLMOPT_NETWORK_CHANGEDCURLMOPT_NOTIFYDATACURLMOPT_NOTIFYFUNCTIONCURLMOPT_PIPELININGCURLMOPT_PIPELINING_SERVER_BLCURLMOPT_PIPELINING_SITE_BLCURLMOPT_PUSHDATACURLMOPT_PUSHFUNCTIONCURLMOPT_QUICK_EXITCURLMOPT_RESOLVE_THREADS_MAXCURLMOPT_SOCKETDATACURLMOPT_SOCKETFUNCTIONCURLMOPT_TIMERDATACURLMOPT_TIMERFUNCTIONCURLMSG_DONECURLMSG_LASTCURLMSG_NONECURLOPT_ABSTRACT_UNIX_SOCKETCURLOPT_ACCEPTTIMEOUT_MSCURLOPT_ACCEPT_ENCODINGCURLOPT_ADDRESS_SCOPECURLOPT_ALTSVCC""URLOPT_ALTSVC_CTRLCURLOPT_APPENDCURLOPT_AUTOREFERERCURLOPT_AWS_SIGV4CURLOPT_BUFFERSIZECURLOPT_CAINFOCURLOPT_CAINFO_BLOBCURLOPT_CAPATHCURLOPT_CA_CACHE_TIMEOUTCURLOPT_CERTINFOCURLOPT_CHUNK_BGN_FUNCTIONCURLOPT_CHUNK_DATACURLOPT_CHUNK_END_FUNCTIONCURLOPT_CLOSEPOLICYCURLOPT_CLOSESOCKETDATACURLOPT_CLOSESOCKETFUNCTIONCURLOPT_CONNECTTIMEOUTCURLOPT_CONNECTTIMEOUT_MSCURLOPT_CONNECT_ONLYCURLOPT_CONNECT_TOCURLOPT_CONV_FROM_NETWORK_FUNCTIONCURLOPT_CONV_FROM_UTF8_FUNCTIONCURLOPT_CONV_TO_NETWORK_FUNCTIONCURLOPT_COOKIECURLOPT_COOKIEFILECURLOPT_COOKIEJARCURLOPT_COOKIELISTCURLOPT_COOKIESESSIONCURLOPT_COPYPOSTFIELDSCURLOPT_CRLFCURLOPT_CRLFILECURLOPT_CURLUCURLOPT_CUSTOMREQUESTCURLOPT_DEBUGDATACURLOPT_DEBUGFUNCTIONCURLOPT_DEFAULT_PROTOCOLCURLOPT_DIRLISTONLYCURLOPT_DISALLOW_USERNAME_IN_URLCURLOPT_DNS_CACHE_TIMEOUTCURLOPT_DNS_INTERFACECURLOPT_DNS_LOCAL_IP4CURLOPT_DNS_LOCAL_IP6CURLOPT_DNS_SERVERSCURLOPT_DNS_SHUFFLE_ADDRESSESCURLOPT_DNS_USE_GLOBAL_CACHECURLOPT_DOH_SSL_VERIFYHOSTCURLOPT_DOH_SSL_VERIFYPEERCURLOPT_DOH_SSL_VERIFYSTATUSCURLOPT_DOH_URLCURLOPT_ECHCURLOPT_EGDSOCKETCURLOPT_ENCODINGCURLOPT_ERRORBUFFERCURLOPT_EXPECT_100_TIMEOUT_MSCURLOPT_FAILONERRORCURLOPT_FILECURLOPT_FILETIMECURLOPT_FNMATCH_DATACURLOPT_FNMATCH_FUNCTIONCURLOPT_FOLLOWLOCATIONCURLOPT_FORBID_REUSECURLOPT_FORM_BOUNDARYCURLOPT_FRESH_CONNECTCURLOPT_FTPAPPENDCURLOPT_FTPLISTONLYCURLOPT_FTPPORTCURLOPT_FTPSSLAUTHCURLOPT_FTP_ACCOUNTCURLOPT_FTP_ALTERNATIVE_TO_USERCURLOPT_FTP_CREATE_MISSING_DIRSCURLOPT_FTP_FILEMETHODCURLOPT_FTP_RESPONSE_TIMEOUTCURLOPT_FTP_SKIP_PASV_IPCURLOPT_FTP_SSLCURLOPT_FTP_SSL_CCCCURLOPT_FTP_USE_EPRTCURLOPT_FTP_USE_EPSVCURLOPT_FTP_USE_PRETCURLOPT_GSSAPI_DELEGATIONCURLOPT_HAPPY_EYEBALLS_TIMEOUT_MSCURLOPT_HAPROXYPROTOCOLCURLOPT_HAPROXY_CLIENT_IPCURLOPT_HEADERCURLOPT_HEADERDATACURLOPT_HEADERFUNCTIONCURLOPT_HEADEROPTCURLOPT_HSTSCURLOPT_HSTSREADDATACURLOPT_HSTSREADFUNCTIONCURLOPT_HSTSWRITEDATACURLOPT_HSTSWRITEFUNCTIONCURLOPT_HSTS_CTRLCURLOPT_HTTP09_ALLOWEDCURLOPT_HTTP200ALIASESCURLOPT_HTTP2_NO_PRIORITYCURLOPT_HTTP2""_PSEUDO_HEADERS_ORDERCURLOPT_HTTP2_SETTINGSCURLOPT_HTTP2_STREAMSCURLOPT_HTTP2_WINDOW_UPDATECURLOPT_HTTP3_HTTPHEADERCURLOPT_HTTP3_HTTPHEADER_ORDERCURLOPT_HTTP3_PSEUDO_HEADERS_ORDERCURLOPT_HTTP3_SETTINGSCURLOPT_HTTP3_SIG_HASH_ALGSCURLOPT_HTTP3_SSL_EC_CURVESCURLOPT_HTTP3_SSL_PERMUTE_EXTENSIONSCURLOPT_HTTP3_TLS_EXTENSION_ORDERCURLOPT_HTTPAUTHCURLOPT_HTTPBASEHEADERCURLOPT_HTTPGETCURLOPT_HTTPHEADERCURLOPT_HTTPHEADER_ORDERCURLOPT_HTTPPOSTCURLOPT_HTTPPROXYTUNNELCURLOPT_HTTPSIG_ALGORITHMCURLOPT_HTTPSIG_HEADERSCURLOPT_HTTPSIG_KEYCURLOPT_HTTPSIG_KEYIDCURLOPT_HTTP_CONTENT_DECODINGCURLOPT_HTTP_TRANSFER_DECODINGCURLOPT_HTTP_VERSIONCURLOPT_IGNORE_CONTENT_LENGTHCURLOPT_IMPERSONATECURLOPT_INFILECURLOPT_INFILESIZECURLOPT_INFILESIZE_LARGECURLOPT_INTERFACECURLOPT_INTERLEAVEDATACURLOPT_INTERLEAVEFUNCTIONCURLOPT_IOCTLDATACURLOPT_IOCTLFUNCTIONCURLOPT_IPRESOLVECURLOPT_ISSUERCERTCURLOPT_ISSUERCERT_BLOBCURLOPT_KEEP_SENDING_ON_ERRORCURLOPT_KEYPASSWDCURLOPT_KRB4LEVELCURLOPT_KRBLEVELCURLOPT_LOCALPORTCURLOPT_LOCALPORTRANGECURLOPT_LOGIN_OPTIONSCURLOPT_LOW_SPEED_LIMITCURLOPT_LOW_SPEED_TIMECURLOPT_MAIL_AUTHCURLOPT_MAIL_FROMCURLOPT_MAIL_RCPTCURLOPT_MAIL_RCPT_ALLLOWFAILSCURLOPT_MAIL_RCPT_ALLOWFAILSCURLOPT_MAXAGE_CONNCURLOPT_MAXCONNECTSCURLOPT_MAXFILESIZECURLOPT_MAXFILESIZE_LARGECURLOPT_MAXLIFETIME_CONNCURLOPT_MAXREDIRSCURLOPT_MAX_RECV_SPEED_LARGECURLOPT_MAX_SEND_SPEED_LARGECURLOPT_MIMEPOSTCURLOPT_MIME_OPTIONSCURLOPT_NETRCCURLOPT_NETRC_FILECURLOPT_NEW_DIRECTORY_PERMSCURLOPT_NEW_FILE_PERMSCURLOPT_NOBODYCURLOPT_NOPROGRESSCURLOPT_NOPROXYCURLOPT_NOSIGNALCURLOPT_OBSOLETE40CURLOPT_OBSOLETE72CURLOPT_OPENSOCKETDATACURLOPT_OPENSOCKETFUNCTIONCURLOPT_PASSWORDCURLOPT_PATH_AS_ISCURLOPT_PINNEDPUBLICKEYCURLOPT_PIPEWAITCURLOPT_PORTCURLOPT_POSTCURLOPT_POST301CURLOPT_POSTFIELDSCURLOPT_POSTFIELDSIZECURLOPT_POSTFIELDSIZE_LARGECURLOPT_POSTQUOTECURLOPT_POSTREDIRCURLOPT_PREQUOTECURLOPT_PREREQDATACURLOPT_PREREQFUNCTIONCURLOPT_PRE_PROXYCURLOPT_PRIVATECURLOPT_PROGRESSDATACURLOPT_PROGRESSFUNCTIONCURLOPT_PROTOCOLSCURLOPT_PROTOCO""LS_STRCURLOPT_PROXYCURLOPT_PROXYAUTHCURLOPT_PROXYHEADERCURLOPT_PROXYPASSWORDCURLOPT_PROXYPORTCURLOPT_PROXYTYPECURLOPT_PROXYUSERNAMECURLOPT_PROXYUSERPWDCURLOPT_PROXY_CAINFOCURLOPT_PROXY_CAINFO_BLOBCURLOPT_PROXY_CAPATHCURLOPT_PROXY_CREDENTIAL_NO_REUSECURLOPT_PROXY_CRLFILECURLOPT_PROXY_ISSUERCERTCURLOPT_PROXY_ISSUERCERT_BLOBCURLOPT_PROXY_KEYPASSWDCURLOPT_PROXY_PINNEDPUBLICKEYCURLOPT_PROXY_SERVICE_NAMECURLOPT_PROXY_SSLCERTCURLOPT_PROXY_SSLCERTTYPECURLOPT_PROXY_SSLCERT_BLOBCURLOPT_PROXY_SSLKEYCURLOPT_PROXY_SSLKEYTYPECURLOPT_PROXY_SSLKEY_BLOBCURLOPT_PROXY_SSLVERSIONCURLOPT_PROXY_SSL_CIPHER_LISTCURLOPT_PROXY_SSL_OPTIONSCURLOPT_PROXY_SSL_VERIFYHOSTCURLOPT_PROXY_SSL_VERIFYPEERCURLOPT_PROXY_TLS13_CIPHERSCURLOPT_PROXY_TLSAUTH_PASSWORDCURLOPT_PROXY_TLSAUTH_TYPECURLOPT_PROXY_TLSAUTH_USERNAMECURLOPT_PROXY_TRANSFER_MODECURLOPT_PUTCURLOPT_QUICK_EXITCURLOPT_QUIC_CID_LENGTHCURLOPT_QUIC_INITIAL_PACKET_NUMBERCURLOPT_QUIC_TRANSPORT_PARAMETERSCURLOPT_QUOTECURLOPT_RANDOM_FILECURLOPT_RANGECURLOPT_READDATACURLOPT_READFUNCTIONCURLOPT_REDIR_PROTOCOLSCURLOPT_REDIR_PROTOCOLS_STRCURLOPT_REFERERCURLOPT_REQUEST_TARGETCURLOPT_RESOLVECURLOPT_RESOLVER_START_DATACURLOPT_RESOLVER_START_FUNCTIONCURLOPT_RESUME_FROMCURLOPT_RESUME_FROM_LARGECURLOPT_RTSPHEADERCURLOPT_RTSP_CLIENT_CSEQCURLOPT_RTSP_REQUESTCURLOPT_RTSP_SERVER_CSEQCURLOPT_RTSP_SESSION_IDCURLOPT_RTSP_STREAM_URICURLOPT_RTSP_TRANSPORTCURLOPT_SASL_AUTHZIDCURLOPT_SASL_IRCURLOPT_SEEKDATACURLOPT_SEEKFUNCTIONCURLOPT_SERVER_RESPONSE_TIMEOUTCURLOPT_SERVER_RESPONSE_TIMEOUT_MSCURLOPT_SERVICE_NAMECURLOPT_SHARECURLOPT_SOCKOPTDATACURLOPT_SOCKOPTFUNCTIONCURLOPT_SOCKS5_AUTHCURLOPT_SOCKS5_GSSAPI_NECCURLOPT_SOCKS5_GSSAPI_SERVICECURLOPT_SPLIT_COOKIESCURLOPT_SSH_AUTH_TYPESCURLOPT_SSH_COMPRESSIONCURLOPT_SSH_HOSTKEYDATACURLOPT_SSH_HOSTKEYFUNCTIONCURLOPT_SSH_HOST_PUBLIC_KEY_MD5CURLOPT_SSH_HOST_PUBLIC_KEY_SHA256CURLOPT_SSH_KEYDATACURLOPT_SSH_KEYFUNCTIONCURLOPT_SSH_KNOWNHOSTSCURLOPT_SSH_PRIVATE_KEYFILECURLOPT_SSH_PUBLIC_KEYFILECURLOPT_SSLCERTCURLOPT_SSLCERTPASSWDCURLOPT_""SSLCERTTYPECURLOPT_SSLCERT_BLOBCURLOPT_SSLENGINECURLOPT_SSLENGINE_DEFAULTCURLOPT_SSLKEYCURLOPT_SSLKEYPASSWDCURLOPT_SSLKEYTYPECURLOPT_SSLKEY_BLOBCURLOPT_SSLVERSIONCURLOPT_SSL_CERT_COMPRESSIONCURLOPT_SSL_CIPHER_LISTCURLOPT_SSL_CTX_DATACURLOPT_SSL_CTX_FUNCTIONCURLOPT_SSL_EC_CURVESCURLOPT_SSL_ENABLE_ALPNCURLOPT_SSL_ENABLE_ALPSCURLOPT_SSL_ENABLE_NPNCURLOPT_SSL_ENABLE_TICKETCURLOPT_SSL_FALSESTARTCURLOPT_SSL_OPTIONSCURLOPT_SSL_PERMUTE_EXTENSIONSCURLOPT_SSL_SESSIONID_CACHECURLOPT_SSL_SIGNATURE_ALGORITHMSCURLOPT_SSL_SIG_HASH_ALGSCURLOPT_SSL_VERIFYHOSTCURLOPT_SSL_VERIFYPEERCURLOPT_SSL_VERIFYSTATUSCURLOPT_STDERRCURLOPT_STREAM_DEPENDSCURLOPT_STREAM_DEPENDS_ECURLOPT_STREAM_EXCLUSIVECURLOPT_STREAM_WEIGHTCURLOPT_SUPPRESS_CONNECT_HEADERSCURLOPT_TCP_FASTOPENCURLOPT_TCP_KEEPALIVECURLOPT_TCP_KEEPCNTCURLOPT_TCP_KEEPIDLECURLOPT_TCP_KEEPINTVLCURLOPT_TCP_NODELAYCURLOPT_TELNETOPTIONSCURLOPT_TFTP_BLKSIZECURLOPT_TFTP_NO_OPTIONSCURLOPT_TIMECONDITIONCURLOPT_TIMEOUTCURLOPT_TIMEOUT_MSCURLOPT_TIMEVALUECURLOPT_TIMEVALUE_LARGECURLOPT_TLS13_CIPHERSCURLOPT_TLSAUTH_PASSWORDCURLOPT_TLSAUTH_TYPECURLOPT_TLSAUTH_USERNAMECURLOPT_TLS_DELEGATED_CREDENTIALSCURLOPT_TLS_EXTENSION_ORDERCURLOPT_TLS_GREASECURLOPT_TLS_GREASE_SIGALGSCURLOPT_TLS_KEY_SHARES_LIMITCURLOPT_TLS_KEY_USAGE_NO_CHECKCURLOPT_TLS_RECORD_SIZE_LIMITCURLOPT_TLS_SIGNED_CERT_TIMESTAMPSCURLOPT_TLS_STATUS_REQUESTCURLOPT_TLS_TRUST_ANCHORSCURLOPT_TLS_USE_NEW_ALPS_CODEPOINTCURLOPT_TRAILERDATACURLOPT_TRAILERFUNCTIONCURLOPT_TRANSFERTEXTCURLOPT_TRANSFER_ENCODINGCURLOPT_UNIX_SOCKET_PATHCURLOPT_UNRESTRICTED_AUTHCURLOPT_UPKEEP_INTERVAL_MSCURLOPT_UPLOADCURLOPT_UPLOAD_BUFFERSIZECURLOPT_UPLOAD_FLAGSCURLOPT_URLCURLOPT_USERAGENTCURLOPT_USERNAMECURLOPT_USERPWDCURLOPT_USE_SSLCURLOPT_VERBOSECURLOPT_WILDCARDMATCHCURLOPT_WRITEDATACURLOPT_WRITEFUNCTIONCURLOPT_WRITEHEADERCURLOPT_WRITEINFOCURLOPT_WS_HTTPHEADERCURLOPT_WS_HTTPHEADER_ORDERCURLOPT_WS_OPTIONSCURLOPT_WS_SSL_CERT_COMPRESSIONCURLOPT_WS_SSL_DISABLE_TICKETCURLOPT_XFERINFODATACURLOPT_XFERINFOFUNCTIONCURLOPT_XOAUTH2_B""EARERCURLPAUSE_ALLCURLPAUSE_CONTCURLPAUSE_RECVCURLPAUSE_RECV_CONTCURLPAUSE_SENDCURLPAUSE_SEND_CONTCURLPIPE_HTTP1CURLPIPE_MULTIPLEXCURLPIPE_NOTHINGCURLPROXY_HTTPCURLPROXY_HTTPSCURLPROXY_HTTPS2CURLPROXY_HTTPS3CURLPROXY_HTTP_1_0CURLPROXY_LASTCURLPROXY_SOCKS4CURLPROXY_SOCKS4ACURLPROXY_SOCKS5CURLPROXY_SOCKS5_HOSTNAMECURLSHE_BAD_OPTIONCURLSHE_INVALIDCURLSHE_IN_USECURLSHE_LASTCURLSHE_NOMEMCURLSHE_NOT_BUILT_INCURLSHE_OKCURLSHOPT_LASTCURLSHOPT_LOCKFUNCCURLSHOPT_NONECURLSHOPT_SHARECURLSHOPT_UNLOCKFUNCCURLSHOPT_UNSHARECURLSHOPT_USERDATACURLSSH_AUTH_AGENTCURLSSH_AUTH_ANYCURLSSH_AUTH_DEFAULTCURLSSH_AUTH_GSSAPICURLSSH_AUTH_HOSTCURLSSH_AUTH_KEYBOARDCURLSSH_AUTH_NONECURLSSH_AUTH_PASSWORDCURLSSH_AUTH_PUBLICKEYCURLWS_BINARYCURLWS_CLOSECURLWS_CONTCURLWS_NOAUTOPONGCURLWS_OFFSETCURLWS_PERMESSAGE_DEFLATECURLWS_PINGCURLWS_PONGCURLWS_RAW_MODECURLWS_TEXTCURL_BLOB_COPYCURL_BLOB_NOCOPYCURL_CA_BUNDLECURL_CSELECT_ERRCURL_CSELECT_INCURL_CSELECT_OUTCURL_ERROR_SIZECURL_FNMATCHFUNC_FAILCURL_FNMATCHFUNC_MATCHCURL_FNMATCHFUNC_NOMATCHCURL_HTTP_VERSION_1_0CURL_HTTP_VERSION_1_1CURL_HTTP_VERSION_2CURL_HTTP_VERSION_2TLSCURL_HTTP_VERSION_2_0CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGECURL_HTTP_VERSION_3CURL_HTTP_VERSION_3ONLYCURL_HTTP_VERSION_LASTCURL_HTTP_VERSION_NONECURL_IPRESOLVE_V4CURL_IPRESOLVE_V6CURL_IPRESOLVE_WHATEVERCURL_LOCK_ACCESS_LASTCURL_LOCK_ACCESS_NONECURL_LOCK_ACCESS_SHAREDCURL_LOCK_ACCESS_SINGLECURL_LOCK_DATA_CONNECTCURL_LOCK_DATA_COOKIECURL_LOCK_DATA_DNSCURL_LOCK_DATA_HSTSCURL_LOCK_DATA_LASTCURL_LOCK_DATA_NONECURL_LOCK_DATA_PSLCURL_LOCK_DATA_SHARECURL_LOCK_DATA_SSL_SESSIONCURL_POLL_INCURL_POLL_INOUTCURL_POLL_NONECURL_POLL_OUTCURL_POLL_REMOVECURL_PREREQFUNC_ABORTCURL_PREREQFUNC_OKCURL_READFUNC_ABORTCURL_READFUNC_PAUSECURL_SEEKFUNC_CANTSEEKCURL_SEEKFUNC_FAILCURL_SEEKFUNC_OKCURL_SOCKET_BADCURL_SOCKET_TIMEOUTCURL_SSLVERSION_DEFAULTCURL_SSLVERSION_LASTCURL_SSLVERSION_MAX_DEFAULTCURL_SSLVERSION_MAX_LASTCURL_SSLVERSION_MAX_NONECURL_SSLVERSION_MAX_TLSv1_0CURL_SSLVERSION_MAX_TLSv1_1CURL_SSLVERSION_MAX_TLSv1""_2CURL_SSLVERSION_MAX_TLSv1_3CURL_SSLVERSION_SSLv2CURL_SSLVERSION_SSLv3CURL_SSLVERSION_TLSv1CURL_SSLVERSION_TLSv1_0CURL_SSLVERSION_TLSv1_1CURL_SSLVERSION_TLSv1_2CURL_SSLVERSION_TLSv1_3CURL_TRAILERFUNC_ABORTCURL_TRAILERFUNC_OKCURL_WRITEFUNC_ERRORCURL_WRITEFUNC_PAUSECallableCancelledErrorConditionCurlCurl.__reduce_cython__Curl.__setstate_cython__Curl._get_callback_exceptionCurl.clean_handles_and_buffersCurl.closeCurl.debugCurl.duphandleCurl.get_curlCurl.get_reason_phraseCurl.getinfoCurl.impersonateCurl.parse_cookie_headersCurl.parse_status_lineCurl.pauseCurl.performCurl.resetCurl.setoptCurl.upkeepCurl.versionCurl.ws_closeCurl.ws_metaCurl.ws_recvCurl.ws_sendCurlErrorCurlError.__init__CurlMimeCurlMime.__reduce_cython__CurlMime.__setstate_cython__CurlMime.addpartCurlMime.attachCurlMime.closeCurlMime.from_listCurlShareCurlShare.__reduce_cython__CurlShare.__setstate_cython__CurlShare._cleanupCurlShare._setoptCurlShare.closeCurlShare.get_curl_shareCurlShare.shareCurlShare.unshareCurlWarningDEFAULT_CACERTDEFAULT_CACERT_NO_ENVEBADFEllipsisLockMAX_SHOW_BYTESMY_ATTRIBUTESNoneOptionalPREFIXESPROACTOR_WARNINGPathProactorEventLoopProtocolREASON_PHRASE_REREQUESTS_CA_BUNDLESSL_CERT_FILESTATUS_LINE_RESelectorThreadSelectorThread.__init__SelectorThread.__init__.<locals>.<lambda>SelectorThread.__init__.<locals>.thread_manager_anextSelectorThread._consume_wakerSelectorThread._handle_eventSelectorThread._handle_selectSelectorThread._run_selectSelectorThread._start_selectSelectorThread._thread_managerSelectorThread._wake_selectorSelectorThread.add_readerSelectorThread.add_writerSelectorThread.closeSelectorThread.remove_readerSelectorThread.remove_writerSequenceSimpleCookieThreadTypeVarUnionView.MemoryViewWSAENOTSOCKWSFrameWSFrame.__reduce_cython__WSFrame.__setstate_cython__WS_RECVWS_SENDWeakKeyDictionaryWeakSet__CallbackContext_CallbackContext.__reduce_cython___CallbackContext.__setstate_cython___FileDescriptorLike_HasFileno_HasFileno.fileno_StreamBody_StreamBody.__reduce_cython___StreamB""ody.__setstate_cython___StreamBody._poll_StreamBody._poll_interval_ms_StreamBody.close_StreamBody.read_StreamBody.start_StreamBody.write_T__Pyx_PyDict_NextRef__anext____annotate____await____class____class_getitem____dict____doc____enter____exit____func____getattribute____getstate____import____init____main____metaclass____module____mro_entries____name____new____prepare____pyx_checksum__pyx_result__pyx_state__pyx_type__pyx_unpickle_Enum__pyx_unpickle__CallbackContext__pyx_vtable____qualname____reduce____reduce_cython____reduce_ex____set_name____setstate____setstate_cython____test___atexit_callback_check_error_cleanup_close_selector_and_loop_closed_closing_selector_consume_waker_default_cacert_dict_force_timeout_get_callback_exception_handle_event_handle_select_is_coroutine_poll_poll_interval_ms_readers_real_loop_run_select_select_args_select_cond_selector_selector_loops_selectors_setopt_start_select_thread_thread_manager_thread_manager_handle_wake_selector_waker_r_waker_w_writersaabcacquireactionaddadd_handleadd_readeradd_writeraddpartallocate_bufferappendargsasyncioasyncio.coroutinesasyncio_loopatexitattachbackslashreplacebaseboolbytebytesbytes_to_hex.<locals>.genexprcc_valuecacertcafilecall_latercall_sooncall_soon_threadsafecallbackcancelcancelledcategorycb_mapcertificheck_multi_errorchunkclean_handles_and_buffersclearclear_headersclear_resolvecline_in_tracebackcloseclscodecollectionscollections.abccompileconfig_warningsconnectcontent_typecontextlibcookiecountcreate_futurecreate_taskcurlcurl_cycurl._curldaemondatadebugdebug_function_defaultdecodedefaultdefault_headersdequediscarddnsdonedtype_is_objectduphandleeencodeenumerateenvironerrcodeerrmsgerrnoerrorerrorsev_bitmaskexceptionexistsfdfilefilenamefilenofilesflagsformformatfortranframefrom_listfunctoolsfuturegenexprgetget_curlget_curl_shareget_default_verify_pathsget_reason_phraseget_running_loopget_selectorget_selector.<locals>._close_selector_and_loopgetinfogetpreferredencodinggrouphandleheaderheadershex_strhttp.""cookieshttp_versionidignoreimpersonateindexintintvalis_proitemsitemsizejoinkeyskwargsloadlocal_pathlocalelongvallooploop_closelowermmatchmax_chunksmemviewmessagemodemsgnamendimnextnotifynumfdsobjonopenssl_cafileoptionospackparse_cookie_headersparse_status_linepartialpathpathlibpausepayloadperformplatformpollpoppopleftpostfixprefixprintprocess_datarrereadreal_loopreasonrecvregisterreleaseremove_handleremove_readerremove_writerresetresultreturnrsrun_blockingseekselectselector_loopselfsendset_exceptionset_resultsetblockingsetdefaultsetoptshapesharesimplefiltersizesleepsocketsocket_actionsocketpairsockfdsslssl_sessionstacklevelstartstartswithstatestaticmethodstatus_codestatus_linestderrstepstopstrstrictstructsupersuppresssystargettextthread_manager_anextthreadingthrowtimeout_msto_errorto_readto_writetrust_envtupletype_typingunpackunshareupdateupkeepuse_setstatevaluevalue_typevaluesversionwwaitwarnwarningsweakrefwherewinwin32writewsws_closews_metaws_recvws_sendxxs1.01.12.0HTTP/(\\d\\.\\d) ([0-9]{3}) (.*)HTTP/\\d\\.\\d [0-9]{3} (.*)Oaset-cookie: \200\001\330\004\n\210+\220Q\200\001\330\004.\250a\250v\260Q\200\001\340\004\007\200x\210w\220a\330\010\t\330\004\027\220|\320#7\260q\270\n\300\047\310\021\330\004\r\210S\220\005\220Q\220a\220s\230!\2303\230d\240%\240q\330\004\n\210)\2201\330\010\024\220A\320\025&\240a\240{\260!\200\001\340\004\013\210;\220m\2401\200\001\340\004\037\230q\320 0\260\013\270;\300k\320QR\330\004\023\320\023#\2408\2501\250A\330\004\007\200|\2207\230!\330\0102\260!\3203F\300n\320TU\330\004\013\2101\200\001\360\010\000\n\033\230!\330\010\021\220\024\220[\240\004\240A\330\010\020\220\007\220q\230\006\230l\250!\330\010\013\2106\220\027\230\005\230T\240\021\330\014\026\220a\330\014\033\2301\340\014\033\2304\230z\250\027\260\005\260S\270\004\270K\300w\310a\330\004\007\200q\330\010\017\320\0171\260\024\260Q\260g\270[\310\007\310q\340\010\017\320\0171\260\024\260Q\260g\270[\310\001\200A\330\010\013\2104\210w\220c\230\021\330\014\023\2201\340\r\016\330\014\026""\320\026\047\240q\250\004\250A\330\010\017\210q\200A\330\010\016\210a\200A\330\010\017\210}\230A\230T\240\030\250\026\250q\200A\330\010\031\230\021\230*\240A\200A\330\0103\260=\300\001\300\024\300Q\330\010\026\220i\230q\240\001\200A\330\0221\260\021\330\t\n\330\010\014\210E\220\021\330\014\020\220\016\230a\230s\240$\240a\330\010\014\210E\220\021\330\014\020\220\016\230a\230s\240$\240a\330\010\014\210N\230!\200A\330\0221\260\021\330\t\n\330\010\014\210I\220Q\220f\230I\240X\250Q\250k\270\021\330\010\014\210O\2301\200A\33001\340\010\014\320\014\034\230F\240!\2401\330\010\017\210q\220\006\220a\220v\230W\240A\200A\33001\360\n\000\t\r\210N\230&\240\001\240\021\330\010\013\2104\210q\330\014\023\320\023*\250#\250Q\330\010\013\2101\210F\220!\2203\220c\230\021\330\014\033\2301\330\r\016\210f\220A\220S\230\003\2301\330\014\033\2301\330\r\016\210f\220A\220S\230\003\2301\330\014\033\2301\340\014\033\2301\330\010\026\220c\230\021\230!\2306\240\021\240!\330\010\021\220\021\220&\230\001\230\021\340\010\017\210~\230]\250!\200A\340\010\013\2104\210t\2201\330\014\024\220E\230\021\330\020D\300M\320Q\\\320\\]\340\014\r\340\010\014\210N\230!\2308\2401\360\016\000\t\n\330\014\r\330\020\037\320\0374\260A\260T\270\031\300!\3001\340\020\023\2209\230C\230q\330\024\025\330\020\023\2208\2305\240\007\240q\330\024\034\230F\240$\240k\260\021\260+\270X\300Q\330\024\036\230h\240e\2501\330\024)\250\025\320.F\300a\330\024\027\320\027*\250\047\260\021\330\030\034\230N\250!\2507\260!\330\031!\240\023\240A\330\030\034\230K\240q\250\001\340\030\034\230N\250!\2507\260%\260{\300!\3009\310A\340\024\031\230\021\230!\330\023\024\330\020\030\230\005\230Q\330\024\025\340\024\025\330\024\037\230q\200A\340\010\014\210G\2201\200A\340\010\014\210G\2205\320\030*\250!\330\010\014\210G\2205\320\0300\260\001\200A\340\010\014\210H\220E\320\031+\2501\200A\340\010\014\210H\220E\320\031-\250Q\200A\340\010\014\320\014\034\230A\330\010\014\320\014\034\230A\330\010\013\2104\210q\330\021\022\330\024$\240A\240T\250\021\330\014""\020\320\020\"\240!\330\010\013\2104\210z\230\023\230A\330\020$\240A\240T\250\021\330\014\020\220\014\230A\200A\340\010\017\210{\230-\240q\200A\340\010\017\210}\230A\230T\240\036\250v\260Q\200A\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\017\210q\200A\340\010\035\230T\240\034\250Q\250a\330\010\013\2107\220$\220d\230&\240\005\240S\250\004\250D\260\006\260j\300\001\330\014\022\220\047\230\021\200A\340\014\r\330\020\021\330\t\n\330\010\t\330\014\027\220v\230Q\230a\330\017\020\330\014\r\330\010\020\220\001\200A\340\014\r\330\022\023\340\t\n\330\010\017\210t\220:\230[\250\001\250\024\250[\270\001\200A\340\014\034\230A\340\010\013\2106\220\026\320\027(\250\003\2506\260\026\260q\330\014\025\220U\230!\330\014\026\220g\230Q\230a\340\014\026\320\026*\250!""\2507\260!\340\r\016\330\014\027\320\027*\250!\2504\250~\270X\300Q\330\010\013\2105\220\007\220q\330\014\025\220\\\320!5\260Q\260f\270G\3001\330\014\022\220)\2301\320\0349\270\021\270)\3001\300J\310e\320ST\200A\340\r\016\330\014\017\210t\2204\220y\240\004\240D\250\001\330\020\033\320\033.\250a\250t\2601\330\020\023\2205\230\007\230q\330\024\033\2301\330\020\024\220K\230q\330\020\024\220O\2401\330\010\023\2201\200A\340\r\021\220\021\330\014\017\210t\2201\330\020\027\220q\330\014\020\220\014\230A\330\010\t\330\014\031\230\024\320\035/\250q\330\021\022\330\020\035\320\035-\250Q\250d\260)\2706\300\023\300L\320PQ\320QR\330\014\023\2201\360\006\000\022\026\220Q\330\020\024\220L\240\001\330\020\023\2204\220q\330\024\030\230\006\230a\200A\360\006\000\t\036\230S\240\001\330\010\014\210H\220A\330\014\020\220\010\230\003\2301\330\010\017\210q\200A\360\006\000\r\034\2301\230D\240\001\330\010\014\210H\220A\200A\360\006\000\r\036\230Q\330\014\035\230W\240B\240f\250B\250a\360\006\000\t\014\210;\220c\230\021\330\014\026\220f\230A\330\014\026\220g\230Q\230a\330\r\030\230\003\2301\330\014\025\220Y\230a\330\014\026\220g\230Q\230a\330\r!\240\021\240!\330\014\026\320\026*\250!\2507\260!\330\010\023\320\023&\240a\240t\2509\260H\270A\200A\360\006\000\034\035\330\027\030\330\034\035\330\026\027\360\026\000\t-\320,>\270a\270t\3001\340\010\037\230t\2407\250!\330\010\022\220/\240\021\240&\250\016\260a\330\010\013\2104\210s\220!\330\014\022\220)\2301\230A\360\010\000\t\014\210=\230\007\230q\330\014 \240\014\250G\2601\330\014\026\220o\240Q\240f\250N\270!\330\014\017\210t\2203\220a\330\020\026\220i\230q\240\001\340\010\013\210;\220g\230U\240$\240e\2507\260!\330\014\022\220)\2301\230A\360\006\000\t\014\210;\220g\230Q\330\014\017\210z\230\021\230,\240a\330\020!\240\023\240A\240Q\330\021\033\2301\230L\250\001\330\020!\240\032\2507\260!\340\020!\240\021\340\014\017\210t\2204\220q\230\017\240w\250a\330\020\026\320\026\047\240q\320(<\270A\270Q\330\014\026\320\026)\250\021\250&\3200@\300\001\300\021""\330\014\017\210t\2203\220a\330\020\026\220i\230q\240\001\360\006\000\t\014\2109\220G\2301\330\014\026\320\026)\250\021\250&\3200@\300\001\300\021\330\014\017\210t\2203\220a\330\020\026\220i\230q\240\001\340\010\013\2105\220\007\220q\330\014\017\210t\220:\230Q\230f\240A\330\020\027\220s\230!\2305\240\007\240q\330\014\026\220o\240Q\240f\250N\270&\320@P\320PQ\320QR\330\014\017\210t\2203\220a\330\020\026\220i\230q\240\001\200A\360\010\000\t\014\2104\210w\220c\230\021\330\014\022\220)\2301\230A\340\r\016\330\014\035\320\0351\260\021\260$\260a\330\010\013\210;\220c\230\021\330\014\r\330\010\014\210D\220\001\220\024\220Z\230t\2409\250M\270\021\270\047\300\034\310V\320ST\340\010\013\2104\210x\220w\230a\330\014\r\210W\220E\320\031)\250\035\260a\260t\2707\300.\320PV\320VW\330\014\r\210Z\220t\2301\330\010\017\210q\200A\360\010\000\t\016\210_\230A\340\r\016\330\014\032\320\0320\260\001\260\024\260Y\270e\3001\330\010\014\210M\230\021\230!\330\010\021\220\024\220U\230.\250\001\330\010\016\210k\230\025\230a\330\010\014\210M\230\021\230\"\230A\230[\250\007\250u\260A\330\010\014\210K\220q\230\007\230q\330\010\017\210q\200A\360\n\000\t\r\210M\230\021\330\r\021\220\021\330\014\017\210t\2209\230C\230t\2408\2503\250a\330\020\026\220i\230q\240\001\330\014\020\220\005\220_\240A\330\014\020\220\016\320\036.\250a\330\014\017\210t\2208\2303\230a\330\020\026\220k\240\021\240!\330\014\031\320\031/\250q\260\004\260I\270T\300\025\300a\330\014\017\210w\220c\230\021\330\024\047\240q\250\004\250A\330\020\024\220J\230a\330\020!\240\021\240(\250!\330\010\014\210F\220!\330\010\013\2104\210t\2209\230D\240\004\240H\250G\2601\330\014\022\220$\220a\200A\360\014\000\016\022\220\021\330\014\017\210t\2201\330\020\021\330\014\020\220\013\2301\330\014\020\220\010\230\006\230a\330\014\017\210t\2201\340\024&\240a\240t\2501\340\020\024\220F\230!\200A\360\016\000\t\020\210t\2209\230A\330\010\013\2105\220\007\220q\330\014\025\220\\\320!5\260Q\260f\270G\3001\330\014\022\220)\2301\320\034<\270A\270Z\300u\310A\200A""\360\024\000\t\014\2104\210w\220c\230\021\330\014\022\220)\2301\230A\360\020\000\016\017\330\014\026\220m\2401\240D\250\001\330$(\250\001\330$(\250\001\330$%\240T\250\021\330$A\300\021\300$\300a\330\010\013\2101\330\014\020\220\r\230Q\230e\2401\360\006\000\t\020\210w\220d\320\032*\250\"\250D\3200J\310)\320ST\320TX\320XY\200A\3602\000\r\025\220A\330\014\034\230A\330\014\031\230\021\330\014!\240\021\330\014\035\230Q\330\014(\250\001\340\010\023\2207\230\"\230A\330\010\013\2104\210w\220c\230\021\330\014\017\210y\230\003\2301\330\020\027\220q\330\021\032\230#\230Y\240c\250\031\260#\260Y\270c\300\031\310#\310Q\330\020\027\220q\330\021\032\230#\230Q\330\020\027\220q\330\021\032\230#\230Q\330\020\027\220q\340\010\013\2109\220C\220q\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\017\210x\220s\230!\330\020\027\220q\330\014\023\2207\230!\330\r\026\220c\230\021\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\023\220?\240!\2401\330\r\026\220c\230\021\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\023\320\023%\240Q\240a\330\r\026\220c\230\021\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\017\210y\230\003\2301\330\020\027\220q\330\014\023\220=\240\001\240\021\330\r\026\220c\230\021\330\014\026\320\0260\260\001\260\024\260X\270X\300Q\300a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\017\210u\220K\230w\240a\330\020\027\220\177\240b\250\001\330\014\023\320\023.\250a\250q\330\r\026\220c\230\021\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\023\2201\210\001\360\006\000\r\031\230\t\240\021\330\014\026\220d\230!\230>\250\021\330\014\031\230\026\230q\210!\210H\220D\230\013\240<\250q\3200D\300A\230a\320\000\024\220D\230\001\330\004\007\200q\330\010\020\220\r\230Q\230k\250\031\260!""\340\010\020\220\r\230Q\230j\250\t\260\021\320\000\030\230\001\330\004\013\2101\320\000\032\230!\330\004\010\210\010\220\001\330\r\021\220\021\330\014\020\320\020%\240Q\330\014\020\220\r\230W\240A\330\r\025\220Q\220a\330\014\020\220\t\230\025\230a\230q\330\010\013\2104\210y\230\007\230q\360\n\000\r\021\220\010\230\005\230Q\330\004\023\2206\230\021\320\000\"\240+\250Z\260q\330\004\005\330\014%\240Q\330\014%\240Q\330\014%\240Q\330\014%\240Q\330\014%\240Q\330\014%\240Q\330\014%\240Q\340\004\025\220Q\330\004\r\210X\220T\230\021\230\047\240\021\360\006\000\005\010\200v\210W\320\024*\250#\250V\2607\270!\330\010\022\220,\230a\230t\2402\240Q\330\010\022\220&\230\003\2301\230F\240#\320%9\270\021\330\010\013\2107\220&\230\001\230\022\2301\230I\240Q\240c\250\021\250/\270\021\270(\300!\3001\340\010\t\330\014\023\2204\220w\230a\230q\330\014\017\210w\220f\230A\230R\230q\240\t\250\021\330\014\017\210v\220W\230O\2504\250v\260W\320<P\320PT\320TZ\320Za\320ab\330\020\023\2207\230&\240\001\240\021\330\017\020\340\014\026\220l\240!\2404\240r\250\021\330\014\026\220f\230C\230q\240\006\240c\320)=\270Q\330\014\017\210w\220f\230A\230R\230q\240\t\250\021\250#\250Q\250o\270Q\270h\300a\300q\320\000+\2501\340\004\007\200q\330\010\014\210K\220q\320\030)\320);\2701\330\014\023\2202\220X\230T\240\021\240!\330\014\017\210u\220D\230\002\230%\230w\240a\240q\330\020\027\220q\360\006\000\005\020\210s\320\022+\2501\330\004\r\210X\220[\240\017\250x\260q\330\004\007\200w\210d\220\"\220E\230\027\240\001\240\021\330\010\017\210q\360\006\000\005\014\2107\220&\230\001\320\004\026\220a\360\006\000\016\022\220\021\330\014\017\210t\2201\330\020\027\220q\330\014\017\210t\2201\330\020\027\220t\2308\2408\2501\330\014\017\210t\2204\220w\230d\240$\240a\330\020\024\220K\230q\340\020\024\220E\230\026\230u\240A\330\010\014\210F\220!\330\r\021\220\021\330\014\017\210t\2201\330\020\027\220q\330\014\017\210t\2201\330\020\027\220t\2308\2408\2501\330\010\013\2104\210x\220w\230a\330\014\022\220$\220a\330\010\017\210q\320\004""\027\220q\330\010\013\2104\210q\330\014\r\330\r\021\220\021\330\014\020\320\020%\240Q\330\014\020\220\r\230W\240A\330\010\014\210O\2301\330\010\013\2104\210y\230\007\230q\330\014\020\220\010\230\005\230Q\330\010\027\220x\230q\240\001\330\010\014\210N\230!\2304\230q\330\010\014\210I\220V\2301\330\010\014\210I\220V\2301\330\010\014\210K\220q\320\004\027\220q\330\010\014\210J\220f\230A\330\010\014\210K\220v\230Q\320\004\030\230\001\330\010\017\210q\320\004\033\230:\240Q\340\010\013\2103\210a\210t\220:\230S\240\004\240A\330\014\020\220\013\2301\330\014\027\220q\330\010\014\210H\220G\2301\230A\330\010\017\210s\220!\2201\320\004\033\320\0339\270\021\330\010\017\210q\320\004\034\230E\240\026\240q\330\010\r\210R\210y\230\001\230\026\230x\240q\330\010\014\210H\220A\320\004\035\230Q\330\010\t\330\021\025\220Q\330\020\026\220d\230.\250\003\2505\260\004\260D\270\004\270A\330\024\030\230\r\240U\250!\330\020\023\2204\220q\330\024\025\330\020\027\220t\230>\250\027\260\001\330\020\031\230\033\240D\250\001\330\020\024\320\024$\240A\360\022\000\r\016\360\020\000\021\025\220D\230\005\230V\2407\250!\2509\260J\270a\330\020\025\220S\230\002\230!\330\014\023\220;\230a\360\030\000\021\024\2201\220G\2303\230g\240Q\240g\250_\270E\300\021\330\024\030\230\003\2304\230v\240W\250A\250Q\250d\260)\2707\300%\300t\3104\310q\330\024\027\220q\330\030\035\230Q\340\030\031\340\024\025\340\014\r\330\020\024\220K\320\0374\260A\260T\3209J\310$\310a\330\023\024\360\016\000\024\025\320\004\037\230q\360\010\000\016\022\220\021\330\014\023\2204\220~\240S\250\001\330\014\020\320\020!\240\024\240Q\240d\250)\2605\270\005\270T\300\021\300$\300i\310u\320TU\330\014\020\220\r\230W\240A\320\004 \240\001\330\010\013\2104\210q\330\014\r\330\r\025\220Q\220a\330\014\020\220\t\230\025\230a\230q\320\004 \240\001\330\r\025\220Q\220a\330\014\020\220\t\230\025\230a\230q\320\004 \320 8\270\001\330\010\t\330\014\020\220\004\220I\230Q\230a\330\017\020\330\014\023\2201\330\010\014\210O\2301\330\010\017\210q\320\004 \320 :\270!""\330\010\017\210t\220:\230^\2501\250A\320\004\"\320\"8\270\001\360\030\000\t\023\220&\230\005\230Q\230f\240F\250\"\250A\330\010\017\210t\2208\2301\230O\2501\320\004\"\320\"@\300\001\330\010\014\210N\230!\330\010\014\210M\230\036\240q\250\001\320\004\"\320\"@\300\001\330\010\014\210N\230!\340\010\014\320\014\034\230I\240Z\250q\330\010\014\210A\340\014\r\330\010\014\320\014!\240\021\330\010\014\320\0143\2601\330\010\014\320\014&\240d\320*:\270!\340\016,\250A\360\020\000\t\r\210K\220z\240\021\330\014\r\360\006\000\t\r\320\014=\270Q\330\010\014\320\014=\270Q\360\010\000\t\r\210K\220t\230<\240v\250[\270\001\330\010\014\210I\220\\\240\021\240!\330\010\014\210I\220\\\240\021\240!\330\010\027\220t\2301\230A\330\010\014\210K\220q\230\004\230K\240t\2501\320\004#\320#A\300\021\360\022\000\t\014\210=\230\003\2301\330\014\023\220:\230Q\230a\340\010\013\2104\210z\230\021\230.\250\007\250q\260\t\3209N\310d\320RS\320ST\330\014\023\2201\340\010\020\220\005\220Q\320\026(\250\r\260[\300\001\340\010\030\230\n\240!\320#3\3203M\310Q\310a\360\006\000\t\026\220\\\240\021\340\010\t\360\016\000\t\025\220I\230Q\330\010\017\210q\320\004%\240X\250Q\330\010\013\2105\220\003\320\023-\250Q\330\014\023\2205\230\002\320\032+\2501\250A\330\010\017\210w\220a\220t\230=\250\001\320\004+\2501\340\010\026\220i\230v\240W\250J\260d\270!\330\010\t\210\027\220\005\320\025(\250\r\260Q\260d\270\047\300\026\300q\320\004.\250a\340\010\013\2104\210w\220c\230\021\330\014\023\2201\340\r\016\330\014\026\320\026&\240a\240t\2508\2601\330\010\014\210M\230\021\230%\230q\330\010\017\210q\320\004/\320/K\3101\360\024\000\t\014\2104\210w\220c\230\021\330\014\023\2201\330\010\032\230&\240\007\240q\330\010\023\320\023)\250\021\250$\250h\260n\300F\310!\320\0044\260A\360\022\000\t\022\220\034\230Q\330\010\014\210J\220a\330\014\017\210v\220V\2302\230[\250\001\250\021\330\020\026\220e\2301\230F\240!\2404\240w\250a\330\010\017\210q\320\0048\3208S\320Sa\320ab\360\024\000\t\014\2104\210w\220c\230\021\330\014\022\220)\2301\230A\360""\006\000\t\r\210O\2301\360\006\000\016\017\330\014\026\320\026(\250\001\250\024\250Q\330\010\t\330\014!\240\024\320%=\270Q\330\014\017\320\017\"\240\047\250\021\330\020\026\220a\330\014\020\220\r\230Q\230e\2401\330\014\023\2201\360\006\000\r\021\320\020*\250!\250?\270!\320\004D\300A\360*\000\t\014\2104\210w\220c\230\021\330\014\023\2201\340\014\034\230A\330\014\035\230W\240B\240f\250B\250a\360\n\000\t\014\210;\220c\230\026\230s\240+\250S\260\001\340\014\025\220Y\230a\330\014\026\220g\230Q\230a\330\r\024\220G\2301\330\014\020\320\020!\320!1\260\021\260!\330\014\026\220g\230T\240\021\330\020\"\240!\330\020\024\220L\320 8\270\007\270q\340\r\024\220G\2301\330\014\020\320\020\"\320\"2\260!\2601\330\014\026\220g\230T\240\021\330\020\"\240!\330\020\024\220L\320 9\270\027\300\001\340\r\024\220G\2301\330\014\020\320\020 \320 0\260\001\260\021\330\014\026\220g\230T\240\021\330\020\"\240!\330\020\024\220L\320 7\260w\270a\340\r\024\220G\2301\330\014\020\320\020!\320!1\260\021\260!\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203K\3107\320RS\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020\"\320\"2\260!\2601\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203L\310G\320ST\330\014\031\230\021\330\r\024\220G\2301\330\014\017\210v\220S\230\001\330\020\030\230\001\330\014\020\320\020!\320!1\260\021\260!\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203K\3107\320RS\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020 \320 0\260\001\260\021\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203J\310\047\320QR\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020 \320 0\260\001\260\021\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203J\310\047\320QR\330\r\024\220G\2301\330\014\020\320\020 \320 0\260\001\260\021\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203J\310\047\320QR\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020#\320#3\2601\260A\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203M""\310W\320TU\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020\"\320\"2\260!\2601\330\014\026\220i\230t\2401\330\020\"\240!\2404\240|\3203L\310I\320UV\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020$\320$4\260A\260Q\330\014\026\220i\230t\2401\330\020\"\240!\2404\240|\3203N\310i\320WX\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020#\320#3\2601\260A\330\014\026\220i\230t\2401\330\020\"\240!\2404\240|\3203N\310i\320WX\330\014\031\230\021\330\r\030\230\003\2301\330\014\017\210v\220S\230\001\330\020\032\230!\340\020\023\220:\230Q\230g\240Q\330\024\034\230E\240\027\250\001\360\006\000\021\030\220x\230w\240a\330\020\027\220w\230c\240\021\240!\330\020\027\220}\240A\330\020\032\230\047\240\021\240!\330\r\030\230\003\2301\330\014\017\210z\230\021\230\047\240\021\360\010\000\021\022\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\340\020\023\2203\220i\230{\250!\2507\260$\260g\270S\300\001\340\024\032\230&\320 5\260Q\260a\330\024\037\230u\240G\2501\250E\260\027\270\001\340\024\037\230u\240G\2501\330\020\032\230)\240?\260!\340\021\033\2301\230G\2401\330\020\033\2301\340\020\032\230\047\240\037\260\001\330\021%\240Q\240a\330\020\032\320\032.\250a\250w\260a\340\014\017\210w\220g\230Q\330\020\024\320\024$\240A\340\014\022\320\022%\240Q\320&?\270r\300\021\340\010\013\2107\220\047\230\021\330\014\020\220\n\230!\330\020\024\320\024$\320$6\260a\260t\270;\300m\320ST\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\330\r\024\220G\2301\330\014\020\220\n\230!\330\020\024\320\024*\320*<\270A\270T\320AR\320R_\320_`\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\330\r\024\220G\2301\330\014\020\220\n\230!\330\020\024\320\024\047\320\0479\270\021\270$\270n\310M\320YZ\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\330\r\024\220G\2301\330\014\020\320\020 \240\001\330\020\024\320\024*\320*<\270A\270T\320AR\320R""_\320_`\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\330\r\024\220G\2301\330\014\020\220\013\2301\330\020\023\220:\230Q\230i\240q\330\024\036\230g\240W\250A\330\020\024\320\024$\320$6\260a\260t\270;\300a\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\340\014\026\320\026(\250\001\250\024\250X\260X\270Q\330\010\013\2104\210s\220!\330\014\020\220\r\230Q\230e\2409\250A\250X\260Q\260a\340\010\013\2107\220\047\230\021\330\014\020\320\020 \240\001\340\010\017\210q\320\004F\320Fa\320ab\360\006\000\t\r\320\014\035\230Q\330\010\014\320\014\036\230a\330\010\014\320\014\035\230Q\330\010\014\320\014\034\230A\330\010\014\320\014\034\230A\330\010\014\320\014\034\230A\330\010\014\320\014\037\230q\330\010\014\320\014\036\230a\330\010\014\320\014 \240\001\330\010\014\320\014\037\230q\330\010\013\2101\330\014\017\210t\220:\230S\240\001\330\024(\250\001\250\024\250Q\330\020\024\220L\240\001\330\010\013\2101\330\014\017\210t\220:\230S\240\001\330\024(\250\001\250\024\250Q\330\020\024\220L\240\001\340\014\017\210t\320\023#\2403\240a\330\024(\250\001\250\024\250Q\330\020\024\320\024&\240a\340\014\017\210t\220=\240\003\2401\330\024(\250\001\250\024\250Q\330\020\024\220O\2401\340\014\017\210t\320\023#\2403\240a\330\024(\250\001\250\024\250Q\330\020\024\320\024&\240a\320\004M\310Q\360\n\000\016\017\330\014\032\320\0323\2601\260D\270\t\300\030\310\034\320UV\320VW\330\010\014\210M\230\021\230!\330\010\017\210q\320\004[\320[\\\360\030\000\t\014\2104\210w\220c\230\021\330\014\022\220)\2301\230A\360\014\000\016\017\330\014\026\220m\2401\240D\250\010\260\016\270a\270w\300a\300t\3108\320SZ\320Z`\320`a\320ae\320ef\320fj\320j|\320|\177\360\000\000@\002A\002\330\010\013\2101\330\014\020\220\r\230Q\230e\2401\330\010\017\210t\2201\320\n\047\240q\320\016,\250A";
+    #else /* compression: none (32264 bytes) */
+static const char bytes[] = "\n\n    Proactor event loop does not implement add_reader family of methods required.\n    Registering an additional selector thread for add_reader support.\n    To avoid this warning use:\n        asyncio.set_event_loop_policy(WindowsSelectorEventLoopPolicy())\n      [ at 0x bytes are allowed. bytes, but only  bytes]:  object>!H\047_FileDescriptorLike\047(tree fragment)) *, curl: (, multi: (.. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.. See https://curl.se/libcurl/c/libcurl-errors.html first for more details. Please open an issue on GitHub to help debug this error....: << DATA< SSL<MemoryView of <contiguous and direct><contiguous and indirect><strided and direct or indirect><strided and direct><strided and indirect>>> DATA> SSL?Add data failed.Add field failed.Base exception for cycurl packageCallable[..., None]Can not use local_path and data at the same time.Cannot assign to read-only memoryviewCannot duplicate closed handle.Cannot perform request on closed handle.Cannot receive websocket data on closed handle.Cannot send websocket data on closed handle.Could not allocate curl multi handle.Curlm already closed! quitting from process_dataDefine ``add_reader`` methods to be called in a background select thread.\n\n    Instances of this class start a second thread to run a selector.\n    This thread is completely hidden from the user;\n    all callbacks are run on the wrapped event loop\047s thread.\n\n    Typically used via ``AddThreadSelectorEventLoop``,\n    but can be attached to a running asyncio loop.\n    Failed in Failed to Failed to close share handle: Failed to create share handle, curl_share_init returned NULLFailed to set error bufferFailed to set share option File not found at Invalid mode, expected \047c\047 or \047fortran\047, got Invalid read callback return codeInvalid shape in axis NOT DONENoneNote that Cython is deliberately stricter than PEP-484 and rejects subclasses of builtin types. If you need to pass subclasses ""then set the \047annotation_typing\047 directive to False.Option unsupported: %sRead callback returned Stream is closed or already started.Tornado selectorUnexpected curl multi state in process_data, please open an issue on GitHub\nWrap an event loop to add implementations of the ``add_reader`` method family.\n\n    Instances of this class start a second thread to run a selector.\n    This thread is completely hidden from the user; all callbacks are\n    run on the wrapped event loop\047s thread.\n\n    This class is used automatically by Tornado; applications should not need\n    to refer to it directly.\n\n    It is safe to wrap any event loop with this class, although it only makes sense\n    for event loops that do not implement the ``add_reader`` family of methods\n    themselves (i.e. ``WindowsProactorEventLoop``)\n\n    Closing the ``AddThreadSelectorEventLoop`` also closes the wrapped event loop.\n\n    Wrote bytes != received bytes.add_noteasyncio.AbstractEventLoopbytes | Nonecollections.abccycurl/_asyncio_selector.pxicycurl/_curl.pyxcycurl/utils.pxidict[_FileDescriptorLike, Callable]disableenablegcgetinfo isenabledlist[_FileDescriptorLike]no default __reduce__ due to non-trivial __cinit__self._multi cannot be converted to a Python object for picklingself.form cannot be converted to a Python object for picklingself.frame cannot be converted to a Python object for picklingset cacertset proxy cacertsetopt typing.AsyncGenerator[None, None]unable to allocate array data.unable to allocate shape and strides.{:02X}{:02x}<lambda>ASCIIAbstractEventLoopAddThreadSelectorEventLoopAddThreadSelectorEventLoop.__getattribute__AddThreadSelectorEventLoop.__init__AddThreadSelectorEventLoop.add_readerAddThreadSelectorEventLoop.add_writerAddThreadSelectorEventLoop.closeAddThreadSelectorEventLoop.remove_readerAddThreadSelectorEventLoop.remove_writerAnyAsyncCurlAsyncCurl.__reduce_cython__AsyncCurl.__setstate_cython__AsyncCurl._check_errorAsyncCurl._force_timeoutAsyncCurl.add_hand""leAsyncCurl.closeAsyncCurl.process_dataAsyncCurl.remove_handleAsyncCurl.setoptAsyncCurl.socket_actionCURLAUTH_ANYCURLAUTH_ANYSAFECURLAUTH_AWS_SIGV4CURLAUTH_BASICCURLAUTH_BEARERCURLAUTH_DIGESTCURLAUTH_DIGEST_IECURLAUTH_GSSAPICURLAUTH_GSSNEGOTIATECURLAUTH_HTTPSIGCURLAUTH_NEGOTIATECURLAUTH_NONECURLAUTH_NTLMCURLAUTH_NTLM_WBCURLAUTH_ONLYCURLE_ABORTED_BY_CALLBACKCURLE_AGAINCURLE_ALREADY_COMPLETECURLE_AUTH_ERRORCURLE_BAD_CALLING_ORDERCURLE_BAD_CONTENT_ENCODINGCURLE_BAD_DOWNLOAD_RESUMECURLE_BAD_FUNCTION_ARGUMENTCURLE_BAD_PASSWORD_ENTEREDCURLE_CHUNK_FAILEDCURLE_CONV_FAILEDCURLE_CONV_REQDCURLE_COULDNT_CONNECTCURLE_COULDNT_RESOLVE_HOSTCURLE_COULDNT_RESOLVE_PROXYCURLE_ECH_REQUIREDCURLE_FAILED_INITCURLE_FILESIZE_EXCEEDEDCURLE_FILE_COULDNT_READ_FILECURLE_FTP_ACCEPT_FAILEDCURLE_FTP_ACCEPT_TIMEOUTCURLE_FTP_ACCESS_DENIEDCURLE_FTP_BAD_DOWNLOAD_RESUMECURLE_FTP_BAD_FILE_LISTCURLE_FTP_CANT_GET_HOSTCURLE_FTP_CANT_RECONNECTCURLE_FTP_COULDNT_GET_SIZECURLE_FTP_COULDNT_RETR_FILECURLE_FTP_COULDNT_SET_ASCIICURLE_FTP_COULDNT_SET_BINARYCURLE_FTP_COULDNT_SET_TYPECURLE_FTP_COULDNT_STOR_FILECURLE_FTP_COULDNT_USE_RESTCURLE_FTP_PARTIAL_FILECURLE_FTP_PORT_FAILEDCURLE_FTP_PRET_FAILEDCURLE_FTP_QUOTE_ERRORCURLE_FTP_SSL_FAILEDCURLE_FTP_USER_PASSWORD_INCORRECTCURLE_FTP_WEIRD_227_FORMATCURLE_FTP_WEIRD_PASS_REPLYCURLE_FTP_WEIRD_PASV_REPLYCURLE_FTP_WEIRD_SERVER_REPLYCURLE_FTP_WEIRD_USER_REPLYCURLE_FTP_WRITE_ERRORCURLE_FUNCTION_NOT_FOUNDCURLE_GOT_NOTHINGCURLE_HTTP2CURLE_HTTP2_STREAMCURLE_HTTP3CURLE_HTTP_NOT_FOUNDCURLE_HTTP_PORT_FAILEDCURLE_HTTP_POST_ERRORCURLE_HTTP_RANGE_ERRORCURLE_HTTP_RETURNED_ERRORCURLE_INTERFACE_FAILEDCURLE_LDAP_CANNOT_BINDCURLE_LDAP_INVALID_URLCURLE_LDAP_SEARCH_FAILEDCURLE_LIBRARY_NOT_FOUNDCURLE_LOGIN_DENIEDCURLE_MALFORMAT_USERCURLE_NOT_BUILT_INCURLE_NO_CONNECTION_AVAILABLECURLE_OBSOLETECURLE_OBSOLETE10CURLE_OBSOLETE12CURLE_OBSOLETE16CURLE_OBSOLETE20CURLE_OBSOLETE24CURLE_OBSOLETE29CURLE_OBSOLETE32CURLE_OBSOLETE34CURLE_OBSOLETE40CURLE_OBSOLETE41CURLE_OBSOLETE44CURLE_OBSOLETE46CURLE_OBSOLET""E50CURLE_OBSOLETE51CURLE_OBSOLETE57CURLE_OBSOLETE62CURLE_OBSOLETE75CURLE_OBSOLETE76CURLE_OKCURLE_OPERATION_TIMEDOUTCURLE_OPERATION_TIMEOUTEDCURLE_OUT_OF_MEMORYCURLE_PARTIAL_FILECURLE_PEER_FAILED_VERIFICATIONCURLE_PROXYCURLE_QUIC_CONNECT_ERRORCURLE_QUOTE_ERRORCURLE_RANGE_ERRORCURLE_READ_ERRORCURLE_RECURSIVE_API_CALLCURLE_RECV_ERRORCURLE_REMOTE_ACCESS_DENIEDCURLE_REMOTE_DISK_FULLCURLE_REMOTE_FILE_EXISTSCURLE_REMOTE_FILE_NOT_FOUNDCURLE_RTSP_CSEQ_ERRORCURLE_RTSP_SESSION_ERRORCURLE_SEND_ERRORCURLE_SEND_FAIL_REWINDCURLE_SETOPT_OPTION_SYNTAXCURLE_SHARE_IN_USECURLE_SSHCURLE_SSL_CACERTCURLE_SSL_CACERT_BADFILECURLE_SSL_CERTPROBLEMCURLE_SSL_CIPHERCURLE_SSL_CLIENTCERTCURLE_SSL_CONNECT_ERRORCURLE_SSL_CRL_BADFILECURLE_SSL_ENGINE_INITFAILEDCURLE_SSL_ENGINE_NOTFOUNDCURLE_SSL_ENGINE_SETFAILEDCURLE_SSL_INVALIDCERTSTATUSCURLE_SSL_ISSUER_ERRORCURLE_SSL_PEER_CERTIFICATECURLE_SSL_PINNEDPUBKEYNOTMATCHCURLE_SSL_SHUTDOWN_FAILEDCURLE_TELNET_OPTION_SYNTAXCURLE_TFTP_DISKFULLCURLE_TFTP_EXISTSCURLE_TFTP_ILLEGALCURLE_TFTP_NOSUCHUSERCURLE_TFTP_NOTFOUNDCURLE_TFTP_PERMCURLE_TFTP_UNKNOWNIDCURLE_TOO_LARGECURLE_TOO_MANY_REDIRECTSCURLE_UNKNOWN_OPTIONCURLE_UNKNOWN_TELNET_OPTIONCURLE_UNRECOVERABLE_POLLCURLE_UNSUPPORTED_PROTOCOLCURLE_UPLOAD_FAILEDCURLE_URL_MALFORMATCURLE_URL_MALFORMAT_USERCURLE_USE_SSL_FAILEDCURLE_WEIRD_SERVER_REPLYCURLE_WRITE_ERRORCURLFOLLOW_ALLCURLFOLLOW_FIRSTONLYCURLFOLLOW_OBEYCODECURLFOLLOW_SAFECURLINFO_ACTIVESOCKETCURLINFO_APPCONNECT_TIMECURLINFO_APPCONNECT_TIME_TCURLINFO_CAINFOCURLINFO_CAPATHCURLINFO_CERTINFOCURLINFO_CONDITION_UNMETCURLINFO_CONNECT_TIMECURLINFO_CONNECT_TIME_TCURLINFO_CONN_IDCURLINFO_CONTENT_LENGTH_DOWNLOADCURLINFO_CONTENT_LENGTH_DOWNLOAD_TCURLINFO_CONTENT_LENGTH_UPLOADCURLINFO_CONTENT_LENGTH_UPLOAD_TCURLINFO_CONTENT_TYPECURLINFO_COOKIECHANGESCURLINFO_COOKIELISTCURLINFO_DATA_INCURLINFO_DATA_OUTCURLINFO_EARLYDATA_SENT_TCURLINFO_EFFECTIVE_METHODCURLINFO_EFFECTIVE_URLCURLINFO_ENDCURLINFO_FILETIMECURLINFO_FILETIME_TCURLINFO_FTP_ENTRY_PATHCURLINFO_HEADER_INCURLINFO_HEADER_""OUTCURLINFO_HEADER_SIZECURLINFO_HTTPAUTH_AVAILCURLINFO_HTTPAUTH_USEDCURLINFO_HTTP_CONNECTCODECURLINFO_HTTP_VERSIONCURLINFO_LASTONECURLINFO_LASTSOCKETCURLINFO_LOCAL_IPCURLINFO_LOCAL_PORTCURLINFO_NAMELOOKUP_TIMECURLINFO_NAMELOOKUP_TIME_TCURLINFO_NONECURLINFO_NUM_CONNECTSCURLINFO_OS_ERRNOCURLINFO_POSTTRANSFER_TIME_TCURLINFO_PRETRANSFER_TIMECURLINFO_PRETRANSFER_TIME_TCURLINFO_PRIMARY_IPCURLINFO_PRIMARY_PORTCURLINFO_PRIVATECURLINFO_PROTOCOLCURLINFO_PROXYAUTH_AVAILCURLINFO_PROXYAUTH_USEDCURLINFO_PROXY_ERRORCURLINFO_PROXY_SSL_VERIFYRESULTCURLINFO_QUEUE_TIME_TCURLINFO_REDIRECT_COUNTCURLINFO_REDIRECT_HISTORYCURLINFO_REDIRECT_TIMECURLINFO_REDIRECT_TIME_TCURLINFO_REDIRECT_URLCURLINFO_REFERERCURLINFO_REQUEST_SIZECURLINFO_RESPONSE_CODECURLINFO_RETRY_AFTERCURLINFO_RTSP_CLIENT_CSEQCURLINFO_RTSP_CSEQ_RECVCURLINFO_RTSP_SERVER_CSEQCURLINFO_RTSP_SESSION_IDCURLINFO_SCHEMECURLINFO_SIZE_DELIVEREDCURLINFO_SIZE_DOWNLOADCURLINFO_SIZE_DOWNLOAD_TCURLINFO_SIZE_UPLOADCURLINFO_SIZE_UPLOAD_TCURLINFO_SPEED_DOWNLOADCURLINFO_SPEED_DOWNLOAD_TCURLINFO_SPEED_UPLOADCURLINFO_SPEED_UPLOAD_TCURLINFO_SSL_DATA_INCURLINFO_SSL_DATA_OUTCURLINFO_SSL_ENGINESCURLINFO_SSL_VERIFYRESULTCURLINFO_STARTTRANSFER_TIMECURLINFO_STARTTRANSFER_TIME_TCURLINFO_TEXTCURLINFO_TLS_SESSIONCURLINFO_TLS_SSL_PTRCURLINFO_TOTAL_TIMECURLINFO_TOTAL_TIME_TCURLINFO_USED_PROXYCURLINFO_XFER_IDCURLMOPT_CHUNK_LENGTH_PENALTY_SIZECURLMOPT_CONTENT_LENGTH_PENALTY_SIZECURLMOPT_MAXCONNECTSCURLMOPT_MAX_CONCURRENT_STREAMSCURLMOPT_MAX_HOST_CONNECTIONSCURLMOPT_MAX_PIPELINE_LENGTHCURLMOPT_MAX_TOTAL_CONNECTIONSCURLMOPT_NETWORK_CHANGEDCURLMOPT_NOTIFYDATACURLMOPT_NOTIFYFUNCTIONCURLMOPT_PIPELININGCURLMOPT_PIPELINING_SERVER_BLCURLMOPT_PIPELINING_SITE_BLCURLMOPT_PUSHDATACURLMOPT_PUSHFUNCTIONCURLMOPT_QUICK_EXITCURLMOPT_RESOLVE_THREADS_MAXCURLMOPT_SOCKETDATACURLMOPT_SOCKETFUNCTIONCURLMOPT_TIMERDATACURLMOPT_TIMERFUNCTIONCURLMSG_DONECURLMSG_LASTCURLMSG_NONECURLOPT_ABSTRACT_UNIX_SOCKETCURLOPT_ACCEPTTIMEOUT_MSCURLOPT_ACCEPT_ENCODINGCURLOPT_ADDRESS_SCOPECURLOPT_ALTSVCC""URLOPT_ALTSVC_CTRLCURLOPT_APPENDCURLOPT_AUTOREFERERCURLOPT_AWS_SIGV4CURLOPT_BUFFERSIZECURLOPT_CAINFOCURLOPT_CAINFO_BLOBCURLOPT_CAPATHCURLOPT_CA_CACHE_TIMEOUTCURLOPT_CERTINFOCURLOPT_CHUNK_BGN_FUNCTIONCURLOPT_CHUNK_DATACURLOPT_CHUNK_END_FUNCTIONCURLOPT_CLOSEPOLICYCURLOPT_CLOSESOCKETDATACURLOPT_CLOSESOCKETFUNCTIONCURLOPT_CONNECTTIMEOUTCURLOPT_CONNECTTIMEOUT_MSCURLOPT_CONNECT_ONLYCURLOPT_CONNECT_TOCURLOPT_CONV_FROM_NETWORK_FUNCTIONCURLOPT_CONV_FROM_UTF8_FUNCTIONCURLOPT_CONV_TO_NETWORK_FUNCTIONCURLOPT_COOKIECURLOPT_COOKIEFILECURLOPT_COOKIEJARCURLOPT_COOKIELISTCURLOPT_COOKIESESSIONCURLOPT_COPYPOSTFIELDSCURLOPT_CRLFCURLOPT_CRLFILECURLOPT_CURLUCURLOPT_CUSTOMREQUESTCURLOPT_DEBUGDATACURLOPT_DEBUGFUNCTIONCURLOPT_DEFAULT_PROTOCOLCURLOPT_DIRLISTONLYCURLOPT_DISALLOW_USERNAME_IN_URLCURLOPT_DNS_CACHE_TIMEOUTCURLOPT_DNS_INTERFACECURLOPT_DNS_LOCAL_IP4CURLOPT_DNS_LOCAL_IP6CURLOPT_DNS_SERVERSCURLOPT_DNS_SHUFFLE_ADDRESSESCURLOPT_DNS_USE_GLOBAL_CACHECURLOPT_DOH_SSL_VERIFYHOSTCURLOPT_DOH_SSL_VERIFYPEERCURLOPT_DOH_SSL_VERIFYSTATUSCURLOPT_DOH_URLCURLOPT_ECHCURLOPT_EGDSOCKETCURLOPT_ENCODINGCURLOPT_ERRORBUFFERCURLOPT_EXPECT_100_TIMEOUT_MSCURLOPT_FAILONERRORCURLOPT_FILECURLOPT_FILETIMECURLOPT_FNMATCH_DATACURLOPT_FNMATCH_FUNCTIONCURLOPT_FOLLOWLOCATIONCURLOPT_FORBID_REUSECURLOPT_FORM_BOUNDARYCURLOPT_FRESH_CONNECTCURLOPT_FTPAPPENDCURLOPT_FTPLISTONLYCURLOPT_FTPPORTCURLOPT_FTPSSLAUTHCURLOPT_FTP_ACCOUNTCURLOPT_FTP_ALTERNATIVE_TO_USERCURLOPT_FTP_CREATE_MISSING_DIRSCURLOPT_FTP_FILEMETHODCURLOPT_FTP_RESPONSE_TIMEOUTCURLOPT_FTP_SKIP_PASV_IPCURLOPT_FTP_SSLCURLOPT_FTP_SSL_CCCCURLOPT_FTP_USE_EPRTCURLOPT_FTP_USE_EPSVCURLOPT_FTP_USE_PRETCURLOPT_GSSAPI_DELEGATIONCURLOPT_HAPPY_EYEBALLS_TIMEOUT_MSCURLOPT_HAPROXYPROTOCOLCURLOPT_HAPROXY_CLIENT_IPCURLOPT_HEADERCURLOPT_HEADERDATACURLOPT_HEADERFUNCTIONCURLOPT_HEADEROPTCURLOPT_HSTSCURLOPT_HSTSREADDATACURLOPT_HSTSREADFUNCTIONCURLOPT_HSTSWRITEDATACURLOPT_HSTSWRITEFUNCTIONCURLOPT_HSTS_CTRLCURLOPT_HTTP09_ALLOWEDCURLOPT_HTTP200ALIASESCURLOPT_HTTP2_NO_PRIORITYCURLOPT_HTTP2""_PSEUDO_HEADERS_ORDERCURLOPT_HTTP2_SETTINGSCURLOPT_HTTP2_STREAMSCURLOPT_HTTP2_WINDOW_UPDATECURLOPT_HTTP3_HTTPHEADERCURLOPT_HTTP3_HTTPHEADER_ORDERCURLOPT_HTTP3_PSEUDO_HEADERS_ORDERCURLOPT_HTTP3_SETTINGSCURLOPT_HTTP3_SIG_HASH_ALGSCURLOPT_HTTP3_SSL_EC_CURVESCURLOPT_HTTP3_SSL_PERMUTE_EXTENSIONSCURLOPT_HTTP3_TLS_EXTENSION_ORDERCURLOPT_HTTPAUTHCURLOPT_HTTPBASEHEADERCURLOPT_HTTPGETCURLOPT_HTTPHEADERCURLOPT_HTTPHEADER_ORDERCURLOPT_HTTPHEADER_ORDER_REDIRECTEDCURLOPT_HTTPPOSTCURLOPT_HTTPPROXYTUNNELCURLOPT_HTTPSIG_ALGORITHMCURLOPT_HTTPSIG_HEADERSCURLOPT_HTTPSIG_KEYCURLOPT_HTTPSIG_KEYIDCURLOPT_HTTP_CONTENT_DECODINGCURLOPT_HTTP_TRANSFER_DECODINGCURLOPT_HTTP_VERSIONCURLOPT_IGNORE_CONTENT_LENGTHCURLOPT_IMPERSONATECURLOPT_INFILECURLOPT_INFILESIZECURLOPT_INFILESIZE_LARGECURLOPT_INTERFACECURLOPT_INTERLEAVEDATACURLOPT_INTERLEAVEFUNCTIONCURLOPT_IOCTLDATACURLOPT_IOCTLFUNCTIONCURLOPT_IPRESOLVECURLOPT_ISSUERCERTCURLOPT_ISSUERCERT_BLOBCURLOPT_KEEP_SENDING_ON_ERRORCURLOPT_KEYPASSWDCURLOPT_KRB4LEVELCURLOPT_KRBLEVELCURLOPT_LOCALPORTCURLOPT_LOCALPORTRANGECURLOPT_LOGIN_OPTIONSCURLOPT_LOW_SPEED_LIMITCURLOPT_LOW_SPEED_TIMECURLOPT_MAIL_AUTHCURLOPT_MAIL_FROMCURLOPT_MAIL_RCPTCURLOPT_MAIL_RCPT_ALLLOWFAILSCURLOPT_MAIL_RCPT_ALLOWFAILSCURLOPT_MAXAGE_CONNCURLOPT_MAXCONNECTSCURLOPT_MAXFILESIZECURLOPT_MAXFILESIZE_LARGECURLOPT_MAXLIFETIME_CONNCURLOPT_MAXREDIRSCURLOPT_MAX_RECV_SPEED_LARGECURLOPT_MAX_SEND_SPEED_LARGECURLOPT_MIMEPOSTCURLOPT_MIME_OPTIONSCURLOPT_NETRCCURLOPT_NETRC_FILECURLOPT_NEW_DIRECTORY_PERMSCURLOPT_NEW_FILE_PERMSCURLOPT_NOBODYCURLOPT_NOPROGRESSCURLOPT_NOPROXYCURLOPT_NOSIGNALCURLOPT_OBSOLETE40CURLOPT_OBSOLETE72CURLOPT_OPENSOCKETDATACURLOPT_OPENSOCKETFUNCTIONCURLOPT_PASSWORDCURLOPT_PATH_AS_ISCURLOPT_PINNEDPUBLICKEYCURLOPT_PIPEWAITCURLOPT_PORTCURLOPT_POSTCURLOPT_POST301CURLOPT_POSTFIELDSCURLOPT_POSTFIELDSIZECURLOPT_POSTFIELDSIZE_LARGECURLOPT_POSTQUOTECURLOPT_POSTREDIRCURLOPT_PREQUOTECURLOPT_PREREQDATACURLOPT_PREREQFUNCTIONCURLOPT_PRE_PROXYCURLOPT_PRIVATECURLOPT_PROGRESSDATACURLOPT_PROGRESSFUNCT""IONCURLOPT_PROTOCOLSCURLOPT_PROTOCOLS_STRCURLOPT_PROXYCURLOPT_PROXYAUTHCURLOPT_PROXYHEADERCURLOPT_PROXYPASSWORDCURLOPT_PROXYPORTCURLOPT_PROXYTYPECURLOPT_PROXYUSERNAMECURLOPT_PROXYUSERPWDCURLOPT_PROXY_CAINFOCURLOPT_PROXY_CAINFO_BLOBCURLOPT_PROXY_CAPATHCURLOPT_PROXY_CREDENTIAL_NO_REUSECURLOPT_PROXY_CRLFILECURLOPT_PROXY_ISSUERCERTCURLOPT_PROXY_ISSUERCERT_BLOBCURLOPT_PROXY_KEYPASSWDCURLOPT_PROXY_PINNEDPUBLICKEYCURLOPT_PROXY_SERVICE_NAMECURLOPT_PROXY_SSLCERTCURLOPT_PROXY_SSLCERTTYPECURLOPT_PROXY_SSLCERT_BLOBCURLOPT_PROXY_SSLKEYCURLOPT_PROXY_SSLKEYTYPECURLOPT_PROXY_SSLKEY_BLOBCURLOPT_PROXY_SSLVERSIONCURLOPT_PROXY_SSL_CIPHER_LISTCURLOPT_PROXY_SSL_OPTIONSCURLOPT_PROXY_SSL_VERIFYHOSTCURLOPT_PROXY_SSL_VERIFYPEERCURLOPT_PROXY_TLS13_CIPHERSCURLOPT_PROXY_TLSAUTH_PASSWORDCURLOPT_PROXY_TLSAUTH_TYPECURLOPT_PROXY_TLSAUTH_USERNAMECURLOPT_PROXY_TRANSFER_MODECURLOPT_PUTCURLOPT_QUICK_EXITCURLOPT_QUIC_CID_LENGTHCURLOPT_QUIC_INITIAL_PACKET_NUMBERCURLOPT_QUIC_TRANSPORT_PARAMETERSCURLOPT_QUOTECURLOPT_RANDOM_FILECURLOPT_RANGECURLOPT_READDATACURLOPT_READFUNCTIONCURLOPT_REDIR_PROTOCOLSCURLOPT_REDIR_PROTOCOLS_STRCURLOPT_REFERERCURLOPT_REQUEST_TARGETCURLOPT_RESOLVECURLOPT_RESOLVER_START_DATACURLOPT_RESOLVER_START_FUNCTIONCURLOPT_RESUME_FROMCURLOPT_RESUME_FROM_LARGECURLOPT_RTSPHEADERCURLOPT_RTSP_CLIENT_CSEQCURLOPT_RTSP_REQUESTCURLOPT_RTSP_SERVER_CSEQCURLOPT_RTSP_SESSION_IDCURLOPT_RTSP_STREAM_URICURLOPT_RTSP_TRANSPORTCURLOPT_SASL_AUTHZIDCURLOPT_SASL_IRCURLOPT_SEEKDATACURLOPT_SEEKFUNCTIONCURLOPT_SERVER_RESPONSE_TIMEOUTCURLOPT_SERVER_RESPONSE_TIMEOUT_MSCURLOPT_SERVICE_NAMECURLOPT_SHARECURLOPT_SOCKOPTDATACURLOPT_SOCKOPTFUNCTIONCURLOPT_SOCKS5_AUTHCURLOPT_SOCKS5_GSSAPI_NECCURLOPT_SOCKS5_GSSAPI_SERVICECURLOPT_SPLIT_COOKIESCURLOPT_SSH_AUTH_TYPESCURLOPT_SSH_COMPRESSIONCURLOPT_SSH_HOSTKEYDATACURLOPT_SSH_HOSTKEYFUNCTIONCURLOPT_SSH_HOST_PUBLIC_KEY_MD5CURLOPT_SSH_HOST_PUBLIC_KEY_SHA256CURLOPT_SSH_KEYDATACURLOPT_SSH_KEYFUNCTIONCURLOPT_SSH_KNOWNHOSTSCURLOPT_SSH_PRIVATE_KEYFILECURLOPT_SSH_PUBLIC_KEYFILECURLOPT_S""SLCERTCURLOPT_SSLCERTPASSWDCURLOPT_SSLCERTTYPECURLOPT_SSLCERT_BLOBCURLOPT_SSLENGINECURLOPT_SSLENGINE_DEFAULTCURLOPT_SSLKEYCURLOPT_SSLKEYPASSWDCURLOPT_SSLKEYTYPECURLOPT_SSLKEY_BLOBCURLOPT_SSLVERSIONCURLOPT_SSL_CERT_COMPRESSIONCURLOPT_SSL_CIPHER_LISTCURLOPT_SSL_CTX_DATACURLOPT_SSL_CTX_FUNCTIONCURLOPT_SSL_EC_CURVESCURLOPT_SSL_ENABLE_ALPNCURLOPT_SSL_ENABLE_ALPSCURLOPT_SSL_ENABLE_NPNCURLOPT_SSL_ENABLE_TICKETCURLOPT_SSL_FALSESTARTCURLOPT_SSL_OPTIONSCURLOPT_SSL_PERMUTE_EXTENSIONSCURLOPT_SSL_SESSIONID_CACHECURLOPT_SSL_SIGNATURE_ALGORITHMSCURLOPT_SSL_SIG_HASH_ALGSCURLOPT_SSL_VERIFYHOSTCURLOPT_SSL_VERIFYPEERCURLOPT_SSL_VERIFYSTATUSCURLOPT_STDERRCURLOPT_STREAM_DEPENDSCURLOPT_STREAM_DEPENDS_ECURLOPT_STREAM_EXCLUSIVECURLOPT_STREAM_WEIGHTCURLOPT_SUPPRESS_CONNECT_HEADERSCURLOPT_TCP_FASTOPENCURLOPT_TCP_KEEPALIVECURLOPT_TCP_KEEPCNTCURLOPT_TCP_KEEPIDLECURLOPT_TCP_KEEPINTVLCURLOPT_TCP_NODELAYCURLOPT_TELNETOPTIONSCURLOPT_TFTP_BLKSIZECURLOPT_TFTP_NO_OPTIONSCURLOPT_TIMECONDITIONCURLOPT_TIMEOUTCURLOPT_TIMEOUT_MSCURLOPT_TIMEVALUECURLOPT_TIMEVALUE_LARGECURLOPT_TLS13_CIPHERSCURLOPT_TLSAUTH_PASSWORDCURLOPT_TLSAUTH_TYPECURLOPT_TLSAUTH_USERNAMECURLOPT_TLS_DELEGATED_CREDENTIALSCURLOPT_TLS_EXTENSION_ORDERCURLOPT_TLS_GREASECURLOPT_TLS_GREASE_SIGALGSCURLOPT_TLS_KEY_SHARES_LIMITCURLOPT_TLS_KEY_USAGE_NO_CHECKCURLOPT_TLS_RECORD_SIZE_LIMITCURLOPT_TLS_SIGNED_CERT_TIMESTAMPSCURLOPT_TLS_STATUS_REQUESTCURLOPT_TLS_TRUST_ANCHORSCURLOPT_TLS_USE_NEW_ALPS_CODEPOINTCURLOPT_TRAILERDATACURLOPT_TRAILERFUNCTIONCURLOPT_TRANSFERTEXTCURLOPT_TRANSFER_ENCODINGCURLOPT_UNIX_SOCKET_PATHCURLOPT_UNRESTRICTED_AUTHCURLOPT_UPKEEP_INTERVAL_MSCURLOPT_UPLOADCURLOPT_UPLOAD_BUFFERSIZECURLOPT_UPLOAD_FLAGSCURLOPT_URLCURLOPT_USERAGENTCURLOPT_USERNAMECURLOPT_USERPWDCURLOPT_USE_SSLCURLOPT_VERBOSECURLOPT_WILDCARDMATCHCURLOPT_WRITEDATACURLOPT_WRITEFUNCTIONCURLOPT_WRITEHEADERCURLOPT_WRITEINFOCURLOPT_WS_HTTPHEADERCURLOPT_WS_HTTPHEADER_ORDERCURLOPT_WS_OPTIONSCURLOPT_WS_SSL_CERT_COMPRESSIONCURLOPT_WS_SSL_DISABLE_TICKETCURLOPT_XFERINFODATACURLOP""T_XFERINFOFUNCTIONCURLOPT_XOAUTH2_BEARERCURLPAUSE_ALLCURLPAUSE_CONTCURLPAUSE_RECVCURLPAUSE_RECV_CONTCURLPAUSE_SENDCURLPAUSE_SEND_CONTCURLPIPE_HTTP1CURLPIPE_MULTIPLEXCURLPIPE_NOTHINGCURLPROXY_HTTPCURLPROXY_HTTPSCURLPROXY_HTTPS2CURLPROXY_HTTPS3CURLPROXY_HTTP_1_0CURLPROXY_LASTCURLPROXY_SOCKS4CURLPROXY_SOCKS4ACURLPROXY_SOCKS5CURLPROXY_SOCKS5_HOSTNAMECURLSHE_BAD_OPTIONCURLSHE_INVALIDCURLSHE_IN_USECURLSHE_LASTCURLSHE_NOMEMCURLSHE_NOT_BUILT_INCURLSHE_OKCURLSHOPT_LASTCURLSHOPT_LOCKFUNCCURLSHOPT_NONECURLSHOPT_SHARECURLSHOPT_UNLOCKFUNCCURLSHOPT_UNSHARECURLSHOPT_USERDATACURLSSH_AUTH_AGENTCURLSSH_AUTH_ANYCURLSSH_AUTH_DEFAULTCURLSSH_AUTH_GSSAPICURLSSH_AUTH_HOSTCURLSSH_AUTH_KEYBOARDCURLSSH_AUTH_NONECURLSSH_AUTH_PASSWORDCURLSSH_AUTH_PUBLICKEYCURLWS_BINARYCURLWS_CLOSECURLWS_CONTCURLWS_NOAUTOPONGCURLWS_OFFSETCURLWS_PERMESSAGE_DEFLATECURLWS_PINGCURLWS_PONGCURLWS_RAW_MODECURLWS_TEXTCURL_BLOB_COPYCURL_BLOB_NOCOPYCURL_CA_BUNDLECURL_CSELECT_ERRCURL_CSELECT_INCURL_CSELECT_OUTCURL_ERROR_SIZECURL_FNMATCHFUNC_FAILCURL_FNMATCHFUNC_MATCHCURL_FNMATCHFUNC_NOMATCHCURL_HTTP_VERSION_1_0CURL_HTTP_VERSION_1_1CURL_HTTP_VERSION_2CURL_HTTP_VERSION_2TLSCURL_HTTP_VERSION_2_0CURL_HTTP_VERSION_2_PRIOR_KNOWLEDGECURL_HTTP_VERSION_3CURL_HTTP_VERSION_3ONLYCURL_HTTP_VERSION_LASTCURL_HTTP_VERSION_NONECURL_IPRESOLVE_V4CURL_IPRESOLVE_V6CURL_IPRESOLVE_WHATEVERCURL_LOCK_ACCESS_LASTCURL_LOCK_ACCESS_NONECURL_LOCK_ACCESS_SHAREDCURL_LOCK_ACCESS_SINGLECURL_LOCK_DATA_CONNECTCURL_LOCK_DATA_COOKIECURL_LOCK_DATA_DNSCURL_LOCK_DATA_HSTSCURL_LOCK_DATA_LASTCURL_LOCK_DATA_NONECURL_LOCK_DATA_PSLCURL_LOCK_DATA_SHARECURL_LOCK_DATA_SSL_SESSIONCURL_POLL_INCURL_POLL_INOUTCURL_POLL_NONECURL_POLL_OUTCURL_POLL_REMOVECURL_PREREQFUNC_ABORTCURL_PREREQFUNC_OKCURL_READFUNC_ABORTCURL_READFUNC_PAUSECURL_SEEKFUNC_CANTSEEKCURL_SEEKFUNC_FAILCURL_SEEKFUNC_OKCURL_SOCKET_BADCURL_SOCKET_TIMEOUTCURL_SSLVERSION_DEFAULTCURL_SSLVERSION_LASTCURL_SSLVERSION_MAX_DEFAULTCURL_SSLVERSION_MAX_LASTCURL_SSLVERSION_MAX_NONECURL_SSLVERSION_MAX_TLSv1_0CURL_SSLVERSION_M""AX_TLSv1_1CURL_SSLVERSION_MAX_TLSv1_2CURL_SSLVERSION_MAX_TLSv1_3CURL_SSLVERSION_SSLv2CURL_SSLVERSION_SSLv3CURL_SSLVERSION_TLSv1CURL_SSLVERSION_TLSv1_0CURL_SSLVERSION_TLSv1_1CURL_SSLVERSION_TLSv1_2CURL_SSLVERSION_TLSv1_3CURL_TRAILERFUNC_ABORTCURL_TRAILERFUNC_OKCURL_WRITEFUNC_ERRORCURL_WRITEFUNC_PAUSECallableCancelledErrorConditionCurlCurl.__reduce_cython__Curl.__setstate_cython__Curl._get_callback_exceptionCurl.clean_handles_and_buffersCurl.closeCurl.debugCurl.duphandleCurl.get_curlCurl.get_reason_phraseCurl.getinfoCurl.impersonateCurl.parse_cookie_headersCurl.parse_status_lineCurl.pauseCurl.performCurl.resetCurl.setoptCurl.upkeepCurl.versionCurl.ws_closeCurl.ws_metaCurl.ws_recvCurl.ws_sendCurlErrorCurlError.__init__CurlMimeCurlMime.__reduce_cython__CurlMime.__setstate_cython__CurlMime.addpartCurlMime.attachCurlMime.closeCurlMime.from_listCurlShareCurlShare.__reduce_cython__CurlShare.__setstate_cython__CurlShare._cleanupCurlShare._setoptCurlShare.closeCurlShare.get_curl_shareCurlShare.shareCurlShare.unshareCurlWarningDEFAULT_CACERTDEFAULT_CACERT_NO_ENVEBADFEllipsisLockMAX_SHOW_BYTESMY_ATTRIBUTESNoneOptionalPREFIXESPROACTOR_WARNINGPathProactorEventLoopProtocolREASON_PHRASE_REREQUESTS_CA_BUNDLESSL_CERT_FILESTATUS_LINE_RESelectorThreadSelectorThread.__init__SelectorThread.__init__.<locals>.<lambda>SelectorThread.__init__.<locals>.thread_manager_anextSelectorThread._consume_wakerSelectorThread._handle_eventSelectorThread._handle_selectSelectorThread._run_selectSelectorThread._start_selectSelectorThread._thread_managerSelectorThread._wake_selectorSelectorThread.add_readerSelectorThread.add_writerSelectorThread.closeSelectorThread.remove_readerSelectorThread.remove_writerSequenceSimpleCookieThreadTypeVarUnionView.MemoryViewWSAENOTSOCKWSFrameWSFrame.__reduce_cython__WSFrame.__setstate_cython__WS_RECVWS_SENDWeakKeyDictionaryWeakSet__CallbackContext_CallbackContext.__reduce_cython___CallbackContext.__setstate_cython___FileDescriptorLike_HasFileno_HasFileno.fileno_StreamBody_S""treamBody.__reduce_cython___StreamBody.__setstate_cython___StreamBody._poll_StreamBody._poll_interval_ms_StreamBody.close_StreamBody.read_StreamBody.start_StreamBody.write_T__Pyx_PyDict_NextRef__anext____annotate____await____class____class_getitem____dict____doc____enter____exit____func____getattribute____getstate____import____init____main____metaclass____module____mro_entries____name____new____prepare____pyx_checksum__pyx_result__pyx_state__pyx_type__pyx_unpickle_Enum__pyx_unpickle__CallbackContext__pyx_vtable____qualname____reduce____reduce_cython____reduce_ex____set_name____setstate____setstate_cython____test___atexit_callback_check_error_cleanup_close_selector_and_loop_closed_closing_selector_consume_waker_default_cacert_dict_force_timeout_get_callback_exception_handle_event_handle_select_is_coroutine_poll_poll_interval_ms_readers_real_loop_run_select_select_args_select_cond_selector_selector_loops_selectors_setopt_start_select_thread_thread_manager_thread_manager_handle_wake_selector_waker_r_waker_w_writersaabcacquireactionaddadd_handleadd_readeradd_writeraddpartallocate_bufferappendargsasyncioasyncio.coroutinesasyncio_loopatexitattachbackslashreplacebaseboolbytebytesbytes_to_hex.<locals>.genexprcc_valuecacertcafilecall_latercall_sooncall_soon_threadsafecallbackcancelcancelledcategorycb_mapcertificheck_multi_errorchunkclean_handles_and_buffersclearclear_headersclear_resolvecline_in_tracebackcloseclscodecollectionscollections.abccompileconfig_warningsconnectcontent_typecontextlibcookiecountcreate_futurecreate_taskcurlcurl_cycurl._curldaemondatadebugdebug_function_defaultdecodedefaultdefault_headersdequediscarddnsdonedtype_is_objectduphandleeencodeenumerateenvironerrcodeerrmsgerrnoerrorerrorsev_bitmaskexceptionexistsfdfilefilenamefilenofilesflagsformformatfortranframefrom_listfunctoolsfuturegenexprgetget_curlget_curl_shareget_default_verify_pathsget_reason_phraseget_running_loopget_selectorget_selector.<locals>._close_selector_and_loopgetinfogetpreferredencodingg""rouphandleheaderheadershex_strhttp.cookieshttp_versionidignoreimpersonateindexintintvalis_proitemsitemsizejoinkeyskwargsloadlocal_pathlocalelongvallooploop_closelowermmatchmax_chunksmemviewmessagemodemsgnamendimnextnotifynumfdsobjonopenssl_cafileoptionospackparse_cookie_headersparse_status_linepartialpathpathlibpausepayloadperformplatformpollpoppopleftpostfixprefixprintprocess_datarrereadreal_loopreasonrecvregisterreleaseremove_handleremove_readerremove_writerresetresultreturnrsrun_blockingseekselectselector_loopselfsendset_exceptionset_resultsetblockingsetdefaultsetoptshapesharesimplefiltersizesleepsocketsocket_actionsocketpairsockfdsslssl_sessionstacklevelstartstartswithstatestaticmethodstatus_codestatus_linestderrstepstopstrstrictstructsupersuppresssystargettextthread_manager_anextthreadingthrowtimeout_msto_errorto_readto_writetrust_envtupletype_typingunpackunshareupdateupkeepuse_setstatevaluevalue_typevaluesversionwwaitwarnwarningsweakrefwherewinwin32writewsws_closews_metaws_recvws_sendxxs1.01.12.0HTTP/(\\d\\.\\d) ([0-9]{3}) (.*)HTTP/\\d\\.\\d [0-9]{3} (.*)Oaset-cookie: \200\001\330\004\n\210+\220Q\200\001\330\004.\250a\250v\260Q\200\001\340\004\007\200x\210w\220a\330\010\t\330\004\027\220|\320#7\260q\270\n\300\047\310\021\330\004\r\210S\220\005\220Q\220a\220s\230!\2303\230d\240%\240q\330\004\n\210)\2201\330\010\024\220A\320\025&\240a\240{\260!\200\001\340\004\013\210;\220m\2401\200\001\340\004\037\230q\320 0\260\013\270;\300k\320QR\330\004\023\320\023#\2408\2501\250A\330\004\007\200|\2207\230!\330\0102\260!\3203F\300n\320TU\330\004\013\2101\200\001\360\010\000\n\033\230!\330\010\021\220\024\220[\240\004\240A\330\010\020\220\007\220q\230\006\230l\250!\330\010\013\2106\220\027\230\005\230T\240\021\330\014\026\220a\330\014\033\2301\340\014\033\2304\230z\250\027\260\005\260S\270\004\270K\300w\310a\330\004\007\200q\330\010\017\320\0171\260\024\260Q\260g\270[\310\007\310q\340\010\017\320\0171\260\024\260Q\260g\270[\310\001\200A\330\010\013\2104\210w\220c\230\021\330""\014\023\2201\340\r\016\330\014\026\320\026\047\240q\250\004\250A\330\010\017\210q\200A\330\010\016\210a\200A\330\010\017\210}\230A\230T\240\030\250\026\250q\200A\330\010\031\230\021\230*\240A\200A\330\0103\260=\300\001\300\024\300Q\330\010\026\220i\230q\240\001\200A\330\0221\260\021\330\t\n\330\010\014\210E\220\021\330\014\020\220\016\230a\230s\240$\240a\330\010\014\210E\220\021\330\014\020\220\016\230a\230s\240$\240a\330\010\014\210N\230!\200A\330\0221\260\021\330\t\n\330\010\014\210I\220Q\220f\230I\240X\250Q\250k\270\021\330\010\014\210O\2301\200A\33001\340\010\014\320\014\034\230F\240!\2401\330\010\017\210q\220\006\220a\220v\230W\240A\200A\33001\360\n\000\t\r\210N\230&\240\001\240\021\330\010\013\2104\210q\330\014\023\320\023*\250#\250Q\330\010\013\2101\210F\220!\2203\220c\230\021\330\014\033\2301\330\r\016\210f\220A\220S\230\003\2301\330\014\033\2301\330\r\016\210f\220A\220S\230\003\2301\330\014\033\2301\340\014\033\2301\330\010\026\220c\230\021\230!\2306\240\021\240!\330\010\021\220\021\220&\230\001\230\021\340\010\017\210~\230]\250!\200A\340\010\013\2104\210t\2201\330\014\024\220E\230\021\330\020D\300M\320Q\\\320\\]\340\014\r\340\010\014\210N\230!\2308\2401\360\016\000\t\n\330\014\r\330\020\037\320\0374\260A\260T\270\031\300!\3001\340\020\023\2209\230C\230q\330\024\025\330\020\023\2208\2305\240\007\240q\330\024\034\230F\240$\240k\260\021\260+\270X\300Q\330\024\036\230h\240e\2501\330\024)\250\025\320.F\300a\330\024\027\320\027*\250\047\260\021\330\030\034\230N\250!\2507\260!\330\031!\240\023\240A\330\030\034\230K\240q\250\001\340\030\034\230N\250!\2507\260%\260{\300!\3009\310A\340\024\031\230\021\230!\330\023\024\330\020\030\230\005\230Q\330\024\025\340\024\025\330\024\037\230q\200A\340\010\014\210G\2201\200A\340\010\014\210G\2205\320\030*\250!\330\010\014\210G\2205\320\0300\260\001\200A\340\010\014\210H\220E\320\031+\2501\200A\340\010\014\210H\220E\320\031-\250Q\200A\340\010\014\320\014\034\230A\330\010\014\320\014\034\230A\330\010\013\2104\210q\330\021\022""\330\024$\240A\240T\250\021\330\014\020\320\020\"\240!\330\010\013\2104\210z\230\023\230A\330\020$\240A\240T\250\021\330\014\020\220\014\230A\200A\340\010\017\210{\230-\240q\200A\340\010\017\210}\230A\230T\240\036\250v\260Q\200A\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\021\220\024\220Q\330\010\013\2107\220\047\230\021\330\014\030\320\030*\250&\260\001\330\014\017\210z\230\027\240\001\330\020\027\220q\340\010\017\210q\200A\340\010\035\230T\240\034\250Q\250a\330\010\013\2107\220$\220d\230&\240\005\240S\250\004\250D\260\006\260j\300\001\330\014\022\220\047\230\021\200A\340\014\r\330\020\021\330\t\n\330\010\t\330\014\027\220v\230Q\230a\330\017\020\330\014\r\330\010\020\220\001\200A\340\014\r\330\022\023\340\t\n\330\010\017\210t\220:\230[\250\001\250\024\250[\270\001\200A\340\014\034\230A\340\010\013\2106\220\026\320\027(\250\003\2506\260\026\260q\330\014\025\220U\230!\330\014\026\220g""\230Q\230a\340\014\026\320\026*\250!\2507\260!\340\r\016\330\014\027\320\027*\250!\2504\250~\270X\300Q\330\010\013\2105\220\007\220q\330\014\025\220\\\320!5\260Q\260f\270G\3001\330\014\022\220)\2301\320\0349\270\021\270)\3001\300J\310e\320ST\200A\340\r\016\330\014\017\210t\2204\220y\240\004\240D\250\001\330\020\033\320\033.\250a\250t\2601\330\020\023\2205\230\007\230q\330\024\033\2301\330\020\024\220K\230q\330\020\024\220O\2401\330\010\023\2201\200A\340\r\021\220\021\330\014\017\210t\2201\330\020\027\220q\330\014\020\220\014\230A\330\010\t\330\014\031\230\024\320\035/\250q\330\021\022\330\020\035\320\035-\250Q\250d\260)\2706\300\023\300L\320PQ\320QR\330\014\023\2201\360\006\000\022\026\220Q\330\020\024\220L\240\001\330\020\023\2204\220q\330\024\030\230\006\230a\200A\360\006\000\t\036\230S\240\001\330\010\014\210H\220A\330\014\020\220\010\230\003\2301\330\010\017\210q\200A\360\006\000\r\034\2301\230D\240\001\330\010\014\210H\220A\200A\360\006\000\r\036\230Q\330\014\035\230W\240B\240f\250B\250a\360\006\000\t\014\210;\220c\230\021\330\014\026\220f\230A\330\014\026\220g\230Q\230a\330\r\030\230\003\2301\330\014\025\220Y\230a\330\014\026\220g\230Q\230a\330\r!\240\021\240!\330\014\026\320\026*\250!\2507\260!\330\010\023\320\023&\240a\240t\2509\260H\270A\200A\360\006\000\034\035\330\027\030\330\034\035\330\026\027\360\026\000\t-\320,>\270a\270t\3001\340\010\037\230t\2407\250!\330\010\022\220/\240\021\240&\250\016\260a\330\010\013\2104\210s\220!\330\014\022\220)\2301\230A\360\010\000\t\014\210=\230\007\230q\330\014 \240\014\250G\2601\330\014\026\220o\240Q\240f\250N\270!\330\014\017\210t\2203\220a\330\020\026\220i\230q\240\001\340\010\013\210;\220g\230U\240$\240e\2507\260!\330\014\022\220)\2301\230A\360\006\000\t\014\210;\220g\230Q\330\014\017\210z\230\021\230,\240a\330\020!\240\023\240A\240Q\330\021\033\2301\230L\250\001\330\020!\240\032\2507\260!\340\020!\240\021\340\014\017\210t\2204\220q\230\017\240w\250a\330\020\026\320\026\047\240q\320(<\270A\270Q\330\014\026\320\026)""\250\021\250&\3200@\300\001\300\021\330\014\017\210t\2203\220a\330\020\026\220i\230q\240\001\360\006\000\t\014\2109\220G\2301\330\014\026\320\026)\250\021\250&\3200@\300\001\300\021\330\014\017\210t\2203\220a\330\020\026\220i\230q\240\001\340\010\013\2105\220\007\220q\330\014\017\210t\220:\230Q\230f\240A\330\020\027\220s\230!\2305\240\007\240q\330\014\026\220o\240Q\240f\250N\270&\320@P\320PQ\320QR\330\014\017\210t\2203\220a\330\020\026\220i\230q\240\001\200A\360\010\000\t\014\2104\210w\220c\230\021\330\014\022\220)\2301\230A\340\r\016\330\014\035\320\0351\260\021\260$\260a\330\010\013\210;\220c\230\021\330\014\r\330\010\014\210D\220\001\220\024\220Z\230t\2409\250M\270\021\270\047\300\034\310V\320ST\340\010\013\2104\210x\220w\230a\330\014\r\210W\220E\320\031)\250\035\260a\260t\2707\300.\320PV\320VW\330\014\r\210Z\220t\2301\330\010\017\210q\200A\360\010\000\t\016\210_\230A\340\r\016\330\014\032\320\0320\260\001\260\024\260Y\270e\3001\330\010\014\210M\230\021\230!\330\010\021\220\024\220U\230.\250\001\330\010\016\210k\230\025\230a\330\010\014\210M\230\021\230\"\230A\230[\250\007\250u\260A\330\010\014\210K\220q\230\007\230q\330\010\017\210q\200A\360\n\000\t\r\210M\230\021\330\r\021\220\021\330\014\017\210t\2209\230C\230t\2408\2503\250a\330\020\026\220i\230q\240\001\330\014\020\220\005\220_\240A\330\014\020\220\016\320\036.\250a\330\014\017\210t\2208\2303\230a\330\020\026\220k\240\021\240!\330\014\031\320\031/\250q\260\004\260I\270T\300\025\300a\330\014\017\210w\220c\230\021\330\024\047\240q\250\004\250A\330\020\024\220J\230a\330\020!\240\021\240(\250!\330\010\014\210F\220!\330\010\013\2104\210t\2209\230D\240\004\240H\250G\2601\330\014\022\220$\220a\200A\360\014\000\016\022\220\021\330\014\017\210t\2201\330\020\021\330\014\020\220\013\2301\330\014\020\220\010\230\006\230a\330\014\017\210t\2201\340\024&\240a\240t\2501\340\020\024\220F\230!\200A\360\016\000\t\020\210t\2209\230A\330\010\013\2105\220\007\220q\330\014\025\220\\\320!5\260Q\260f\270G\3001\330\014\022\220)\2301""\320\034<\270A\270Z\300u\310A\200A\360\024\000\t\014\2104\210w\220c\230\021\330\014\022\220)\2301\230A\360\020\000\016\017\330\014\026\220m\2401\240D\250\001\330$(\250\001\330$(\250\001\330$%\240T\250\021\330$A\300\021\300$\300a\330\010\013\2101\330\014\020\220\r\230Q\230e\2401\360\006\000\t\020\210w\220d\320\032*\250\"\250D\3200J\310)\320ST\320TX\320XY\200A\3602\000\r\025\220A\330\014\034\230A\330\014\031\230\021\330\014!\240\021\330\014\035\230Q\330\014(\250\001\340\010\023\2207\230\"\230A\330\010\013\2104\210w\220c\230\021\330\014\017\210y\230\003\2301\330\020\027\220q\330\021\032\230#\230Y\240c\250\031\260#\260Y\270c\300\031\310#\310Q\330\020\027\220q\330\021\032\230#\230Q\330\020\027\220q\330\021\032\230#\230Q\330\020\027\220q\340\010\013\2109\220C\220q\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\017\210x\220s\230!\330\020\027\220q\330\014\023\2207\230!\330\r\026\220c\230\021\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\023\220?\240!\2401\330\r\026\220c\230\021\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\023\320\023%\240Q\240a\330\r\026\220c\230\021\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\017\210y\230\003\2301\330\020\027\220q\330\014\023\220=\240\001\240\021\330\r\026\220c\230\021\330\014\026\320\0260\260\001\260\024\260X\270X\300Q\300a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\017\210u\220K\230w\240a\330\020\027\220\177\240b\250\001\330\014\023\320\023.\250a\250q\330\r\026\220c\230\021\330\014\026\320\026(\250\001\250\024\250X\260X\270Q\270a\330\014\020\220\r\230Q\230e\240:\250Q\250a\330\014\023\2201\210\001\360\006\000\r\031\230\t\240\021\330\014\026\220d\230!\230>\250\021\330\014\031\230\026\230q\210!\210H\220D\230\013\240<\250q\3200D\300A\230a\320\000\024\220D\230\001\330\004\007\200q\330\010""\020\220\r\230Q\230k\250\031\260!\340\010\020\220\r\230Q\230j\250\t\260\021\320\000\030\230\001\330\004\013\2101\320\000\032\230!\330\004\010\210\010\220\001\330\r\021\220\021\330\014\020\320\020%\240Q\330\014\020\220\r\230W\240A\330\r\025\220Q\220a\330\014\020\220\t\230\025\230a\230q\330\010\013\2104\210y\230\007\230q\360\n\000\r\021\220\010\230\005\230Q\330\004\023\2206\230\021\320\000\"\240+\250Z\260q\330\004\005\330\014%\240Q\330\014%\240Q\330\014%\240Q\330\014%\240Q\330\014%\240Q\330\014%\240Q\330\014%\240Q\340\004\025\220Q\330\004\r\210X\220T\230\021\230\047\240\021\360\006\000\005\010\200v\210W\320\024*\250#\250V\2607\270!\330\010\022\220,\230a\230t\2402\240Q\330\010\022\220&\230\003\2301\230F\240#\320%9\270\021\330\010\013\2107\220&\230\001\230\022\2301\230I\240Q\240c\250\021\250/\270\021\270(\300!\3001\340\010\t\330\014\023\2204\220w\230a\230q\330\014\017\210w\220f\230A\230R\230q\240\t\250\021\330\014\017\210v\220W\230O\2504\250v\260W\320<P\320PT\320TZ\320Za\320ab\330\020\023\2207\230&\240\001\240\021\330\017\020\340\014\026\220l\240!\2404\240r\250\021\330\014\026\220f\230C\230q\240\006\240c\320)=\270Q\330\014\017\210w\220f\230A\230R\230q\240\t\250\021\250#\250Q\250o\270Q\270h\300a\300q\320\000+\2501\340\004\007\200q\330\010\014\210K\220q\320\030)\320);\2701\330\014\023\2202\220X\230T\240\021\240!\330\014\017\210u\220D\230\002\230%\230w\240a\240q\330\020\027\220q\360\006\000\005\020\210s\320\022+\2501\330\004\r\210X\220[\240\017\250x\260q\330\004\007\200w\210d\220\"\220E\230\027\240\001\240\021\330\010\017\210q\360\006\000\005\014\2107\220&\230\001\320\004\026\220a\360\006\000\016\022\220\021\330\014\017\210t\2201\330\020\027\220q\330\014\017\210t\2201\330\020\027\220t\2308\2408\2501\330\014\017\210t\2204\220w\230d\240$\240a\330\020\024\220K\230q\340\020\024\220E\230\026\230u\240A\330\010\014\210F\220!\330\r\021\220\021\330\014\017\210t\2201\330\020\027\220q\330\014\017\210t\2201\330\020\027\220t\2308\2408\2501\330\010\013\2104\210x\220w\230a\330\014\022""\220$\220a\330\010\017\210q\320\004\027\220q\330\010\013\2104\210q\330\014\r\330\r\021\220\021\330\014\020\320\020%\240Q\330\014\020\220\r\230W\240A\330\010\014\210O\2301\330\010\013\2104\210y\230\007\230q\330\014\020\220\010\230\005\230Q\330\010\027\220x\230q\240\001\330\010\014\210N\230!\2304\230q\330\010\014\210I\220V\2301\330\010\014\210I\220V\2301\330\010\014\210K\220q\320\004\027\220q\330\010\014\210J\220f\230A\330\010\014\210K\220v\230Q\320\004\030\230\001\330\010\017\210q\320\004\033\230:\240Q\340\010\013\2103\210a\210t\220:\230S\240\004\240A\330\014\020\220\013\2301\330\014\027\220q\330\010\014\210H\220G\2301\230A\330\010\017\210s\220!\2201\320\004\033\320\0339\270\021\330\010\017\210q\320\004\034\230E\240\026\240q\330\010\r\210R\210y\230\001\230\026\230x\240q\330\010\014\210H\220A\320\004\035\230Q\330\010\t\330\021\025\220Q\330\020\026\220d\230.\250\003\2505\260\004\260D\270\004\270A\330\024\030\230\r\240U\250!\330\020\023\2204\220q\330\024\025\330\020\027\220t\230>\250\027\260\001\330\020\031\230\033\240D\250\001\330\020\024\320\024$\240A\360\022\000\r\016\360\020\000\021\025\220D\230\005\230V\2407\250!\2509\260J\270a\330\020\025\220S\230\002\230!\330\014\023\220;\230a\360\030\000\021\024\2201\220G\2303\230g\240Q\240g\250_\270E\300\021\330\024\030\230\003\2304\230v\240W\250A\250Q\250d\260)\2707\300%\300t\3104\310q\330\024\027\220q\330\030\035\230Q\340\030\031\340\024\025\340\014\r\330\020\024\220K\320\0374\260A\260T\3209J\310$\310a\330\023\024\360\016\000\024\025\320\004\037\230q\360\010\000\016\022\220\021\330\014\023\2204\220~\240S\250\001\330\014\020\320\020!\240\024\240Q\240d\250)\2605\270\005\270T\300\021\300$\300i\310u\320TU\330\014\020\220\r\230W\240A\320\004 \240\001\330\010\013\2104\210q\330\014\r\330\r\025\220Q\220a\330\014\020\220\t\230\025\230a\230q\320\004 \240\001\330\r\025\220Q\220a\330\014\020\220\t\230\025\230a\230q\320\004 \320 8\270\001\330\010\t\330\014\020\220\004\220I\230Q\230a\330\017\020\330\014\023\2201\330\010\014\210O\2301\330""\010\017\210q\320\004 \320 :\270!\330\010\017\210t\220:\230^\2501\250A\320\004\"\320\"8\270\001\360\030\000\t\023\220&\230\005\230Q\230f\240F\250\"\250A\330\010\017\210t\2208\2301\230O\2501\320\004\"\320\"@\300\001\330\010\014\210N\230!\330\010\014\210M\230\036\240q\250\001\320\004\"\320\"@\300\001\330\010\014\210N\230!\340\010\014\320\014\034\230I\240Z\250q\330\010\014\210A\340\014\r\330\010\014\320\014!\240\021\330\010\014\320\0143\2601\330\010\014\320\014&\240d\320*:\270!\340\016,\250A\360\020\000\t\r\210K\220z\240\021\330\014\r\360\006\000\t\r\320\014=\270Q\330\010\014\320\014=\270Q\360\010\000\t\r\210K\220t\230<\240v\250[\270\001\330\010\014\210I\220\\\240\021\240!\330\010\014\210I\220\\\240\021\240!\330\010\027\220t\2301\230A\330\010\014\210K\220q\230\004\230K\240t\2501\320\004#\320#A\300\021\360\022\000\t\014\210=\230\003\2301\330\014\023\220:\230Q\230a\340\010\013\2104\210z\230\021\230.\250\007\250q\260\t\3209N\310d\320RS\320ST\330\014\023\2201\340\010\020\220\005\220Q\320\026(\250\r\260[\300\001\340\010\030\230\n\240!\320#3\3203M\310Q\310a\360\006\000\t\026\220\\\240\021\340\010\t\360\016\000\t\025\220I\230Q\330\010\017\210q\320\004%\240X\250Q\330\010\013\2105\220\003\320\023-\250Q\330\014\023\2205\230\002\320\032+\2501\250A\330\010\017\210w\220a\220t\230=\250\001\320\004+\2501\340\010\026\220i\230v\240W\250J\260d\270!\330\010\t\210\027\220\005\320\025(\250\r\260Q\260d\270\047\300\026\300q\320\004.\250a\340\010\013\2104\210w\220c\230\021\330\014\023\2201\340\r\016\330\014\026\320\026&\240a\240t\2508\2601\330\010\014\210M\230\021\230%\230q\330\010\017\210q\320\004/\320/K\3101\360\024\000\t\014\2104\210w\220c\230\021\330\014\023\2201\330\010\032\230&\240\007\240q\330\010\023\320\023)\250\021\250$\250h\260n\300F\310!\320\0044\260A\360\022\000\t\022\220\034\230Q\330\010\014\210J\220a\330\014\017\210v\220V\2302\230[\250\001\250\021\330\020\026\220e\2301\230F\240!\2404\240w\250a\330\010\017\210q\320\0048\3208S\320Sa\320ab\360\024\000\t\014\2104\210w\220c\230\021""\330\014\022\220)\2301\230A\360\006\000\t\r\210O\2301\360\006\000\016\017\330\014\026\320\026(\250\001\250\024\250Q\330\010\t\330\014!\240\024\320%=\270Q\330\014\017\320\017\"\240\047\250\021\330\020\026\220a\330\014\020\220\r\230Q\230e\2401\330\014\023\2201\360\006\000\r\021\320\020*\250!\250?\270!\320\004D\300A\360*\000\t\014\2104\210w\220c\230\021\330\014\023\2201\340\014\034\230A\330\014\035\230W\240B\240f\250B\250a\360\n\000\t\014\210;\220c\230\026\230s\240+\250S\260\001\340\014\025\220Y\230a\330\014\026\220g\230Q\230a\330\r\024\220G\2301\330\014\020\320\020!\320!1\260\021\260!\330\014\026\220g\230T\240\021\330\020\"\240!\330\020\024\220L\320 8\270\007\270q\340\r\024\220G\2301\330\014\020\320\020\"\320\"2\260!\2601\330\014\026\220g\230T\240\021\330\020\"\240!\330\020\024\220L\320 9\270\027\300\001\340\r\024\220G\2301\330\014\020\320\020 \320 0\260\001\260\021\330\014\026\220g\230T\240\021\330\020\"\240!\330\020\024\220L\320 7\260w\270a\340\r\024\220G\2301\330\014\020\320\020!\320!1\260\021\260!\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203K\3107\320RS\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020\"\320\"2\260!\2601\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203L\310G\320ST\330\014\031\230\021\330\r\024\220G\2301\330\014\017\210v\220S\230\001\330\020\030\230\001\330\014\020\320\020!\320!1\260\021\260!\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203K\3107\320RS\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020 \320 0\260\001\260\021\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203J\310\047\320QR\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020 \320 0\260\001\260\021\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203J\310\047\320QR\330\r\024\220G\2301\330\014\020\320\020 \320 0\260\001\260\021\330\014\026\220g\230T\240\021\330\020\"\240!\2404\240|\3203J\310\047\320QR\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020#\320#3\2601\260A\330\014\026\220g\230T\240""\021\330\020\"\240!\2404\240|\3203M\310W\320TU\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020\"\320\"2\260!\2601\330\014\026\220i\230t\2401\330\020\"\240!\2404\240|\3203L\310I\320UV\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020$\320$4\260A\260Q\330\014\026\220i\230t\2401\330\020\"\240!\2404\240|\3203N\310i\320WX\330\014\031\230\021\330\r\024\220G\2301\330\014\020\320\020#\320#3\2601\260A\330\014\026\220i\230t\2401\330\020\"\240!\2404\240|\3203N\310i\320WX\330\014\031\230\021\330\r\030\230\003\2301\330\014\017\210v\220S\230\001\330\020\032\230!\340\020\023\220:\230Q\230g\240Q\330\024\034\230E\240\027\250\001\360\006\000\021\030\220x\230w\240a\330\020\027\220w\230c\240\021\240!\330\020\027\220}\240A\330\020\032\230\047\240\021\240!\330\r\030\230\003\2301\330\014\017\210z\230\021\230\047\240\021\360\010\000\021\022\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\330\024\025\340\020\023\2203\220i\230{\250!\2507\260$\260g\270S\300\001\340\024\032\230&\320 5\260Q\260a\330\024\037\230u\240G\2501\250E\260\027\270\001\340\024\037\230u\240G\2501\330\020\032\230)\240?\260!\340\021\033\2301\230G\2401\330\020\033\2301\340\020\032\230\047\240\037\260\001\330\021%\240Q\240a\330\020\032\320\032.\250a\250w\260a\340\014\017\210w\220g\230Q\330\020\024\320\024$\240A\340\014\022\320\022%\240Q\320&?\270r\300\021\340\010\013\2107\220\047\230\021\330\014\020\220\n\230!\330\020\024\320\024$\320$6\260a\260t\270;\300m\320ST\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\330\r\024\220G\2301\330\014\020\220\n\230!\330\020\024\320\024*\320*<\270A\270T\320AR\320R_\320_`\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\330\r\024\220G\2301\330\014\020\220\n\230!\330\020\024\320\024\047\320\0479\270\021\270$\270n\310M\320YZ\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\330\r\024\220G\2301\330\014\020\320\020 \240\001\330\020\024""\320\024*\320*<\270A\270T\320AR\320R_\320_`\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\330\r\024\220G\2301\330\014\020\220\013\2301\330\020\023\220:\230Q\230i\240q\330\024\036\230g\240W\250A\330\020\024\320\024$\320$6\260a\260t\270;\300a\330\014\026\320\026(\250\001\250\024\250X\260X\270T\300\021\340\014\026\320\026(\250\001\250\024\250X\260X\270Q\330\010\013\2104\210s\220!\330\014\020\220\r\230Q\230e\2409\250A\250X\260Q\260a\340\010\013\2107\220\047\230\021\330\014\020\320\020 \240\001\340\010\017\210q\320\004F\320Fa\320ab\360\006\000\t\r\320\014\035\230Q\330\010\014\320\014\036\230a\330\010\014\320\014\035\230Q\330\010\014\320\014\034\230A\330\010\014\320\014\034\230A\330\010\014\320\014\034\230A\330\010\014\320\014\037\230q\330\010\014\320\014\036\230a\330\010\014\320\014 \240\001\330\010\014\320\014\037\230q\330\010\013\2101\330\014\017\210t\220:\230S\240\001\330\024(\250\001\250\024\250Q\330\020\024\220L\240\001\330\010\013\2101\330\014\017\210t\220:\230S\240\001\330\024(\250\001\250\024\250Q\330\020\024\220L\240\001\340\014\017\210t\320\023#\2403\240a\330\024(\250\001\250\024\250Q\330\020\024\320\024&\240a\340\014\017\210t\220=\240\003\2401\330\024(\250\001\250\024\250Q\330\020\024\220O\2401\340\014\017\210t\320\023#\2403\240a\330\024(\250\001\250\024\250Q\330\020\024\320\024&\240a\320\004M\310Q\360\n\000\016\017\330\014\032\320\0323\2601\260D\270\t\300\030\310\034\320UV\320VW\330\010\014\210M\230\021\230!\330\010\017\210q\320\004[\320[\\\360\030\000\t\014\2104\210w\220c\230\021\330\014\022\220)\2301\230A\360\014\000\016\017\330\014\026\220m\2401\240D\250\010\260\016\270a\270w\300a\300t\3108\320SZ\320Z`\320`a\320ae\320ef\320fj\320j|\320|\177\360\000\000@\002A\002\330\010\013\2101\330\014\020\220\r\230Q\230e\2401\330\010\017\210t\2201\320\n\047\240q\320\016,\250A";
     PyObject *data = NULL;
     #define __Pyx_DecompressString_UNUSED
     #define __Pyx_DecompressString_LZSS_UNUSED
     #endif
     PyObject **stringtab = __pyx_mstate->__pyx_string_tab;
     Py_ssize_t pos = 0;
-    for (int i = 0; i < 1329; i++) {
+    for (int i = 0; i < 1330; i++) {
       Py_ssize_t bytes_length = str_length_index[i].length;
       PyObject *string = PyUnicode_DecodeUTF8(bytes + pos, bytes_length, NULL);
       if (likely(string) && i >= 94) PyUnicode_InternInPlace(&string);
@@ -82158,8 +82171,8 @@ static const char bytes[] = "\n\n    Proactor event loop does not implement add_
       stringtab[i] = string;
       pos += bytes_length;
     }
-    for (int i = 1329; i < 1417; i++) {
-      Py_ssize_t bytes_length = bytes_length_index[i-1329].length;
+    for (int i = 1330; i < 1418; i++) {
+      Py_ssize_t bytes_length = bytes_length_index[i-1330].length;
       PyObject *string = PyBytes_FromStringAndSize(bytes + pos, bytes_length);
       stringtab[i] = string;
       pos += bytes_length;
@@ -82169,14 +82182,14 @@ static const char bytes[] = "\n\n    Proactor event loop does not implement add_
       }
     }
     Py_XDECREF(data);
-    for (Py_ssize_t i = 0; i < 1417; i++) {
+    for (Py_ssize_t i = 0; i < 1418; i++) {
       if (unlikely(PyObject_Hash(stringtab[i]) == -1)) {
         __PYX_ERR(0, 1, __pyx_L1_error)
       }
     }
     #if CYTHON_IMMORTAL_CONSTANTS
     {
-      PyObject **table = stringtab + 1329;
+      PyObject **table = stringtab + 1330;
       for (Py_ssize_t i=0; i<88; ++i) {
         #if PY_VERSION_HEX >= 0x030F0000
         PyUnstable_SetImmortal(table[i]);
